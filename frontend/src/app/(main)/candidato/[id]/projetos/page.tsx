@@ -1,3 +1,5 @@
+import { PlaceholderScreen } from "@/components/PlaceholderScreen";
+import { IS_DEMO_DATA } from "@/config/dataMode";
 import { repository } from "@/data/repository";
 
 import styles from "./page.module.css";
@@ -7,6 +9,16 @@ interface ProjetosPageProps {
 }
 
 export default async function ProjetosPage({ params }: ProjetosPageProps) {
+  // Projetos legislativos ainda não têm fonte real — ver votacoes/page.tsx.
+  if (!IS_DEMO_DATA) {
+    return (
+      <PlaceholderScreen
+        title="Projetos legislativos"
+        description="Dados ainda não disponíveis nesta versão."
+      />
+    );
+  }
+
   const { id } = await params;
   const projects = await repository.listProjectsByCandidate(id);
 

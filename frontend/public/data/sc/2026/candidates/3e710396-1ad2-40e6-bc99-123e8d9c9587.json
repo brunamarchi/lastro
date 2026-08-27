@@ -1,0 +1,92 @@
+{
+  "id": "3e710396-1ad2-40e6-bc99-123e8d9c9587",
+  "fullName": "ENIOIVAN MARQUES",
+  "ballotName": "IVAN MARQUES",
+  "ballotNumber": "1212",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PDT",
+    "name": "PARTIDO DEMOCRÁTICO TRABALHISTA",
+    "number": "12"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "30/05/1963",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "PASSO FUNDO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "JORNALISTA E REDATOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Caderneta de poupança",
+      "description": "BRADESCO",
+      "valueBrl": "1,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "SICOOB CREDIMOC",
+      "valueBrl": "28464,53"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CEF",
+      "valueBrl": "1,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "COM CASA DE MADEIRA 9X13 EM OURO VERDE",
+      "valueBrl": "100000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "COROLLA CROSS 2025",
+      "valueBrl": "131027,33"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "CONSÓRCIO SICOOB",
+      "valueBrl": "28532,92"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "SALDO EM MOEDA CORRENTE",
+      "valueBrl": "373000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SICOOB",
+      "valueBrl": "79,99"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": " INFORMADO POR CNPJ  PELO IRPF 2026",
+      "valueBrl": "212,59"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 661319.36,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -12,7 +12,10 @@ import styles from "./AcompanharView.module.css";
 const OFFICE_LABELS: Record<string, string> = {
   presidente: "Presidente",
   governador: "Governador",
+  "vice-governador": "Vice-Gov.",
   senador: "Senador",
+  "1o-suplente": "1º Suplente",
+  "2o-suplente": "2º Suplente",
   "deputado-federal": "Dep. Federal",
   "deputado-estadual": "Dep. Estadual",
 };

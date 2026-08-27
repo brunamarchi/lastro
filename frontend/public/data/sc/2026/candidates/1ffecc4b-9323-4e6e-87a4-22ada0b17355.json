@@ -1,0 +1,105 @@
+{
+  "id": "1ffecc4b-9323-4e6e-87a4-22ada0b17355",
+  "fullName": "BARBARA KAWALL CONNOLLY",
+  "ballotName": "DRA. BARBARA KAWALL",
+  "ballotNumber": "2323",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "CIDADANIA",
+    "name": "CIDADANIA",
+    "number": "23"
+  },
+  "federation": {
+    "acronym": "PSDB/CIDADANIA",
+    "name": "FEDERAÇÃO PSDB CIDADANIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "12/01/1988",
+  "bornInMunicipality": {
+    "uf": "SP",
+    "municipality_name": "SÃO PAULO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "MÉDICO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "NUINVEST",
+      "valueBrl": "1397,55"
+    },
+    {
+      "type": "Sala ou conjunto",
+      "description": "UNIDADE IMOBILIARIA E GARAGENS",
+      "valueBrl": "357557,04"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "SR AGENCIA",
+      "valueBrl": "2499,79"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "NUBANK",
+      "valueBrl": "96,43"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "EGIE",
+      "valueBrl": "1162,24"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "SANTANDER",
+      "valueBrl": "16349,96"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "DIGIMINAS",
+      "valueBrl": "5011,90"
+    },
+    {
+      "type": "Sala ou conjunto",
+      "description": "UNIDA DE IMOBILIARIA",
+      "valueBrl": "72706,74"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "VORTX",
+      "valueBrl": "4573,44"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SANTANDER",
+      "valueBrl": "241,61"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CAIXA",
+      "valueBrl": "946,34"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 462543.04,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

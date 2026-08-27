@@ -1,0 +1,87 @@
+{
+  "officeName": "GOVERNADOR",
+  "officeSlug": "governador",
+  "uf": "SC",
+  "candidates": [
+    {
+      "id": "992ca563-3180-41cc-9233-ef4ab0b16026",
+      "fullName": "JOAO RODRIGUES",
+      "ballotName": "JOÃO RODRIGUES",
+      "ballotNumber": "55",
+      "officeSlug": "governador",
+      "officeName": "GOVERNADOR",
+      "partyAcronym": "PSD",
+      "uf": "SC"
+    },
+    {
+      "id": "6edb18d8-adc4-44b4-8ab5-ef5710b5f133",
+      "fullName": "GELSON LUIZ MERISIO",
+      "ballotName": "GELSON MERÍSIO",
+      "ballotNumber": "40",
+      "officeSlug": "governador",
+      "officeName": "GOVERNADOR",
+      "partyAcronym": "PSB",
+      "uf": "SC"
+    },
+    {
+      "id": "56fc5276-9e7b-4656-825f-597189044e0f",
+      "fullName": "LAÍS PAGANELLI CHAUD",
+      "ballotName": "LAÍS CHAUD",
+      "ballotNumber": "80",
+      "officeSlug": "governador",
+      "officeName": "GOVERNADOR",
+      "partyAcronym": "UP",
+      "uf": "SC"
+    },
+    {
+      "id": "956d3268-5492-4b56-b63c-2fc17af32cbb",
+      "fullName": "MARCUS ALEXANDRE SODRE",
+      "ballotName": "PROFESSOR MARCUS SODRÉ",
+      "ballotNumber": "16",
+      "officeSlug": "governador",
+      "officeName": "GOVERNADOR",
+      "partyAcronym": "PSTU",
+      "uf": "SC"
+    },
+    {
+      "id": "9dc96d91-da0c-435c-81b4-a6b36f7ff074",
+      "fullName": "RALF GUIMARAES ZIMMER JUNIOR",
+      "ballotName": "RALF ZIMMER",
+      "ballotNumber": "25",
+      "officeSlug": "governador",
+      "officeName": "GOVERNADOR",
+      "partyAcronym": "PRD",
+      "uf": "SC"
+    },
+    {
+      "id": "42d38d2d-2e86-4802-8b95-a94539605344",
+      "fullName": "MARCELO MARCEL FRANCO JOSE DA SILVA",
+      "ballotName": "MARCELO BRIGADEIRO",
+      "ballotNumber": "14",
+      "officeSlug": "governador",
+      "officeName": "GOVERNADOR",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "1d872d64-8e41-416e-b3a8-dd0557b156cb",
+      "fullName": "BRUNNO ANDRADE DIAS",
+      "ballotName": "BRUNO PEDREIRO DO PCO",
+      "ballotNumber": "29",
+      "officeSlug": "governador",
+      "officeName": "GOVERNADOR",
+      "partyAcronym": "PCO",
+      "uf": "SC"
+    },
+    {
+      "id": "69c9f595-6cd4-4168-aaae-6a2fd5ded9ae",
+      "fullName": "JORGINHO DOS SANTOS MELLO",
+      "ballotName": "JORGINHO MELLO",
+      "ballotNumber": "22",
+      "officeSlug": "governador",
+      "officeName": "GOVERNADOR",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    }
+  ]
+}

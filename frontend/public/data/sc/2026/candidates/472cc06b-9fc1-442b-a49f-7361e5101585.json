@@ -1,0 +1,82 @@
+{
+  "id": "472cc06b-9fc1-442b-a49f-7361e5101585",
+  "fullName": "MARCIUS DA SILVA MACHADO",
+  "ballotName": "MARCIUS MACHADO",
+  "ballotNumber": "22123",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "23/01/1979",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "SANTA MARIA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "CIENTISTA POLÍTICO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "UM AUTOMOVEL VW JETTA GLI, ANO MODELO 2023-2023, PLACAS RYK5F85,COR PRETA,",
+      "valueBrl": "238000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "75% DE UM TERRENO SITUADO EM CANTO GRANDE BOMBINHAS SC",
+      "valueBrl": "55600,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "UMA CHACARA COM AREA DE 2.700,25M SITUADA NA ESTRADA GERAL DA SERRINHA NO MUNICIPIO DE PAINEL SC",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "UM DE BOX/ESTACIONAMENTO/GARAGEM - REFERENTE AO APARTAMENTO NA RUA RIO GRANDE DO NORTE",
+      "valueBrl": "60000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "33,33% DE UM BOX/ESTACIONAMENTO/GARAGEM - REFERENTE AO APARTAMENTO NA RUA LAURO MULLER.",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "UM APARTAMENTO NA RUA RIO GRANDE DO NORTE 160, BAIRRO SÃO CRISTÓVÃO, CEP 88.509-150 LAGES SC",
+      "valueBrl": "440000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "33,33% DE UM APARTAMENTO SITO A RUA LAURO MULLER 741, BAIRRO CENTR, CEP 88.801-130, LAGES -SC",
+      "valueBrl": "396666,66"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1360266.66,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "859a1f49-d6c7-41f3-a40e-31976f356792",
+  "fullName": "PAULO HENRIQUE NOBREGA CORAL",
+  "ballotName": "DR. PAULO CORAL",
+  "ballotNumber": "10555",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "06/06/1987",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "JOINVILLE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "MÉDICO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outras participações societárias",
+      "description": "COTAS DE CAPITAL SICREDI",
+      "valueBrl": "2345,71"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE SICREDI",
+      "valueBrl": "1262,50"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SOL - QUANTIDADE 35,40468854 (CRIPTO)",
+      "valueBrl": "30536,90"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "100% DA EMPRESA NA CAC - CENTRO DE AVALIACAO DE CONDUTORES CORAL LTDA",
+      "valueBrl": "10000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 44145.11,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "248c40be-2f4c-45f6-9615-0ac403eb9092",
+  "fullName": "ULISSES GABRIEL",
+  "ballotName": "DELEGADO ULISSES GABRIEL",
+  "ballotNumber": "22111",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "19/08/1982",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "TURVO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "POLICIAL CIVIL",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMÓVEL I/PORSCHE 911 CARRERA S, COR PRATA,  ANO/MODELO 2022, PLACA RXW-9I11.",
+      "valueBrl": "970000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PARTICIPAÇÃO NO CAPITAL SOCIAL DA TSL PARTICIPAÇÕES  LTDA., CNPJ N. 26.461.993/0001-92",
+      "valueBrl": "36439,61"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO E SUA RESPECTIVA VAGA DE GARAGEM ADQUIRIDO EM 01/03/2023 DA ETAPLAN  ENGENHARIA   CONSTRUÇÃO LTDA., LOCALIZADO EM FLORIANÓPOLIS/SC, COM PARTICIPAÇÃO DE 100%.",
+      "valueBrl": "344582,00"
+    },
+    {
+      "type": "Construção",
+      "description": "PARTICIP. EM IMÓVEL EM CONSTRUÇÃO COMPOSTO POR 5  SALAS E 15 APTOS, LOCAL BALNEÁRIO ARROIO DO SILVA/SC,  CORRESP À FRAÇÃO IDEAL EM CONDOMÍNIO COM 20  SÓCIOS E ACORDO PART. DE DIVISÃO 50%",
+      "valueBrl": "85000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PARTICIPAÇÃO NO CAPITAL SOCIAL DA TLUG PARTICIPAÇÕES E  ADMINISTRAÇÃO DE BENS LTDA., CNPJ N. 25.303.211/0001- 2",
+      "valueBrl": "345852,40"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "SALDO EM CONTA POUPANÇA JUNTO AO BANCO DO BRASIL S.A",
+      "valueBrl": "2011,53"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1783885.54,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

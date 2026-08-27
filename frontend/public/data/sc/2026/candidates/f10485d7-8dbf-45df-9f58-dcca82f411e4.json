@@ -1,0 +1,77 @@
+{
+  "id": "f10485d7-8dbf-45df-9f58-dcca82f411e4",
+  "fullName": "ALEXANDER BRASIL ALVES PEREIRA",
+  "ballotName": "ALEX BRASIL",
+  "ballotNumber": "22000",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "23/09/1976",
+  "bornInMunicipality": {
+    "uf": "MS",
+    "municipality_name": "CAMPO GRANDE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DEPUTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "Chevrolet Equinox 1.5T Activ (MM202022), ano/modelo 2025/2026",
+      "valueBrl": "287000,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "saldo em conta poupança na Caixa Econômica Federal ",
+      "valueBrl": "150476,77"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "aplicação financeira RDB/CDB no Banco Itaú",
+      "valueBrl": "7010,21"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": " saldo em conta corrente no Banco do Brasil ",
+      "valueBrl": "31672,36"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "saldo em conta corrente na Caixa Econômica Federal ",
+      "valueBrl": "7509,41"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": " saldo em conta corrente no Banco Itaú ",
+      "valueBrl": "1,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 483669.75,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

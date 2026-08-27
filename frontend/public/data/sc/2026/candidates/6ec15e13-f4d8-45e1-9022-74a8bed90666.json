@@ -1,0 +1,95 @@
+{
+  "id": "6ec15e13-f4d8-45e1-9022-74a8bed90666",
+  "fullName": "JEAN DANIEL DOS SANTOS PIROLA",
+  "ballotName": "JEAN PIROLA",
+  "ballotNumber": "1144",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PP",
+    "name": "PROGRESSISTAS",
+    "number": "11"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "04/01/1978",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CRICIÚMA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "RENAULT FLUENCE ANO/MODELO 2016/2017",
+      "valueBrl": "54000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CAIXA ECONOMICA FEDERAL",
+      "valueBrl": "1113,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA NA CAIXA ECONOMICA FEDERAL",
+      "valueBrl": "34,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS DE CAPITAL NO SICOOB",
+      "valueBrl": "384,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "50% TERRENO URBANO EM BARRA VELHA/SC",
+      "valueBrl": "5500,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "HONDA HR-V LX /ANO/MODELO 2020",
+      "valueBrl": "112000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DINHEIRO EM ESPÉCIE",
+      "valueBrl": "40000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SICOOB MAXICREDITO",
+      "valueBrl": "534,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "FORD ECOSPORTE ANO/MODELO 2020/2021",
+      "valueBrl": "72000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 285565.0,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

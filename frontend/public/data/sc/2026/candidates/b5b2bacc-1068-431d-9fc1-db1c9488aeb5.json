@@ -1,0 +1,180 @@
+{
+  "id": "b5b2bacc-1068-431d-9fc1-db1c9488aeb5",
+  "fullName": "HORTENCIA SALETT MULLER TIERLING",
+  "ballotName": "HORTÊNCIA TIERLING",
+  "ballotNumber": "4477",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "UNIÃO",
+    "name": "UNIÃO BRASIL",
+    "number": "44"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "15/05/1967",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "NONOAI"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "FARMACÊUTICO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "TERRA NA CIDADE DE NONOAI/RS",
+      "valueBrl": "38358,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "FIAT PALIO 2014",
+      "valueBrl": "26710,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO FLORIANÓPOLIS",
+      "valueBrl": "232000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "LOTE URBANO",
+      "valueBrl": "126250,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "FRAÇÃO DE TERRA",
+      "valueBrl": "734540,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "FRAÇÃO DE TERRA",
+      "valueBrl": "180930,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "FRAÇÃO DE TERRA",
+      "valueBrl": "341570,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "FRAÇÃO DE TERRAS",
+      "valueBrl": "450000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO CDB",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "ÁREA RURAL",
+      "valueBrl": "38358,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO FLORIANÓPOLIS",
+      "valueBrl": "205000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "SALDO APLICAÇÃO CDB",
+      "valueBrl": "20940,77"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "FRAÇÃO DE TERRA",
+      "valueBrl": "190000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "JEEP COMPASS 2023",
+      "valueBrl": "182900,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO CHAPECÓ",
+      "valueBrl": "102600,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRA NA CIDADE DE NONOAI/RS",
+      "valueBrl": "740540,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRA NA CIDADE DE NONOAI/RS",
+      "valueBrl": "190000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "FIAT STILO 2004",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "FRAÇÃO DE TERRA",
+      "valueBrl": "190000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "ÁREA RURAL",
+      "valueBrl": "15000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "FRAÇÃO DE TERRA",
+      "valueBrl": "230000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "LOTE URBANO",
+      "valueBrl": "252160,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "FRAÇÃO DE TERRA",
+      "valueBrl": "447900,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "91614,22"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "VAGA BOX DE GARAGEM FLORIANÓPOLIS",
+      "valueBrl": "24050,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO",
+      "valueBrl": "10437,88"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 5161858.87,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

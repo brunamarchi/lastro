@@ -62,8 +62,8 @@ export function StateSelector({ states }: StateSelectorProps) {
 
         {!selected?.hasDemoData && (
           <p className={styles.notice}>
-            Ainda não temos dados de demonstração para {selected?.name}. Escolha Santa Catarina para
-            navegar pelo MVP.
+            Ainda não temos candidatos disponíveis para {selected?.name}. Escolha Santa Catarina
+            para navegar pelo MVP.
           </p>
         )}
 

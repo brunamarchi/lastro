@@ -1,0 +1,255 @@
+{
+  "id": "fcf6bb69-a4a0-4c67-80fb-c8b770031c88",
+  "fullName": "JEFERSON DA ROCHA",
+  "ballotName": "JEFERSON ROCHA",
+  "ballotNumber": "250",
+  "office": {
+    "name": "SENADOR",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PRD",
+    "name": "PARTIDO RENOVACAO DEMOCRATICA",
+    "number": "25"
+  },
+  "federation": {
+    "acronym": "PRD/SOLIDARIEDADE",
+    "name": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "28/10/1981",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "LAGES"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PRODUTOR AGROPECUÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outras participações societárias",
+      "description": "PART SOCIETARIA",
+      "valueBrl": "158000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "DRONE DJI AGRAS 740",
+      "valueBrl": "139200,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "PRE MISTURADOR WK - 80 L T C/ BOMBA ELETRICA",
+      "valueBrl": "12100,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "385445,71"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "TRATOR AGRICOLA MODELO SERIE T, T250, MARCA VALPRA, SERIE 2250651711, ANO/MOO 2023",
+      "valueBrl": "1000000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÕES FINANCEIRAS",
+      "valueBrl": "1191545,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "PULVERIZADOR AGRICOLA DE BARRAS MARCA JACTO",
+      "valueBrl": "65500,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "PLATAFORMA DE GRAOS 30 PES",
+      "valueBrl": "100000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "PRECATÓRIOS E DIREITOS CREDITÓRIOS",
+      "valueBrl": "2610705,86"
+    },
+    {
+      "type": "Outros bens móveis",
+      "description": "TRATOR AGRICOLA SOBRE RODAS, MOD ELO BH180 GIT, MARCA VALTRA, ANO 2014",
+      "valueBrl": "285000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "AGRÍCOLAS PLATAFORMA MILHO SUPRA MOD. 5500",
+      "valueBrl": "102000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "PLATAFORMA MILHO SUPRA MOD. 5000",
+      "valueBrl": "115000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "PLANTADORA/ADUBADORA",
+      "valueBrl": "580000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO AUDI A3",
+      "valueBrl": "26000,00"
+    },
+    {
+      "type": "Sala ou conjunto",
+      "description": "SALA COMERCIAL",
+      "valueBrl": "195000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "FUZIL 556 - T4 TAURUS",
+      "valueBrl": "11000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "QUADRICICLO CAN NA 2020",
+      "valueBrl": "38000,00"
+    },
+    {
+      "type": "Outros bens móveis",
+      "description": "TRATOR AGRICOLA MODELO T7.175, MARCA NEW HOLLAND, CHASSI:HCCZ7175PNCM45586",
+      "valueBrl": "700000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "PULVERIZADOR AUTOPROPELIDO 125J",
+      "valueBrl": "706000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEICULO UTILITARIO FORD RANGER",
+      "valueBrl": "223000,00"
+    },
+    {
+      "type": "Outros bens móveis",
+      "description": "TRATOR AGRICOLA MF4292 4RM ANO 2013",
+      "valueBrl": "195699,85"
+    },
+    {
+      "type": "Outros bens móveis",
+      "description": "PLATAFORMA DE GRAOS 20 PES SINGLE DI",
+      "valueBrl": "72800,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "DRONE DJI AGRAS",
+      "valueBrl": "112500,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "AGRÍCOLAS COLHEITADEIRA DE GRAOS CASE IH",
+      "valueBrl": "1700000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEICULO FORD RANGER",
+      "valueBrl": "351890,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEICULO GM SILVERADO HC",
+      "valueBrl": "471000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PART SOCIETARIA",
+      "valueBrl": "100000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "134512,05"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "MOTOCROSS TTR230",
+      "valueBrl": "10000,00"
+    },
+    {
+      "type": "Outros bens móveis",
+      "description": "COLHEITADEIRA AUTOMOTRIZ MOD CR 5080",
+      "valueBrl": "785160,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "PLANTADEIRA DE ARRASTO GENIUS GDP 11045",
+      "valueBrl": "114000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "PISTOLA GLOCK",
+      "valueBrl": "3800,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "AGRÍCOLAS PLANTADEIRA DE ARRASTO GENIUS GDP 13050",
+      "valueBrl": "112000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "TRATADOR DE SEMENTE GRAZMEC",
+      "valueBrl": "7800,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "RESERVATORIO HORIZONTAL 5.000 LTS",
+      "valueBrl": "11200,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "PART SOCIETARIA PRECATORIOS",
+      "valueBrl": "100000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "COLHEDORA AREA TOTAL JF1900",
+      "valueBrl": "250000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "PULVERIZADOR AUTOPROPELIDO",
+      "valueBrl": "706000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "GRANELEIRO MARCA JAN TANKER",
+      "valueBrl": "100500,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "01ST. ADUBO LIQUIDO DEL6000 RCT C/PNEU REMOL",
+      "valueBrl": "48100,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CLASSIFICADOR DE SEMENTE CIMISA",
+      "valueBrl": "13000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 14043458.47,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

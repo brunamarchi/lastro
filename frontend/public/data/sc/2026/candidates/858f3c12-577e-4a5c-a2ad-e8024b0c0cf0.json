@@ -1,0 +1,102 @@
+{
+  "id": "858f3c12-577e-4a5c-a2ad-e8024b0c0cf0",
+  "fullName": "LUCAS FELIPE MELO NEVES",
+  "ballotName": "LUCAS NEVES",
+  "ballotNumber": "10282",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "26/11/1988",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "LAGES"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DEPUTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "UM APARTAMENTO: N. 502, 5. ANDAR, CONDOMÍNIO RESIDENCIAL MARIAH, AV. PAPA JOÃO XXIII, 831, BAIRRO  IPIRANGA, LAGES/SC:",
+      "valueBrl": "514000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO FINANCEIRA C6 BANK S.A",
+      "valueBrl": "11000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "20,5886075 MUSD (MELI DÓLAR), CUSTODIADO POR MERCADO LIVRE (CRIPTOATIVOS)",
+      "valueBrl": "113,60"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "POUPANÇA CAIXA ECONÔMICA FEDERAL",
+      "valueBrl": "2,50"
+    },
+    {
+      "type": "Apartamento",
+      "description": "UM APARTAMENTO (A SER CONSTRUÍDO): N. 604, ANNABELLA RESIDENCE, RUA NILO PEÇANHA, 44, BAIRRO CORAL,  LAGES/SC:",
+      "valueBrl": "550000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE C6 BANK S.A",
+      "valueBrl": "63,35"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA MERCADO PAGO",
+      "valueBrl": "0,21"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONSÓRCIO DE IMÓVEIS BB ADMINISTRADORA DE CONSÓRCIOS S/A",
+      "valueBrl": "3094,08"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONSÓRCIO DE AUTOMÓVEIS BB ADMINISTRADORA DE CONSÓRCIOS S/A",
+      "valueBrl": "3458,70"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO  VW TAOS HL TSI (IMPORTADO), ANO 2022/2022",
+      "valueBrl": "217000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO BB CDB PRÉ, BANCO DO BRASIL",
+      "valueBrl": "65900,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1364632.44,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

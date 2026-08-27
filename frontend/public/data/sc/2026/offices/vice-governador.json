@@ -1,0 +1,87 @@
+{
+  "officeName": "VICE-GOVERNADOR",
+  "officeSlug": "vice-governador",
+  "uf": "SC",
+  "candidates": [
+    {
+      "id": "882beab8-be89-496f-9025-696a5cc9816f",
+      "fullName": "CARLOS ALBERTO CHIODINI",
+      "ballotName": "CARLOS CHIODINI",
+      "ballotNumber": "55",
+      "officeSlug": "vice-governador",
+      "officeName": "VICE-GOVERNADOR",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "cea5e397-1942-4386-8d65-aadb62f62b4a",
+      "fullName": "CARLOS ALBERTO SOUZA BORDIN",
+      "ballotName": "CARLOS BORDIN",
+      "ballotNumber": "25",
+      "officeSlug": "vice-governador",
+      "officeName": "VICE-GOVERNADOR",
+      "partyAcronym": "SOLIDARIEDADE",
+      "uf": "SC"
+    },
+    {
+      "id": "543f5268-580a-4640-8b51-a0c5ba458bd4",
+      "fullName": "ADRIANO BORNSCHEIN SILVA",
+      "ballotName": "ADRIANO SILVA",
+      "ballotNumber": "22",
+      "officeSlug": "vice-governador",
+      "officeName": "VICE-GOVERNADOR",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "a42fe491-eb0d-4bb1-a9cb-b0c0e19f0619",
+      "fullName": "TATIANE PASDIORA",
+      "ballotName": "PROFESSORA TATY",
+      "ballotNumber": "16",
+      "officeSlug": "vice-governador",
+      "officeName": "VICE-GOVERNADOR",
+      "partyAcronym": "PSTU",
+      "uf": "SC"
+    },
+    {
+      "id": "29791e03-94d8-4936-8e8a-237212221edf",
+      "fullName": "NATHÁLIA TARSES GOMES DE MELO",
+      "ballotName": "NATHÁLIA MELO",
+      "ballotNumber": "80",
+      "officeSlug": "vice-governador",
+      "officeName": "VICE-GOVERNADOR",
+      "partyAcronym": "UP",
+      "uf": "SC"
+    },
+    {
+      "id": "543c941b-f6e3-42b3-b4bf-d5d6d9a42b61",
+      "fullName": "FLÁVIO FERREIRA AMARAL",
+      "ballotName": "FLÁVIO AMARAL",
+      "ballotNumber": "29",
+      "officeSlug": "vice-governador",
+      "officeName": "VICE-GOVERNADOR",
+      "partyAcronym": "PCO",
+      "uf": "SC"
+    },
+    {
+      "id": "df192177-fdbf-4141-b004-a9116f2fb95a",
+      "fullName": "MARCELO RODRIGUES",
+      "ballotName": "CORONEL RODRIGUES",
+      "ballotNumber": "14",
+      "officeSlug": "vice-governador",
+      "officeName": "VICE-GOVERNADOR",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "0ec02fd9-d073-466a-aabb-11b3d7b49b30",
+      "fullName": "ANGELA ALBINO",
+      "ballotName": "ANGELA ALBINO",
+      "ballotNumber": "40",
+      "officeSlug": "vice-governador",
+      "officeName": "VICE-GOVERNADOR",
+      "partyAcronym": "PDT",
+      "uf": "SC"
+    }
+  ]
+}

@@ -1,0 +1,2317 @@
+{
+  "officeName": "DEPUTADO FEDERAL",
+  "officeSlug": "deputado-federal",
+  "uf": "SC",
+  "candidates": [
+    {
+      "id": "6ec15e13-f4d8-45e1-9022-74a8bed90666",
+      "fullName": "JEAN DANIEL DOS SANTOS PIROLA",
+      "ballotName": "JEAN PIROLA",
+      "ballotNumber": "1144",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PP",
+      "uf": "SC"
+    },
+    {
+      "id": "65feb876-649c-40f8-b8cf-44ff62cbe2e8",
+      "fullName": "JOÃO RAIMUNDO COLOMBO",
+      "ballotName": "RAIMUNDO COLOMBO",
+      "ballotNumber": "5588",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSD",
+      "uf": "SC"
+    },
+    {
+      "id": "6aec18de-e5f4-4838-abcf-6f82cb2bebe2",
+      "fullName": "ANA PAULA REITER",
+      "ballotName": "ANA REITER",
+      "ballotNumber": "5577",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSD",
+      "uf": "SC"
+    },
+    {
+      "id": "aaaa15de-3dd2-4169-8136-bac7f430b008",
+      "fullName": "MARCOS BOETTCHER",
+      "ballotName": "MARCOS BOETTCHER",
+      "ballotNumber": "1411",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "3e710396-1ad2-40e6-bc99-123e8d9c9587",
+      "fullName": "ENIOIVAN MARQUES",
+      "ballotName": "IVAN MARQUES",
+      "ballotNumber": "1212",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PDT",
+      "uf": "SC"
+    },
+    {
+      "id": "8f18fca7-40a8-458d-961d-0d26f5fd5c81",
+      "fullName": "DEBORA JORDANA FLORES SANZ MIRANDA",
+      "ballotName": "JORDANA PROTETORA ANIMAL",
+      "ballotNumber": "1231",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PDT",
+      "uf": "SC"
+    },
+    {
+      "id": "83fd53ac-9b94-4c87-b6b0-6dad2574e4c5",
+      "fullName": "ANA CECILIA SIRINO",
+      "ballotName": "ANA CECILIA",
+      "ballotNumber": "4040",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSB",
+      "uf": "SC"
+    },
+    {
+      "id": "e9aeaf25-47a8-4646-8f1d-f58a29375581",
+      "fullName": "LEVI RIOSCHI",
+      "ballotName": "LEVI RIOSCHI",
+      "ballotNumber": "7022",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "AVANTE",
+      "uf": "SC"
+    },
+    {
+      "id": "8089d288-805d-4e4f-bc70-9a0dd41c5a1c",
+      "fullName": "SADI MIGUEL RIBEIRO",
+      "ballotName": "SADI RIBEIRO",
+      "ballotNumber": "7020",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "AVANTE",
+      "uf": "SC"
+    },
+    {
+      "id": "b6e8e88c-8add-4338-8a22-a4efb5b766a6",
+      "fullName": "HAMILTON MENDES DE OLIVEIRA",
+      "ballotName": "INDIO FOTOGRAFO",
+      "ballotNumber": "7090",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "AVANTE",
+      "uf": "SC"
+    },
+    {
+      "id": "5c6df0d8-d42b-4bf3-9595-79bcf891b9d9",
+      "fullName": "CIRO ANDRÉ QUINTINO",
+      "ballotName": "CIRO",
+      "ballotNumber": "1567",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "0c5b5183-cbf4-469f-b13d-fa5735937482",
+      "fullName": "JUCELIA VARGAS VIEIRA DE JESUS",
+      "ballotName": "JÚ",
+      "ballotNumber": "1361",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PT",
+      "uf": "SC"
+    },
+    {
+      "id": "3a81962f-d8f4-437f-ac9a-bb8a41c8b422",
+      "fullName": "JOVINO MARQUES GONÇALVES",
+      "ballotName": "JOVINO GONÇALVES",
+      "ballotNumber": "6500",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PCDOB",
+      "uf": "SC"
+    },
+    {
+      "id": "7b6904c0-0ad2-49ef-a2e0-1fb8fe6c6a15",
+      "fullName": "ANA PAULA DE SOUZA LIMA",
+      "ballotName": "ANA PAULA LIMA",
+      "ballotNumber": "1313",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PT",
+      "uf": "SC"
+    },
+    {
+      "id": "6af10f24-354d-4377-9a1e-ef4e5b92e677",
+      "fullName": "FERNANDO CORDEIRO DOS SANTOS",
+      "ballotName": "FERNANDO CORDEIRO",
+      "ballotNumber": "2221",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "34091e59-c84c-4501-a407-08f3d7c0a660",
+      "fullName": "VALDEMIR ANTONIO DOS SANTOS",
+      "ballotName": "MIRO DO CANTO GAÚCHO",
+      "ballotNumber": "2701",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "DC",
+      "uf": "SC"
+    },
+    {
+      "id": "a2c1adeb-bc6d-45ff-bae2-38921367dd27",
+      "fullName": "CLAIR DA SILVA",
+      "ballotName": "CLER DA SILVA",
+      "ballotNumber": "2755",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "DC",
+      "uf": "SC"
+    },
+    {
+      "id": "231ac671-edeb-450b-9925-6bd4280bb99e",
+      "fullName": "JOSÉ INACIO SPERBER",
+      "ballotName": "INÁCIO SPERBER",
+      "ballotNumber": "5024",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSOL",
+      "uf": "SC"
+    },
+    {
+      "id": "42beabfe-2ebb-4a44-a28a-ae356745e045",
+      "fullName": "ELSON MANOEL PEREIRA",
+      "ballotName": "PROFESSOR ELSON",
+      "ballotNumber": "5010",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSOL",
+      "uf": "SC"
+    },
+    {
+      "id": "bf100749-fc38-4595-885a-5097065d3c53",
+      "fullName": "BEATRIZ IGNÁCIO BORBA",
+      "ballotName": "BIA BORBA",
+      "ballotNumber": "3022",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "0737ced5-e1ea-401d-9e85-a2ed4235e94e",
+      "fullName": "JUNGLES SILVIO WEGHER",
+      "ballotName": "JUNGLES WEGHER",
+      "ballotNumber": "3017",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "9f2ff380-3c3f-45c0-b17f-a881d3871179",
+      "fullName": "CLAUDIO ALCIDES JACOSKI",
+      "ballotName": "REITOR CLAUDIO JACOSKI",
+      "ballotNumber": "3090",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "84cceb62-387a-48e0-8d2b-d1422f3875e7",
+      "fullName": "ALEXSANDRO BURNIER",
+      "ballotName": "ALEX BURNIER",
+      "ballotNumber": "2522",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PRD",
+      "uf": "SC"
+    },
+    {
+      "id": "0700a47b-020b-4bc0-80b3-4e5ce1b2e677",
+      "fullName": "LUIZ FERNANDO FERREIRA",
+      "ballotName": "FERNANDO FERREIRA (GÊMEOS)",
+      "ballotNumber": "2080",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PODE",
+      "uf": "SC"
+    },
+    {
+      "id": "3ef27811-779e-4bfd-80b3-616f718dbd0f",
+      "fullName": "VOLMAR JOSÉ BOSQUETTI",
+      "ballotName": "VOLMAR BOSQUETTI",
+      "ballotNumber": "2004",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PODE",
+      "uf": "SC"
+    },
+    {
+      "id": "99eae036-1949-4bd4-8667-7866fdc221ee",
+      "fullName": "JOSE MILTON SCHEFFER",
+      "ballotName": "ZÉ MILTON",
+      "ballotNumber": "1111",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PP",
+      "uf": "SC"
+    },
+    {
+      "id": "a260356f-4a1b-4b57-a0e2-3c7dbded1df6",
+      "fullName": "CARLOS MOISES DA SILVA",
+      "ballotName": "CARLOS MOISÉS",
+      "ballotNumber": "4411",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "UNIÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "57d47fc6-b74b-456e-840e-d96ce465a835",
+      "fullName": "CRISTIANO JOSE DOS SANTOS",
+      "ballotName": "CRISTIANO DA PROTEÇÃO ANIMAL",
+      "ballotNumber": "5500",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSD",
+      "uf": "SC"
+    },
+    {
+      "id": "f841d784-46e8-41ad-b119-1aa53361312c",
+      "fullName": "ADRIANA CUSTODIO LINO",
+      "ballotName": "ADRIANA CUSTODIO LINO",
+      "ballotNumber": "1426",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "beb0f8c9-c558-43e3-a821-b16bfcd9b63a",
+      "fullName": "LUCAS FERREIRA SILVEIRA",
+      "ballotName": "LUCAS SILVEIRA",
+      "ballotNumber": "1494",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "df5911a5-50d9-4b7e-8966-04a7363bfd3a",
+      "fullName": "VAGNER VISOLI",
+      "ballotName": "VAGNER VISOLI",
+      "ballotNumber": "1410",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "247bfe73-baaf-499e-af44-9a605cf3edf0",
+      "fullName": "ANA BEATRIZ KOERICH",
+      "ballotName": "ANA BEATRIZ KOERICH",
+      "ballotNumber": "1404",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "f20248a2-9b79-4d45-a3cc-d39912f14a32",
+      "fullName": "FELIPE BARCELLOS MONTE RASO",
+      "ballotName": "FELIPE BARCELLOS",
+      "ballotNumber": "1414",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "3e04d260-903d-4b20-8566-00786a02dd84",
+      "fullName": "SERGIO FIORE DOS SANTOS MARINELLO",
+      "ballotName": "SERGIO MARINELLO",
+      "ballotNumber": "7010",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "AVANTE",
+      "uf": "SC"
+    },
+    {
+      "id": "b8ade8c9-402e-445d-9aad-b658a4f89339",
+      "fullName": "RODRIGO MICHALSKI SIMÃO",
+      "ballotName": "RODRIGO SIMÃO",
+      "ballotNumber": "7017",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "AVANTE",
+      "uf": "SC"
+    },
+    {
+      "id": "7afd3f82-7e10-4abc-b4f5-bdd8db37c478",
+      "fullName": "TEODORO MARCELO ADAO",
+      "ballotName": "TEODORO",
+      "ballotNumber": "1551",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "05a184d5-4367-40fd-b147-0a8e1ae0961f",
+      "fullName": "RODRIGO COELHO",
+      "ballotName": "RODRIGO COELHO",
+      "ballotNumber": "1540",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "9f742119-7c5f-4c68-85fd-4099a67fc1b3",
+      "fullName": "DANUBIA MANARIN SANT ANNA",
+      "ballotName": "DANI SANT ANNA",
+      "ballotNumber": "1516",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "3ae60318-1545-42fd-96c8-d8cbaeb155b7",
+      "fullName": "RAFAEL PEZENTI",
+      "ballotName": "PEZENTI",
+      "ballotNumber": "1510",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "42cefe42-ef26-4f72-adba-2a9b3d8df150",
+      "fullName": "ROBERTO LUIZ SALUM",
+      "ballotName": "ROBERTO SALUM",
+      "ballotNumber": "1522",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "ec511b64-c0e0-42b5-a23a-9ce6c94b0456",
+      "fullName": "KARINNE TAVARES DOS SANTOS",
+      "ballotName": "KARINNE TAVARES",
+      "ballotNumber": "1300",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PT",
+      "uf": "SC"
+    },
+    {
+      "id": "b3410594-929e-41b5-905c-022d8a16da0a",
+      "fullName": "MARIA REGINA DE SOUZA SOAR",
+      "ballotName": "MARIA REGINA DE SOUZA SOAR",
+      "ballotNumber": "1020",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "REPUBLICANOS",
+      "uf": "SC"
+    },
+    {
+      "id": "40096dde-c6ff-4ffe-af77-1d3f75f9d4e6",
+      "fullName": "GEOVANIA DE SÁ",
+      "ballotName": "GEOVANIA DE SÁ",
+      "ballotNumber": "1077",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "REPUBLICANOS",
+      "uf": "SC"
+    },
+    {
+      "id": "9c8e500c-ebcd-464d-8c13-5a7fa9396785",
+      "fullName": "JACKSON SOARES DA SILVA",
+      "ballotName": "JACKSON SOARES",
+      "ballotNumber": "2789",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "DC",
+      "uf": "SC"
+    },
+    {
+      "id": "c175f37e-bec2-42d4-9cc7-04eeb37955bf",
+      "fullName": "TAIZE ZAGONEL",
+      "ballotName": "TAIZE ZAGONEL",
+      "ballotNumber": "2744",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "DC",
+      "uf": "SC"
+    },
+    {
+      "id": "f59add41-30bd-4dd1-90c6-09ab48c5ed97",
+      "fullName": "MIRÊ SANCHEZ CHAGAS",
+      "ballotName": "MIRÊ CHAGAS",
+      "ballotNumber": "5075",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSOL",
+      "uf": "SC"
+    },
+    {
+      "id": "78d1f75a-31d0-481a-91bf-05792929975c",
+      "fullName": "THIAGO DE CASTRO MORETI",
+      "ballotName": "THIAGO MORETI - PROF. TATUADO",
+      "ballotNumber": "5001",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSOL",
+      "uf": "SC"
+    },
+    {
+      "id": "50344bda-9107-424a-9d6e-31e3a01bdada",
+      "fullName": "SILVANA DA SILVA SILVANO",
+      "ballotName": "ENGENHEIRA SILVANA SILVANO",
+      "ballotNumber": "7712",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "SOLIDARIEDADE",
+      "uf": "SC"
+    },
+    {
+      "id": "bcc57bc6-09f0-41a4-a2cc-4258f3875a94",
+      "fullName": "MARIA ANGELITA BURGEL FRANKE",
+      "ballotName": "ANGEL",
+      "ballotNumber": "2577",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PRD",
+      "uf": "SC"
+    },
+    {
+      "id": "f02d24d2-7978-4aab-8f88-b26479d50c92",
+      "fullName": "AMANDA CARDOSO WENCESLAU",
+      "ballotName": "AMANDA WENCESLAU",
+      "ballotNumber": "8000",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "UP",
+      "uf": "SC"
+    },
+    {
+      "id": "50a61f2d-1040-4ee1-820b-1c024c95dc69",
+      "fullName": "ELAINE CRISTINA CASAS FLORIANO",
+      "ballotName": "ELAINE CASAS",
+      "ballotNumber": "2090",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PODE",
+      "uf": "SC"
+    },
+    {
+      "id": "5cf18892-9a59-49fa-9cb2-1850daab21f4",
+      "fullName": "CRISTIANE MARTA LOUREIRO",
+      "ballotName": "CRISTIANE LOUREIRO",
+      "ballotNumber": "2040",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PODE",
+      "uf": "SC"
+    },
+    {
+      "id": "1a1a3472-b01b-47d0-aa3f-d11d6b4ec32c",
+      "fullName": "ANA PAULA DA SILVA",
+      "ballotName": "PAULINHA",
+      "ballotNumber": "2020",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PODE",
+      "uf": "SC"
+    },
+    {
+      "id": "9a8423ed-a790-42e4-88b0-772f98eecef5",
+      "fullName": "JANE STEFENN",
+      "ballotName": "JANE STEFFEN",
+      "ballotNumber": "4400",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "UNIÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "b5b2bacc-1068-431d-9fc1-db1c9488aeb5",
+      "fullName": "HORTENCIA SALETT MULLER TIERLING",
+      "ballotName": "HORTÊNCIA TIERLING",
+      "ballotNumber": "4477",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "UNIÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "02585b09-386a-4ec1-b3a0-85912003b328",
+      "fullName": "VANESSA WITIUK FERREIRA",
+      "ballotName": "VANESSA WITIUK DA CAUSA ANIMAL",
+      "ballotNumber": "5504",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSD",
+      "uf": "SC"
+    },
+    {
+      "id": "29f65ee6-7de4-40df-a920-66c1a72e0e8d",
+      "fullName": "ARTUR DE FARIAS VIEIRA",
+      "ballotName": "TUCO FARIAS",
+      "ballotNumber": "1415",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "1d08cd7a-e7b3-4a54-9845-b8a11416bf8a",
+      "fullName": "ALAN ALVES MOREIRA",
+      "ballotName": ".ALAN ALVES MOREIRA",
+      "ballotNumber": "4033",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSB",
+      "uf": "SC"
+    },
+    {
+      "id": "4ca755e0-c174-493c-8e3b-fcb2ec02ca6a",
+      "fullName": "MARIA JOSE PAULO DA ROSA",
+      "ballotName": "MARIA JOSE",
+      "ballotNumber": "1550",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "77dd31e9-07eb-4967-bcb9-dcc9334c5f10",
+      "fullName": "VERA DO NASCIMENTO PINHEIRO GONÇALVES",
+      "ballotName": "VERA PINHEIRO",
+      "ballotNumber": "1010",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "REPUBLICANOS",
+      "uf": "SC"
+    },
+    {
+      "id": "a333430b-889e-40a6-a0fc-565c10dcc501",
+      "fullName": "ZILANE NUNES DE SOUZA FERNANDES",
+      "ballotName": "ZILANE NUNES",
+      "ballotNumber": "1023",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "REPUBLICANOS",
+      "uf": "SC"
+    },
+    {
+      "id": "9acc6932-c72a-4303-962f-b41586b16bcf",
+      "fullName": "SERGIO DE GIACOMETTI",
+      "ballotName": "SERGIO DA FARMACIA",
+      "ballotNumber": "2722",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "DC",
+      "uf": "SC"
+    },
+    {
+      "id": "abe52581-cb99-4349-9e86-0b7b88de413f",
+      "fullName": "JOÃO NATANAEL DORNELLES DA FONTOURA",
+      "ballotName": "JOÃO FONTOURA",
+      "ballotNumber": "2700",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "DC",
+      "uf": "SC"
+    },
+    {
+      "id": "3a0cf3f4-10f3-4395-b8e5-d2996b4b2a1b",
+      "fullName": "CLAUDIOMIR CASTILHO RAMOS",
+      "ballotName": "CLAUDIOMIR CASTILHO RAMOS",
+      "ballotNumber": "2739",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "DC",
+      "uf": "SC"
+    },
+    {
+      "id": "51b6b4dd-1c67-45d0-a175-ecb729d4259f",
+      "fullName": "LUCIANA LOPES FERREIRA",
+      "ballotName": "LUCIANA LOPES",
+      "ballotNumber": "2711",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "DC",
+      "uf": "SC"
+    },
+    {
+      "id": "47c1b363-79ef-4c08-bc69-1e4ff30ad28b",
+      "fullName": "NANDJA SCHIRLEI DA ROCHA",
+      "ballotName": "NANDJA XOKLENG",
+      "ballotNumber": "5040",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSOL",
+      "uf": "SC"
+    },
+    {
+      "id": "fbe244c3-8505-4e25-8bc1-74d17060375f",
+      "fullName": "LUCAS WILSON GOTARDO",
+      "ballotName": "LUCAS GOTARDO",
+      "ballotNumber": "3088",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "0591b088-07ed-4fd2-bc8c-5709475787e2",
+      "fullName": "VAGNER BRAGA TEBALDE",
+      "ballotName": "VAGNÃO DO TÊXTIL",
+      "ballotNumber": "2526",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PRD",
+      "uf": "SC"
+    },
+    {
+      "id": "9659946d-0360-4661-bd04-29a9aab167ff",
+      "fullName": "RICARDO COSTA FRANCO DE CAMARGO",
+      "ballotName": "RICARDO GANEM",
+      "ballotNumber": "2010",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PODE",
+      "uf": "SC"
+    },
+    {
+      "id": "446b4595-f751-482a-a76a-59fecdfc55a7",
+      "fullName": "AILTON DE SOUZA",
+      "ballotName": "ITO DE SOUZA",
+      "ballotNumber": "2055",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PODE",
+      "uf": "SC"
+    },
+    {
+      "id": "99dab208-8285-4066-9248-b944ef9f2a94",
+      "fullName": "SANDRA MACHADO DE FIGUEIREDO",
+      "ballotName": "DRA. SANDRA",
+      "ballotNumber": "2002",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PODE",
+      "uf": "SC"
+    },
+    {
+      "id": "e9774949-eac3-4a06-af78-9e59a6880a40",
+      "fullName": "SIMONE KATSWINCKEL DA SILVA",
+      "ballotName": "SIMONE KATSWINCKEL",
+      "ballotNumber": "1172",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PP",
+      "uf": "SC"
+    },
+    {
+      "id": "45453f9c-b208-41c9-b421-fc12fbd4e7c6",
+      "fullName": "JOAO BAPTISTA MARTINS NETO",
+      "ballotName": "JOÃO MARTINS",
+      "ballotNumber": "5522",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSD",
+      "uf": "SC"
+    },
+    {
+      "id": "804047c3-4afa-4bf1-8dc1-75fec88c3542",
+      "fullName": "WILSON TREVISAN",
+      "ballotName": "TREVISAN",
+      "ballotNumber": "5580",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSD",
+      "uf": "SC"
+    },
+    {
+      "id": "668e7ab0-b744-409b-864e-91eabb9fce6d",
+      "fullName": "SILVIO ALEXANDRE ZANCANARO",
+      "ballotName": "SILVIO ALEXANDRE ZANCANARO",
+      "ballotNumber": "5555",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSD",
+      "uf": "SC"
+    },
+    {
+      "id": "7b1c73ee-ede9-4bf4-a6b6-af2fbfe1c6d4",
+      "fullName": "MAURI JOSÉ DARTORA",
+      "ballotName": "MAURI DAS LAJOTAS",
+      "ballotNumber": "7000",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "AVANTE",
+      "uf": "SC"
+    },
+    {
+      "id": "1eba4dde-d2e0-49ca-8168-c049d421323f",
+      "fullName": "LUIZ HENRIQUE BERNARDO DA SILVA",
+      "ballotName": "LUIZÃO DE CHAPECÓ",
+      "ballotNumber": "7080",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "AVANTE",
+      "uf": "SC"
+    },
+    {
+      "id": "6c0e75d9-e2e5-4eab-a296-8284a51fda5b",
+      "fullName": "IVO PAULINO MACHADO",
+      "ballotName": "IVO MACHADO",
+      "ballotNumber": "7088",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "AVANTE",
+      "uf": "SC"
+    },
+    {
+      "id": "c568ad9b-9a33-4340-9f96-1791b6e73943",
+      "fullName": "ALEX ALEXANDRE DALLA VECCHIO RUDNISKI",
+      "ballotName": "POLAQUINHO",
+      "ballotNumber": "7001",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "AVANTE",
+      "uf": "SC"
+    },
+    {
+      "id": "70e4ec91-ea1a-4a64-ba8b-4b396633abc0",
+      "fullName": "MARIA ANGÉLICA COSTA",
+      "ballotName": "PROFESSORA ANGÉLICA",
+      "ballotNumber": "7055",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "AVANTE",
+      "uf": "SC"
+    },
+    {
+      "id": "ff2bd004-612d-481e-9059-da486954f78e",
+      "fullName": "DAIANE CAMPOS AMERICO",
+      "ballotName": "DAIANE AMERICO",
+      "ballotNumber": "7012",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "AVANTE",
+      "uf": "SC"
+    },
+    {
+      "id": "4292f619-eeb4-497f-884e-821cbb5bcde9",
+      "fullName": "ANGEL MIGUEL GOMES SCHON",
+      "ballotName": "ANGEL",
+      "ballotNumber": "7007",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "AVANTE",
+      "uf": "SC"
+    },
+    {
+      "id": "3f2e44a2-67b1-4c49-a449-31fbd2da1617",
+      "fullName": "CARLA SIMARA LUCIANA DA SILVA AYRES",
+      "ballotName": "CARLA AYRES",
+      "ballotNumber": "1344",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PT",
+      "uf": "SC"
+    },
+    {
+      "id": "3852e727-73e8-4e5a-9b02-755dc90c8f3b",
+      "fullName": "ODAIR GARBILA",
+      "ballotName": "SARGENTO GARBILA",
+      "ballotNumber": "1090",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "REPUBLICANOS",
+      "uf": "SC"
+    },
+    {
+      "id": "8b673db7-21c6-4d80-8897-f78ce21dd54b",
+      "fullName": "PAULO ALCEU DORIA VAN LEEUWEN",
+      "ballotName": "PAULO ALCEU",
+      "ballotNumber": "1011",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "REPUBLICANOS",
+      "uf": "SC"
+    },
+    {
+      "id": "b2068b98-c1df-4bc5-bdd9-1d6ac9592005",
+      "fullName": "EGIDIO DA ROSA BECKHAUSER",
+      "ballotName": "EGIDIO BECKHAUSER",
+      "ballotNumber": "1025",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "REPUBLICANOS",
+      "uf": "SC"
+    },
+    {
+      "id": "8de46fe7-9f71-463d-a7d8-8834a53aa7f9",
+      "fullName": "JORGE GOETTEN DE LIMA",
+      "ballotName": "JORGE GOETTEN",
+      "ballotNumber": "1001",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "REPUBLICANOS",
+      "uf": "SC"
+    },
+    {
+      "id": "d3e17304-4008-4f44-ab2e-12d082b88ca0",
+      "fullName": "JULIETHE NITZ WANDALEN",
+      "ballotName": "JULIETHE NITZ",
+      "ballotNumber": "2244",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "8897a399-90ef-4d39-89f3-261b82f702e0",
+      "fullName": "JESSICA MICHELS",
+      "ballotName": "JÉSSICA MICHELS",
+      "ballotNumber": "5080",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSOL",
+      "uf": "SC"
+    },
+    {
+      "id": "cab0c048-1950-4959-8368-fb3dab1e442a",
+      "fullName": "ROSELI MORAES SILVA",
+      "ballotName": "ROSELI MORAES (ROSE)",
+      "ballotNumber": "2322",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "CIDADANIA",
+      "uf": "SC"
+    },
+    {
+      "id": "54aa786c-a70b-4218-b47a-e359364120a0",
+      "fullName": "ROSANGELA CARMINATTI",
+      "ballotName": "ROSANGELA CARMINATTI",
+      "ballotNumber": "2525",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PRD",
+      "uf": "SC"
+    },
+    {
+      "id": "916adf96-6a89-491c-a3cc-a7e2e72ac441",
+      "fullName": "JOAB HAMILTON DA COSTA",
+      "ballotName": "JOAB DA PESCA",
+      "ballotNumber": "2077",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PODE",
+      "uf": "SC"
+    },
+    {
+      "id": "acf3fdbe-e6a4-4d5b-96a3-a3995b1446a1",
+      "fullName": "ANDRE RICARDO CALLAI",
+      "ballotName": "ANDRÉ CALLAI",
+      "ballotNumber": "1130",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PP",
+      "uf": "SC"
+    },
+    {
+      "id": "d7568f40-aaef-47c1-a6ee-62ca473fbe4c",
+      "fullName": "LUIZ ARMANDO SCHROEDER REIS",
+      "ballotName": "CORONEL ARMANDO",
+      "ballotNumber": "1122",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PP",
+      "uf": "SC"
+    },
+    {
+      "id": "4250c61e-0a23-4a6c-97f6-9c84af1194bb",
+      "fullName": "DEISE DAIANA XAVIER CARDOSO",
+      "ballotName": "DEISE CARDOSO",
+      "ballotNumber": "5515",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSD",
+      "uf": "SC"
+    },
+    {
+      "id": "b6050a3b-ff6b-4a64-ba23-129d99caab6e",
+      "fullName": "EDIANE APARECIDA FOLLE",
+      "ballotName": "EDI FOLLE",
+      "ballotNumber": "5533",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSD",
+      "uf": "SC"
+    },
+    {
+      "id": "470b5232-6559-4a5d-ae8a-c3ebf4a399d5",
+      "fullName": "ASCENDINO BATISTA OLIVEIRA",
+      "ballotName": "PASTOR ASCENDINO BATISTA",
+      "ballotNumber": "5508",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSD",
+      "uf": "SC"
+    },
+    {
+      "id": "dc9e1aa2-b1b7-4c73-93e3-63825a0bdeee",
+      "fullName": "PABLO HENRIQUE CARVALHO TESSARI",
+      "ballotName": "PABLO TESSARI",
+      "ballotNumber": "1440",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "97d9fcfc-7627-4829-a86a-d0ae1251a76f",
+      "fullName": "JHORDAM BRITO DOS SANTOS",
+      "ballotName": "JORDAM BRITO",
+      "ballotNumber": "1430",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "c1618061-6ecf-4fac-8b0f-7896ffd8f2f7",
+      "fullName": "PAULO JOSUÉ LIMA PEREIRA",
+      "ballotName": "PAULO JOSUÉ",
+      "ballotNumber": "1456",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "f20297a3-1ade-4c95-9fa7-73a76a37f916",
+      "fullName": "SABRINA DA CONCEICAO ANTONIO",
+      "ballotName": "SABRINA DA CONCEIÇÃO",
+      "ballotNumber": "7013",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "AVANTE",
+      "uf": "SC"
+    },
+    {
+      "id": "ad38cbf7-52a8-4e37-878c-a6bfade6446f",
+      "fullName": "RUTINEIA FONSECA QUINZEN KOPP",
+      "ballotName": "RUTI QUINZEN",
+      "ballotNumber": "7077",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "AVANTE",
+      "uf": "SC"
+    },
+    {
+      "id": "1d185579-81a6-4ba0-983b-34c4d2d41f8c",
+      "fullName": "JOAO MARCELO FRETTA ZAPPELINI",
+      "ballotName": "JOMA FRETTA",
+      "ballotNumber": "1515",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "d9fd4984-17a9-4d0d-8e52-facea005d852",
+      "fullName": "JOAO MARCOS MATOS",
+      "ballotName": "JOAO MATOS",
+      "ballotNumber": "1598",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "4c7c4c07-a324-4506-b5c4-e7fcaf2eb38c",
+      "fullName": "ANGELA DOS SANTOS OLIVEIRA RODRIGUES",
+      "ballotName": "ANGELA CAD UNICO",
+      "ballotNumber": "1555",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "86387bd7-71b4-4dfa-9579-0714e02c95f5",
+      "fullName": "ROSANA VARGAS PEREIRA SCHLICHTA",
+      "ballotName": "DOUTORA ROSANA",
+      "ballotNumber": "4321",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PV",
+      "uf": "SC"
+    },
+    {
+      "id": "caca413c-3937-4958-8510-3c40c6e59ec4",
+      "fullName": "IGOR MUNIZ MARAFIGO",
+      "ballotName": "IGOR MARAFIGO",
+      "ballotNumber": "1349",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PT",
+      "uf": "SC"
+    },
+    {
+      "id": "8a326880-d46a-401b-a7db-88f716e28fac",
+      "fullName": "VANESSA DA ROSA",
+      "ballotName": "PROF. VANESSA DA ROSA",
+      "ballotNumber": "1326",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PT",
+      "uf": "SC"
+    },
+    {
+      "id": "f557e0d0-09d9-4e24-963e-8bae5a7adb47",
+      "fullName": "GUARACI EDSON FAGUNDES",
+      "ballotName": "GUARACI FAGUNDES",
+      "ballotNumber": "4343",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PV",
+      "uf": "SC"
+    },
+    {
+      "id": "740b070c-d285-4ffc-a91e-fe076d1ab054",
+      "fullName": "DANIELA CRISTINA REINEHR",
+      "ballotName": "DANIELA REINEHR",
+      "ballotNumber": "2210",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "650f58c7-ba9c-4596-b6b6-790f8fdf5455",
+      "fullName": "FRANCISCO FIGURA NETO",
+      "ballotName": "FRANCIS NETO",
+      "ballotNumber": "2723",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "DC",
+      "uf": "SC"
+    },
+    {
+      "id": "7d60e944-8d4d-4206-b9e6-8c781a7c57cd",
+      "fullName": "LIVIA FERREIRA PESSOA SANTOS",
+      "ballotName": "LÍVIA - COLETIVA SC PLURAL",
+      "ballotNumber": "5020",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSOL",
+      "uf": "SC"
+    },
+    {
+      "id": "2ebdea0b-6874-46db-b99d-c16a9d522500",
+      "fullName": "VICTOR DELLA GIUSTINA GASPODINI",
+      "ballotName": "VICTOR GASPODINI",
+      "ballotNumber": "5000",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSOL",
+      "uf": "SC"
+    },
+    {
+      "id": "0853b9bd-0c2b-4108-8341-073bdbe5ffbd",
+      "fullName": "SIMONE MEDEIROS MARTINS",
+      "ballotName": "SIMONE MEDEIROS",
+      "ballotNumber": "5018",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSOL",
+      "uf": "SC"
+    },
+    {
+      "id": "12b24934-ce93-4345-b0f9-19cad57dbd0f",
+      "fullName": "ARLEI DA SILVA",
+      "ballotName": "ARLEI",
+      "ballotNumber": "2345",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "CIDADANIA",
+      "uf": "SC"
+    },
+    {
+      "id": "6d34e5eb-55a4-403e-977b-a5296cfbfae3",
+      "fullName": "RAFAEL NOGUEIRA ALVES TAVARES DA SILVA",
+      "ballotName": "RAFAEL NOGUEIRA",
+      "ballotNumber": "3006",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "cbb9d3b2-8412-46f8-b953-7e2507da3d4d",
+      "fullName": "KAUE LUIZ DE OLIVEIRA",
+      "ballotName": "KAUE OLIVEIRA",
+      "ballotNumber": "3049",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "2f06d2a5-7fbc-4426-94f3-57a3e46e921a",
+      "fullName": "GLENDA SILVA DOS SANTOS GERBER",
+      "ballotName": "GLENDA GERBER",
+      "ballotNumber": "3007",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "81755523-386c-42ba-bef7-7ce8c0dbe6d3",
+      "fullName": "ANDRÉ DE OLIVEIRA",
+      "ballotName": "ANDRÉ DE OLIVEIRA",
+      "ballotNumber": "3010",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "d5645743-25b2-4e74-bb31-08b766c92da0",
+      "fullName": "MARCOS ROGERIO COLARES",
+      "ballotName": "MARCOS COLARES",
+      "ballotNumber": "2510",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PRD",
+      "uf": "SC"
+    },
+    {
+      "id": "2ffcc238-f22d-400f-8d33-74d469d8a02f",
+      "fullName": "ADRIANA MAZZUCCO ZANELATO",
+      "ballotName": "ADRIANA ZANELATO",
+      "ballotNumber": "7707",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "SOLIDARIEDADE",
+      "uf": "SC"
+    },
+    {
+      "id": "7986789f-59c5-4e62-9d12-eb5da10d9d74",
+      "fullName": "JORGE GODINHO DA SILVA",
+      "ballotName": "GODINHO",
+      "ballotNumber": "7722",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "SOLIDARIEDADE",
+      "uf": "SC"
+    },
+    {
+      "id": "4d227c9f-2149-4d04-a4e5-512ad668e673",
+      "fullName": "LINDAMERI DE OLIVEIRA RODRIGUES",
+      "ballotName": "LINDAMERI RODRIGUES",
+      "ballotNumber": "2557",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PRD",
+      "uf": "SC"
+    },
+    {
+      "id": "54516001-0e7a-4c82-b59b-18fb3028ab53",
+      "fullName": "ROSINEI DE SOUZA HORACIO",
+      "ballotName": "ROSINEY HORACIO",
+      "ballotNumber": "2022",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PODE",
+      "uf": "SC"
+    },
+    {
+      "id": "f4cffb01-a33c-4712-84b2-e507504b14dd",
+      "fullName": "SERGIO LUIZ SEVERINO",
+      "ballotName": "SERGINHO ADVOGADO",
+      "ballotNumber": "1112",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PP",
+      "uf": "SC"
+    },
+    {
+      "id": "687e53e9-99b5-4ecc-808b-aa8d9881a10b",
+      "fullName": "LISIANE ANZANELLO",
+      "ballotName": "DRA. LISIANE ANZANELLO",
+      "ballotNumber": "4407",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "UNIÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "6326764b-c3f7-40c9-b484-a50fcd1e1837",
+      "fullName": "DEBORA ANGELICA PARISOTTO",
+      "ballotName": "DÉBORA PARISOTTO",
+      "ballotNumber": "4410",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "UNIÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "c8f018dd-b12e-4433-8e28-890c5a1534bb",
+      "fullName": "FABIO LUIZ SCHIOCHET FILHO",
+      "ballotName": "FABIO SCHIOCHET",
+      "ballotNumber": "4444",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "UNIÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "61e143af-5953-4841-aa22-f97c05c4ec98",
+      "fullName": "ANNA PAOLA REICHERT PINHEIRO ALVES VARGAS",
+      "ballotName": "ANNA VARGAS",
+      "ballotNumber": "1407",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "34e302e5-7c6d-4fcc-a413-31dc8766db6d",
+      "fullName": "JODY FRANK ROMEIRO ALVES QUEIROZ",
+      "ballotName": "FRANK LÔBO",
+      "ballotNumber": "1401",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "71494cdc-db72-4854-8644-7083363ae0ad",
+      "fullName": "RODRIGO BARZOTTO PEREIRA DE SOUZA",
+      "ballotName": "RODRIGO BARZOTTO",
+      "ballotNumber": "1230",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PDT",
+      "uf": "SC"
+    },
+    {
+      "id": "f32708f2-d2bc-494d-9bb8-1aa85c84c488",
+      "fullName": "SANTIAGO DA SILVA CESAR",
+      "ballotName": "SANTIAGO CESAR",
+      "ballotNumber": "1477",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "6d54a30f-25cc-448b-8be7-b6748789080e",
+      "fullName": "DAVI MESQUITA LOPES DE ALMEIDA",
+      "ballotName": "DAVI ALMEIDA",
+      "ballotNumber": "7070",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "AVANTE",
+      "uf": "SC"
+    },
+    {
+      "id": "65553f1a-63c7-4ef1-a710-993ba1abbc82",
+      "fullName": "CLEITON MÁRCIO FOSSÁ",
+      "ballotName": "CLEITON FOSSÁ",
+      "ballotNumber": "1500",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "ba63cd8a-b52f-4ded-b270-3cc16bfd1187",
+      "fullName": "ÉDINA RAQUEL RUAS",
+      "ballotName": "PROF.. ÉDINA",
+      "ballotNumber": "1509",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "7f13f4f9-628c-4cdc-8f20-2ee39e14409d",
+      "fullName": "LIROUS K  YO FONSECA ÁVILA",
+      "ballotName": "LIROUS K YO",
+      "ballotNumber": "1303",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PT",
+      "uf": "SC"
+    },
+    {
+      "id": "8f3861dc-5978-4b23-bab7-a1daed960cfb",
+      "fullName": "FRANCISCO DE ASSIS NUNES",
+      "ballotName": "FRANCISCO DE ASSIS",
+      "ballotNumber": "1304",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PT",
+      "uf": "SC"
+    },
+    {
+      "id": "f31a2c95-34f7-4a0b-91fc-2b03b52cbf27",
+      "fullName": "DARCI DE MATOS",
+      "ballotName": "DARCI DE MATOS",
+      "ballotNumber": "1022",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "REPUBLICANOS",
+      "uf": "SC"
+    },
+    {
+      "id": "1572ab9b-cc9f-4b16-a1e8-cb34fb0b0868",
+      "fullName": "FABRICIO JOSE SATIRO DE OLIVEIRA",
+      "ballotName": "FABRICIO OLIVEIRA",
+      "ballotNumber": "1000",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "REPUBLICANOS",
+      "uf": "SC"
+    },
+    {
+      "id": "7df9f823-5018-4926-b3e8-7554e667e7c9",
+      "fullName": "MARTA FERREIRA DA LUZ",
+      "ballotName": "MARTINHA FERREIRA",
+      "ballotNumber": "2202",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "a977267e-77e1-4d79-ab24-0182e0bb8939",
+      "fullName": "RICARDO ZANATTA GUIDI",
+      "ballotName": "RICARDO GUIDI",
+      "ballotNumber": "2200",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "74ad5efb-d618-4008-bb72-52aedf2b719f",
+      "fullName": "RUBENS ANGIOLETTI",
+      "ballotName": "ANGIOLETTI RUBENS",
+      "ballotNumber": "2299",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "6ff96f65-94b0-48f4-a13a-8024c9394f57",
+      "fullName": "VALDIR COLATTO",
+      "ballotName": "VALDIR COLATTO",
+      "ballotNumber": "2216",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "9227d284-0e04-4177-ac70-e0225b420eb9",
+      "fullName": "ISMAEL DOS SANTOS",
+      "ballotName": "ISMAEL DOS SANTOS",
+      "ballotNumber": "2277",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "90760643-dac8-450b-bbda-412891d8a644",
+      "fullName": "DANIEL COSTA DE FREITAS",
+      "ballotName": "DANIEL FREITAS",
+      "ballotNumber": "2211",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "26b03e78-a75d-40fa-bb0e-c28e9d8c5cb8",
+      "fullName": "MANOELLA VIEIRA DA SILVA",
+      "ballotName": "MANU VIEIRA",
+      "ballotNumber": "2248",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "46093575-5ae1-4041-a726-ebb8ba33fcf8",
+      "fullName": "ELIAS DE LIMA",
+      "ballotName": "ELIAS DE LIMA",
+      "ballotNumber": "2727",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "DC",
+      "uf": "SC"
+    },
+    {
+      "id": "51af06d6-5e2e-4a6e-96ee-49de82942f22",
+      "fullName": "JOÃO MARCELO GALBIATTI BIAGIOTTI",
+      "ballotName": "MARCELO BIAGIOTTI",
+      "ballotNumber": "2707",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "DC",
+      "uf": "SC"
+    },
+    {
+      "id": "44c24377-57c6-46be-93f5-66a6e339f295",
+      "fullName": "SIMONE APARECIDA XAVIER",
+      "ballotName": "SIMONE XAVIER",
+      "ballotNumber": "2788",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "DC",
+      "uf": "SC"
+    },
+    {
+      "id": "2da1521a-82b9-4ad0-86d2-75213f5e2fc5",
+      "fullName": "MARCOS CORDEIRO BUENO",
+      "ballotName": "PROFESSOR CANGURU",
+      "ballotNumber": "5013",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSOL",
+      "uf": "SC"
+    },
+    {
+      "id": "31dc30f6-5a1d-4dc1-ae20-427cfc2e9fc4",
+      "fullName": "GIVALDO SANTOS SANTANA",
+      "ballotName": "GIL SANTOS",
+      "ballotNumber": "5093",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSOL",
+      "uf": "SC"
+    },
+    {
+      "id": "1ffecc4b-9323-4e6e-87a4-22ada0b17355",
+      "fullName": "BARBARA KAWALL CONNOLLY",
+      "ballotName": "DRA. BARBARA KAWALL",
+      "ballotNumber": "2323",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "CIDADANIA",
+      "uf": "SC"
+    },
+    {
+      "id": "41f6ce8a-31ec-4cfe-8fca-e9a7b4d0c36b",
+      "fullName": "ÉRICO VINICIUS PEREIRA",
+      "ballotName": "ÉRICO VINICIUS",
+      "ballotNumber": "3000",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "e15bca6d-ba6b-4e47-9a3e-1b16a26ef33e",
+      "fullName": "GILSON MARQUES VIEIRA",
+      "ballotName": "GILSON MARQUES",
+      "ballotNumber": "3050",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "ab44aa6d-7d78-4ce9-b4c5-e4e7aa7e9d03",
+      "fullName": "MORGANA COSTA DANIEL KINDERMANN",
+      "ballotName": "MORGANA DANIEL",
+      "ballotNumber": "3033",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "3fc80557-d201-45c3-ae6a-dcd6a5bf8ebd",
+      "fullName": "DECIO ANTONIO MOSER",
+      "ballotName": "DECIO MOSER",
+      "ballotNumber": "2555",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PRD",
+      "uf": "SC"
+    },
+    {
+      "id": "9b27ea70-f737-48a9-8836-bf269b1c68c2",
+      "fullName": "ANDRE LUIZ MAYKOT FILHO",
+      "ballotName": "ANDRE DREJAN",
+      "ballotNumber": "8080",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "UP",
+      "uf": "SC"
+    },
+    {
+      "id": "b05f137d-027d-49fd-8d27-455c5a279df6",
+      "fullName": "DANILO VISCONTI",
+      "ballotName": "DANILO VISCONTI",
+      "ballotNumber": "2000",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PODE",
+      "uf": "SC"
+    },
+    {
+      "id": "18448b33-cbb8-455f-9e5b-ef98a62d2d6b",
+      "fullName": "BISMARK FABIO FUGAZZA",
+      "ballotName": "BISMARK DO CANAL HIPÓCRITAS",
+      "ballotNumber": "2026",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PODE",
+      "uf": "SC"
+    },
+    {
+      "id": "54e95357-92bb-409c-88d2-eeae59c0db20",
+      "fullName": "GRAZIELA DOS SANTOS",
+      "ballotName": "NEGA GRAZI",
+      "ballotNumber": "2014",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PODE",
+      "uf": "SC"
+    },
+    {
+      "id": "c0ad6d6f-1e47-422b-a7f7-582504918fb7",
+      "fullName": "ANGELA REGINA HEINZEN AMIN HELOU",
+      "ballotName": "ANGELA AMIN",
+      "ballotNumber": "1133",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PP",
+      "uf": "SC"
+    },
+    {
+      "id": "ab079e4a-87b9-4dee-a209-1cf776a9d249",
+      "fullName": "TANIA REGINA LARSON",
+      "ballotName": "TÂNIA REGINA LARSON",
+      "ballotNumber": "4455",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "UNIÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "b2f6a2d9-7401-4cd4-820e-f44820dfb2bc",
+      "fullName": "PATRICIA LISBOA SANTOS BISSONI",
+      "ballotName": "PATRICIA LISBOA",
+      "ballotNumber": "5525",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSD",
+      "uf": "SC"
+    },
+    {
+      "id": "0dfef175-ac2f-4bc9-91d7-7b3f91c60df3",
+      "fullName": "JULIO CESAR GARCIA",
+      "ballotName": "JULIO GARCIA",
+      "ballotNumber": "5511",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSD",
+      "uf": "SC"
+    },
+    {
+      "id": "573c671b-184f-4f96-9175-22f1981aacf4",
+      "fullName": "BRUNO HENRIQUE DIAS DE SOUZA",
+      "ballotName": "BRUNO DIAS",
+      "ballotNumber": "1450",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "b7ddc2e6-6fa2-4ec4-bb62-938640d78c16",
+      "fullName": "ANDIARA RAFAELA FERREIRA NOGUEIRA",
+      "ballotName": "ANDIARA FERREIRA",
+      "ballotNumber": "1400",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "4b7fa486-5e96-419d-aca2-e28aa5cca965",
+      "fullName": "LARISSA BECKER KAMERS",
+      "ballotName": "LARISSA BECKER KAMERS",
+      "ballotNumber": "1444",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "5aea536b-2cd9-4f0f-9fee-4dab7cef0f7e",
+      "fullName": "ADRIANA SANTOS TOMAZONI",
+      "ballotName": "INDÍGENA ADRIANA",
+      "ballotNumber": "1210",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PDT",
+      "uf": "SC"
+    },
+    {
+      "id": "f39508f6-238d-49e3-a744-8b693a8bbbee",
+      "fullName": "ANDERSON ANTÔNIO MATTOS MARTINS",
+      "ballotName": "REITOR ANDERSON",
+      "ballotNumber": "1234",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PDT",
+      "uf": "SC"
+    },
+    {
+      "id": "d6a71de8-8e6d-410b-9711-573a53f0d001",
+      "fullName": "CLAUDIO WESLEY DA SILVA",
+      "ballotName": "CLAUDINHO DO FUTEBOL",
+      "ballotNumber": "7040",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "AVANTE",
+      "uf": "SC"
+    },
+    {
+      "id": "cdb6c251-5ee5-4477-b2d2-94208da819fa",
+      "fullName": "MICHELLE SILVIA PAIVA",
+      "ballotName": "MICHELLE PAIVA",
+      "ballotNumber": "7072",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "AVANTE",
+      "uf": "SC"
+    },
+    {
+      "id": "1ccb8a56-cc68-4dc1-a913-287f0179f3d5",
+      "fullName": "RICARDO JOSÉ RODRIGUES",
+      "ballotName": "RICARDO RODRIGUES",
+      "ballotNumber": "7044",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "AVANTE",
+      "uf": "SC"
+    },
+    {
+      "id": "2931c946-ad50-40e6-9a38-66cda3c7029b",
+      "fullName": "VINICIUS RODRIGUES RAMOS",
+      "ballotName": "VINI PROTETOR DE ANIMAIS",
+      "ballotNumber": "1588",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "6ddc43aa-bdd7-4fce-8a7b-ad064edf2fb7",
+      "fullName": "CLOSMAR ZAGONEL",
+      "ballotName": "ZAGONEL",
+      "ballotNumber": "1590",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "cbed4526-1542-4f64-b2dc-ef8b15d47901",
+      "fullName": "VALDIR VITAL COBALCHINI",
+      "ballotName": "VALDIR COBALCHINI",
+      "ballotNumber": "1560",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "b153fa01-aa6f-4b58-9b3d-63bc8b383c8c",
+      "fullName": "ELOI JOSE QUEGE",
+      "ballotName": "DR.ELOI",
+      "ballotNumber": "1570",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "c4404374-e739-4adb-a602-b7158754cc22",
+      "fullName": "RAQUEL CRISTINA BÄCHTOLD",
+      "ballotName": "RAQUEL DA REURB",
+      "ballotNumber": "1527",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "78471e1a-b05b-4800-9c82-09b28a3339a0",
+      "fullName": "CAREN SILVA MACHADO MEDEIROS",
+      "ballotName": "CAREN MACHADO",
+      "ballotNumber": "1340",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PT",
+      "uf": "SC"
+    },
+    {
+      "id": "bc04dd29-3c86-4cf4-b394-759f110bbb3b",
+      "fullName": "PEDRO FRANCISCO UCZAI",
+      "ballotName": "PROFESSOR PEDRO UCZAI",
+      "ballotNumber": "1350",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PT",
+      "uf": "SC"
+    },
+    {
+      "id": "6bf502de-3f13-449a-bf60-cdc87791ea21",
+      "fullName": "SABRINA DA CONCEICAO",
+      "ballotName": "SABRINA DA CONCEIÇÃO",
+      "ballotNumber": "1007",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "REPUBLICANOS",
+      "uf": "SC"
+    },
+    {
+      "id": "1dc6eca8-6306-4540-a49c-7e7e16f16115",
+      "fullName": "JAIR RENAN VALLE BOLSONARO",
+      "ballotName": "JAIR BOLSONARO",
+      "ballotNumber": "2222",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "2e874115-0571-40cc-80c9-5b861bb9d029",
+      "fullName": "JULIA PEDROSO ZANATTA",
+      "ballotName": "JULIA ZANATTA",
+      "ballotNumber": "2233",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "df45ea7d-c308-45b5-b726-c1b0537b95cd",
+      "fullName": "JOAO PAULO KARAM KLEINUBING",
+      "ballotName": "JOÃO PAULO KLEINÜBING",
+      "ballotNumber": "2288",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "20756a8a-44bf-4c90-9e0e-676052ce4941",
+      "fullName": "MARCELO LEMOS DOS REIS",
+      "ballotName": "DR. MARCELO REIS",
+      "ballotNumber": "2223",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "9e91f516-ba74-4929-b79e-8e94a914dea7",
+      "fullName": "DJEIKSSON FELIPE PRIOR STRINGHINI",
+      "ballotName": "DJEIKSSON STRINGHINI",
+      "ballotNumber": "2730",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "DC",
+      "uf": "SC"
+    },
+    {
+      "id": "e52a9c7e-bbf5-497b-a82a-16830c35d7f4",
+      "fullName": "GILIARDI DORN",
+      "ballotName": "GILIARDI DORN",
+      "ballotNumber": "2799",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "DC",
+      "uf": "SC"
+    },
+    {
+      "id": "1e3e863a-ba0f-4381-bcdd-5689ea6820c4",
+      "fullName": "MARCOS VINICIUS SODRÉ E SILVA SILVESTRE",
+      "ballotName": "SODRÉ",
+      "ballotNumber": "5042",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSOL",
+      "uf": "SC"
+    },
+    {
+      "id": "d881e852-396a-4ca3-a0f6-124cc890c3c4",
+      "fullName": "MARIANA SOUZA HREISEMNOU",
+      "ballotName": "MARI SOUZA",
+      "ballotNumber": "5055",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSOL",
+      "uf": "SC"
+    },
+    {
+      "id": "208cc6ea-9113-41f4-9837-74584ff74f44",
+      "fullName": "BEATRIZ ALVES",
+      "ballotName": "BIA ALVES",
+      "ballotNumber": "5008",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSOL",
+      "uf": "SC"
+    },
+    {
+      "id": "c5c226dd-2921-42ce-b523-0dfe82058130",
+      "fullName": "SAMARA MADUREIRA MORAIS",
+      "ballotName": "SAMARA MADUREIRA",
+      "ballotNumber": "5077",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSOL",
+      "uf": "SC"
+    },
+    {
+      "id": "22ad458f-ee15-4ec6-be18-5e8f795ddebf",
+      "fullName": "ARTHUR CESCONETTO SOUZA",
+      "ballotName": "ARTHUR CESCONETTO",
+      "ballotNumber": "2929",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PCO",
+      "uf": "SC"
+    },
+    {
+      "id": "6dc165ea-5b85-45ff-a12c-10d508f7eb69",
+      "fullName": "ANA PAULA ADAO",
+      "ballotName": "ANA PAULA ADÃO",
+      "ballotNumber": "2999",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PCO",
+      "uf": "SC"
+    },
+    {
+      "id": "9073f2b0-2eb6-47bc-99c2-f6ba02b4ae8a",
+      "fullName": "MICHELLE SCHWANKE",
+      "ballotName": "MICHELLE SCHWANKE",
+      "ballotNumber": "2552",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PRD",
+      "uf": "SC"
+    },
+    {
+      "id": "d48c7034-5acf-4f62-ac9c-732eb78bade9",
+      "fullName": "GLENDA CATIUSSALA CABRERA DA SILVA BONI",
+      "ballotName": "GLENDA BONI",
+      "ballotNumber": "7767",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "SOLIDARIEDADE",
+      "uf": "SC"
+    },
+    {
+      "id": "48fd6f7b-5d84-48ab-844c-a201ea168660",
+      "fullName": "GUILHERME HENRIQUE DE OLIVEIRA",
+      "ballotName": "GUILHERME HENRIQUE",
+      "ballotNumber": "2520",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PRD",
+      "uf": "SC"
+    },
+    {
+      "id": "faed588b-3ca4-42f9-806c-97e96214ae19",
+      "fullName": "GILBERTO ALCEBIADES PINHEIRO",
+      "ballotName": "GEMADA",
+      "ballotNumber": "2050",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PODE",
+      "uf": "SC"
+    },
+    {
+      "id": "2a70e5f4-918e-43a1-83f3-3d67dadf751a",
+      "fullName": "LILIANE FREITAS LOVATO TISSEI",
+      "ballotName": "LILIANE DA FRADA",
+      "ballotNumber": "2007",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PODE",
+      "uf": "SC"
+    },
+    {
+      "id": "b16bfc1f-44ae-44c6-8bbb-0e9a65395cdf",
+      "fullName": "ROSEMAR SANTOS DE FREITAS",
+      "ballotName": "ROSE DA ITOUPAVAZINHA",
+      "ballotNumber": "1102",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PP",
+      "uf": "SC"
+    },
+    {
+      "id": "a2e2afc9-0488-43d1-92a0-25b503c83f38",
+      "fullName": "DERIAN DE OLIVEIRA CAMPOS",
+      "ballotName": "DERIAN CAMPOS",
+      "ballotNumber": "4467",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "UNIÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "9a72cceb-3697-4d8f-af4d-10244035f810",
+      "fullName": "HENRIQUE GERALDO FOLSTER JUNIOR",
+      "ballotName": "HENRIQUE FOLSTER",
+      "ballotNumber": "5510",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSD",
+      "uf": "SC"
+    },
+    {
+      "id": "79cca918-2406-458e-bdbd-f46c2a1be44d",
+      "fullName": "TEREZINHA MARIA DYBAS",
+      "ballotName": "TEREZINHA DYBAS",
+      "ballotNumber": "5550",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSD",
+      "uf": "SC"
+    },
+    {
+      "id": "c813045e-e1a9-49ea-b1b6-f0d56ac34dcf",
+      "fullName": "ANDRESSA DE OLIVEIRA",
+      "ballotName": "ANDRESSA DE OLIVEIRA",
+      "ballotNumber": "1422",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "6a567ce6-420e-4d39-a861-cb3c4cf06430",
+      "fullName": "ADILSON DE SOUZA",
+      "ballotName": "ADILSON DA SAÚDE",
+      "ballotNumber": "1245",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PDT",
+      "uf": "SC"
+    },
+    {
+      "id": "b10fc2ed-42a4-4b94-a9d8-b8ee1ba44561",
+      "fullName": "GRACIELA WIEMES RIBEIRO",
+      "ballotName": "GRACI DA SAÚDE",
+      "ballotNumber": "1213",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PDT",
+      "uf": "SC"
+    },
+    {
+      "id": "7b9300e0-5c42-4fc9-86b5-ebe4c8bfc3a4",
+      "fullName": "MARCO ANTÔNIO BUZZI",
+      "ballotName": "ADVOGADO MARCO BUZZI",
+      "ballotNumber": "1233",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PDT",
+      "uf": "SC"
+    },
+    {
+      "id": "eae632ea-3ad1-4f56-8cb1-2b75934404a0",
+      "fullName": "NATALIA LUCIA PETRY",
+      "ballotName": "PROFESSORA NATÁLIA",
+      "ballotNumber": "1523",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "MDB",
+      "uf": "SC"
+    },
+    {
+      "id": "0a4bcd76-4ff7-4c19-b589-f3be1b6d7d5e",
+      "fullName": "GIOVANA VITO MONDARDO",
+      "ballotName": "GIOVANA MONDARDO",
+      "ballotNumber": "6565",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PCDOB",
+      "uf": "SC"
+    },
+    {
+      "id": "62461d27-983f-4d99-b07e-949c4dd97747",
+      "fullName": "EUNICE ANTUNES",
+      "ballotName": "KEREXU",
+      "ballotNumber": "1388",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PT",
+      "uf": "SC"
+    },
+    {
+      "id": "203d5c8d-d7a8-4bd1-9bac-ba20ecec3125",
+      "fullName": "EDUARDO ZANATTA DE CARVALHO",
+      "ballotName": "EDUARDO ZANATTA",
+      "ballotNumber": "1331",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PT",
+      "uf": "SC"
+    },
+    {
+      "id": "59792e9e-42a8-44a6-b69a-94800e094e5b",
+      "fullName": "JULIANA ANDOZIO",
+      "ballotName": "PROF JU ANDOZIO",
+      "ballotNumber": "1333",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PT",
+      "uf": "SC"
+    },
+    {
+      "id": "de1b6b30-5074-44d4-a735-6b8b75e420fe",
+      "fullName": "MIRIA DE PAULA PADILHA",
+      "ballotName": "MIRIA PADILHA",
+      "ballotNumber": "1040",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "REPUBLICANOS",
+      "uf": "SC"
+    },
+    {
+      "id": "7f6ba67f-aaa4-43e2-8c59-7e8afbcda5f1",
+      "fullName": "AUGUSTO LUIZ FERNANDES JUNIOR",
+      "ballotName": "JUNINHO MAMÃO",
+      "ballotNumber": "1033",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "REPUBLICANOS",
+      "uf": "SC"
+    },
+    {
+      "id": "f4ea465c-5585-4703-8888-173a58a45836",
+      "fullName": "CARLOS HENRIQUE DE LIMA",
+      "ballotName": "SARGENTO LIMA",
+      "ballotNumber": "2212",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "2816738e-593f-467e-b866-215a1c7111bb",
+      "fullName": "MARCOS ANTONIO PEREIRA GOMES",
+      "ballotName": "ZÉ TROVÃO",
+      "ballotNumber": "2220",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "87d3f332-d3c8-4ccd-af8a-3a8f8fdbad25",
+      "fullName": "FERNANDA DE SOUZA CORDOVA",
+      "ballotName": "FERNANDA CÓRDOVA",
+      "ballotNumber": "2201",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "556986d0-98a8-495a-978f-3cdd5a283849",
+      "fullName": "LETÍCIA PALOMA KWOLL VARGAS",
+      "ballotName": "LETICIA PALOMA",
+      "ballotNumber": "2733",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "DC",
+      "uf": "SC"
+    },
+    {
+      "id": "37df50a6-66d8-4fea-a7b2-528e186af780",
+      "fullName": "ANTONIO ALBERTO MOREIRA RAMOS",
+      "ballotName": "TONY RAMOS",
+      "ballotNumber": "2712",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "DC",
+      "uf": "SC"
+    },
+    {
+      "id": "ae886e65-a949-4fba-9056-fbabad60aceb",
+      "fullName": "FRANCISCA KRUCK RODRIGUES DA SILVA",
+      "ballotName": "FRAN KRUCK",
+      "ballotNumber": "2777",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "DC",
+      "uf": "SC"
+    },
+    {
+      "id": "f6bf0aea-8d6a-4024-ad56-05aece8ffce1",
+      "fullName": "VALMIR BRAZ DE SOUZA",
+      "ballotName": "VALMIR BRAZ NENA",
+      "ballotNumber": "5050",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSOL",
+      "uf": "SC"
+    },
+    {
+      "id": "f2478dcc-4626-438f-bc19-367b78bd1d8e",
+      "fullName": "LEONHARD BRAVO SEYBOTH",
+      "ballotName": "DRAG URBANA",
+      "ballotNumber": "5005",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PSOL",
+      "uf": "SC"
+    },
+    {
+      "id": "8c77eab3-9ae6-4add-87d5-84b64942f7af",
+      "fullName": "RICARDO SOARES DE OLIVEIRA",
+      "ballotName": "RICARDO OLIVEIRA",
+      "ballotNumber": "3060",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "eb1de7bb-8420-425a-b0cc-feede4473b1b",
+      "fullName": "LUCIO VANDERLINDE",
+      "ballotName": "LUCIO VANDERLINDE",
+      "ballotNumber": "3021",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "7d3c49f7-8da1-4848-8d12-7d81a90c0ebc",
+      "fullName": "RODRIGO LIVRAMENTO ARAUJO",
+      "ballotName": "RODRIGO LIVRAMENTO",
+      "ballotNumber": "3030",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "f45d9808-15f7-440b-b004-518123aacb9c",
+      "fullName": "PAMELYS DE BARROS",
+      "ballotName": "PAMELYS BARROS",
+      "ballotNumber": "3099",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "9466357b-5783-43de-913b-f75a7bfa9af6",
+      "fullName": "AMANDA GEHLEN TEIXEIRA",
+      "ballotName": "AMANDA TEIXEIRA",
+      "ballotNumber": "3008",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "5df55eec-fd17-45c7-9b95-26cb26956d7b",
+      "fullName": "ANNA CAROLINA GHIORZI VALENTE",
+      "ballotName": "ANNA VALENTE",
+      "ballotNumber": "3031",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "38d95ade-0bd8-427f-9bab-673d0b6c59f0",
+      "fullName": "DINARA CAROLINE DE OLIVEIRA",
+      "ballotName": "CAROL UBER",
+      "ballotNumber": "2575",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PRD",
+      "uf": "SC"
+    },
+    {
+      "id": "7bf357a3-5aed-4320-ace4-59549904dc05",
+      "fullName": "CLEBER LUCIANO SANTANA",
+      "ballotName": "CABO SANTANA",
+      "ballotNumber": "7777",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "SOLIDARIEDADE",
+      "uf": "SC"
+    },
+    {
+      "id": "b894084f-82ae-4e87-bbb9-c879fbf8e613",
+      "fullName": "FABIANO DA SILVA",
+      "ballotName": "FABIANO PATRIOTA",
+      "ballotNumber": "2500",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PRD",
+      "uf": "SC"
+    },
+    {
+      "id": "13ca5d37-4194-4cfb-8990-3789d21d113d",
+      "fullName": "REGINA APARECIDA GUZZI",
+      "ballotName": "REGINA GUZZI",
+      "ballotNumber": "2021",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PODE",
+      "uf": "SC"
+    },
+    {
+      "id": "fe04a412-4c8c-430c-a514-9b157d6d8c5f",
+      "fullName": "MELISSA DO AMARAL RIBEIRO DE MEDEIROS",
+      "ballotName": "MELISSA MEDEIROS",
+      "ballotNumber": "2030",
+      "officeSlug": "deputado-federal",
+      "officeName": "DEPUTADO FEDERAL",
+      "partyAcronym": "PODE",
+      "uf": "SC"
+    }
+  ]
+}

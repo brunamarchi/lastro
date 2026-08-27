@@ -9,7 +9,10 @@ import styles from "./CandidateHeader.module.css";
 const OFFICE_LABELS: Record<string, string> = {
   presidente: "Presidente da República",
   governador: "Governador",
+  "vice-governador": "Vice-Governador",
   senador: "Senador",
+  "1o-suplente": "1º Suplente de Senador",
+  "2o-suplente": "2º Suplente de Senador",
   "deputado-federal": "Deputado Federal",
   "deputado-estadual": "Deputado Estadual",
 };
@@ -39,7 +42,8 @@ export function CandidateHeader({ candidate }: CandidateHeaderProps) {
             {candidate.party} · {candidate.ballotNumber}
           </p>
           <p className={styles.office}>
-            {OFFICE_LABELS[candidate.office] ?? candidate.office} · {candidate.birthplace}
+            {OFFICE_LABELS[candidate.office] ?? candidate.office}
+            {candidate.birthplace ? ` · ${candidate.birthplace}` : ""}
           </p>
         </div>
       </div>

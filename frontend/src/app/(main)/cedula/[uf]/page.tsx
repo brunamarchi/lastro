@@ -2,13 +2,13 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { CedulaOfficeList } from "@/components/CedulaOfficeList";
-import { MOCK_STATES } from "@/data/mock/states";
 import { repository } from "@/data/repository";
 
 import styles from "./page.module.css";
 
-export function generateStaticParams() {
-  return MOCK_STATES.filter((state) => state.hasDemoData).map((state) => ({ uf: state.code }));
+export async function generateStaticParams() {
+  const states = await repository.listStates();
+  return states.filter((state) => state.hasDemoData).map((state) => ({ uf: state.code }));
 }
 
 interface CedulaPageProps {

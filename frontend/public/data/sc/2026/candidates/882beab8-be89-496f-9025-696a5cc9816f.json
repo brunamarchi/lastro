@@ -1,0 +1,92 @@
+{
+  "id": "882beab8-be89-496f-9025-696a5cc9816f",
+  "fullName": "CARLOS ALBERTO CHIODINI",
+  "ballotName": "CARLOS CHIODINI",
+  "ballotNumber": "55",
+  "office": {
+    "name": "VICE-GOVERNADOR",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "SANTA CATARINA ACIMA DE TUDO"
+  },
+  "uf": "SC",
+  "birthDate": "08/03/1982",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "JARAGUÁ DO SUL"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO NO CENTRO DE FLORIANÓPOLIS, SC.",
+      "valueBrl": "2000000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "MERCEDES BENZ GLE",
+      "valueBrl": "347400,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO ´PRAIA BRAVA, ITAJAÍ, SC",
+      "valueBrl": "178303,87"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÕES E INVESTIMENTOS",
+      "valueBrl": "10068141,34"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "DEPÓSITOS EM CONTAS BANCÁRIAS",
+      "valueBrl": "28655,31"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "FUNDOS DE INVESTIMENTOS",
+      "valueBrl": "6266429,88"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "PARTICIPAÇÕES SOCIETÁRIAS",
+      "valueBrl": "7800486,08"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "25% SOBRE 11 FUSCAS",
+      "valueBrl": "21800,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "Jetour T1 PREMIUM ",
+      "valueBrl": "250204,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 26961420.48,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

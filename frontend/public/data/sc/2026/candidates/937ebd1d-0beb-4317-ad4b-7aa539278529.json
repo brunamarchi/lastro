@@ -1,0 +1,195 @@
+{
+  "id": "937ebd1d-0beb-4317-ad4b-7aa539278529",
+  "fullName": "ESPERIDIAO AMIN HELOU FILHO",
+  "ballotName": "ESPERIDIÃO AMIN",
+  "ballotNumber": "111",
+  "office": {
+    "name": "SENADOR",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PP",
+    "name": "PROGRESSISTAS",
+    "number": "11"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "SANTA CATARINA ACIMA DE TUDO"
+  },
+  "uf": "SC",
+  "birthDate": "21/12/1947",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO SUPERIOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANCA OURO BANCO DO BRASIL",
+      "valueBrl": "9038,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "8.243 ACOES DA TEKA - TECELAGEM KUENRICH S/A",
+      "valueBrl": "181,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BB",
+      "valueBrl": "14567,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMOVEL JEPY BUGGY",
+      "valueBrl": "1943,00"
+    },
+    {
+      "type": "Casa",
+      "description": "RESIDENCIAL EM PONTA DA CANAS FLORIANÓPOLIS",
+      "valueBrl": "248376,00"
+    },
+    {
+      "type": "Casa",
+      "description": "1/9 DE UM IMÓVEL EM INDAIAL/SC",
+      "valueBrl": "55555,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "2.045 ACOES DA CIA. HEMMER",
+      "valueBrl": "69,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "10.404 ACOES ORDINARIAS DA INCOCESA INDUSTRIA E COMERCIO CERAMICA S/A",
+      "valueBrl": "3121,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICACAO OUROCAP",
+      "valueBrl": "4595,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "UM VEICULO VOLKSWAGEM GOLF HIGHLINE 1,4 TSI 2018/2018,",
+      "valueBrl": "111000,00"
+    },
+    {
+      "type": "Outros bens móveis",
+      "description": "DISPOSITIVOS INFORMÁTICOS",
+      "valueBrl": "37412,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM IMÓVEL DE 1.066 M2 EM FLORIANÓPOLIS",
+      "valueBrl": "37106,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM IMÓVEL COM 8,3 HA, EM RANCHO QUEIMADO/SC",
+      "valueBrl": "16655,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "37% DE UM APTO RESIDENCIAL COM 2 GARAGENS EM FLORIANÓPOLIS",
+      "valueBrl": "384750,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BB",
+      "valueBrl": "1710,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "UM AUTOMOVEL VOLVO XC60 2.0 T5 MOM 2018/2019",
+      "valueBrl": "234554,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPBB",
+      "valueBrl": "447,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "DOIS IMÓVEIS NO BAIRRO ITACORUBI EM FLORIANÓPOLIS/SC",
+      "valueBrl": "20819,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "UM AUTOMOVEL VOLVO XC60 2.0 T5 MOM 2018/2019",
+      "valueBrl": "234554,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "142 ACOES PN DA KARSTEN S/A",
+      "valueBrl": "34,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "200.000 ACOES DO BADESC",
+      "valueBrl": "613,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM IMOVEL NO BAIRRO BOM ABRIGO EM FLORIANÓPOLIS",
+      "valueBrl": "69397,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "50,9% DE APTO NO BAIRRO TRINDADE EM FLORIANÓPOLIS",
+      "valueBrl": "280000,00"
+    },
+    {
+      "type": "Sala ou conjunto",
+      "description": "1/4 DE SALA COMERCIAL NO CENTRO DE FLORIANÓPOLIS",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "Sala ou conjunto",
+      "description": "DUAS SALAS COMERCIAIS EM FLORIANÓPOLIS/SC",
+      "valueBrl": "59987,00"
+    },
+    {
+      "type": "Casa",
+      "description": "TERRENO COM CASA DE ALVENÁRIA EM FLORIANÓPOLIS",
+      "valueBrl": "575645,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "2.640 ACOES DO BANCO DO BRASIL",
+      "valueBrl": "69,00"
+    },
+    {
+      "type": "Jóia, quadro, objeto de arte, de coleção, antiguidade, etc.",
+      "description": "OBRAS DE ARTES",
+      "valueBrl": "30000,00"
+    },
+    {
+      "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+      "description": "BB/DI VIP",
+      "valueBrl": "60604,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2542801.0,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

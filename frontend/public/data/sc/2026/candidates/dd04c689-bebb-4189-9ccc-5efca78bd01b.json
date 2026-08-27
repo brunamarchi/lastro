@@ -1,0 +1,102 @@
+{
+  "id": "dd04c689-bebb-4189-9ccc-5efca78bd01b",
+  "fullName": "WILIAN MARTINI TONEZI",
+  "ballotName": "WILIAN TONEZI",
+  "ballotNumber": "22001",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "23/09/1983",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "APUCARANA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BANCO DO BRASIL",
+      "valueBrl": "14356,31"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO N. 301, RESIDENCIAL DI PIETRELCINA",
+      "valueBrl": "218409,03"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "ASSO ENGENHARIA LTDA",
+      "valueBrl": "568181,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "TAPIOCAS DO CHEFF LTDA",
+      "valueBrl": "9900,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SOCIAL SICOOB",
+      "valueBrl": "2163,17"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "PREVIDÊNCIA PRIVADA ¿ BRASILPREV VGBL",
+      "valueBrl": "2804,65"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "MÚTUO CONCEDIDO À TAPIOCAS DO CHEFF LTDA",
+      "valueBrl": "106500,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "WILIAN MARTINI TONEZI",
+      "valueBrl": "10000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÕES DE RENDA FIXA ¿ SICOOB",
+      "valueBrl": "11900,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SICOOB (BANCO 756)",
+      "valueBrl": "32,99"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONTRIBUIÇÕES TOTAIS EM CARTA DE CRÉDITO DE CONSÓRCIO",
+      "valueBrl": "22992,51"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 967239.66,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "97d9fcfc-7627-4829-a86a-d0ae1251a76f",
+  "fullName": "JHORDAM BRITO DOS SANTOS",
+  "ballotName": "JORDAM BRITO",
+  "ballotNumber": "1430",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MISSÃO",
+    "name": "PARTIDO MISSÃO",
+    "number": "14"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "30/04/2001",
+  "bornInMunicipality": {
+    "uf": "BA",
+    "municipality_name": "SENHOR DO BONFIM"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "AUXILIAR DE LABORATÓRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO RESIDENCIAL LOCALIZADO EM CHAPECÓ/SC, SITUADO NO BAIRRO PROGRESSO, COM MATRÍCULA N. 90.100, DE PROPRIEDADE DO DECLARANTE.",
+      "valueBrl": "120000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO RESIDENCIAL ADQUIRIDO POR CONTRATO PARTICULAR DE COMPRA E VENDA EM 31/05/2024, DE PROPRIEDADE DO DECLARANTE.",
+      "valueBrl": "60000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO RENAULT / LOGAN 1016V 1.0, ANO/MODELO 2011/2011, PLACA AUB1B53, DE PROPRIEDADE DO DECLARANTE.",
+      "valueBrl": "18000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 198000.0,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

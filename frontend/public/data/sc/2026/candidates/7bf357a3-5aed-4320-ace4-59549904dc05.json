@@ -1,0 +1,55 @@
+{
+  "id": "7bf357a3-5aed-4320-ace4-59549904dc05",
+  "fullName": "CLEBER LUCIANO SANTANA",
+  "ballotName": "CABO SANTANA",
+  "ballotNumber": "7777",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "SOLIDARIEDADE",
+    "name": "SOLIDARIEDADE",
+    "number": "77"
+  },
+  "federation": {
+    "acronym": "PRD/SOLIDARIEDADE",
+    "name": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "15/03/1976",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "CAMPO MOURÃO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "MEMBRO DAS FORÇAS ARMADAS",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "FOX",
+      "valueBrl": "26000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 26000.0,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

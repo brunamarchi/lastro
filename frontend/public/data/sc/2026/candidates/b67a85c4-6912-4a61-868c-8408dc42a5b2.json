@@ -1,0 +1,60 @@
+{
+  "id": "b67a85c4-6912-4a61-868c-8408dc42a5b2",
+  "fullName": "LINDOMAR FERREIRA",
+  "ballotName": "LINDOMAR FERREIRA",
+  "ballotNumber": "11123",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PP",
+    "name": "PROGRESSISTAS",
+    "number": "11"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "10/09/1970",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "URUBICI"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "VENDEDOR DE COMÉRCIO VAREJISTA E ATACADISTA",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "RENAULT CLIO ANO/MODELO 2012",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "FIAT FIORINO ANO/MODELO 2010/2011",
+      "valueBrl": "36000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 56000.0,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

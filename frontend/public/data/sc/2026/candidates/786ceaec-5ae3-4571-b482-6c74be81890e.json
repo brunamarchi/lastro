@@ -1,0 +1,82 @@
+{
+  "id": "786ceaec-5ae3-4571-b482-6c74be81890e",
+  "fullName": "ONIR MOCELLIN",
+  "ballotName": "CORONEL MOCELLIN",
+  "ballotNumber": "22193",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "15/05/1963",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "SÃO MIGUEL DO OESTE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "BOMBEIRO MILITAR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO BYD SEAL, ANO 2025, PLACAS TQA3H27",
+      "valueBrl": "243990,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO DE 408M2, LOCALIZADO NA RUA ALCIDES PEREIRA, 142, BAIRRO FAZENDA, ITAJAÍ, SC",
+      "valueBrl": "520000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA RESIDENCIAL, LOCALIZADA NA RUA ALCIDES PEREIRA, 130, BAIRRO FAZENDA, ITAJAÍ, SC",
+      "valueBrl": "1250000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CAMINHONETE CHEVROLET/S10 LTZ, ANO 2017, MODELO 2018, PLACAS BBS7E52",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+      "description": "RENDA FIXA LONGO PRAZO HIGH, FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO.",
+      "valueBrl": "183789,28"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BANCO DO BRASIL RENDE FACIL",
+      "valueBrl": "5043,91"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA ADQUIRIDA EM 2007, LOCALIZADA NA RUA 206, N. 94, MEIA PRAIA, ITAPEMA",
+      "valueBrl": "1015000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 3367823.19,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

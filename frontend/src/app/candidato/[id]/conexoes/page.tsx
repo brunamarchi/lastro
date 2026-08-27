@@ -2,13 +2,13 @@ import { notFound } from "next/navigation";
 
 import { ConnectionExplorer } from "@/components/ConnectionExplorer";
 import { BackButton } from "@/components/ui/BackButton";
-import { MOCK_CANDIDATES } from "@/data/mock/candidates";
 import { repository } from "@/data/repository";
 
 import styles from "./page.module.css";
 
-export function generateStaticParams() {
-  return MOCK_CANDIDATES.map((candidate) => ({ id: candidate.id }));
+export async function generateStaticParams() {
+  const candidates = await repository.listAllCandidates();
+  return candidates.map((candidate) => ({ id: candidate.id }));
 }
 
 interface ConexoesPageProps {
@@ -37,7 +37,7 @@ export default async function ConexoesPage({ params }: ConexoesPageProps) {
         <ConnectionExplorer data={graph} />
       ) : (
         <p className={styles.empty}>
-          Ainda não temos conexões de demonstração cadastradas para {candidate.name}.
+          Dados de conexões ainda não disponíveis nesta versão para {candidate.name}.
         </p>
       )}
     </div>

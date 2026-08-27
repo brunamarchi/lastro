@@ -3,15 +3,20 @@ import { notFound } from "next/navigation";
 
 import { CandidateListView } from "@/components/CandidateListView";
 import { BackButton } from "@/components/ui/BackButton";
-import { MOCK_ELECTIONS } from "@/data/mock/elections";
 import { repository } from "@/data/repository";
 
 import styles from "./page.module.css";
 
-export function generateStaticParams() {
-  return MOCK_ELECTIONS.flatMap((election) =>
-    election.offices.map((office) => ({ uf: election.uf, office: office.slug })),
+export async function generateStaticParams() {
+  const states = await repository.listStates();
+  const withData = states.filter((state) => state.hasDemoData);
+  const pairs = await Promise.all(
+    withData.map(async (state) => {
+      const election = await repository.getElectionConfig(state.code);
+      return (election?.offices ?? []).map((office) => ({ uf: state.code, office: office.slug }));
+    }),
   );
+  return pairs.flat();
 }
 
 interface CandidateListPageProps {
@@ -33,7 +38,7 @@ export default async function CandidateListPage({ params }: CandidateListPagePro
         <div>
           <h1 className={styles.title}>{officeConfig.name}</h1>
           <p className={styles.subtitle}>
-            {officeConfig.seats > 1
+            {officeConfig.seats !== undefined && officeConfig.seats > 1
               ? `Escolha até ${officeConfig.seats} candidatos ou acompanhe para receber atualizações.`
               : "Escolha um candidato ou acompanhe para receber atualizações."}
           </p>

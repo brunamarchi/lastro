@@ -1,0 +1,82 @@
+{
+  "id": "6938cf24-c694-4094-9b23-26dde8e1efc0",
+  "fullName": "ELIZEU MATTOS",
+  "ballotName": "ELIZEU MATTOS",
+  "ballotNumber": "15001",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "06/09/1965",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "ANITA GARIBALDI"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ECONOMISTA",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "136036,96"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO BLOQUEIO JUDICIAL",
+      "valueBrl": "277441,82"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "44172,32"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "VGBL",
+      "valueBrl": "116747,25"
+    },
+    {
+      "type": "Terreno",
+      "description": "IMOVEL RURAL - ANITA GARIBALDI/SC",
+      "valueBrl": "102000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APTO EM LAGES/SC",
+      "valueBrl": "108735,65"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "EM CAIXA",
+      "valueBrl": "274000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1059134.0,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

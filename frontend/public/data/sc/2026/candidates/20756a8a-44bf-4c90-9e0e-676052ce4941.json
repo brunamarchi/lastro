@@ -1,0 +1,112 @@
+{
+  "id": "20756a8a-44bf-4c90-9e0e-676052ce4941",
+  "fullName": "MARCELO LEMOS DOS REIS",
+  "ballotName": "DR. MARCELO REIS",
+  "ballotNumber": "2223",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "29/01/1970",
+  "bornInMunicipality": {
+    "uf": "RJ",
+    "municipality_name": "RIO DE JANEIRO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "MÉDICO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA OURO BB",
+      "valueBrl": "97881,67"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB DI BANCO DO BRASIL",
+      "valueBrl": "375500,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda estrangeira",
+      "description": "DÓLARES AMERICANOS EM ESPÉCIE",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA CORRENTE - BANCO DO BRASIL",
+      "valueBrl": "31665,34"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA CORRENTE - UNICRED",
+      "valueBrl": "146,18"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "MERCEDES-BENZ C200",
+      "valueBrl": "345000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "HONDA CR-V",
+      "valueBrl": "350910,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "SALDO DE CAPITAL UNICRED",
+      "valueBrl": "5535,33"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "HONDA CIVIC",
+      "valueBrl": "133300,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "NUMERÁRIO EM ESPÉCIE",
+      "valueBrl": "30000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "SALDO DE CAPITAL UNICRED",
+      "valueBrl": "3511,62"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM FLORIANÓPOLI",
+      "valueBrl": "800000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no exterior",
+      "description": "SALDO BANCÁRIO BANCO COMMUNITY FEDERAL SAVINGS",
+      "valueBrl": "48,20"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2178498.34,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

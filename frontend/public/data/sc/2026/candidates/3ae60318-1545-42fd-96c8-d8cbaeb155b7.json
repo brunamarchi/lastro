@@ -1,0 +1,117 @@
+{
+  "id": "3ae60318-1545-42fd-96c8-d8cbaeb155b7",
+  "fullName": "RAFAEL PEZENTI",
+  "ballotName": "PEZENTI",
+  "ballotNumber": "1510",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "06/06/1987",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "PETROLÂNDIA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "JORNALISTA E REDATOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outras participações societárias",
+      "description": "PART SOC",
+      "valueBrl": "2525,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BB",
+      "valueBrl": "5288,94"
+    },
+    {
+      "type": "Terreno",
+      "description": "EM ITUPORANGA",
+      "valueBrl": "35000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "EM ITUPORANGA",
+      "valueBrl": "200000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "183745,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PARTICIPAÇÃO SOCIET.",
+      "valueBrl": "19150,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PART SOCI",
+      "valueBrl": "5961,87"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 MTOCICLETA",
+      "valueBrl": "6944,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "BB",
+      "valueBrl": "112,66"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "VGBL",
+      "valueBrl": "6535,08"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01",
+      "valueBrl": "4500,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "BB RENDE FAC",
+      "valueBrl": "17450,15"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA",
+      "valueBrl": "76729,23"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PART SOC",
+      "valueBrl": "85000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 648941.93,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

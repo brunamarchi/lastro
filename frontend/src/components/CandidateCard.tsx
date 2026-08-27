@@ -27,7 +27,7 @@ export function CandidateCard({ candidate }: CandidateCardProps) {
           <FollowButton candidateId={candidate.id} candidateName={candidate.name} />
         </div>
       </div>
-      <p className={styles.bio}>{candidate.shortBio}</p>
+      {candidate.shortBio && <p className={styles.bio}>{candidate.shortBio}</p>}
       <Link href={`/candidato/${candidate.id}`} className={styles.link}>
         Ver perfil completo
         <span aria-hidden="true">→</span>

@@ -2,11 +2,11 @@ import { notFound } from "next/navigation";
 
 import { CandidateHeader } from "@/components/CandidateHeader";
 import { ProfileTabs } from "@/components/ProfileTabs";
-import { MOCK_CANDIDATES } from "@/data/mock/candidates";
 import { repository } from "@/data/repository";
 
-export function generateStaticParams() {
-  return MOCK_CANDIDATES.map((candidate) => ({ id: candidate.id }));
+export async function generateStaticParams() {
+  const candidates = await repository.listAllCandidates();
+  return candidates.map((candidate) => ({ id: candidate.id }));
 }
 
 interface CandidateLayoutProps {

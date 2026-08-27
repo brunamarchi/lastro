@@ -1,0 +1,117 @@
+{
+  "id": "bc80c6c0-7237-4115-aa81-9e82aa2adefa",
+  "fullName": "MARCOS RAFAEL PIACENTINI BOTH",
+  "ballotName": "MARCOS BOTH",
+  "ballotNumber": "15115",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "18/03/1990",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "VIDEIRA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "108000,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "VALE",
+      "valueBrl": "1636,50"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COOPERATIVA",
+      "valueBrl": "11600,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "SOCIEDADE ADVOCACIA",
+      "valueBrl": "10000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RF",
+      "valueBrl": "70000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BB",
+      "valueBrl": "19200,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 MOTOCICLETA",
+      "valueBrl": "27500,00"
+    },
+    {
+      "type": "Casa",
+      "description": "EM VIDEIRA",
+      "valueBrl": "250000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "CONSORCIO",
+      "valueBrl": "35742,14"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "CONSROCIO",
+      "valueBrl": "48428,43"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "PETR4",
+      "valueBrl": "2066,68"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SICOOB",
+      "valueBrl": "24712,38"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "CONSORCIO",
+      "valueBrl": "28106,54"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB",
+      "valueBrl": "7321,17"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 644313.84,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

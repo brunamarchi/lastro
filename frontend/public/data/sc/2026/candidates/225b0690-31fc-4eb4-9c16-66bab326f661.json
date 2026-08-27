@@ -1,0 +1,110 @@
+{
+  "id": "225b0690-31fc-4eb4-9c16-66bab326f661",
+  "fullName": "NEODI SARETTA",
+  "ballotName": "NEODI SARETTA",
+  "ballotNumber": "13120",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "18/10/1963",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "JABORÁ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO",
+      "valueBrl": "130457,57"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "PREVIDÊNCIA",
+      "valueBrl": "310864,49"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "CRÉDITO PRIVADO",
+      "valueBrl": "274365,09"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "FUNDOS DE INVESTIMENTO",
+      "valueBrl": "1185418,18"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "50801,66"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOTE URBANO",
+      "valueBrl": "58758,52"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOTE URBANO",
+      "valueBrl": "107126,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "280000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "158500,00"
+    },
+    {
+      "type": "Sala ou conjunto",
+      "description": "SALA COMERCIAL",
+      "valueBrl": "16926,67"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO",
+      "valueBrl": "187476,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO",
+      "valueBrl": "135067,53"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2895761.71,
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T16:59:37-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

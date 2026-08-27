@@ -1,11 +1,12 @@
-export default function HomePage() {
+import { StateSelector } from "@/components/StateSelector";
+import { repository } from "@/data/repository";
+
+export default async function HomePage() {
+  const states = await repository.listStates();
+
   return (
-    <main>
-      <h1>Lastro (codename)</h1>
-      <p>
-        Estrutura em construção — Fase 0 (Foundation). Nenhuma tela de produto foi
-        implementada ainda.
-      </p>
+    <main id="main-content">
+      <StateSelector states={states} />
     </main>
   );
 }

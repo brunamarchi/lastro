@@ -1,0 +1,38 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-4);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.title {
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.state {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  margin-top: 2px;
+}
+
+.change {
+  color: var(--color-primary);
+  font-weight: 600;
+  font-size: 0.85rem;
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+}
+
+.helper {
+  color: var(--color-text-muted);
+  font-size: 0.88rem;
+}

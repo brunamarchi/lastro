@@ -1,0 +1,30 @@
+# Node
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+etl/.venv/
+.venv/
+*.egg-info/
+etl/.pytest_cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+etl/build/
+etl/dist/
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/

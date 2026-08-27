@@ -1,0 +1,59 @@
+name: Deploy frontend (GitHub Pages)
+
+# MVP de demonstração do frontend (Agente 3) — build estático
+# (`output: "export"`, ver frontend/next.config.mjs) publicado no GitHub
+# Pages para teste em celular. Não afeta o workflow de CI (ci.yml) nem a
+# main, que continua congelada na Foundation.
+#
+# Pré-requisito manual, feito uma única vez pelo dono do repositório:
+# Settings → Pages → Build and deployment → Source: "GitHub Actions".
+# Sem isso o job "deploy" falha mesmo com o build passando — a Action
+# actions/deploy-pages não pode ativar essa configuração sozinha.
+on:
+  push:
+    branches: [feature/frontend-mvp]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build (static export)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: frontend/package-lock.json
+      - name: Install dependencies
+        run: npm ci
+      - name: Build (static export for GitHub Pages)
+        run: npm run build
+        env:
+          GITHUB_PAGES_BUILD: "true"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: frontend/out
+
+  deploy:
+    name: Deploy
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

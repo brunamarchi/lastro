@@ -35,6 +35,7 @@ export function CandidateHeader({ candidate }: CandidateHeaderProps) {
           color={candidate.avatarColor}
           name={candidate.name}
           size="lg"
+          photoUrl={candidate.photoUrl}
         />
         <div>
           <h1 className={styles.name}>{candidate.name}</h1>

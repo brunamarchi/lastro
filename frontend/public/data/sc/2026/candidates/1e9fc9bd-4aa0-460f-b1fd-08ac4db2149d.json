@@ -1,0 +1,103 @@
+{
+  "id": "1e9fc9bd-4aa0-460f-b1fd-08ac4db2149d",
+  "fullName": "JOAO MARCOS MATOS",
+  "ballotName": "JOAO MATOS",
+  "ballotNumber": "1598",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "03/11/1973",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "RIO DO SUL"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CREDIFOZ",
+      "valueBrl": "587,93"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "COTA EMPRESARIAL",
+      "valueBrl": "996467,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS CAPITAL",
+      "valueBrl": "8886,01"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RF",
+      "valueBrl": "807,32"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RF",
+      "valueBrl": "526,28"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CREDITO A RECEBER",
+      "valueBrl": "80000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "UNICRED",
+      "valueBrl": "384,49"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS CAPITAL",
+      "valueBrl": "18995,53"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BB",
+      "valueBrl": "28844,34"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "116794,00"
+    },
+    {
+      "type": "Casa",
+      "description": "EM NAVEGANTES",
+      "valueBrl": "118440,26"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1370733.16,
+  "photoPath": "photos/1e9fc9bd-4aa0-460f-b1fd-08ac4db2149d.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

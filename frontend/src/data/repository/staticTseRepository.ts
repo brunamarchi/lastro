@@ -1,6 +1,7 @@
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 
+import { withBasePath } from "@/lib/basePath";
 import { slugify } from "@/lib/slugify";
 import type {
   CampaignDonation,
@@ -96,7 +97,7 @@ function ageFrom(birthDateBr: string | null): number | undefined {
   return age;
 }
 
-function toCandidateProfile(profile: TseCandidateProfile, uf: UfCode): CandidateProfile {
+function toCandidateProfile(profile: TseCandidateProfile, uf: UfCode, year: string): CandidateProfile {
   const name = profile.fullName ?? profile.ballotName ?? "Nome não informado";
   return {
     id: profile.id,
@@ -107,6 +108,13 @@ function toCandidateProfile(profile: TseCandidateProfile, uf: UfCode): Candidate
     uf,
     avatarInitials: initialsFor(profile.ballotName ?? name),
     avatarColor: colorFor(profile.id),
+    // `photoPath` no contrato é relativo a `<uf>/<ano>/` (ex.: "photos/<id>.jpg").
+    // O diretório público real é servido em `/data/<uf>/<ano>/...`; basePath
+    // do GitHub Pages é aplicado aqui, uma única vez, na origem do dado —
+    // nunca recomputado nos componentes (ver src/lib/basePath.ts).
+    photoUrl: profile.photoPath
+      ? withBasePath(`/data/${uf}/${year}/${profile.photoPath}`)
+      : undefined,
     age: ageFrom(profile.birthDate),
     birthplace: profile.bornInMunicipality
       ? `${profile.bornInMunicipality.municipality_name}/${profile.bornInMunicipality.uf}`
@@ -162,7 +170,7 @@ export class StaticTseRepository implements LastroRepository {
     const raw = await readJson<TseCandidateProfile>(
       this.file(uf, year, "candidates", `${id}.json`),
     );
-    return raw ? toCandidateProfile(raw, uf as UfCode) : undefined;
+    return raw ? toCandidateProfile(raw, uf as UfCode, year) : undefined;
   }
 
   private async profilesFor(uf: string, entries: TseIndexEntry[]): Promise<CandidateProfile[]> {

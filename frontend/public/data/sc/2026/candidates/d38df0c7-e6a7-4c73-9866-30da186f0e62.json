@@ -1,0 +1,88 @@
+{
+  "id": "d38df0c7-e6a7-4c73-9866-30da186f0e62",
+  "fullName": "EVERALDO DI BERTI",
+  "ballotName": "EVERALDO DI BERTI",
+  "ballotNumber": "22007",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "26/02/1972",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "NOVA OLÍMPIA"
+  },
+  "educationLevel": "SUPERIOR INCOMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "QUOTAS DE CAPITAL DO BANCO SICOOB",
+      "valueBrl": "9096,29"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "COTA CAPITAL UNICRED",
+      "valueBrl": "5123,80"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CONTA CAPITAL SICREDI",
+      "valueBrl": "18797,50"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO EM VGBL ICATU",
+      "valueBrl": "10969,46"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO EM CONTA CORRENTE BB",
+      "valueBrl": "654,84"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO EM CONTA CORRENTE UNICRED",
+      "valueBrl": "4174,19"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO EM CONTA CORRENTE SICREDI",
+      "valueBrl": "2469,18"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO EM CONTA CORRENTE SICOOB",
+      "valueBrl": "472,57"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 51757.83,
+  "photoPath": "photos/d38df0c7-e6a7-4c73-9866-30da186f0e62.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -4,7 +4,7 @@
   "uf": "SC",
   "candidates": [
     {
-      "id": "992ca563-3180-41cc-9233-ef4ab0b16026",
+      "id": "1c2ceb69-6409-4e78-83d7-93b60fcd1433",
       "fullName": "JOAO RODRIGUES",
       "ballotName": "JOÃO RODRIGUES",
       "ballotNumber": "55",
@@ -14,27 +14,7 @@
       "uf": "SC"
     },
     {
-      "id": "6edb18d8-adc4-44b4-8ab5-ef5710b5f133",
-      "fullName": "GELSON LUIZ MERISIO",
-      "ballotName": "GELSON MERÍSIO",
-      "ballotNumber": "40",
-      "officeSlug": "governador",
-      "officeName": "GOVERNADOR",
-      "partyAcronym": "PSB",
-      "uf": "SC"
-    },
-    {
-      "id": "56fc5276-9e7b-4656-825f-597189044e0f",
-      "fullName": "LAÍS PAGANELLI CHAUD",
-      "ballotName": "LAÍS CHAUD",
-      "ballotNumber": "80",
-      "officeSlug": "governador",
-      "officeName": "GOVERNADOR",
-      "partyAcronym": "UP",
-      "uf": "SC"
-    },
-    {
-      "id": "956d3268-5492-4b56-b63c-2fc17af32cbb",
+      "id": "7fde67ab-a6e3-4b28-af50-6fd0aa0637da",
       "fullName": "MARCUS ALEXANDRE SODRE",
       "ballotName": "PROFESSOR MARCUS SODRÉ",
       "ballotNumber": "16",
@@ -44,7 +24,7 @@
       "uf": "SC"
     },
     {
-      "id": "9dc96d91-da0c-435c-81b4-a6b36f7ff074",
+      "id": "e10e7283-6c85-467c-a948-1c78208f49f5",
       "fullName": "RALF GUIMARAES ZIMMER JUNIOR",
       "ballotName": "RALF ZIMMER",
       "ballotNumber": "25",
@@ -54,17 +34,17 @@
       "uf": "SC"
     },
     {
-      "id": "42d38d2d-2e86-4802-8b95-a94539605344",
-      "fullName": "MARCELO MARCEL FRANCO JOSE DA SILVA",
-      "ballotName": "MARCELO BRIGADEIRO",
-      "ballotNumber": "14",
+      "id": "061e444c-db35-4542-a449-863d4a2938a3",
+      "fullName": "LAÍS PAGANELLI CHAUD",
+      "ballotName": "LAÍS CHAUD",
+      "ballotNumber": "80",
       "officeSlug": "governador",
       "officeName": "GOVERNADOR",
-      "partyAcronym": "MISSÃO",
+      "partyAcronym": "UP",
       "uf": "SC"
     },
     {
-      "id": "1d872d64-8e41-416e-b3a8-dd0557b156cb",
+      "id": "0e094c1a-989e-4c93-a083-16204cb26372",
       "fullName": "BRUNNO ANDRADE DIAS",
       "ballotName": "BRUNO PEDREIRO DO PCO",
       "ballotNumber": "29",
@@ -74,7 +54,27 @@
       "uf": "SC"
     },
     {
-      "id": "69c9f595-6cd4-4168-aaae-6a2fd5ded9ae",
+      "id": "3e670257-acf2-4638-b93f-2180fb2e122b",
+      "fullName": "MARCELO MARCEL FRANCO JOSE DA SILVA",
+      "ballotName": "MARCELO BRIGADEIRO",
+      "ballotNumber": "14",
+      "officeSlug": "governador",
+      "officeName": "GOVERNADOR",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "d9beb213-28e1-4a67-bff8-a2ada722de28",
+      "fullName": "GELSON LUIZ MERISIO",
+      "ballotName": "GELSON MERÍSIO",
+      "ballotNumber": "40",
+      "officeSlug": "governador",
+      "officeName": "GOVERNADOR",
+      "partyAcronym": "PSB",
+      "uf": "SC"
+    },
+    {
+      "id": "087b2b61-3a7d-4cf2-b2fd-d0fe8e6e6406",
       "fullName": "JORGINHO DOS SANTOS MELLO",
       "ballotName": "JORGINHO MELLO",
       "ballotNumber": "22",

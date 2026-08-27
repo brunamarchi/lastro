@@ -1,0 +1,93 @@
+{
+  "id": "2f28c4a5-2b1d-403b-b360-2011685c07c2",
+  "fullName": "MATHEUS LUIZ CERIOLI TESTA",
+  "ballotName": "MATHEUS TESTA",
+  "ballotNumber": "30221",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "04/10/1990",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "XANXERÊ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "AGRÔNOMO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTA CAPITAL EM COOPERATIVA AGRÍCOLA",
+      "valueBrl": "25900,70"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA EM ALVENARIA",
+      "valueBrl": "414997,03"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTA CAPITAL NA COOPERATIVA SICREDI",
+      "valueBrl": "3356,91"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO",
+      "valueBrl": "47628,18"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTA CAPITAL NA COOPERATIVA SICOOB",
+      "valueBrl": "6623,65"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTA CAPITAL NA COOPERATIVA CRESOL",
+      "valueBrl": "101613,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEICULO VW/VOYAGE 1.0L - ANO 2021/2022",
+      "valueBrl": "55200,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO",
+      "valueBrl": "75000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CAMINHONETE HILUX CDSR - ANO 2023/2024",
+      "valueBrl": "216847,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 947166.47,
+  "photoPath": "photos/2f28c4a5-2b1d-403b-b360-2011685c07c2.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "id": "53a17beb-77ba-4204-afcc-c83e9e494f34",
+  "fullName": "GERALDO WETZEL NETO",
+  "ballotName": "GERALDO WETZEL NETO",
+  "ballotNumber": "221",
+  "office": {
+    "name": "1º SUPLENTE",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "FÉ NO TRABALHO E PÉ NA TÁBUA"
+  },
+  "uf": "SC",
+  "birthDate": "03/03/1976",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "JOINVILLE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "BYD SEAL 2024/2025",
+      "valueBrl": "185000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "MITSUBISHI ASX  2012",
+      "valueBrl": "52000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO JOINVILLE/SC (74,3 M²)",
+      "valueBrl": "431774,97"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "EMPRÉSTIMO CONCEDIDO  COMPRA DE TERRENO EM BARRA VELHA/SC",
+      "valueBrl": "450000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO  JOINVILLE/SC (60,0 M²)",
+      "valueBrl": "148171,80"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "POUPANÇA CEF",
+      "valueBrl": "236,95"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "BOX DE GARAGEM N. 73  BALNEÁRIO CAMBORIÚ/SC (16,9 M²)",
+      "valueBrl": "100000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "50% DE LANCHA VENTURA 300 CROSSOVER 2019",
+      "valueBrl": "175000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "IMÓVEL RESIDENCIAL  JOINVILLE/SC (311 M² CONSTRUÍDOS / 483 M² DE TERRENO)",
+      "valueBrl": "985052,01"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "BOX DE GARAGEM N. 74  BALNEÁRIO CAMBORIÚ/SC (16,9 M²",
+      "valueBrl": "100000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "0,5% DO CAPITAL SOCIAL  BORNHOLDT ADVOGADOS",
+      "valueBrl": "270,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "BYD SONG PRO  2025",
+      "valueBrl": "179800,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "100% DO CAPITAL SOCIAL  WETZEL PARTICIPAÇÕES LTDA",
+      "valueBrl": "1000000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "POUPANÇA  BANCO SANTANDER",
+      "valueBrl": "72,32"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO CDB ¿ BANCO SANTANDER",
+      "valueBrl": "458410,95"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "EMPRÉSTIMO CONCEDIDO GOLD HOME",
+      "valueBrl": "302929,98"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CONTA CORRENTE ¿ BRADESCO",
+      "valueBrl": "1,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CONTACOMMUNITY FEDERAL SAVINGS BANK (EUA)",
+      "valueBrl": "17,61"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CONTA CORRENTE  XP INVESTIMENTOS",
+      "valueBrl": "269,34"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CONTA CORRENTE  BANCO C6 (BRASIL)",
+      "valueBrl": "37,59"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO BALNEÁRIO CAMBORIÚ/SC (242,8 M²)",
+      "valueBrl": "1537451,88"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CONTA  BANCO C6 S.A. (CAYMAN ISLANDS FATCA/CRS)",
+      "valueBrl": "32,50"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CONTA CORRENTE UNICRED UNIÃO",
+      "valueBrl": "153,61"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "30% DAS QUOTAS  ARATACA LOTEAMENTOS LTDA",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CONTA CORRENTE  CEF",
+      "valueBrl": "10337,84"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CONTA SELECT GLOBAL ¿ BANCO SANTANDER",
+      "valueBrl": "1329,88"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "LCI ¿ BANCO SANTANDER",
+      "valueBrl": "300000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "GARAGEM JOINVILLE/SC (20,2 M²)",
+      "valueBrl": "30000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "FORD ESCORT XR-3 CONVERSÍVEL  1988",
+      "valueBrl": "26000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO CDB ¿ UNICRED",
+      "valueBrl": "1000000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "DEPÓSITO EM EUROS",
+      "valueBrl": "78,50"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "POUPANÇA NUBANK",
+      "valueBrl": "376,15"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTA CAPITAL UNICRED",
+      "valueBrl": "6498,54"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "EMPRÉSTIMO CONCEDIDO  FUTURA INTEGRALIZAÇÃO DE CAPITAL",
+      "valueBrl": "1235300,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 8866603.42,
+  "photoPath": "photos/53a17beb-77ba-4204-afcc-c83e9e494f34.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

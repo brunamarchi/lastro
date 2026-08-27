@@ -1,0 +1,126 @@
+{
+  "id": "67a8cc1a-bb7c-4570-a46d-5f92b2a56eff",
+  "fullName": "PEDRO FRANCISCO UCZAI",
+  "ballotName": "PROFESSOR PEDRO UCZAI",
+  "ballotNumber": "1350",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "10/03/1963",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "DESCANSO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO SUPERIOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA",
+      "valueBrl": "58,68"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "399,31"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "3721,22"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "60,41"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO",
+      "valueBrl": "7391,02"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO",
+      "valueBrl": "78792,61"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "33829,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "290000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "309,56"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "90000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "50% DE APARTAMENTO",
+      "valueBrl": "313211,51"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "487,52"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO",
+      "valueBrl": "190000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "4415,48"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "IMÓVEL RURAL",
+      "valueBrl": "600000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1612676.32,
+  "photoPath": "photos/67a8cc1a-bb7c-4570-a46d-5f92b2a56eff.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

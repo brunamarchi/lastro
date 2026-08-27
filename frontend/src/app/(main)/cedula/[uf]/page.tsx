@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { CedulaOfficeList } from "@/components/CedulaOfficeList";
+import { getElectionBallotConfig } from "@/config/electionBallot";
 import { repository } from "@/data/repository";
 
 import styles from "./page.module.css";
@@ -17,17 +18,19 @@ interface CedulaPageProps {
 
 export default async function CedulaPage({ params }: CedulaPageProps) {
   const { uf } = await params;
-  const [election, states] = await Promise.all([
-    repository.getElectionConfig(uf),
-    repository.listStates(),
-  ]);
+  const ballot = getElectionBallotConfig(uf);
+  if (!ballot) notFound();
 
-  if (!election) notFound();
+  const states = await repository.listStates();
 
   const stateName = states.find((state) => state.code === uf)?.name ?? uf.toUpperCase();
 
+  // Só busca candidatos pra cargos com dado real — Presidente ("pending")
+  // nunca tem candidatura ingerida ainda, buscar seria uma chamada vazia.
   const candidatesByOffice = await Promise.all(
-    election.offices.map((office) => repository.listCandidatesByOffice(uf, office.slug)),
+    ballot.offices
+      .filter((office) => office.dataAvailability === "available")
+      .map((office) => repository.listCandidatesByOffice(uf, office.office)),
   );
   const candidates = candidatesByOffice.flat();
 
@@ -45,7 +48,7 @@ export default async function CedulaPage({ params }: CedulaPageProps) {
 
       <p className={styles.helper}>Confira os cargos que você vai votar e conheça seus candidatos.</p>
 
-      <CedulaOfficeList election={election} candidates={candidates} />
+      <CedulaOfficeList ballot={ballot} candidates={candidates} />
     </div>
   );
 }

@@ -1,0 +1,68 @@
+{
+  "id": "f8db8170-a3e7-4422-9691-a9963c3ff306",
+  "fullName": "ROBERTO CHAVES PEREIRA",
+  "ballotName": "ROBERTO PEREIRA",
+  "ballotNumber": "30999",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "27/03/1962",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "MOSTARDAS"
+  },
+  "educationLevel": "SUPERIOR INCOMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA EM PORTO ALEGRE RS",
+      "valueBrl": "1500000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "BMW 2012",
+      "valueBrl": "80000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA NA PRAIA",
+      "valueBrl": "3000000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUDI Q3 2024",
+      "valueBrl": "380000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 4960000.0,
+  "photoPath": "photos/f8db8170-a3e7-4422-9691-a9963c3ff306.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "fa1a1c54-274f-41cb-93fc-e108958d6a9a",
+  "fullName": "FELIPPE LUIZ COLLACO",
+  "ballotName": "PEPÊ COLLAÇO",
+  "ballotNumber": "11223",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PP",
+    "name": "PROGRESSISTAS",
+    "number": "11"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "13/07/1978",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "TUBARÃO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DEPUTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "TERRENO URBANO ¿ RUA JOSÉ ELIAS ANSELMO, BAIRRO RECIFE, TUBARÃO-SC",
+      "valueBrl": "100000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO N. 301 (5. ANDAR) ¿ EDIFÍCIO RESIDENCIAL ANCORADOURO",
+      "valueBrl": "535000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "Toyota Corolla Cross XRE 20 (Ano/Modelo 2021/2022) ",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "MMC Eclipse Cross HPE (Ano/Modelo 2022/2023)",
+      "valueBrl": "122489,33"
+    },
+    {
+      "type": "Construção",
+      "description": "Construção em andamento ¿ Casa em alvenaria unifamiliar (300 m²), Rua José Elias Anselmo, Bairro Recife, Tubarão-SC",
+      "valueBrl": "445987,54"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "Saldo Aplicação Banco Itaú ¿ RDB / CDB ",
+      "valueBrl": "320306,98"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "Participação no Capital Social ¿ Belvedere Construções SPE Ltda",
+      "valueBrl": "730000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "Participação no Capital Social ¿ Positano Empreendimentos Imobiliários Ltda",
+      "valueBrl": "161500,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "Itaú ¿ Debêntures Incentivadas Pós-Fixado",
+      "valueBrl": "40001,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "Letras de Crédito do Agronegócio (LCA) ",
+      "valueBrl": "13000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "Letras de Crédito Imobiliário (LCI)",
+      "valueBrl": "38000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "Fração ideal de 50% de Imóvel ¿ Matrícula n. 52.108 do 2. Ofício de Registro de Imóveis de Tubarão-SC",
+      "valueBrl": "161000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "Saldo em Moeda Corrente Nacional (Dinheiro em Espécie)",
+      "valueBrl": "125000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2942284.85,
+  "photoPath": "photos/fa1a1c54-274f-41cb-93fc-e108958d6a9a.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

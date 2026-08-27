@@ -1,0 +1,353 @@
+{
+  "id": "7f74ce63-8f94-4119-9832-7f6008a96e0c",
+  "fullName": "BYANCA APARECIDA MENDES DOLZAN MORITZ",
+  "ballotName": "BYANCA DOLZAN",
+  "ballotNumber": "14141",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MISSÃO",
+    "name": "PARTIDO MISSÃO",
+    "number": "14"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "13/05/1973",
+  "bornInMunicipality": {
+    "uf": "PA",
+    "municipality_name": "SANTARÉM"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DONA DE CASA",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEICULO HAVAL H6 GT PHEV AWD 2023/2024",
+      "valueBrl": "243000,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "1600 AÇÕES DE CEAB3 AO PREÇO MÉDIO DE 12,92. 105 BRASIL",
+      "valueBrl": "20678,20"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "790 AÇÕES DE PETR4 AO PREÇO MÉDIO DE 30,19",
+      "valueBrl": "23850,10"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "1300 AÇÕES DE CYRE3 AO PREÇO MÉDIO DE 31,64",
+      "valueBrl": "41132,41"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "142 AÇÕES DE VALE3 AO PREÇO MÉDIO DE 63,04",
+      "valueBrl": "8952,15"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "537 AÇÕES DE WEGE3 AO PREÇO MÉDIO DE 35,12",
+      "valueBrl": "18859,15"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "120 AÇÕES DE MGLU3 AO PREÇO MÉDIO DE 138,10",
+      "valueBrl": "16572,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "479 AÇÕES DE BBAS3 AO PREÇO MÉDIO DE 24,91",
+      "valueBrl": "11930,63"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "128 BDRS DE JBSS32 AO PREÇO MÉDIO DE 74,35",
+      "valueBrl": "9516,29"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "116 BDRS DE XPBR31 AO PREÇO MÉDIO DE 92,07",
+      "valueBrl": "10679,96"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÕES- TESOURO DIRETO NA XP INVESTIMENTOS",
+      "valueBrl": "2598663,88"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "CONTA CORRENTE XP INVESTIMENTOS",
+      "valueBrl": "4906,91"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "CONTA CORRENTE XP INVESTIMENTOS AG 0001 CONTA 490179-8",
+      "valueBrl": "27846,86"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "EMPRÉSTIMO A RECEBER DE AMÉLIO DOLZAN",
+      "valueBrl": "25000,00"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "FUNDO DE INVESTIMENTO JUNTO A XP INVESTIMENTOS GIANT ZARATHUSTRA ADVISORY",
+      "valueBrl": "34439,93"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "FUNDO DE INVESTIMENTO JUNTO A XP INVESTIMENTOS BNP PARIBAS MATCH DI FI",
+      "valueBrl": "80428,04"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "FUNDO DE INVESTIMENTO JUNTO A XP INVESTIMENTOS PANDHORA ESSENCIAL FIC FIM",
+      "valueBrl": "16995,89"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "FUNDO DE INVESTIMENTOS JUNTO A XP INVESTIMENTOS A1 HEDGE ADVISORY FIC FIM",
+      "valueBrl": "13306,45"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "XP CRÉDITO AGRO FUNDO DE INVESTIMENTOS",
+      "valueBrl": "24587,19"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "438 AÇÕES DE AZZA3 AO PREÇO MÉDIO DE 29,45 105- BRASIL",
+      "valueBrl": "12899,80"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "100 AÇÕES DE GOLL54 PREÇO MÉDIO DE 10,85",
+      "valueBrl": "1085,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "223 AÇÕES DE PSSA3 AO PREÇO MÉDIO DE 46,98",
+      "valueBrl": "10475,77"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "203 AÇÕES DE SUZB3 AO PREÇO MÉDIO DE 55,51",
+      "valueBrl": "11268,19"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "500 AÇÕES DE REDE3 AO PREÇO MÉDIO DE 9,29",
+      "valueBrl": "4645,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "262 AÇÕES DE PRIO3 AO PREÇO MÉDIO DE 41,13",
+      "valueBrl": "10775,55"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "272 UNIDADES DE SAPR11 AO PREÇO MÉDIO DE 29,46",
+      "valueBrl": "8013,85"
+    },
+    {
+      "type": "Poupança para construção ou aquisição de bem imóvel",
+      "description": "POUPANÇA BANCO DO BRASIL",
+      "valueBrl": "28,82"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS CAPITAL UNICRED",
+      "valueBrl": "41045,02"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DE CAPITAL EMPRESA SOMED. SC INSTITUTO DO SONO E MEDICINA RESPIRATÓRIA LTDA",
+      "valueBrl": "11718,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "42 COTAS DE BTLG11 AO PREÇO MÉDIO DE 102,48",
+      "valueBrl": "4304,34"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "47 COTAS DE KNHF11 AO PREÇO MÉDIO DE 90,49",
+      "valueBrl": "4253,13"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "203 COTAS DE XPML11 AO PREÇO MÉDIO DE 114,59",
+      "valueBrl": "23261,19"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "1420 COTAS DE KNSC11 AO PREÇO MÉDIO 9,00",
+      "valueBrl": "12777,47"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "177 COTAS DE TGAR11 AO PREÇO MÉDIO DE 109,49",
+      "valueBrl": "19379,25"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "28 COTAS DE PIBB11 AO PREÇO MÉDIO DE 132,99",
+      "valueBrl": "3723,72"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "467 AÇÕES DE ITUB4  AO PREÇO MÉDIO DE 33,60",
+      "valueBrl": "15689,72"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "54 COTAS DE JMBI11 AO PREÇO MÉDIO DE 80,22",
+      "valueBrl": "4332,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "186 COTAS DE JURO11 AO PREÇO MÉDIO DE 104,76",
+      "valueBrl": "19486,08"
+    },
+    {
+      "type": "Terreno",
+      "description": "FRAÇÃO IDEAL DE 25% DE UM TERRENO. RUA FRANCISCO GERMANO DÁ COSTAS, 1631. ÁREA DE 22.200 M2. EM FLORIANÓPOLIS. IPTU 31300420491001800",
+      "valueBrl": "37500,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA DE ALVENARIA COM 2 PAVIMENTOS E 1 SUBSOLO DE 401M2.  CONDOMÍNIO HORIZONTAL JARDIM ITÁLIA 2, N. 2356 CASA 3. FLORIANÓPOLIS IPTU 533706811872001097",
+      "valueBrl": "1499615,13"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "42 COTAS DE KNCR11 AO PREÇO MÉDIO DE 104,78",
+      "valueBrl": "4400,64"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOTE 52, QUADRA 16 ALAMEDA FORMOSA, NA PRAIA DE ILHOTA EM LAGUNA- SC IPTU 01080160573000",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "JEEP RENEGADE 2023/2023",
+      "valueBrl": "165600,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "140 AÇÕES DE EGIE3 AO PREÇO MÉDIO DE 39,84",
+      "valueBrl": "5577,35"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES PETROBRÁS BANCO DO BRASIL- DEPENDENTE BYANCA",
+      "valueBrl": "1000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÕES EM RENDA FIXA NA XP INVESTIMENTOS",
+      "valueBrl": "307577,54"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÕES RENDA FIXA XP INVESTIMENTOS",
+      "valueBrl": "84411,76"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "FUNDO DE INVESTIMENTO JUNTO A XP INVESTIMENTOS- ACE CAPITAL ADVISORY FIC FIM",
+      "valueBrl": "16379,57"
+    },
+    {
+      "type": "Fundo de Investimento Imobiliário",
+      "description": "FUNDO DE INVESTIMENTO IMOBILIÁRIO TF REAL ESTATE",
+      "valueBrl": "29450,95"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS DE CRAA11 AO PREÇO MÉDIO DE 94,61",
+      "valueBrl": "5487,27"
+    },
+    {
+      "type": "Fundos: Ações, Mútuos de Privatização, Invest. Empresas Emergentes, Invest.Participação e Invest. Índice Mercado",
+      "description": "FUNDO DE INVESTIMENTO JUNTO A XP INVESTIMENTOS MOAT CAPITAL EQUITY HEDGE",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "800 COTAS DE GARE11 AO PREÇO MÉDIO DE 9,06",
+      "valueBrl": "7247,31"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "50 COTAS DE BOVA11 AO PREÇO MÉDIO DE 102,34",
+      "valueBrl": "5117,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CRÉDITOS A RECEBER SANEPAR",
+      "valueBrl": "462,88"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CRÉDITO A RECEBER DE CEA MODAS",
+      "valueBrl": "709,37"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CRÉDITOS A RECEBER BCO BRADESCO SA",
+      "valueBrl": "1772,43"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "QUANTA PREVIDÊNCIA COOPERATIVA",
+      "valueBrl": "449784,91"
+    },
+    {
+      "type": "Outros depósitos à vista e numerário",
+      "description": "CRÉDITOS A RECEBER DE WEG SA",
+      "valueBrl": "665,01"
+    },
+    {
+      "type": "Outros depósitos à vista e numerário",
+      "description": "CRÉDITOS A RECEBER DE PETRÓLEO BRASILEIRO SA PETROBRAS",
+      "valueBrl": "234,17"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "263 COTAS DE KNUQ11 AO PREÇO MÉDIO DE 103,08",
+      "valueBrl": "27110,04"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "474 COTAS DE BTCI11 AO PREÇO MÉDIO DE 9,25",
+      "valueBrl": "4384,87"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 6174996.14,
+  "photoPath": "photos/7f74ce63-8f94-4119-9832-7f6008a96e0c.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

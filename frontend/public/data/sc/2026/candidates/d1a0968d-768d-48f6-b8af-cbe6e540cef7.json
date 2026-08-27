@@ -1,0 +1,63 @@
+{
+  "id": "d1a0968d-768d-48f6-b8af-cbe6e540cef7",
+  "fullName": "CRISTIANO RAFAEL FLORENCIO",
+  "ballotName": "PROFESSOR CRISTIANO FLORÊNCIO",
+  "ballotNumber": "16000",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSTU",
+    "name": "PARTIDO SOCIALISTA  DOS TRABALHADORES UNIFICADO",
+    "number": "16"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "14/03/1986",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "TIJUCAS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "SERVIDOR PÚBLICO MUNICIPAL",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA RESIDENCIAL NO BAIRRO MEIA PRAIA, ITAPEMA/SC",
+      "valueBrl": "166528,78"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMOVEL TOYOTA COROLLA 2008/2009",
+      "valueBrl": "49051,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "FRAÇÃO DE TERRENO 50% NO BAIRRO SERTÃO DO TROMBUDO, ITAPEMA/SC",
+      "valueBrl": "178506,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 394085.78,
+  "photoPath": "photos/d1a0968d-768d-48f6-b8af-cbe6e540cef7.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

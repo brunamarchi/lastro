@@ -1,0 +1,63 @@
+{
+  "id": "c2861c9d-be99-4fb6-bc37-e255ccf784fe",
+  "fullName": "JAIR RENAN VALLE BOLSONARO",
+  "ballotName": "JAIR BOLSONARO",
+  "ballotNumber": "2222",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "10/04/1998",
+  "bornInMunicipality": {
+    "uf": "RJ",
+    "municipality_name": "RIO DE JANEIRO"
+  },
+  "educationLevel": "SUPERIOR INCOMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "INFORMADO POR CNPJ 00.360.305/0001-04, C.E.F.",
+      "valueBrl": "52365,78"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "I/VW JETTA TL AC 2015/2015, AQUIRIDO DE DAVID WILLIAM ALVES FRANCO EM 01/2024, PELO VALOR DE R$ 65.000,00.",
+      "valueBrl": "65000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CONTA ESTILO BANCO DO BRASIL",
+      "valueBrl": "70000,50"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 187366.28,
+  "photoPath": "photos/c2861c9d-be99-4fb6-bc37-e255ccf784fe.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

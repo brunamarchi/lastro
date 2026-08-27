@@ -1,0 +1,91 @@
+{
+  "id": "fd707edb-fa53-41e8-8605-1e04631339da",
+  "fullName": "MARCELO HENRIQUE PEREIRA",
+  "ballotName": "PROFESSOR MARCELO",
+  "ballotNumber": "50600",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSOL",
+    "name": "PARTIDO SOCIALISMO E LIBERDADE",
+    "number": "50"
+  },
+  "federation": {
+    "acronym": "PSOL/REDE",
+    "name": "FEDERAÇÃO PSOL REDE"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "16/06/1969",
+  "bornInMunicipality": {
+    "uf": "RJ",
+    "municipality_name": "RIO DE JANEIRO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "FISCAL",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "50% DA PROPRIEDADE DE UMA CASA DE ALVENARIA EM SÃO JOSÉ/SC",
+      "valueBrl": "60000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "50% DE UM LOTE EM SÃO JOSÉ/SC",
+      "valueBrl": "17000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "50% DA PROPRIEDADE DE UM APTO EM SÃO JOSÉ/SC",
+      "valueBrl": "75000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "50% DA PROPRIEDADE DE UM APARTAMENTO EM CONSTRUÇÃO EM FLORIANÓPOLIS/SC",
+      "valueBrl": "392000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "50% DA PROPRIEDADE DE UM VEÍCULO BMW IX3 ANO 2024",
+      "valueBrl": "247000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "50% DO SALDO DE FUNDO DE INVESTIMENTOS",
+      "valueBrl": "92000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "50% DA PROPRIEDADE DE UMA CASA DE ALVENARIA EM PALHOÇA/SC",
+      "valueBrl": "350000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "50% DA PROPRIEDADE DE UM TERRENO RURAL EM URUBICI",
+      "valueBrl": "390000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1623000.0,
+  "photoPath": "photos/fd707edb-fa53-41e8-8605-1e04631339da.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

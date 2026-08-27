@@ -1,0 +1,93 @@
+{
+  "id": "38662aa3-169c-4639-acec-09a02ea867b8",
+  "fullName": "PAULO ALCEU DORIA VAN LEEUWEN",
+  "ballotName": "PAULO ALCEU",
+  "ballotNumber": "1011",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "04/10/1952",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "PONTA GROSSA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "JORNALISTA E REDATOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM JURERÊ INTERNACIONAL (FLORIANÓPOLIS/SC)",
+      "valueBrl": "6640,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÕES FINANCEIRAS, FUNDOS DE INVESTIMENTO, PREVIDÊNCIA PRIVADA (VGBL), CONSÓRCIOS E SALDOS BANCÁRIOS",
+      "valueBrl": "1530000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "VAGA DE GARAGEM",
+      "valueBrl": "60000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO MERCEDES-BENZ GLA 250",
+      "valueBrl": "156304,17"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "CARTEIRA DE AÇÕES",
+      "valueBrl": "105590,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PARTICIPAÇÕES SOCIETÁRIAS",
+      "valueBrl": "37891,30"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO MERCEDES-BENZ C 200 AMG LINE",
+      "valueBrl": "364900,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO NO CENTRO DE FLORIANÓPOLIS",
+      "valueBrl": "784164,08"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO NA AGRONÔMICA (FLORIANÓPOLIS/SC)",
+      "valueBrl": "1000000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 4045489.55,
+  "photoPath": "photos/38662aa3-169c-4639-acec-09a02ea867b8.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

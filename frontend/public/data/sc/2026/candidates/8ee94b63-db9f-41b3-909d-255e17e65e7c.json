@@ -1,0 +1,113 @@
+{
+  "id": "8ee94b63-db9f-41b3-909d-255e17e65e7c",
+  "fullName": "ISAURA CANDIDA PROVIN",
+  "ballotName": "ISAURA",
+  "ballotNumber": "15234",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "02/01/1978",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "QUILOMBO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ENFERMEIRO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "INTER",
+      "valueBrl": "5476,36"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB BB",
+      "valueBrl": "4454,92"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BB",
+      "valueBrl": "5494,42"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "INTER",
+      "valueBrl": "495,78"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BB",
+      "valueBrl": "3011,34"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "INTER",
+      "valueBrl": "700,00"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "BB",
+      "valueBrl": "16983,96"
+    },
+    {
+      "type": "Outros bens móveis",
+      "description": "CRIPTO MOEDA",
+      "valueBrl": "987,02"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "VERTEX",
+      "valueBrl": "650,28"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "BB",
+      "valueBrl": "348,05"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "LCA",
+      "valueBrl": "2000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "EM CORONEL FREITAS/SC",
+      "valueBrl": "300000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "SICREDI",
+      "valueBrl": "200,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 340802.13,
+  "photoPath": "photos/8ee94b63-db9f-41b3-909d-255e17e65e7c.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "2a26dd82-7d45-4a86-8373-2e53c1802c08",
+  "fullName": "MIRNA RUBIA DA SILVA COMMANDULLI",
+  "ballotName": "MIRNA RUBIA",
+  "ballotNumber": "23000",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "CIDADANIA",
+    "name": "CIDADANIA",
+    "number": "23"
+  },
+  "federation": {
+    "acronym": "PSDB/CIDADANIA",
+    "name": "FEDERAÇÃO PSDB CIDADANIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "08/10/1970",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CHAPECÓ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "CORRETOR DE IMÓVEIS, SEGUROS, TÍTULOS E VALORES",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outros bens imóveis",
+      "description": "SOBRADO GEMINADO",
+      "valueBrl": "450000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "SAO FRANCISCO DO SUL",
+      "valueBrl": "320000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "BARRA VELHA",
+      "valueBrl": "410000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1180000.0,
+  "photoPath": "photos/2a26dd82-7d45-4a86-8373-2e53c1802c08.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

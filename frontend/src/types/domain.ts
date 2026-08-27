@@ -54,6 +54,43 @@ export interface ElectionConfig {
   offices: OfficeConfig[];
 }
 
+/**
+ * "Disponível" quando o pipeline TSE já ingeriu candidaturas reais pra esse
+ * cargo/UF; "em preparação" quando o cargo é uma escolha real do eleitor
+ * mas o backend ainda não tem os dados (hoje, só Presidente — o pipeline só
+ * ingere candidaturas por UF, não o dataset nacional). Nunca "indisponível"
+ * silenciosamente: a UI sempre mostra o cargo, com um estado explícito.
+ */
+export type BallotDataAvailability = "available" | "pending";
+
+/**
+ * Um cargo na cédula que o eleitor de fato vota. Deliberadamente distinto
+ * de `OfficeConfig`: `OfficeConfig`/`ElectionConfig.offices` é derivado dos
+ * cargos que aparecem nas candidaturas reais (inclui Vice-Governador,
+ * 1º/2º Suplente — que existem como candidatura própria mas não são um
+ * voto separado); `ElectionBallotOfficeConfig` é uma lista explícita e
+ * curada de cargos-voto, nunca `distinct(candidate.office)`.
+ */
+export interface ElectionBallotOfficeConfig {
+  /** Cargo real (existe no dado ingerido, ou vai existir — ver `dataAvailability`). */
+  office: OfficeSlug;
+  /** Texto de exibição na cédula — não reaproveita `DS_CARGO` cru do TSE. */
+  label: string;
+  /** Posição na cédula (1 = topo). Explícito, nunca ordem de inserção/alfabética. */
+  order: number;
+  /** Quantos candidatos o eleitor escolhe pra esse cargo nesta eleição/UF. */
+  choicesAllowed: number;
+  dataAvailability: BallotDataAvailability;
+}
+
+export interface ElectionBallotConfig {
+  id: string;
+  year: number;
+  uf: UfCode;
+  /** Sempre ordenado por `order` crescente — ver `getElectionBallotConfig`. */
+  offices: ElectionBallotOfficeConfig[];
+}
+
 export type PartyAcronym = string;
 
 export interface Party {
@@ -70,9 +107,18 @@ export interface CandidateSummary {
   uf: UfCode;
   /** Só existe nas fixtures sintéticas — o pipeline TSE não gera texto de campanha. */
   shortBio?: string;
-  /** Iniciais + cor usadas para o avatar gerado — nunca uma foto real. */
+  /** Iniciais + cor usadas para o avatar gerado — usado como fallback quando não há foto. */
   avatarInitials: string;
   avatarColor: string;
+  /**
+   * Path já resolvido (com basePath do GitHub Pages aplicado, ver
+   * src/lib/basePath.ts) pra foto oficial do candidato exportada pelo
+   * pipeline TSE (`photoPath` no contrato — ver
+   * docs/frontend-data-contract.md). `undefined` quando o candidato não
+   * tem foto divulgável no TSE — nunca uma URL inventada, nunca hotlink
+   * pro CDN do TSE.
+   */
+  photoUrl?: string;
 }
 
 export interface DeclaredAsset {

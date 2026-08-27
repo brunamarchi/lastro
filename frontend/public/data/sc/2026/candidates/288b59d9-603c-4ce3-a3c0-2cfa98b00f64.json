@@ -1,0 +1,113 @@
+{
+  "id": "288b59d9-603c-4ce3-a3c0-2cfa98b00f64",
+  "fullName": "SAULO SPEROTTO",
+  "ballotName": "SAULO SPEROTTO",
+  "ballotNumber": "22245",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "03/03/1966",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CAÇADOR"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "com área de 196,42 m², com duas vagas de garagem",
+      "valueBrl": "480000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": " 20% de imóvel rural com 36,3 ha",
+      "valueBrl": "1300,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "20% de imóvel rural com 96,17 ha",
+      "valueBrl": "3900,00"
+    },
+    {
+      "type": "Terreno",
+      "description": " 2% de imóvel rural com 370,01 ha",
+      "valueBrl": "48700,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VW Jetta Variant, ano/modelo 2009/2009",
+      "valueBrl": "41774,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": " 5.000 quotas de capital de empresa",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "532 quotas de capital de empresa ",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "de banco",
+      "valueBrl": "4316,76"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "79 quotas de empresa",
+      "valueBrl": "371875,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "saldo em conta",
+      "valueBrl": "259,99"
+    },
+    {
+      "type": "Outros depósitos à vista e numerário",
+      "description": " adiantamento referente a aumento de capital na empresa",
+      "valueBrl": "445000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "saldo em conta",
+      "valueBrl": "99,10"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "saldo em conta",
+      "valueBrl": "111,73"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1552336.58,
+  "photoPath": "photos/288b59d9-603c-4ce3-a3c0-2cfa98b00f64.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

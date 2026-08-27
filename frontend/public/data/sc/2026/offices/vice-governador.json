@@ -4,7 +4,7 @@
   "uf": "SC",
   "candidates": [
     {
-      "id": "882beab8-be89-496f-9025-696a5cc9816f",
+      "id": "4ecfa993-8b4c-474b-abd6-61f011a42531",
       "fullName": "CARLOS ALBERTO CHIODINI",
       "ballotName": "CARLOS CHIODINI",
       "ballotNumber": "55",
@@ -14,27 +14,7 @@
       "uf": "SC"
     },
     {
-      "id": "cea5e397-1942-4386-8d65-aadb62f62b4a",
-      "fullName": "CARLOS ALBERTO SOUZA BORDIN",
-      "ballotName": "CARLOS BORDIN",
-      "ballotNumber": "25",
-      "officeSlug": "vice-governador",
-      "officeName": "VICE-GOVERNADOR",
-      "partyAcronym": "SOLIDARIEDADE",
-      "uf": "SC"
-    },
-    {
-      "id": "543f5268-580a-4640-8b51-a0c5ba458bd4",
-      "fullName": "ADRIANO BORNSCHEIN SILVA",
-      "ballotName": "ADRIANO SILVA",
-      "ballotNumber": "22",
-      "officeSlug": "vice-governador",
-      "officeName": "VICE-GOVERNADOR",
-      "partyAcronym": "NOVO",
-      "uf": "SC"
-    },
-    {
-      "id": "a42fe491-eb0d-4bb1-a9cb-b0c0e19f0619",
+      "id": "323d23d2-5f93-4832-993a-bc12d5f3ad28",
       "fullName": "TATIANE PASDIORA",
       "ballotName": "PROFESSORA TATY",
       "ballotNumber": "16",
@@ -44,7 +24,17 @@
       "uf": "SC"
     },
     {
-      "id": "29791e03-94d8-4936-8e8a-237212221edf",
+      "id": "dea3d171-d1d4-41e5-86b4-7c09d1f7fcba",
+      "fullName": "CARLOS ALBERTO SOUZA BORDIN",
+      "ballotName": "CARLOS BORDIN",
+      "ballotNumber": "25",
+      "officeSlug": "vice-governador",
+      "officeName": "VICE-GOVERNADOR",
+      "partyAcronym": "SOLIDARIEDADE",
+      "uf": "SC"
+    },
+    {
+      "id": "07ec59a5-26c7-490a-83be-1b4fbcb18cea",
       "fullName": "NATHÁLIA TARSES GOMES DE MELO",
       "ballotName": "NATHÁLIA MELO",
       "ballotNumber": "80",
@@ -54,7 +44,7 @@
       "uf": "SC"
     },
     {
-      "id": "543c941b-f6e3-42b3-b4bf-d5d6d9a42b61",
+      "id": "b6f30233-ab43-476b-a021-95f762b613c4",
       "fullName": "FLÁVIO FERREIRA AMARAL",
       "ballotName": "FLÁVIO AMARAL",
       "ballotNumber": "29",
@@ -64,7 +54,7 @@
       "uf": "SC"
     },
     {
-      "id": "df192177-fdbf-4141-b004-a9116f2fb95a",
+      "id": "26838072-bf09-4d01-942a-e2673bdb1725",
       "fullName": "MARCELO RODRIGUES",
       "ballotName": "CORONEL RODRIGUES",
       "ballotNumber": "14",
@@ -74,13 +64,23 @@
       "uf": "SC"
     },
     {
-      "id": "0ec02fd9-d073-466a-aabb-11b3d7b49b30",
+      "id": "a58f76bb-f8e7-4a05-a775-ec36f23cacd7",
       "fullName": "ANGELA ALBINO",
       "ballotName": "ANGELA ALBINO",
       "ballotNumber": "40",
       "officeSlug": "vice-governador",
       "officeName": "VICE-GOVERNADOR",
       "partyAcronym": "PDT",
+      "uf": "SC"
+    },
+    {
+      "id": "1350b91b-0abe-4d00-b979-7ed939c20b01",
+      "fullName": "ADRIANO BORNSCHEIN SILVA",
+      "ballotName": "ADRIANO SILVA",
+      "ballotNumber": "22",
+      "officeSlug": "vice-governador",
+      "officeName": "VICE-GOVERNADOR",
+      "partyAcronym": "NOVO",
       "uf": "SC"
     }
   ]

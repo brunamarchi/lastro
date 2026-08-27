@@ -1,0 +1,128 @@
+{
+  "id": "477c85e6-b562-454a-9042-73a88c1283a0",
+  "fullName": "FABRÍCIO DALCASTAGNÉ",
+  "ballotName": "PROF. FABRICIO",
+  "ballotNumber": "12500",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PDT",
+    "name": "PARTIDO DEMOCRÁTICO TRABALHISTA",
+    "number": "12"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "22/02/1979",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BLUMENAU"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB BRADESCO",
+      "valueBrl": "42421,22"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS GENIAL INVESTIMENTOS",
+      "valueBrl": "970,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO GOL 2011/2012",
+      "valueBrl": "34000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS GENIAL INVESTIMENTOS",
+      "valueBrl": "1068,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "DINHEIRO EM CONTA CORRENTE",
+      "valueBrl": "797,37"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "DINHEIRO EM CONTA CORRENTE",
+      "valueBrl": "1,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "MM OURO",
+      "valueBrl": "9061,04"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS GENIAL INVESTIMENTOS",
+      "valueBrl": "5420,14"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS GENIAL INVESTIMENTOS",
+      "valueBrl": "2029,80"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS GENIAL INVESTIMENTOS",
+      "valueBrl": "308,66"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS DE CAPITAL VIACRED",
+      "valueBrl": "13221,03"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "DINHEIRO EM CONTA CORRENTE",
+      "valueBrl": "1795,12"
+    },
+    {
+      "type": "Terreno",
+      "description": "50% DO TERRENO EM BLUMENAU",
+      "valueBrl": "5100,00"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "DINHEIRO EM POUPANÇA",
+      "valueBrl": "908,67"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO HYUNDAI IX35 2011/2012",
+      "valueBrl": "72000,00"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "DINHEIRO EM POUPANÇA",
+      "valueBrl": "25046,56"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 214148.61,
+  "photoPath": "photos/477c85e6-b562-454a-9042-73a88c1283a0.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

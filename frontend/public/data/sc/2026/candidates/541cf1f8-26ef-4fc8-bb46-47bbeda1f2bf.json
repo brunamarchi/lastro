@@ -1,0 +1,71 @@
+{
+  "id": "541cf1f8-26ef-4fc8-bb46-47bbeda1f2bf",
+  "fullName": "LUIZ ARMANDO SCHROEDER REIS",
+  "ballotName": "CORONEL ARMANDO",
+  "ballotNumber": "1122",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PP",
+    "name": "PROGRESSISTAS",
+    "number": "11"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "23/06/1957",
+  "bornInMunicipality": {
+    "uf": "RJ",
+    "municipality_name": "RESENDE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "MEMBRO DAS FORÇAS ARMADAS",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "10% APTO ED. STELA MARIS",
+      "valueBrl": "6291,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA ALVENARIA EM BALNEÁRIO PIÇARRAS/SC",
+      "valueBrl": "27583,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "10% APTO ED. FONTANA DEI DRAGHI",
+      "valueBrl": "12583,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA DE ALVENARIA EM JOINVILLE/SC",
+      "valueBrl": "435000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 481457.0,
+  "photoPath": "photos/541cf1f8-26ef-4fc8-bb46-47bbeda1f2bf.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

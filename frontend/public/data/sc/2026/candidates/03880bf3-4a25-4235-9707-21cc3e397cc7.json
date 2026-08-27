@@ -1,0 +1,173 @@
+{
+  "id": "03880bf3-4a25-4235-9707-21cc3e397cc7",
+  "fullName": "SÉRGIO MOTTA RIBEIRO",
+  "ballotName": "SERGIO MOTTA",
+  "ballotNumber": "10123",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "12/05/1968",
+  "bornInMunicipality": {
+    "uf": "RJ",
+    "municipality_name": "RIO DE JANEIRO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "SACERDOTE OU MEMBRO DE ORDEM OU SEITA RELIGIOSA",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA CAIXA ECONOMICA FEDERAL",
+      "valueBrl": "286435,79"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RENDA FIXA BB",
+      "valueBrl": "504197,14"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RENDA FIXA BB",
+      "valueBrl": "310696,76"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "171492,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO LOTE 13, QUADRA 33",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "500000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE BANCO DO BRASIL",
+      "valueBrl": "146147,49"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE BANCO DO BRASIL",
+      "valueBrl": "29773,14"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "40000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RENDA FIXA BB",
+      "valueBrl": "9999,02"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "BYD SONG PRO GS 2024",
+      "valueBrl": "169000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "225000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "203000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RENDA FIXA BB",
+      "valueBrl": "20155,54"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO N 101",
+      "valueBrl": "700000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA EM CONSTRUÇÃO",
+      "valueBrl": "127658,44"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOTE 06",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "315000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "90000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOTE 13",
+      "valueBrl": "28000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOTE 55",
+      "valueBrl": "27000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOTE 12",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "POUPANÇA CAIXA ECONOMICA FEDERAL",
+      "valueBrl": "96,97"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "TAOS HL TSI",
+      "valueBrl": "199000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 4372652.29,
+  "photoPath": "photos/03880bf3-4a25-4235-9707-21cc3e397cc7.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

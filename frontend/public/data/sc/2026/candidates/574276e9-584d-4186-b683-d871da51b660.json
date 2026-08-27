@@ -1,0 +1,98 @@
+{
+  "id": "574276e9-584d-4186-b683-d871da51b660",
+  "fullName": "WILSON JUNIOR CIDRÃO",
+  "ballotName": "WILSON CIDRÃO",
+  "ballotNumber": "30022",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "22/04/2000",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CHAPECÓ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA E ÁREA DE TERRA",
+      "valueBrl": "136000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS OU QUINHÕES DE CAPITAL CIDRAO SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS OU QUINHÕES DE CAPITAL SICOOB MAXICREDITO",
+      "valueBrl": "1018,90"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO AUTOMOTOR TERRESTRE TOYOTA ETIOS 2013",
+      "valueBrl": "31729,00"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONSÓRCIO NÃO CONTEMPLADO 1968",
+      "valueBrl": "7646,14"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO DE RENDA FIXA SICOOB MAXICREDITO",
+      "valueBrl": "67000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "DEPÓSITO BANCÁRIO EM CONTA CORRENTE NO PAÍS SICOOB MAXICRÉDITO, NUBANK E MERCADO PAGO",
+      "valueBrl": "32000,00"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONSÓRCIO NÃO CONTEMPLADO 1030",
+      "valueBrl": "2918,73"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONSÓRCIO NÃO CONTEMPLADO 510",
+      "valueBrl": "7646,14"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO AUTOMOTOR TERRESTRE FIAT STRADA 2023",
+      "valueBrl": "116000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 406958.91,
+  "photoPath": "photos/574276e9-584d-4186-b683-d871da51b660.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

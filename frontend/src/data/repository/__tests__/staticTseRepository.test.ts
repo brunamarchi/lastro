@@ -72,6 +72,7 @@ function profileFixture(id: string): TseCandidateProfile {
         { type: "Apartamento", description: "APARTAMENTO EXEMPLO", valueBrl: "500000,00" },
       ],
       totalDeclaredAssetsBrl: 500000,
+      photoPath: "photos/cand-1.jpg",
       meta: META,
     },
     "cand-2": {
@@ -91,6 +92,7 @@ function profileFixture(id: string): TseCandidateProfile {
       candidacyStatus: null,
       declaredAssets: [],
       totalDeclaredAssetsBrl: 0,
+      photoPath: null,
       meta: META,
     },
   };
@@ -206,5 +208,40 @@ describe("StaticTseRepository", () => {
     expect(await repo.listProjectsByCandidate("cand-1")).toEqual([]);
     expect(await repo.listDonationsByCandidate("cand-1")).toEqual([]);
     expect(await repo.getConnectionGraph("cand-1")).toBeUndefined();
+  });
+
+  describe("photoUrl — resolução do photoPath do contrato", () => {
+    const originalBasePath = process.env.NEXT_PUBLIC_BASE_PATH;
+
+    afterEach(() => {
+      process.env.NEXT_PUBLIC_BASE_PATH = originalBasePath;
+    });
+
+    it("resolve photoUrl a partir de photoPath quando o candidato tem foto", async () => {
+      process.env.NEXT_PUBLIC_BASE_PATH = "";
+      const repo = new StaticTseRepository(dataDir);
+      const comFoto = await repo.getCandidate("cand-1");
+      expect(comFoto?.photoUrl).toBe("/data/sc/2026/photos/cand-1.jpg");
+    });
+
+    it("photoUrl é undefined quando photoPath é null (candidato sem foto no TSE)", async () => {
+      const repo = new StaticTseRepository(dataDir);
+      const semFoto = await repo.getCandidate("cand-2");
+      expect(semFoto?.photoUrl).toBeUndefined();
+    });
+
+    it("aplica o basePath do GitHub Pages no photoUrl quando NEXT_PUBLIC_BASE_PATH está setada", async () => {
+      process.env.NEXT_PUBLIC_BASE_PATH = "/lastro";
+      const repo = new StaticTseRepository(dataDir);
+      const comFoto = await repo.getCandidate("cand-1");
+      expect(comFoto?.photoUrl).toBe("/lastro/data/sc/2026/photos/cand-1.jpg");
+    });
+
+    it("photoUrl nunca aponta pro CDN do TSE — só pro diretório estático do próprio site", async () => {
+      const repo = new StaticTseRepository(dataDir);
+      const comFoto = await repo.getCandidate("cand-1");
+      expect(comFoto?.photoUrl).not.toContain("tse.jus.br");
+      expect(comFoto?.photoUrl).not.toMatch(/^https?:\/\//);
+    });
   });
 });

@@ -1,0 +1,133 @@
+{
+  "id": "2f6839a7-91d8-4a85-bd63-378b87e70cd5",
+  "fullName": "FELIPE BARCELLOS MONTE RASO",
+  "ballotName": "FELIPE BARCELLOS",
+  "ballotNumber": "1414",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MISSÃO",
+    "name": "PARTIDO MISSÃO",
+    "number": "14"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "06/08/2004",
+  "bornInMunicipality": {
+    "uf": "RJ",
+    "municipality_name": "RIO DE JANEIRO"
+  },
+  "educationLevel": "SUPERIOR INCOMPLETO",
+  "occupation": "ADMINISTRADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "3 COTAS DE PKIN11 CUSTODIADAS NO BTG PACTUAL.",
+      "valueBrl": "360,90"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "30 COTAS DE ARGE11 CUSTODIADAS NO BTG PACTUAL.",
+      "valueBrl": "385,05"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "ETF IT NOW ID ETF IMA-B FUNDO DE INDICE.",
+      "valueBrl": "650,40"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "4 COTAS DE SPYI11 CUSTODIADAS NO BTG PACTUAL.",
+      "valueBrl": "460,04"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "5 COTAS DE QLBR11 CUSTODIADAS NO BTG PACTUAL.",
+      "valueBrl": "575,15"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "BITCOIN",
+      "valueBrl": "2901,17"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "ETF IT NOW IRFM P3 FUNDO DE INDICE.",
+      "valueBrl": "284,65"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "COE BT7825EGGZI CERTIFICADO DE OPERACOESESTRUTURADAS BANCO BTG PACTUAL S.A.",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "12 COTAS DE CHIP11 CUSTODIADAS NO BTG PACTUAL.",
+      "valueBrl": "297,72"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "TITULO PUBLICO TESOURO IPCA (NTN-B) CUSTODIADO NOBANCO BTG PACTUAL S.A.",
+      "valueBrl": "1726,96"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "06 01 CONTA CORRENTE AGENCIA 0001 BANCO BTG PACTUAL",
+      "valueBrl": "89,76"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "2 COTAS DE AURO11 CUSTODIADAS NO BTG PACTUAL.",
+      "valueBrl": "229,44"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB CDB5254E6LF BANCO BTG PACTUAL S.A.",
+      "valueBrl": "3595,60"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB SALDO REMUNERADO AGENCIA 0001 BANCO BTGPACTUAL S.A.",
+      "valueBrl": "0,50"
+    },
+    {
+      "type": "Fundos: Ações, Mútuos de Privatização, Invest. Empresas Emergentes, Invest.Participação e Invest. Índice Mercado",
+      "description": "BANCO ITAU - ITAU PRIVILEGE RF REF DI FICFI",
+      "valueBrl": "4070,71"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "DEBENTURE DE INFRAESTRUTURA DEBENTUREINCENTIVADA (INFRAESTRUTURA) CUSTODIADA NO BANCOBTG PACTUAL S.A. (CNPJ 30.306.294/0001-45).",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "3 COTAS DE COIN11 CUSTODIADAS NO BTG PACTUAL.",
+      "valueBrl": "206,13"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 25834.18,
+  "photoPath": "photos/2f6839a7-91d8-4a85-bd63-378b87e70cd5.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

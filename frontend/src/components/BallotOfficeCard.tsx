@@ -1,46 +1,60 @@
 import Link from "next/link";
 
-import type { OfficeConfig, UfCode } from "@/types/domain";
+import type { ElectionBallotOfficeConfig, UfCode } from "@/types/domain";
 
 import styles from "./BallotOfficeCard.module.css";
 
 interface BallotOfficeCardProps {
   uf: UfCode;
-  office: OfficeConfig;
+  office: ElectionBallotOfficeConfig;
   selectedCount: number;
 }
 
 /**
- * Linha de cargo na cédula. Os quadrados representam `office.seats` (vagas
- * para aquele cargo nesta eleição/UF), lidos da configuração — nunca um
- * número fixo no componente. O Lastro é consulta pública, não urna: os
- * quadrados são só a metáfora visual da cédula, não capturam um voto real.
+ * Linha de cargo na cédula. Os quadrados representam `office.choicesAllowed`
+ * (quantas escolhas o eleitor faz pra esse cargo nesta eleição/UF), lido da
+ * configuração explícita (`src/config/electionBallot.ts`) — nunca um número
+ * fixo no componente. O Lastro é consulta pública, não urna: os quadrados
+ * são só a metáfora visual da cédula, não capturam um voto real.
  */
 export function BallotOfficeCard({ uf, office, selectedCount }: BallotOfficeCardProps) {
-  // `seats` pode ser desconhecido (dado real ainda sem `consulta_vagas`
-  // ingerida) — nesse caso mostra só 1 quadrado, sem o texto "N vagas"
-  // fabricado.
-  const knownSeats = office.seats;
-  const slotsToShow = Math.min(knownSeats ?? 1, 4);
+  const isPending = office.dataAvailability === "pending";
+  const slotsToShow = Math.min(office.choicesAllowed, 4);
 
   return (
-    <Link href={`/cedula/${uf}/${office.slug}`} className={styles.card}>
+    <Link
+      href={`/cedula/${uf}/${office.office}`}
+      className={styles.card}
+      data-pending={isPending || undefined}
+    >
       <div className={styles.info}>
-        <h3 className={styles.name}>{office.name}</h3>
-        {knownSeats !== undefined && knownSeats > 1 && (
-          <p className={styles.seats}>{knownSeats} vagas</p>
+        <h3 className={styles.name}>{office.label}</h3>
+        {isPending ? (
+          <p className={styles.pending}>Dados dos candidatos em preparação</p>
+        ) : (
+          office.choicesAllowed > 1 && (
+            <p className={styles.seats}>{office.choicesAllowed} escolhas</p>
+          )
         )}
       </div>
-      <div className={styles.slots} aria-hidden="true">
-        {Array.from({ length: slotsToShow }).map((_, index) => (
-          <span key={index} className={styles.slot} data-filled={index < selectedCount || undefined}>
-            {index < selectedCount ? "1" : "0"}
-          </span>
-        ))}
-        {knownSeats !== undefined && knownSeats > 4 && (
-          <span className={styles.more}>+{knownSeats - 4}</span>
-        )}
-      </div>
+      {isPending ? (
+        <span className={styles.pendingBadge}>Em breve</span>
+      ) : (
+        <div className={styles.slots} aria-hidden="true">
+          {Array.from({ length: slotsToShow }).map((_, index) => (
+            <span
+              key={index}
+              className={styles.slot}
+              data-filled={index < selectedCount || undefined}
+            >
+              {index < selectedCount ? "1" : "0"}
+            </span>
+          ))}
+          {office.choicesAllowed > 4 && (
+            <span className={styles.more}>+{office.choicesAllowed - 4}</span>
+          )}
+        </div>
+      )}
       <span className={styles.chevron} aria-hidden="true">
         ›
       </span>

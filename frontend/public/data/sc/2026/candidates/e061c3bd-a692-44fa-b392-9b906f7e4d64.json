@@ -1,0 +1,98 @@
+{
+  "id": "e061c3bd-a692-44fa-b392-9b906f7e4d64",
+  "fullName": "JEAN JACKSON KUHLMANN",
+  "ballotName": "JEAN KUHLMANN",
+  "ballotNumber": "10022",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "29/04/1975",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BLUMENAU"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADMINISTRADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "VIACREDI - QUOTAS",
+      "valueBrl": "3626,24"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda estrangeira",
+      "description": "VALOR EM ESPÉCIE (DOLÁR)",
+      "valueBrl": "10590,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "ECO ADM. DE BENS LTDA. - CNPJ 34.015.194/0001-10 - 50%",
+      "valueBrl": "451300,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "AMBIENTHE ASSESSORIA TRIBUTÁRIA LTDA - CNPJ 33.571.560/0001-55 - 50%",
+      "valueBrl": "2500,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CONTRATO MUTUO COM SARA SALETE KUHLMANN",
+      "valueBrl": "83551,70"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "VALOR EM ESPÉCIE (REAIS)",
+      "valueBrl": "161000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTAS CORRENTES / POUPANÇAS -VIACREDI - CORRENTE",
+      "valueBrl": "3097,94"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTAS CORRENTES / POUPANÇAS -VIACREDI - CORRENTE",
+      "valueBrl": "1719,73"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTAS CORRENTES / POUPANÇAS -VIACREDI - CORRENTE",
+      "valueBrl": "31,11"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "KIA / SPORTAGE EX2 - PRATA - 2017",
+      "valueBrl": "115000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 832416.72,
+  "photoPath": "photos/e061c3bd-a692-44fa-b392-9b906f7e4d64.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "bb4e5999-55ab-4b57-b7ae-8d1c02322004",
+  "fullName": "LARISSA BECKER KAMERS",
+  "ballotName": "LARISSA BECKER KAMERS",
+  "ballotNumber": "1444",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MISSÃO",
+    "name": "PARTIDO MISSÃO",
+    "number": "14"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "06/09/1997",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "CURITIBA"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "RENEGADE 1.8 4X2 FLEX 16V AUT. 2018 FLEX",
+      "valueBrl": "68146,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 68146.0,
+  "photoPath": "photos/bb4e5999-55ab-4b57-b7ae-8d1c02322004.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

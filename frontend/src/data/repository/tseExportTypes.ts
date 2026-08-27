@@ -65,5 +65,7 @@ export interface TseCandidateProfile {
   candidacyStatus: TseCandidacyStatus | null;
   declaredAssets: TseDeclaredAsset[];
   totalDeclaredAssetsBrl: number;
+  /** Relativo ao mesmo diretório de `<uf>/<ano>/` (ex.: `"photos/<id>.jpg"`); `null` = sem foto divulgável no TSE. */
+  photoPath: string | null;
   meta: TseMeta;
 }

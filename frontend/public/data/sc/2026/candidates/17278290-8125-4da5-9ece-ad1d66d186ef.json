@@ -1,0 +1,103 @@
+{
+  "id": "17278290-8125-4da5-9ece-ad1d66d186ef",
+  "fullName": "MANOELLA VIEIRA DA SILVA",
+  "ballotName": "MANU VIEIRA",
+  "ballotNumber": "2248",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "18/07/1982",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMÓVEL FORD FIESTA 2015/2016",
+      "valueBrl": "47990,00"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "FUNDO DE INVESTIMENTO XP",
+      "valueBrl": "106667,09"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB BB",
+      "valueBrl": "2900,95"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "FUNDO DE INVESTIMENTO BTG",
+      "valueBrl": "2201,48"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "TESOURO IPCS",
+      "valueBrl": "4708,19"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB BTG",
+      "valueBrl": "1236,56"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "XP VIDA E PREVIDÊNCIA",
+      "valueBrl": "57075,68"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE XP",
+      "valueBrl": "4018,85"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE XP",
+      "valueBrl": "3693,13"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RENDA FIXA XP",
+      "valueBrl": "72000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "POUPANCA BB",
+      "valueBrl": "1708,19"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 304200.12,
+  "photoPath": "photos/17278290-8125-4da5-9ece-ad1d66d186ef.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

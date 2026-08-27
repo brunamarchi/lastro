@@ -1,0 +1,56 @@
+{
+  "id": "6f99a06c-64b7-4a57-84af-7e73dd100bcd",
+  "fullName": "SONIA SALETE VEDOVATTO",
+  "ballotName": "SONIA VEDOVATTO",
+  "ballotNumber": "45450",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSDB",
+    "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
+    "number": "45"
+  },
+  "federation": {
+    "acronym": "PSDB/CIDADANIA",
+    "name": "FEDERAÇÃO PSDB CIDADANIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "25/09/1974",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "NOVA ERECHIM"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO SUPERIOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "POUPANÇA",
+      "valueBrl": "11962,06"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 11962.06,
+  "photoPath": "photos/6f99a06c-64b7-4a57-84af-7e73dd100bcd.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

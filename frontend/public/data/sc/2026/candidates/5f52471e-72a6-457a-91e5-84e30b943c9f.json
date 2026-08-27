@@ -1,0 +1,88 @@
+{
+  "id": "5f52471e-72a6-457a-91e5-84e30b943c9f",
+  "fullName": "FABIOLA MARILENE DE SOUZA SESTREN VENERA",
+  "ballotName": "A FABI VENERA",
+  "ballotNumber": "22357",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "31/07/1979",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "TERRENO NA CIDADE DE JOINVILLE",
+      "valueBrl": "326000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "COTA DE PARTICIPAÇÃO DE PARTAMENTO EM GRAMADO",
+      "valueBrl": "30650,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "IMÓVEL NA CIDADE DE JOINVILLE",
+      "valueBrl": "434840,26"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO COM CONSTRUÇÃO DE RESIDÊNCIA",
+      "valueBrl": "526367,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO COM CONSTRUÇÃO DE RESIDÊNCIA",
+      "valueBrl": "1030173,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO",
+      "valueBrl": "141650,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO NA PLANTA",
+      "valueBrl": "233357,20"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES",
+      "valueBrl": "35620,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2758657.46,
+  "photoPath": "photos/5f52471e-72a6-457a-91e5-84e30b943c9f.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

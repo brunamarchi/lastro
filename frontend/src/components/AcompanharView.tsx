@@ -62,6 +62,7 @@ export function AcompanharView({ allCandidates }: AcompanharViewProps) {
                     color={candidate.avatarColor}
                     name={candidate.name}
                     size="sm"
+                    photoUrl={candidate.photoUrl}
                   />
                   <div className={styles.rowInfo}>
                     <p className={styles.rowName}>{candidate.name}</p>

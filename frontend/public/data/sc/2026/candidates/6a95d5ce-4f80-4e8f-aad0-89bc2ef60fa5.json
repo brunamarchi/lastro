@@ -1,0 +1,53 @@
+{
+  "id": "6a95d5ce-4f80-4e8f-aad0-89bc2ef60fa5",
+  "fullName": "JOSÉ CARLOS JANTSCH",
+  "ballotName": "JOSÉ CARLOS",
+  "ballotNumber": "12321",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PDT",
+    "name": "PARTIDO DEMOCRÁTICO TRABALHISTA",
+    "number": "12"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "13/06/1958",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "RIO NEGRINHO"
+  },
+  "educationLevel": "ENSINO FUNDAMENTAL COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "FIAT 13 CRONOS 2024",
+      "valueBrl": "70000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 70000.0,
+  "photoPath": "photos/6a95d5ce-4f80-4e8f-aad0-89bc2ef60fa5.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "id": "729b18bd-a267-4a05-9c71-14835bf9ff4e",
+  "fullName": "DAGMAR CLARISSA BASSEGGIO MULLER",
+  "ballotName": "CIÇA MÜLLER",
+  "ballotNumber": "12012",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PDT",
+    "name": "PARTIDO DEMOCRÁTICO TRABALHISTA",
+    "number": "12"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "19/05/1970",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "LAJEADO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM CAMBORIÚ",
+      "valueBrl": "127010,50"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "DINHEIRO EM CONTA CORRENTE",
+      "valueBrl": "305,14"
+    },
+    {
+      "type": "Terreno",
+      "description": "20% DO TERRENO EM BOMBINHAS",
+      "valueBrl": "237747,14"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "DINHEIRO EM CONTA POUPANÇA",
+      "valueBrl": "79574,54"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA EM BALNEÁRIO CAMBORIÚ",
+      "valueBrl": "540000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO EM RENDA FIXA",
+      "valueBrl": "1692,63"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO EM BALNEÁRIO CAMBORIÚ",
+      "valueBrl": "122000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO DUPLEX EM BOMBINHAS",
+      "valueBrl": "426627,14"
+    },
+    {
+      "type": "Terreno",
+      "description": "20% TERRENO EM BALNEÁRIO CAMBORIÚ",
+      "valueBrl": "1352,43"
+    },
+    {
+      "type": "Terreno",
+      "description": "20% TERRENO EM BALNEÁRIO CAMBORIÚ",
+      "valueBrl": "57000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "20% TERRENO EM BALNEÁRIO CAMBORIÚ",
+      "valueBrl": "1127,02"
+    },
+    {
+      "type": "Terreno",
+      "description": "20% TERRENO EM BALNEÁRIO CAMBORIÚ",
+      "valueBrl": "1480,92"
+    },
+    {
+      "type": "Terreno",
+      "description": "20% TERRENO EM BALNEÁRIO CAMBORIÚ",
+      "valueBrl": "1221,76"
+    },
+    {
+      "type": "Terreno",
+      "description": "20% TERRENO EM BALNEÁRIO CAMBORIÚ",
+      "valueBrl": "1185,83"
+    },
+    {
+      "type": "Terreno",
+      "description": "20% TERRENO EM BALNEÁRIO CAMBORIÚ",
+      "valueBrl": "1480,92"
+    },
+    {
+      "type": "Terreno",
+      "description": "20% TERRENO EM BALNEÁRIO CAMBORIÚ",
+      "valueBrl": "1480,92"
+    },
+    {
+      "type": "Terreno",
+      "description": "20% TERRENO EM BALNEÁRIO CAMBORIÚ",
+      "valueBrl": "1480,92"
+    },
+    {
+      "type": "Terreno",
+      "description": "20% TERRENO EM BALNEÁRIO CAMBORIÚ",
+      "valueBrl": "1480,92"
+    },
+    {
+      "type": "Terreno",
+      "description": "10% TERRENO EM BALNEÁRIO CAMBORIÚ",
+      "valueBrl": "40000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "1% DAS QUOTAS DE CAPITAL SOCIAL DA EMPRESA IMBOBILIÁRIA PAVAN LTDA.",
+      "valueBrl": "200,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "QUOTAS DE CAPITAL CREDIFOZ",
+      "valueBrl": "4973,44"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1649422.17,
+  "photoPath": "photos/729b18bd-a267-4a05-9c71-14835bf9ff4e.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

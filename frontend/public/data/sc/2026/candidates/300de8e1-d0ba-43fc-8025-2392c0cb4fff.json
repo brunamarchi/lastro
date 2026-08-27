@@ -1,0 +1,278 @@
+{
+  "id": "300de8e1-d0ba-43fc-8025-2392c0cb4fff",
+  "fullName": "VOLNEI WEBER",
+  "ballotName": "VOLNEI WEBER",
+  "ballotNumber": "111",
+  "office": {
+    "name": "1º SUPLENTE",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "SANTA CATARINA ACIMA DE TUDO"
+  },
+  "uf": "SC",
+  "birthDate": "01/07/1966",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "SÃO LUDGERO"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DE CAPITAL SOCIAL COOP DE CREDITO DE LIVE ADMISSAO DO VALE SICOOB CREDIVALE/SC",
+      "valueBrl": "393,29"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO COM AREA DE 428,03 M2, SÃO LUDGERO, SC",
+      "valueBrl": "15,30"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO (AREA 13) DO PLANO DE DESMEMBRAMENTO, SÃO LUDGERO, SC",
+      "valueBrl": "8,85"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DE CAPITAL SOCIAL DA CCLAV SICOOB CREDIVALE/SC",
+      "valueBrl": "1053,41"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICACOES BB CDB RENDE FACIL BANCO DO BRASIL S.A.",
+      "valueBrl": "209113,32"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO (AREA 03) DO PLANO DE DESMEMBRAMENTO, SÃO LUDGERO, SC",
+      "valueBrl": "8,85"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO RURAL COM AREA DE 31.118,21 M2, SÃO LUDGERO, SC",
+      "valueBrl": "111785,25"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO (AREA 02) DO PLANO DE DESMEMBRAMENTO, SÃO LUDGERO, SC",
+      "valueBrl": "8,85"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "UM VEICULO TOYOTA COROLLA CROSS XRE 2.0",
+      "valueBrl": "195087,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO (AREA10) DO PLANO DE DESMEMBRAMENTO, SÃO LUDGERO, SC",
+      "valueBrl": "8,85"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO (AREA 07) DO PLANO DE DESMEMBRAMENTO, SÃO LUDGERO, SC",
+      "valueBrl": "8,85"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO (AREA 09) DO PLANO DE DESMEMBRAMENTO, SÃO LUDGERO, SC",
+      "valueBrl": "8,85"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO RURAL SITUADO NA LOCALIDADE DE MORRO DO CRUZEIRO EM SAO LUDGERO",
+      "valueBrl": "165719,22"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "CREDITO DECORRENTE DE LUCROS DISTRIBUIDOS CREDITADOS E NAO PAGOS JUNTO A EMPRESA EMPREENDIMENTOS IMOBILIARIOS ALVORADA LTDA",
+      "valueBrl": "190000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO COM AREA DE 3.969,00 M2, SÃO LUDGERO, SC",
+      "valueBrl": "15,30"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO, JAGUARUNA, SC",
+      "valueBrl": "124169,74"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO COM AREA DE 671,57 M2, SÃO LUDGERO, SC",
+      "valueBrl": "15,30"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO (AREA 01) DO PLANO DE DESMEMBRAMENTO",
+      "valueBrl": "9,46"
+    },
+    {
+      "type": "Galpão",
+      "description": "UM GALPAO DE ALVENARIA E INSTALACOES PARA SILAGEM COM 240.00 M2, SÃO LUDGERO, SC",
+      "valueBrl": "8286,86"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO COM AREA DE 374,29 M2, SÃO LUDGERO, SC",
+      "valueBrl": "15,30"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO VERTIDO E TRANSCRITO DA AREA REMANESCENTE, SÃO LUDGERO, SC",
+      "valueBrl": "247,36"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PARTICIPACAO SOCIETARIA CONJUGESIMONETE LOCKS WEBER NA EMPRESA TERRAPLAST INDUSTRIAL DE PLASTICOS LTDA",
+      "valueBrl": "626600,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO COM AREA DE 281,70 M2, SÃO LUDGERO, SC",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "UM VEICULO VW FUSCA 1300",
+      "valueBrl": "2000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO (AREA 11) DO PLANO DE DESMEMBRAMENTO, SÃO LUDGERO, SC",
+      "valueBrl": "8,85"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO RURAL SITUADO NA LOCALIDADE DO MAR GROSSO EM SAO LUDGERO-SC",
+      "valueBrl": "270000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO RURAL COM AREA DE 34.559,00 M2, SÃO LUDGERO, SC",
+      "valueBrl": "47524,91"
+    },
+    {
+      "type": "Casa",
+      "description": "UMA CASA RESIDENCIAL DE ALVENARIA, SÃO LUDGERO, SC",
+      "valueBrl": "770156,14"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO (AREA 14) DO PLANO DE DESMEMBRAMENTO, SÃO LUDGERO, SC",
+      "valueBrl": "9,10"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO, JAGUARUNA, SC",
+      "valueBrl": "21379,76"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO, JAGUARUNA, SC",
+      "valueBrl": "487509,90"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO COM AREA DE 378,00 M2, SÃO LUDGERO, SC",
+      "valueBrl": "15,30"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO (AREA 05) DO PLANO DE DESMEMBRAMENTO, SÃO LUDGERO, SC",
+      "valueBrl": "8,85"
+    },
+    {
+      "type": "Casa",
+      "description": "UMA CASA RESIDENCIAL DE ALVENARIA, ENCOSTA DO SOL, SÃO LUDGERO, SC",
+      "valueBrl": "2550000,00"
+    },
+    {
+      "type": "Galpão",
+      "description": "UM PAVILHAO INDUSTRIAL ESTRUTURA EM PRE-MOLDADO, SÃO LUDGERO, SC",
+      "valueBrl": "4895499,28"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "UM VEICULO TOYOTA HILUX SWSRXA4FD",
+      "valueBrl": "200000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PARTICIPACAO SOCIETARIA NA EMPRESA LOTEAMENTO RESIDENCIAL PARQUE JARDIM DAS FLORES LTDA",
+      "valueBrl": "485000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA CORRENTE CAIXA ECONOMICA FEDERAL",
+      "valueBrl": "6860,07"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO CONSTITUIDO PELA AREA REMANESCENTE DO PLANO DE DESMEMBRAMENTO, SÃO LUDGERO, SC",
+      "valueBrl": "470,37"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA CORRENTE BANCO DO BRASIL S.A.",
+      "valueBrl": "10372,61"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO (AREA 04) DO PLANO DE DESMEMBRAMENTO, SÃO LUDGERO, SC",
+      "valueBrl": "8,85"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "UM VEICULO TOYOTA HILUX CDSRVA4 FD",
+      "valueBrl": "271500,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO DA CONTA CORRENTE NA CCLAV SICOOB CREDIVALE/SC",
+      "valueBrl": "600,05"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO (AREA 08) DO PLANO DE DESMEMBRAMENTO, SÃO LUDGERO, SC",
+      "valueBrl": "8,85"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM TERRENO URBANO (AREA 06) DO PLANO DE DESMEMBRAMENTO, SÃO LUDGERO, SC",
+      "valueBrl": "8,85"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PARTICIPACAO SOCIETARIA NA EMPRESA EMPREENDIMENTOS IMOBILIDARIOS ALVORADA LTDA",
+      "valueBrl": "63000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 11734520.95,
+  "photoPath": "photos/300de8e1-d0ba-43fc-8025-2392c0cb4fff.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

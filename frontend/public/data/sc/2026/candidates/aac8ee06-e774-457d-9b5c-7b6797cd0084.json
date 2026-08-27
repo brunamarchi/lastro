@@ -1,0 +1,56 @@
+{
+  "id": "aac8ee06-e774-457d-9b5c-7b6797cd0084",
+  "fullName": "JOSE JULIO GUAHNON",
+  "ballotName": "JOSÉ JÚLIO GUAHNON",
+  "ballotNumber": "18800",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REDE",
+    "name": "REDE SUSTENTABILIDADE",
+    "number": "18"
+  },
+  "federation": {
+    "acronym": "PSOL/REDE",
+    "name": "FEDERAÇÃO PSOL REDE"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "17/02/1962",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "PORTO ALEGRE"
+  },
+  "educationLevel": "SUPERIOR INCOMPLETO",
+  "occupation": "AGENTE DE VIAGEM",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMÓVEL KWID ANO 2020",
+      "valueBrl": "39000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 39000.0,
+  "photoPath": "photos/aac8ee06-e774-457d-9b5c-7b6797cd0084.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

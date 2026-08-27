@@ -14,6 +14,28 @@
   border-color: var(--color-primary);
 }
 
+.card[data-pending] {
+  opacity: 0.75;
+}
+
+.pending {
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+  margin-top: 2px;
+}
+
+.pendingBadge {
+  flex-shrink: 0;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--color-text-muted);
+  background: var(--color-surface-muted, var(--color-primary-soft));
+  border-radius: var(--radius-sm);
+  padding: 4px 8px;
+}
+
 .info {
   flex: 1;
   min-width: 0;

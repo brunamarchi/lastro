@@ -1,0 +1,118 @@
+{
+  "id": "5400802b-e591-43ff-8d44-6d0b80b56157",
+  "fullName": "LETÍCIA MADUELL DE MATTOS",
+  "ballotName": "LETÍCIA MATTOS",
+  "ballotNumber": "22888",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "03/08/1981",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "CORONEL BICACO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ODONTÓLOGO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "16,66% APTO 21 RES. BOM ABRIGO",
+      "valueBrl": "23918,72"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "UNICRED",
+      "valueBrl": "3994,09"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "16,66% VG 02 RES. BOM ABRIGO",
+      "valueBrl": "4166,66"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "UNICRED",
+      "valueBrl": "94000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO UNICRED",
+      "valueBrl": "24474,30"
+    },
+    {
+      "type": "Apartamento",
+      "description": "16,66% APTO 11 RES. BOM ABRIGO",
+      "valueBrl": "23918,72"
+    },
+    {
+      "type": "Apartamento",
+      "description": "6,66% APTO 12 RES. BOM ABRIGO",
+      "valueBrl": "32660,52"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "EMPRESTIMO UNICRED",
+      "valueBrl": "22849,58"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "TOYOTA YARIS HATCH XLS 2019/2020 BRANCO",
+      "valueBrl": "86670,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "16,66% VG 04 RES. BOM ABRIGO",
+      "valueBrl": "4166,66"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BTG",
+      "valueBrl": "3439,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "16,66% VG 01 RES. BOM ABRIGO",
+      "valueBrl": "4166,66"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "16,66% VG 03 RES. BOM ABRIGO",
+      "valueBrl": "4166,66"
+    },
+    {
+      "type": "Apartamento",
+      "description": "16,66% APTO 22 RES. BOM ABRIGO",
+      "valueBrl": "81677,58"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 414269.15,
+  "photoPath": "photos/5400802b-e591-43ff-8d44-6d0b80b56157.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

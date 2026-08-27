@@ -1,0 +1,103 @@
+{
+  "id": "9989ff90-dbf4-4b3c-a06c-0b491977eb24",
+  "fullName": "ISMAEL DOS SANTOS",
+  "ballotName": "ISMAEL DOS SANTOS",
+  "ballotNumber": "2277",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "16/07/1965",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BLUMENAU"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DEPUTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "NISSAN KICKS SL CVT ANO/MODELO: 2019/2020",
+      "valueBrl": "115000,00"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONSÓRCIO DE IMÓVEL",
+      "valueBrl": "144613,29"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONSÓRCIO AUTOMÓVEL",
+      "valueBrl": "13416,74"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "MOEDA CORRENTE NACIONAL",
+      "valueBrl": "25000,00"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONSORCIO AUTOMÓVEL",
+      "valueBrl": "44050,08"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "VGBL BANCO",
+      "valueBrl": "58561,26"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BANCO",
+      "valueBrl": "1956,51"
+    },
+    {
+      "type": "Prédio residencial",
+      "description": "APARTAMENTO",
+      "valueBrl": "478358,49"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "PGBL BANCO",
+      "valueBrl": "76141,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BANCO",
+      "valueBrl": "1,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BANCO",
+      "valueBrl": "1,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 957099.37,
+  "photoPath": "photos/9989ff90-dbf4-4b3c-a06c-0b491977eb24.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "0abd67cf-5f6e-4a08-aafd-18a13831cc0c",
+  "fullName": "ELAINE CRISTINA HUBER",
+  "ballotName": "ELAINE BERGER",
+  "ballotNumber": "133",
+  "office": {
+    "name": "1º SUPLENTE",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PDT",
+    "name": "PARTIDO DEMOCRÁTICO TRABALHISTA",
+    "number": "12"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "CORAGEM PARA MUDAR"
+  },
+  "uf": "SC",
+  "birthDate": "14/01/1985",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "ANITÁPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "FARMACÊUTICO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA",
+      "valueBrl": "2269,73"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO",
+      "valueBrl": "63354,85"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO URBANO",
+      "valueBrl": "152280,00"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "VGBL",
+      "valueBrl": "24258,03"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "FGTS",
+      "valueBrl": "157582,90"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "169193,52"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 568939.03,
+  "photoPath": "photos/0abd67cf-5f6e-4a08-aafd-18a13831cc0c.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

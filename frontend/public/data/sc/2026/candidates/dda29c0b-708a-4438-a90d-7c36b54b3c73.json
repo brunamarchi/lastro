@@ -1,0 +1,66 @@
+{
+  "id": "dda29c0b-708a-4438-a90d-7c36b54b3c73",
+  "fullName": "ENI JOSE VOLTOLINI",
+  "ballotName": "ENI VOLTOLINI",
+  "ballotNumber": "111",
+  "office": {
+    "name": "2º SUPLENTE",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PP",
+    "name": "PROGRESSISTAS",
+    "number": "11"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "SANTA CATARINA ACIMA DE TUDO"
+  },
+  "uf": "SC",
+  "birthDate": "08/05/1950",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CORUPÁ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "TERRENO DE 500 M2,EDIFICADO COM CASA  DE ALVENARIA MEDINDO 220M2,NO BAIRRO ANITA GARIBALDI, EM JOINVILLE",
+      "valueBrl": "450000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO DE 375 M2,EDIFICADO COM CASA DE ALVENARIA DE 240 M2,MUNICÍPIO DE ITAPOÁ/SC",
+      "valueBrl": "480000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMÓVEL AZZERA, ANO 2010",
+      "valueBrl": "32000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 962000.0,
+  "photoPath": "photos/dda29c0b-708a-4438-a90d-7c36b54b3c73.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

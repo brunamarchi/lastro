@@ -1,0 +1,73 @@
+{
+  "id": "65669fcd-7e47-4db1-be55-d2206be626e7",
+  "fullName": "GILBERTO ALCEBIADES PINHEIRO",
+  "ballotName": "GEMADA",
+  "ballotNumber": "2050",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "25/04/1979",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA EM PALHOÇA",
+      "valueBrl": "30000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA EM FLORIANOPOLIS",
+      "valueBrl": "350000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO HYUNDAI/CRETA PLATINUM 2025",
+      "valueBrl": "87133,66"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO VW/FOX 2013/2014",
+      "valueBrl": "41000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO VW/KOMBI 2009/2010",
+      "valueBrl": "31000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 539133.66,
+  "photoPath": "photos/65669fcd-7e47-4db1-be55-d2206be626e7.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

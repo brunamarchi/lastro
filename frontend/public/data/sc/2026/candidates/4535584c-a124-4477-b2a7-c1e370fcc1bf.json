@@ -1,0 +1,206 @@
+{
+  "id": "4535584c-a124-4477-b2a7-c1e370fcc1bf",
+  "fullName": "VICENTE AUGUSTO CAROPRESO",
+  "ballotName": "DR. VICENTE",
+  "ballotNumber": "44000",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "UNIÃO",
+    "name": "UNIÃO BRASIL",
+    "number": "44"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "01/09/1956",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BLUMENAU"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DEPUTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "RENAULT CLIO",
+      "valueBrl": "29750,00"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "BRADESCO DEBENTURES INCENTIVADAS INFRA CDI FICFIRF",
+      "valueBrl": "185800,00"
+    },
+    {
+      "type": "Prédio comercial",
+      "description": "20% DE PRÉDIO",
+      "valueBrl": "83812,40"
+    },
+    {
+      "type": "Terreno",
+      "description": "25% DE TERRENO",
+      "valueBrl": "20250,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS COOPERJOI COOPERATIVA DE REFLORESTAMENTO",
+      "valueBrl": "70404,00"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "VGBL BANCO DO BRASIL",
+      "valueBrl": "925807,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "65,88% DE TERRENO",
+      "valueBrl": "559980,00"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "QUANTITAS MALLORCA FICF",
+      "valueBrl": "15678,41"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "AVANTFAR DE MULTINVIESTIDORES - WARREN",
+      "valueBrl": "45354,24"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO CORUPA",
+      "valueBrl": "70000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "UNICRED LITORAL NORTE",
+      "valueBrl": "44738,20"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "99% QUOTAS DE CAPITAL DA EMPRESA NEUROCLINICA E DIAGNOSTICO",
+      "valueBrl": "250,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO EDIFICADO",
+      "valueBrl": "24492,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "27,79% DE TERRENO",
+      "valueBrl": "27500,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "LCI UNICRED UNIAO",
+      "valueBrl": "295000,00"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "VINLAND CREDITO HIGH GRADE FICFIM CRPR",
+      "valueBrl": "294416,22"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "FORPUS WARREN",
+      "valueBrl": "10000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS COOPERATIVA TRABALHO MEDICO DE JARAGUA DO SUL",
+      "valueBrl": "7002,04"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "MCA FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE  INVESTIMENTO M",
+      "valueBrl": "55230,15"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "ABSOLUTE HIDRA CDI INCENTIVADO INFRA FICFIRF CRPR",
+      "valueBrl": "162157,42"
+    },
+    {
+      "type": "Bem relacionado com o exercício da atividade autônoma",
+      "description": "SENSORES DE POSSONOGRAFIA",
+      "valueBrl": "2531,30"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "COROLA CROSS",
+      "valueBrl": "174990,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "POLO TRACK",
+      "valueBrl": "91000,00"
+    },
+    {
+      "type": "Bem relacionado com o exercício da atividade autônoma",
+      "description": "TELEFONE COMERCIAL",
+      "valueBrl": "3000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO UNICRED",
+      "valueBrl": "1428006,86"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BB CDB",
+      "valueBrl": "40520,35"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS DE CAPITAL DA UNICRED LITORAL E NORTE  CATARINENSE",
+      "valueBrl": "27203,28"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO",
+      "valueBrl": "67735,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "75% DE TERRENO",
+      "valueBrl": "26250,00"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "SULAMERICA CREDITO ATIVO FIRF CRPR LP",
+      "valueBrl": "168405,98"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "ARBOR GLOBAL - WARREN",
+      "valueBrl": "40000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 4997264.85,
+  "photoPath": "photos/4535584c-a124-4477-b2a7-c1e370fcc1bf.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "1c37f1aa-08e2-4237-a789-be4b0cb07433",
+  "fullName": "VAGNER VISOLI",
+  "ballotName": "VAGNER VISOLI",
+  "ballotNumber": "1410",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MISSÃO",
+    "name": "PARTIDO MISSÃO",
+    "number": "14"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "13/12/1980",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "ABELARDO LUZ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADMINISTRADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTA CAPITAL EMPRESA VAGNER VISOLI CNPJ/MF 17392149/0001-66",
+      "valueBrl": "30000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE BANCO DO BRASIL",
+      "valueBrl": "688,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOTE N 94 CONDOMINIO COSTA DO SOL CONDOMINIO CLUBE LOCALIZADO NA RUA PROJETADA H CIDADE DE BIGUACU B",
+      "valueBrl": "200000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "PARATI CL ANO FAB 1989 ANO MODELO 1989 PLACAABD 9901 SC COR MARROM",
+      "valueBrl": "8000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "FORD/BELINA PLACA MVL 5I74/TO CHASSI LB4FTM99117 COR BRANCA ANO FAB 1977 ANO MOD 1977",
+      "valueBrl": "6000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 244688.0,
+  "photoPath": "photos/1c37f1aa-08e2-4237-a789-be4b0cb07433.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

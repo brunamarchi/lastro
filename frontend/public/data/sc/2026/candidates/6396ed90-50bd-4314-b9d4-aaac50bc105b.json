@@ -1,0 +1,83 @@
+{
+  "id": "6396ed90-50bd-4314-b9d4-aaac50bc105b",
+  "fullName": "JANETE SUELI KRUEGER",
+  "ballotName": "JANETE KRUEGER",
+  "ballotNumber": "12102",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PDT",
+    "name": "PARTIDO DEMOCRÁTICO TRABALHISTA",
+    "number": "12"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "31/05/1976",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BLUMENAU"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ARQUITETO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "25% DE TERRENO LOCALIZADO EM PENHA",
+      "valueBrl": "62,50"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "SALDO EM CAIXA",
+      "valueBrl": "10000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "25% DE TERRENO LOCALIZADO EM PENHA",
+      "valueBrl": "329,81"
+    },
+    {
+      "type": "Terreno",
+      "description": "25% DE TERRENO LOCALIZADO EM PENHA",
+      "valueBrl": "969,55"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "BANCO DO BRASIL",
+      "valueBrl": "3934,62"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SOCIAL DA EMPRESA KRUEGER CONSTRUÇÃO ARQUITETURA E DECORAÇÃO LTDA",
+      "valueBrl": "6000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "50% DE TERRERO LOCALIZADO EM POMERODE",
+      "valueBrl": "37500,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 58796.48,
+  "photoPath": "photos/6396ed90-50bd-4314-b9d4-aaac50bc105b.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

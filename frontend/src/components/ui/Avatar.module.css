@@ -9,6 +9,11 @@
   user-select: none;
 }
 
+.photo {
+  object-fit: cover;
+  background-color: #e5e5e5;
+}
+
 .sm {
   width: 36px;
   height: 36px;

@@ -14,6 +14,13 @@ const REPO_NAME = "lastro";
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Espelha `basePath` pra código client-side que monta `src` de asset
+  // como string crua (ex.: foto de candidato) — ver src/lib/basePath.ts.
+  // Mesma fonte (`isGithubPagesBuild`/`REPO_NAME`) que `basePath` abaixo,
+  // então os dois nunca divergem.
+  env: {
+    NEXT_PUBLIC_BASE_PATH: isGithubPagesBuild ? `/${REPO_NAME}` : "",
+  },
   ...(isGithubPagesBuild
     ? {
         output: "export",

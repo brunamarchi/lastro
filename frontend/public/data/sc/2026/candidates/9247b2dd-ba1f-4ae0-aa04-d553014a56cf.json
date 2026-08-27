@@ -1,0 +1,208 @@
+{
+  "id": "9247b2dd-ba1f-4ae0-aa04-d553014a56cf",
+  "fullName": "IVAN NAATZ",
+  "ballotName": "IVAN NAATZ",
+  "ballotNumber": "22555",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "01/12/1966",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BLUMENAU"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DE CAPITAL SOCIAL DA COOP DE CRED VALE DO ITAJAÍ",
+      "valueBrl": "1,36"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO MAIS VAGA DE GARAGEM EM BLUMENAU/SC",
+      "valueBrl": "803539,40"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DE CAPITAL SOCIAL DA EMPRESA IVAN NAATZ ADVOGADOS ASSOCIADOS",
+      "valueBrl": "4950,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BANCO SAFRA S/A - SAF SOB MAX CIC RF SIMPLES",
+      "valueBrl": "162929,69"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO MAIS VAGA DE GARAGEM EM BLUMENAU/SC",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APTO NA PLANTA E SUAS RESPECTIVAS VAGAS DE GARAGEM EM ITAJAÍ/SC",
+      "valueBrl": "1530098,95"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO MAIS VAGA DE GARAGEM EM FLORIANÓPOLIS/SC",
+      "valueBrl": "327295,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO NA CIDADE DE PENHA/SC",
+      "valueBrl": "238000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO NA CIDADE DE PENHA/SC",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "UM TERRENO COM UMA CASA DE MADEIRA EM PENHA/SC",
+      "valueBrl": "15000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "BYD YUAN PLUS GL 2023/2024",
+      "valueBrl": "128554,96"
+    },
+    {
+      "type": "Sala ou conjunto",
+      "description": "SALA COMERCIAL EM BLUMENAU",
+      "valueBrl": "18000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DE CAPITAL SOCIAL DA EMPRESA AMAROK ADMIN DE BENS",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA CEF",
+      "valueBrl": "485,24"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DE CAPITAL SOCIAL DA EMPRESA NAATZ IFA ADMIN DE BENS LTDA",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BANCO DO BRASIL RENDA FÁCIL",
+      "valueBrl": "81032,41"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BANCO SAFRA - APLICAÇÃO EM RENDA FIXA",
+      "valueBrl": "5400,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA CORRENTE/INVESTIMENTO BANCO SAFRA",
+      "valueBrl": "81,63"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA CORRENTE JUNTO A COOP DE CRÉDITO VALE DO ITAJAI - VIACREDI",
+      "valueBrl": "1,07"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO SEM BENFEITORIAS EM PENHA/SC",
+      "valueBrl": "90000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "SALDO EM MOEDA CORRENTE NACIONAL",
+      "valueBrl": "553000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BANCO DO BRASIL RF REF DI PLUS AGIL",
+      "valueBrl": "40599,05"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "TOYOTA HILUX 2025",
+      "valueBrl": "256486,99"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BANCO DO BRASIL - CDB RENDA FÁCIL",
+      "valueBrl": "40812,81"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA CORRENTE CEF",
+      "valueBrl": "1663,49"
+    },
+    {
+      "type": "Apartamento",
+      "description": "03 APTOS MAIS RESPECTIVAS VAGAS DE GARAGEM ADQUIRIDOS EM PERMUTA POR TERRENO EM BLUMENAU/SC",
+      "valueBrl": "569850,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA CEF",
+      "valueBrl": "2124,53"
+    },
+    {
+      "type": "Galpão",
+      "description": "TERRENO SEM BENFEITORIAS, INICIADA EDIFICAÇÃO DE GALPÃO COMERCIAL/INDUSTRIAL EM PENHA/SC",
+      "valueBrl": "777326,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO NA CIDADE DE BLUMENAU/SC",
+      "valueBrl": "1121858,20"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO MAIS VAGA DE GARAGEM EM ITAJAÍ",
+      "valueBrl": "235000,00"
+    },
+    {
+      "type": "Sala ou conjunto",
+      "description": "SALA COMERCIAL 2 EM BLUMENAU/SC",
+      "valueBrl": "18000,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA CEF",
+      "valueBrl": "10231,78"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 7332322.56,
+  "photoPath": "photos/9247b2dd-ba1f-4ae0-aa04-d553014a56cf.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

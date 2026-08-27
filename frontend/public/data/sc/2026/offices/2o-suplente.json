@@ -4,67 +4,7 @@
   "uf": "SC",
   "candidates": [
     {
-      "id": "cdf47f1f-fe5a-4e9a-89fa-dcb9cf26743c",
-      "fullName": "BALDUINO RODRIGUES FERREIRA",
-      "ballotName": "BALDUINO RODRIGUES",
-      "ballotNumber": "222",
-      "officeSlug": "2o-suplente",
-      "officeName": "2º SUPLENTE",
-      "partyAcronym": "PL",
-      "uf": "SC"
-    },
-    {
-      "id": "07541319-06f6-4525-a3ec-e23bcc3b07a7",
-      "fullName": "ANDREY OTAVIO TOMAZI",
-      "ballotName": "ANDREY TOMAZI",
-      "ballotNumber": "221",
-      "officeSlug": "2o-suplente",
-      "officeName": "2º SUPLENTE",
-      "partyAcronym": "PL",
-      "uf": "SC"
-    },
-    {
-      "id": "51936511-803b-4b87-8bcc-11f5cf4562ec",
-      "fullName": "ENI JOSE VOLTOLINI",
-      "ballotName": "ENI VOLTOLINI",
-      "ballotNumber": "111",
-      "officeSlug": "2o-suplente",
-      "officeName": "2º SUPLENTE",
-      "partyAcronym": "PP",
-      "uf": "SC"
-    },
-    {
-      "id": "c757c419-1769-4344-8d77-a8fa8930e031",
-      "fullName": "GILBERTO SILVEIRA DOS SANTOS",
-      "ballotName": "GILBERTO SILVEIRA",
-      "ballotNumber": "290",
-      "officeSlug": "2o-suplente",
-      "officeName": "2º SUPLENTE",
-      "partyAcronym": "PCO",
-      "uf": "SC"
-    },
-    {
-      "id": "9ec91e2d-29e6-4e45-80b5-62e1ecb21958",
-      "fullName": "GENESIO MOISES SPILLERE",
-      "ballotName": "GENESIO SPILLERE",
-      "ballotNumber": "155",
-      "officeSlug": "2o-suplente",
-      "officeName": "2º SUPLENTE",
-      "partyAcronym": "PP",
-      "uf": "SC"
-    },
-    {
-      "id": "9f5efa19-498d-4e15-9028-e22ea2c0a525",
-      "fullName": "APARECIDA DA SILVA",
-      "ballotName": "CIDA DA SILVA",
-      "ballotNumber": "500",
-      "officeSlug": "2o-suplente",
-      "officeName": "2º SUPLENTE",
-      "partyAcronym": "PT",
-      "uf": "SC"
-    },
-    {
-      "id": "02dbb9f9-f873-4bfd-b2bc-aabb2a52970e",
+      "id": "aa0c3c9e-3e9f-42f2-b09e-7f3dc3b38063",
       "fullName": "DIEGO SANTOS VIEIRA",
       "ballotName": "DIEGO VIEIRA",
       "ballotNumber": "144",
@@ -74,47 +14,7 @@
       "uf": "SC"
     },
     {
-      "id": "63607000-c569-4c28-b49a-321d498d6cc3",
-      "fullName": "ADRIANA FARIAS PEREIRA",
-      "ballotName": "ADRIANA",
-      "ballotNumber": "160",
-      "officeSlug": "2o-suplente",
-      "officeName": "2º SUPLENTE",
-      "partyAcronym": "PSTU",
-      "uf": "SC"
-    },
-    {
-      "id": "bc204bdd-0724-4a75-a57e-7b2f2e2ef87e",
-      "fullName": "JEANN SOUZA LISBOA",
-      "ballotName": "JEANN LISBOA",
-      "ballotNumber": "250",
-      "officeSlug": "2o-suplente",
-      "officeName": "2º SUPLENTE",
-      "partyAcronym": "SOLIDARIEDADE",
-      "uf": "SC"
-    },
-    {
-      "id": "745e009b-03a3-4847-8540-ee2154748480",
-      "fullName": "JORGE LUIZ ADÃO",
-      "ballotName": "JORGE LUIZ ADÃO",
-      "ballotNumber": "800",
-      "officeSlug": "2o-suplente",
-      "officeName": "2º SUPLENTE",
-      "partyAcronym": "UP",
-      "uf": "SC"
-    },
-    {
-      "id": "64b00dca-2ff4-4be9-8ab6-8bbc3fd7321d",
-      "fullName": "FERNANDA KLITZKE",
-      "ballotName": "FERNANDA KLITZKE",
-      "ballotNumber": "133",
-      "officeSlug": "2o-suplente",
-      "officeName": "2º SUPLENTE",
-      "partyAcronym": "PT",
-      "uf": "SC"
-    },
-    {
-      "id": "837a35fb-ccbd-49d7-98dc-d6ad2aeb5182",
+      "id": "eb2e4e95-9f19-4c15-b6a3-7b5c8b05cd64",
       "fullName": "WAGNER LUIZ BETTO",
       "ballotName": "WAGNER BETTO",
       "ballotNumber": "161",
@@ -124,13 +24,113 @@
       "uf": "SC"
     },
     {
-      "id": "147440b2-c138-419b-9c4d-a32ee3e8fc0f",
+      "id": "2de1b9d9-3f5f-4cfd-aac5-31324c9d5474",
+      "fullName": "ADRIANA FARIAS PEREIRA",
+      "ballotName": "ADRIANA",
+      "ballotNumber": "160",
+      "officeSlug": "2o-suplente",
+      "officeName": "2º SUPLENTE",
+      "partyAcronym": "PSTU",
+      "uf": "SC"
+    },
+    {
+      "id": "00059bc1-cf3f-4f7c-9ec6-111bc6c07a9a",
+      "fullName": "GILBERTO SILVEIRA DOS SANTOS",
+      "ballotName": "GILBERTO SILVEIRA",
+      "ballotNumber": "290",
+      "officeSlug": "2o-suplente",
+      "officeName": "2º SUPLENTE",
+      "partyAcronym": "PCO",
+      "uf": "SC"
+    },
+    {
+      "id": "2ef1091d-1d6c-4ed8-9dff-c9d651c47265",
+      "fullName": "FERNANDA KLITZKE",
+      "ballotName": "FERNANDA KLITZKE",
+      "ballotNumber": "133",
+      "officeSlug": "2o-suplente",
+      "officeName": "2º SUPLENTE",
+      "partyAcronym": "PT",
+      "uf": "SC"
+    },
+    {
+      "id": "318f6e01-144e-46b0-96b4-d9bea64f9d74",
+      "fullName": "APARECIDA DA SILVA",
+      "ballotName": "CIDA DA SILVA",
+      "ballotNumber": "500",
+      "officeSlug": "2o-suplente",
+      "officeName": "2º SUPLENTE",
+      "partyAcronym": "PT",
+      "uf": "SC"
+    },
+    {
+      "id": "bac83f76-7c5c-4464-a755-d986578aa387",
       "fullName": "JÁCSON DA SILVA DOS SANTOS",
       "ballotName": "PROFESSOR JACSON",
       "ballotNumber": "808",
       "officeSlug": "2o-suplente",
       "officeName": "2º SUPLENTE",
       "partyAcronym": "UP",
+      "uf": "SC"
+    },
+    {
+      "id": "870750f3-bc91-42b1-a104-d99f32b66c40",
+      "fullName": "JORGE LUIZ ADÃO",
+      "ballotName": "JORGE LUIZ ADÃO",
+      "ballotNumber": "800",
+      "officeSlug": "2o-suplente",
+      "officeName": "2º SUPLENTE",
+      "partyAcronym": "UP",
+      "uf": "SC"
+    },
+    {
+      "id": "46a57e3b-56d4-4b53-b0cc-05b6c9600ce7",
+      "fullName": "ANDREY OTAVIO TOMAZI",
+      "ballotName": "ANDREY TOMAZI",
+      "ballotNumber": "221",
+      "officeSlug": "2o-suplente",
+      "officeName": "2º SUPLENTE",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "b22d43a3-098f-4f12-bd27-3baf6e437c7a",
+      "fullName": "BALDUINO RODRIGUES FERREIRA",
+      "ballotName": "BALDUINO RODRIGUES",
+      "ballotNumber": "222",
+      "officeSlug": "2o-suplente",
+      "officeName": "2º SUPLENTE",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "a6d1239f-1689-4db5-8e19-6d9824f47ffc",
+      "fullName": "GENESIO MOISES SPILLERE",
+      "ballotName": "GENESIO SPILLERE",
+      "ballotNumber": "155",
+      "officeSlug": "2o-suplente",
+      "officeName": "2º SUPLENTE",
+      "partyAcronym": "PP",
+      "uf": "SC"
+    },
+    {
+      "id": "dda29c0b-708a-4438-a90d-7c36b54b3c73",
+      "fullName": "ENI JOSE VOLTOLINI",
+      "ballotName": "ENI VOLTOLINI",
+      "ballotNumber": "111",
+      "officeSlug": "2o-suplente",
+      "officeName": "2º SUPLENTE",
+      "partyAcronym": "PP",
+      "uf": "SC"
+    },
+    {
+      "id": "38920ce6-85b0-4e50-83aa-156e3797f3d4",
+      "fullName": "JEANN SOUZA LISBOA",
+      "ballotName": "JEANN LISBOA",
+      "ballotNumber": "250",
+      "officeSlug": "2o-suplente",
+      "officeName": "2º SUPLENTE",
+      "partyAcronym": "SOLIDARIEDADE",
       "uf": "SC"
     }
   ]

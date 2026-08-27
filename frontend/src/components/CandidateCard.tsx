@@ -15,7 +15,12 @@ export function CandidateCard({ candidate }: CandidateCardProps) {
   return (
     <article className={styles.card}>
       <div className={styles.header}>
-        <Avatar initials={candidate.avatarInitials} color={candidate.avatarColor} name={candidate.name} />
+        <Avatar
+          initials={candidate.avatarInitials}
+          color={candidate.avatarColor}
+          name={candidate.name}
+          photoUrl={candidate.photoUrl}
+        />
         <div className={styles.identity}>
           <h3 className={styles.name}>{candidate.name}</h3>
           <p className={styles.meta}>

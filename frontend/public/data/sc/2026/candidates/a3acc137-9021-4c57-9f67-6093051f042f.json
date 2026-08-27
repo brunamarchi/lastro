@@ -1,0 +1,63 @@
+{
+  "id": "a3acc137-9021-4c57-9f67-6093051f042f",
+  "fullName": "HILDA CAROLINA DEOLA",
+  "ballotName": "HILDA DEOLA",
+  "ballotNumber": "12000",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PDT",
+    "name": "PARTIDO DEMOCRÁTICO TRABALHISTA",
+    "number": "12"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "25/09/1964",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BRUSQUE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "DINHEIRO EM CONTA CORRENTE",
+      "valueBrl": "4,16"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "DINHEIRO EM CONTA POUPANÇA",
+      "valueBrl": "1,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "BEM/DIREITO PERTENCENTE AO TITULAR SEM USUFRUTO",
+      "valueBrl": "7816,42"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 7821.58,
+  "photoPath": "photos/a3acc137-9021-4c57-9f67-6093051f042f.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

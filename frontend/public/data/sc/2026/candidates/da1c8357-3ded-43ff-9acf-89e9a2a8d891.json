@@ -1,0 +1,73 @@
+{
+  "id": "da1c8357-3ded-43ff-9acf-89e9a2a8d891",
+  "fullName": "TÚLIO TAVARES SANTOS",
+  "ballotName": "TULIO VETERINARIO",
+  "ballotNumber": "15022",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "18/02/1960",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "TIJUCAS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "VETERINÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outros bens imóveis",
+      "description": "BOX GARAGEM - TIJUCAS",
+      "valueBrl": "28158,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SOCIAL",
+      "valueBrl": "10000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PARTICIPAÇÃO SOCIETARIA",
+      "valueBrl": "700200,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "01 APTO - TIJUCAS",
+      "valueBrl": "178700,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1067058.0,
+  "photoPath": "photos/da1c8357-3ded-43ff-9acf-89e9a2a8d891.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

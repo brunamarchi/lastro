@@ -1,0 +1,93 @@
+{
+  "id": "f42cf342-856e-4491-a5d1-a273489f4df6",
+  "fullName": "FERNANDA DE SOUZA CORDOVA",
+  "ballotName": "FERNANDA CÓRDOVA",
+  "ballotNumber": "2201",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "17/02/1982",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "LAGES"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADMINISTRADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "50% TERRENO URBANO RUA ANGELA MAURINA CAMASSOLA (LAGES)",
+      "valueBrl": "33310,00"
+    },
+    {
+      "type": "Casa",
+      "description": "50% CASA DE ALVENARIA RUA ANGELA MAURINA CAMASSOLA (LAGES)",
+      "valueBrl": "45400,00"
+    },
+    {
+      "type": "Casa",
+      "description": "50% TERRENO COM CASA MISTA",
+      "valueBrl": "124900,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO COM CASA DE MADEIRA (EST. GERAL MATO ESCURO (PALMEIRA)",
+      "valueBrl": "50900,00"
+    },
+    {
+      "type": "Casa",
+      "description": "50% TERRENO COM ÁREA OCUPADA MATO ESCURO - PALMEIRA",
+      "valueBrl": "161700,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "APLICAÇÃO DE RENDA FIXA BANCO SICOOB CREDISSERRANA",
+      "valueBrl": "58591,19"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VW/T-CROSS SENSE TSI 2023/2023",
+      "valueBrl": "98490,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DINHEIRO EM ESPÉCIE",
+      "valueBrl": "98600,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CAPITAL SOCIAL SICOOB CREDISSERRANA",
+      "valueBrl": "557,15"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 672448.34,
+  "photoPath": "photos/f42cf342-856e-4491-a5d1-a273489f4df6.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "061e444c-db35-4542-a449-863d4a2938a3",
+  "fullName": "LAÍS PAGANELLI CHAUD",
+  "ballotName": "LAÍS CHAUD",
+  "ballotNumber": "80",
+  "office": {
+    "name": "GOVERNADOR",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "UP",
+    "name": "UNIDADE POPULAR",
+    "number": "80"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "27/03/1995",
+  "bornInMunicipality": {
+    "uf": "SP",
+    "municipality_name": "PIRACICABA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PSICÓLOGO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Caderneta de poupança",
+      "description": "VALOR REFENTE A CONTA POUPANÇA",
+      "valueBrl": "518,45"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 518.45,
+  "photoPath": "photos/061e444c-db35-4542-a449-863d4a2938a3.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

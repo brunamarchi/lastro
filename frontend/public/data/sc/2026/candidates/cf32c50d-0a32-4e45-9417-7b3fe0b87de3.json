@@ -1,0 +1,103 @@
+{
+  "id": "cf32c50d-0a32-4e45-9417-7b3fe0b87de3",
+  "fullName": "JORGE LUIZ KOCH",
+  "ballotName": "DELEGADO JORGE KOCH",
+  "ballotNumber": "15000",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "10/05/1957",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BRAÇO DO NORTE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "SERVIDOR PÚBLICO CIVIL APOSENTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "TITULO",
+      "valueBrl": "28729,60"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "IMOVEL EM PLANTA",
+      "valueBrl": "184613,08"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "116000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APTO EM ORLEANS",
+      "valueBrl": "127490,34"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "LCI",
+      "valueBrl": "197818,05"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB BB",
+      "valueBrl": "28599,72"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB",
+      "valueBrl": "99500,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DSIPONIVEL",
+      "valueBrl": "230000,00"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "VGBL",
+      "valueBrl": "149587,73"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "SALDO",
+      "valueBrl": "160000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RDB",
+      "valueBrl": "60894,57"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1383233.09,
+  "photoPath": "photos/cf32c50d-0a32-4e45-9417-7b3fe0b87de3.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "8e6617ec-5d4f-4a9e-9a57-e94da9c20d0e",
+  "fullName": "JUCEMAR CUSTÓDIO",
+  "ballotName": "JUCEMAR CUSTÓDIO (BUJÃO)",
+  "ballotNumber": "45222",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSDB",
+    "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
+    "number": "45"
+  },
+  "federation": {
+    "acronym": "PSDB/CIDADANIA",
+    "name": "FEDERAÇÃO PSDB CIDADANIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "27/12/1964",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "SOMBRIO"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "COMERCIANTE",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "2 LOTES NOVA BRASILIA",
+      "valueBrl": "1000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "AREA DE TERRA",
+      "valueBrl": "1000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2000.0,
+  "photoPath": "photos/8e6617ec-5d4f-4a9e-9a57-e94da9c20d0e.jpg",
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-27T18:36:17-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

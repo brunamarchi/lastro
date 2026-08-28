@@ -1,0 +1,172 @@
+{
+  "id": "1957f256-ae28-4aca-a8de-5907e26e1f10",
+  "fullName": "THIAGO AUGUSTO VIEIRA",
+  "ballotName": "THIAGO VIEIRA",
+  "ballotNumber": "20000",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "17/03/1982",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "POLICIAL MILITAR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outros bens imóveis",
+      "description": "IMÓVEL FINANCIADO",
+      "valueBrl": "1005764,60"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1005764.6,
+  "photoPath": "photos/1957f256-ae28-4aca-a8de-5907e26e1f10.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 1410.0,
+    "totalExpenseBrl": 1253.66,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 1410.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Diversas a especificar",
+        "totalBrl": 1249.0
+      },
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 4.16
+      },
+      {
+        "origem": "Encargos financeiros, taxas bancárias e/ou op. cartão de crédito",
+        "totalBrl": 0.5
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "5894df7da391b0a045bc8a079625cce5717f8bf4f79e2f9268fdc87ed9dd7ac1",
+        "type": "PF",
+        "name": "THIAGO AUGUSTO VIEIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1200.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "084b5b3bdd37c662e45fa25bcdb19c10039d91787de0b3fe5b8a5ec894c1a834",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 210.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "64439d9b464f2e799798dcdb7bb762ea58fe378b1ecec15b435a8296ead08e8d",
+        "type": "PJ",
+        "name": "JEAN RODRIGUES ESTAMPARIA",
+        "isCandidateOrParty": true,
+        "totalBrl": 900.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "084b5b3bdd37c662e45fa25bcdb19c10039d91787de0b3fe5b8a5ec894c1a834",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 353.16,
+        "transactionCount": 2
+      },
+      {
+        "supplierId": null,
+        "type": "PF",
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.5,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "cc8f02f2eb48af2600771499b6c6d58960fa40f3a6ab3328eb9e2dfb57d9dace",
+        "type": "PF",
+        "name": "GEDIAN MORAES CAFARO DA SILVA",
+        "amountBrl": 10.0,
+        "date": "20/08/2026"
+      },
+      {
+        "donorId": "67148c58b22c3276c6bb833c4d7a67596b9700e1024e58ec39c09992c9f1beb0",
+        "type": "PF",
+        "name": "CHARLES AUGUSTO DE LIMA",
+        "amountBrl": 50.0,
+        "date": "20/08/2026"
+      },
+      {
+        "donorId": "75055c43e491acd062ffb3fd307ee26cd06403543a0f4f70ddadeeacfdf2603c",
+        "type": "PF",
+        "name": "RODRIGO ZOTTI",
+        "amountBrl": 50.0,
+        "date": "20/08/2026"
+      },
+      {
+        "donorId": "e55d87cc53416b9df897d3fbebd9bfce3213166f0383e2d6716acf6743bd6e66",
+        "type": "PF",
+        "name": "MARCELO DE WALLAU DA SILVA",
+        "amountBrl": 50.0,
+        "date": "21/08/2026"
+      },
+      {
+        "donorId": "bca09af892c5dd8859aad3084c1e8609ecbe12997e6583c52a5e04c3be21cadf",
+        "type": "PF",
+        "name": "CLAUDEMIR ADELINO RONNING",
+        "amountBrl": 50.0,
+        "date": "21/08/2026"
+      }
+    ],
+    "recordCount": 12
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

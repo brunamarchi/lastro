@@ -1,0 +1,148 @@
+{
+  "id": "9e1bfe00-5ba6-429a-b77f-a439e41bfb0b",
+  "fullName": "FABIANA DA SILVA",
+  "ballotName": "FABI DA EDUCAÇÃO",
+  "ballotNumber": "23456",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "CIDADANIA",
+    "name": "CIDADANIA",
+    "number": "23"
+  },
+  "federation": {
+    "acronym": "PSDB/CIDADANIA",
+    "name": "FEDERAÇÃO PSDB CIDADANIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "18/06/1980",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DONA DE CASA",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Caderneta de poupança",
+      "description": "CEF",
+      "valueBrl": "3295,55"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE",
+      "valueBrl": "312,95"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 3608.5,
+  "photoPath": "photos/9e1bfe00-5ba6-429a-b77f-a439e41bfb0b.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 10000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "91ab2d4855dff726ff8e93f31728007fff4ddfc05b5807490de2019be69a22aa",
+        "type": "PJ",
+        "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "656cb23023345912b9f88c40d809f0b14e34e74240eee7bcb57960def26af6c6",
+        "type": "PF",
+        "name": "RODRIGO TADEU PIMENTA DE OLIVEIRA",
+        "amountBrl": 1000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "8bd7ceb3291cc84d58d797f2c94077ad30f790e6c1b74fc67f216345f1f38155",
+        "type": "PF",
+        "name": "CLAIR DONZELLI DA SILVA",
+        "amountBrl": 1000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "6ad58627dbfdc463a4630f79a32edf8038e270276e75328c633b1009ed782e4f",
+        "type": "PF",
+        "name": "FELIPE SCHMITZ DA SILVA",
+        "amountBrl": 3000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "5c7968fa0d1e0ebad48c8c2babf189dfea9d836009884b19590a8b4a5e6b347b",
+        "type": "PF",
+        "name": "LUIZ CARLOS BAZOTTI",
+        "amountBrl": 1000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "2402352e23cf16043ec5306239f57a4e7bb1b955dce90e551ba9d48de009796c",
+        "type": "PF",
+        "name": "CARMEN LUCIA MASSULINI ACOSTA",
+        "amountBrl": 4000.0,
+        "date": "24/08/2026"
+      }
+    ],
+    "recordCount": 7
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

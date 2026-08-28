@@ -1,0 +1,78 @@
+{
+  "id": "f8f96ace-3fc3-47db-8ef4-a14a7e7b5855",
+  "fullName": "IARA ROSANA HAUSMANN O LOUGHLIN",
+  "ballotName": "IARA HAUSMANN",
+  "ballotNumber": "20122",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "30/09/1975",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BLUMENAU"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "TERRENO E EDIFICAÇÃO LOCALIZADO NO LOTEAMENTO VILAMAR, ITAJUBA, BARRA VELHA/SC",
+      "valueBrl": "188704,19"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM BLUMENAU/SC",
+      "valueBrl": "334674,24"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "HYUNDAI TUCSON 2018/2019",
+      "valueBrl": "115000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 638378.43,
+  "photoPath": "photos/f8f96ace-3fc3-47db-8ef4-a14a7e7b5855.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "17506695-09cf-4e3c-95da-2a74f6e4c70b",
+  "fullName": "EMILY ROSANE PEREIRA",
+  "ballotName": "POLICIAL EMILY PEREIRA",
+  "ballotNumber": "44047",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "UNIÃO",
+    "name": "UNIÃO BRASIL",
+    "number": "44"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "28/12/1989",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "SÃO FRANCISCO DO SUL"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "POLICIAL MILITAR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [],
+  "totalDeclaredAssetsBrl": 0.0,
+  "photoPath": "photos/17506695-09cf-4e3c-95da-2a74f6e4c70b.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 500.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 500.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "fe6dea6c926ca0d03b105d42be6e0fffaf56faab7493944eaf52d01308f3c164",
+        "type": "PF",
+        "name": "EMILY ROSANE PEREIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 500.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

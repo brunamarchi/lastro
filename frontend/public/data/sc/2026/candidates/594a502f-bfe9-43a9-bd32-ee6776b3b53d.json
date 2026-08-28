@@ -1,0 +1,246 @@
+{
+  "id": "594a502f-bfe9-43a9-bd32-ee6776b3b53d",
+  "fullName": "FELIPPE LUIZ COLLACO",
+  "ballotName": "PEPÊ COLLAÇO",
+  "ballotNumber": "11223",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PP",
+    "name": "PROGRESSISTAS",
+    "number": "11"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "13/07/1978",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "TUBARÃO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DEPUTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "TERRENO URBANO ¿ RUA JOSÉ ELIAS ANSELMO, BAIRRO RECIFE, TUBARÃO-SC",
+      "valueBrl": "100000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO N. 301 (5. ANDAR) ¿ EDIFÍCIO RESIDENCIAL ANCORADOURO",
+      "valueBrl": "535000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "Toyota Corolla Cross XRE 20 (Ano/Modelo 2021/2022) ",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "MMC Eclipse Cross HPE (Ano/Modelo 2022/2023)",
+      "valueBrl": "122489,33"
+    },
+    {
+      "type": "Construção",
+      "description": "Construção em andamento ¿ Casa em alvenaria unifamiliar (300 m²), Rua José Elias Anselmo, Bairro Recife, Tubarão-SC",
+      "valueBrl": "445987,54"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "Saldo Aplicação Banco Itaú ¿ RDB / CDB ",
+      "valueBrl": "320306,98"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "Participação no Capital Social ¿ Belvedere Construções SPE Ltda",
+      "valueBrl": "730000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "Participação no Capital Social ¿ Positano Empreendimentos Imobiliários Ltda",
+      "valueBrl": "161500,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "Itaú ¿ Debêntures Incentivadas Pós-Fixado",
+      "valueBrl": "40001,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "Letras de Crédito do Agronegócio (LCA) ",
+      "valueBrl": "13000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "Letras de Crédito Imobiliário (LCI)",
+      "valueBrl": "38000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "Fração ideal de 50% de Imóvel ¿ Matrícula n. 52.108 do 2. Ofício de Registro de Imóveis de Tubarão-SC",
+      "valueBrl": "161000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "Saldo em Moeda Corrente Nacional (Dinheiro em Espécie)",
+      "valueBrl": "125000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2942284.85,
+  "photoPath": "photos/594a502f-bfe9-43a9-bd32-ee6776b3b53d.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 54000.0,
+    "totalExpenseBrl": 2000.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 54000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 2000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "af8c4b612bbf82153be1462fe1e86c500a1add689beea1ecd9def6265af9b959",
+        "type": "PF",
+        "name": "CAMILA MARTELO GIOVANELLI GASPAR",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "d8f1885016a439876c7f43d8d250f33550ea745f0458fc43759902950dd9d1f0",
+        "type": "PF",
+        "name": "LUIZ ALBERTO BARBOSA LEAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "054b7c49d7a96b84d89c5b9c5305472b1b8207dd302cbef36fa3e74d1b84b5cc",
+        "type": "PF",
+        "name": "ALEXANDRE PEIXOTO LANDIM",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "8c4c4a9ef0d096f95b3b148422bec51dfd672aba7c5e083dd8194e6e6e9fcc90",
+        "type": "PF",
+        "name": "PEDRO ALVES IZE",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "506a38b66f9bdfc5a4f8bde87c3783230af0ed2c3e86e51576be139f98247f03",
+        "type": "PF",
+        "name": "FERNANDO CABERLON GEISSLER",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "4dbb0cf291ffa6d6209565e134b449c3221a444ab361ec254d636b614f38c0de",
+        "type": "PF",
+        "name": "CLAUDIO WILIAM AMOEDO GUIMARAES",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "720b98cd5f5f7af28e06182dfb2ed9549106146e50b0987c2d5fe14d887de95f",
+        "type": "PF",
+        "name": "GABRIELA DIAS KOLLER",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "6be8aa6c74f8e4f4e613fff2a57ab45b0d574283ae64cea60d646086ba5ae8a2",
+        "type": "PF",
+        "name": "GUILHERME GIOVANELLI GASPAR",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "3c141094769eb758c420c02781eb9a4a719225397e037f92f971fdc742a2c913",
+        "type": "PF",
+        "name": "FELIPPE LUIZ COLLACO",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "ef354aa81c8ff3545ec7d709efdd3e03c9a8829ff89960096e9ac28613a644ea",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 10
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PP",
+          "name": "PROGRESSISTAS"
+        },
+        "ballotNumber": "11223",
+        "electionResult": {
+          "tse_code": "3",
+          "description": "ELEITO POR MÉDIA",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

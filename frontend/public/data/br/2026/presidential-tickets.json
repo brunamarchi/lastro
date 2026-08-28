@@ -2,7 +2,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+    "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
     "datasetHash": {
       "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
       "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -27,7 +27,7 @@
         "name": "BRASIL PRONTO PRA MAIS"
       },
       "president": {
-        "id": "e631a6eb-4d7e-41ae-afe8-a87835461e17",
+        "id": "9516d671-1e3c-4f2f-bcc4-9fe70e8e42a3",
         "fullName": "LUIZ INÁCIO LULA DA SILVA",
         "ballotName": "LULA",
         "ballotNumber": "13",
@@ -153,7 +153,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 4775650.64,
-        "photoPath": "photos/e631a6eb-4d7e-41ae-afe8-a87835461e17.jpg",
+        "photoPath": "photos/9516d671-1e3c-4f2f-bcc4-9fe70e8e42a3.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -172,7 +172,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -183,7 +183,7 @@
         }
       },
       "vicePresident": {
-        "id": "86efc0ae-d1ce-4a15-a210-e6ab91bc51fe",
+        "id": "dcb4a16a-d102-4d12-8d87-18f161891b93",
         "fullName": "GERALDO JOSE RODRIGUES ALCKMIN FILHO",
         "ballotName": "GERALDO ALCKMIN",
         "ballotNumber": "13",
@@ -215,16 +215,6 @@
         },
         "declaredAssets": [
           {
-            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
-            "description": "BANCO DO BRASIL - LCA",
-            "valueBrl": "161000,00"
-          },
-          {
-            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
-            "description": "SANTANDER CENTRUM DI",
-            "valueBrl": "218147,34"
-          },
-          {
             "type": "Terreno",
             "description": "TERRENO NO BAIRRO DE TETEQUERA EM PINDAMONHAGABA",
             "valueBrl": "110959,51"
@@ -233,6 +223,16 @@
             "type": "Casa",
             "description": "CASA EM PINDAMONHAGABA",
             "valueBrl": "52822,98"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "BANCO DO BRASIL - LCA",
+            "valueBrl": "161000,00"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "SANTANDER CENTRUM DI",
+            "valueBrl": "218147,34"
           },
           {
             "type": "Terreno",
@@ -326,7 +326,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 3291457.41,
-        "photoPath": "photos/86efc0ae-d1ce-4a15-a210-e6ab91bc51fe.jpg",
+        "photoPath": "photos/dcb4a16a-d102-4d12-8d87-18f161891b93.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -345,7 +345,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -368,7 +368,7 @@
         "name": "PARTIDO ISOLADO"
       },
       "president": {
-        "id": "173c703a-a4ca-4e0c-ad4e-741240cc0be5",
+        "id": "cec000e2-dee9-419b-966c-c69d8ed4d926",
         "fullName": "RENAN ANTONIO FERREIRA DOS SANTOS",
         "ballotName": "RENAN SANTOS",
         "ballotNumber": "14",
@@ -421,7 +421,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 795089.0,
-        "photoPath": "photos/173c703a-a4ca-4e0c-ad4e-741240cc0be5.jpg",
+        "photoPath": "photos/cec000e2-dee9-419b-966c-c69d8ed4d926.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -440,7 +440,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -451,7 +451,7 @@
         }
       },
       "vicePresident": {
-        "id": "457d27a6-5795-42ab-872f-7cfa01636536",
+        "id": "d7142268-e341-4a4e-951f-e3374efe8819",
         "fullName": "AROLDO MEDINA",
         "ballotName": "CORONEL MEDINA",
         "ballotNumber": "14",
@@ -519,7 +519,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 1591000.0,
-        "photoPath": "photos/457d27a6-5795-42ab-872f-7cfa01636536.jpg",
+        "photoPath": "photos/d7142268-e341-4a4e-951f-e3374efe8819.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -538,7 +538,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -561,7 +561,7 @@
         "name": "PARTIDO ISOLADO"
       },
       "president": {
-        "id": "16621883-ebf6-4cff-a466-1a6f7ce81775",
+        "id": "e94e1786-3583-42bb-9991-569b23aacce6",
         "fullName": "HERTZ DA CONCEICAO DIAS",
         "ballotName": "HERTZ DIAS",
         "ballotNumber": "16",
@@ -593,7 +593,7 @@
         },
         "declaredAssets": [],
         "totalDeclaredAssetsBrl": 0.0,
-        "photoPath": "photos/16621883-ebf6-4cff-a466-1a6f7ce81775.jpg",
+        "photoPath": "photos/e94e1786-3583-42bb-9991-569b23aacce6.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -612,7 +612,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -623,7 +623,7 @@
         }
       },
       "vicePresident": {
-        "id": "59823cc5-e5ff-40b9-b3e9-be91b471f2de",
+        "id": "f9c2eea5-0e3f-40e6-b01f-c221582dd9ef",
         "fullName": "VANESSA PORTUGAL BARBOSA",
         "ballotName": "VANESSA PORTUGAL",
         "ballotNumber": "16",
@@ -666,7 +666,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 280000.0,
-        "photoPath": "photos/59823cc5-e5ff-40b9-b3e9-be91b471f2de.jpg",
+        "photoPath": "photos/f9c2eea5-0e3f-40e6-b01f-c221582dd9ef.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -685,7 +685,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -708,7 +708,7 @@
         "name": "PARTIDO ISOLADO"
       },
       "president": {
-        "id": "df4044fe-4554-415b-aada-ced0ae26f43c",
+        "id": "16a7dcbd-96cd-4e67-a26c-ace89a0be0bd",
         "fullName": "EDMILSON SILVA COSTA",
         "ballotName": "EDMILSON COSTA",
         "ballotNumber": "21",
@@ -761,7 +761,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 454485.68,
-        "photoPath": "photos/df4044fe-4554-415b-aada-ced0ae26f43c.jpg",
+        "photoPath": "photos/16a7dcbd-96cd-4e67-a26c-ace89a0be0bd.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -780,7 +780,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -791,7 +791,7 @@
         }
       },
       "vicePresident": {
-        "id": "bb145f70-2295-4ca9-a30e-b011a20260d0",
+        "id": "0b50f61f-7c25-463d-8335-74f5d944e7b1",
         "fullName": "CLEUSA DOS SANTOS",
         "ballotName": "CLEUSA SANTOS",
         "ballotNumber": "21",
@@ -859,7 +859,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 1793166.06,
-        "photoPath": "photos/bb145f70-2295-4ca9-a30e-b011a20260d0.jpg",
+        "photoPath": "photos/0b50f61f-7c25-463d-8335-74f5d944e7b1.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -878,7 +878,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -901,7 +901,7 @@
         "name": "PARTIDO ISOLADO"
       },
       "president": {
-        "id": "e52525cc-8213-4140-9061-4a3ef2ecb3cb",
+        "id": "9ade3f9f-4fdf-4398-8d65-7a81ce2fa75d",
         "fullName": "FLAVIO NANTES BOLSONARO",
         "ballotName": "FLAVIO BOLSONARO",
         "ballotNumber": "22",
@@ -979,7 +979,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 8186555.83,
-        "photoPath": "photos/e52525cc-8213-4140-9061-4a3ef2ecb3cb.jpg",
+        "photoPath": "photos/9ade3f9f-4fdf-4398-8d65-7a81ce2fa75d.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -998,7 +998,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -1009,7 +1009,7 @@
         }
       },
       "vicePresident": {
-        "id": "5bc476fb-9ec0-4f09-a68d-185caf12b2ca",
+        "id": "7dd7d91d-1c91-459c-bd3a-2ec1212ee124",
         "fullName": "ALFREDO GASPAR DE MENDONÇA NETO",
         "ballotName": "ALFREDO GASPAR",
         "ballotNumber": "22",
@@ -1097,7 +1097,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 564666.16,
-        "photoPath": "photos/5bc476fb-9ec0-4f09-a68d-185caf12b2ca.jpg",
+        "photoPath": "photos/7dd7d91d-1c91-459c-bd3a-2ec1212ee124.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -1116,7 +1116,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -1139,7 +1139,7 @@
         "name": "PARTIDO ISOLADO"
       },
       "president": {
-        "id": "e0206e7b-3426-4ee9-85da-6e235a7147fd",
+        "id": "0ab4c4e6-11e6-4ff5-adeb-39b2e39b38f7",
         "fullName": "CLARIANA ZACARKIM BARAO",
         "ballotName": "CLARIANA BARAO",
         "ballotNumber": "27",
@@ -1207,7 +1207,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 1820760.17,
-        "photoPath": "photos/e0206e7b-3426-4ee9-85da-6e235a7147fd.jpg",
+        "photoPath": "photos/0ab4c4e6-11e6-4ff5-adeb-39b2e39b38f7.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -1226,7 +1226,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -1237,7 +1237,7 @@
         }
       },
       "vicePresident": {
-        "id": "6650a1df-eea1-4522-9b5b-60da5d32e04a",
+        "id": "2a3bc1a9-6558-4fbd-9c4d-c89e09bbd345",
         "fullName": "FABIANA CRISTINA TAVARES TORQUATO",
         "ballotName": "FABIANA TORQUATO",
         "ballotNumber": "27",
@@ -1270,6 +1270,11 @@
         "declaredAssets": [
           {
             "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "FIAT TORO",
+            "valueBrl": "84000,00"
+          },
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
             "description": "MOTO HONDA NTR 160",
             "valueBrl": "15000,00"
           },
@@ -1282,15 +1287,10 @@
             "type": "Apartamento",
             "description": "APARTAMENTO EM BRASILIA - DF",
             "valueBrl": "874166,80"
-          },
-          {
-            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
-            "description": "FIAT TORO",
-            "valueBrl": "84000,00"
           }
         ],
         "totalDeclaredAssetsBrl": 2223427.91,
-        "photoPath": "photos/6650a1df-eea1-4522-9b5b-60da5d32e04a.jpg",
+        "photoPath": "photos/2a3bc1a9-6558-4fbd-9c4d-c89e09bbd345.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -1309,7 +1309,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -1332,7 +1332,7 @@
         "name": "PARTIDO ISOLADO"
       },
       "president": {
-        "id": "d9548451-681a-4000-bbc9-8b35d5a47a14",
+        "id": "95e99454-1d15-4058-9d4f-df18ced84fa4",
         "fullName": "PABLO HENRIQUE COSTA MARCAL",
         "ballotName": "PABLO MARÇAL",
         "ballotNumber": "28",
@@ -1580,7 +1580,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 149986151.74,
-        "photoPath": "photos/d9548451-681a-4000-bbc9-8b35d5a47a14.jpg",
+        "photoPath": "photos/95e99454-1d15-4058-9d4f-df18ced84fa4.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -1599,7 +1599,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -1610,7 +1610,7 @@
         }
       },
       "vicePresident": {
-        "id": "74aaff04-0f95-48b2-809d-b97fb7ea9e8b",
+        "id": "3fcb41f2-fa1e-473c-812d-0dd9500498f0",
         "fullName": "LEONARDO ALVES DE ARAUJO",
         "ballotName": "LEONARDO AVALANCHE",
         "ballotNumber": "28",
@@ -1678,7 +1678,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 495224296.0,
-        "photoPath": "photos/74aaff04-0f95-48b2-809d-b97fb7ea9e8b.jpg",
+        "photoPath": "photos/3fcb41f2-fa1e-473c-812d-0dd9500498f0.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -1697,7 +1697,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -1720,7 +1720,7 @@
         "name": "PARTIDO ISOLADO"
       },
       "president": {
-        "id": "4bf26716-531c-4ab6-a510-115471dc8e8f",
+        "id": "11b2d1a2-9b71-4cde-b570-942a9a97a2d8",
         "fullName": "RUI COSTA PIMENTA",
         "ballotName": "RUI COSTA PIMENTA",
         "ballotNumber": "29",
@@ -1752,7 +1752,7 @@
         },
         "declaredAssets": [],
         "totalDeclaredAssetsBrl": 0.0,
-        "photoPath": "photos/4bf26716-531c-4ab6-a510-115471dc8e8f.jpg",
+        "photoPath": "photos/11b2d1a2-9b71-4cde-b570-942a9a97a2d8.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -1771,7 +1771,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -1782,7 +1782,7 @@
         }
       },
       "vicePresident": {
-        "id": "bd7e581c-ddc6-4a20-91d6-6d1caf5f046c",
+        "id": "cb03bdf1-b9d1-4d43-bf21-9f12d52bc209",
         "fullName": "ANTONIO CARLOS SILVA",
         "ballotName": "ANTÔNIO CARLOS",
         "ballotNumber": "29",
@@ -1825,7 +1825,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 110000.0,
-        "photoPath": "photos/bd7e581c-ddc6-4a20-91d6-6d1caf5f046c.jpg",
+        "photoPath": "photos/cb03bdf1-b9d1-4d43-bf21-9f12d52bc209.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -1844,7 +1844,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -1867,7 +1867,7 @@
         "name": "PARTIDO ISOLADO"
       },
       "president": {
-        "id": "b8fa2214-47f0-410f-bff9-c39f4b4021f4",
+        "id": "e0610c36-cdff-40ef-9bab-037b972d1595",
         "fullName": "ROMEU ZEMA NETO",
         "ballotName": "ZEMA",
         "ballotNumber": "30",
@@ -1898,51 +1898,6 @@
           "pending_determination": true
         },
         "declaredAssets": [
-          {
-            "type": "Depósito bancário em conta corrente no País",
-            "description": "CONTA CORRENTE EM COOPERATIVA",
-            "valueBrl": "9848,34"
-          },
-          {
-            "type": "Fundos: Ações, Mútuos de Privatização, Invest. Empresas Emergentes, Invest.Participação e Invest. Índice Mercado",
-            "description": "FUNDO DE INVESTIMENTO MULTIMERCADO",
-            "valueBrl": "56218194,15"
-          },
-          {
-            "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
-            "description": "FUNDO DE INVESTIMENTO RENDA FIXA",
-            "valueBrl": "362,56"
-          },
-          {
-            "type": "Quotas ou quinhões de capital",
-            "description": "QUOTAS EM COOPERATIVA DE CRÉDITO",
-            "valueBrl": "393000,00"
-          },
-          {
-            "type": "Quotas ou quinhões de capital",
-            "description": "QUOTAS OU QUINHÕES DE CAPITAL",
-            "valueBrl": "3959,16"
-          },
-          {
-            "type": "Terreno",
-            "description": "TERRENO RECEBIDO EM DOAÇÃO",
-            "valueBrl": "70000,00"
-          },
-          {
-            "type": "Quotas ou quinhões de capital",
-            "description": "PARTICIPAÇÃO EM HOLDING FAMILIAR",
-            "valueBrl": "94498898,00"
-          },
-          {
-            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
-            "description": "FUNDO DE INVESTIMENTO RENDA FIXA",
-            "valueBrl": "4306,56"
-          },
-          {
-            "type": "Fundos: Ações, Mútuos de Privatização, Invest. Empresas Emergentes, Invest.Participação e Invest. Índice Mercado",
-            "description": "FUNDO DE INVESTIMENTO EM COTAS",
-            "valueBrl": "397866,26"
-          },
           {
             "type": "Quotas ou quinhões de capital",
             "description": "PARTICIPAÇÃO EM SEGURADORA",
@@ -1987,10 +1942,55 @@
             "type": "Caderneta de poupança",
             "description": "POUPANÇA BANCÁRIA",
             "valueBrl": "119,02"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "CONTA CORRENTE EM COOPERATIVA",
+            "valueBrl": "9848,34"
+          },
+          {
+            "type": "Fundos: Ações, Mútuos de Privatização, Invest. Empresas Emergentes, Invest.Participação e Invest. Índice Mercado",
+            "description": "FUNDO DE INVESTIMENTO MULTIMERCADO",
+            "valueBrl": "56218194,15"
+          },
+          {
+            "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+            "description": "FUNDO DE INVESTIMENTO RENDA FIXA",
+            "valueBrl": "362,56"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "QUOTAS EM COOPERATIVA DE CRÉDITO",
+            "valueBrl": "393000,00"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "QUOTAS OU QUINHÕES DE CAPITAL",
+            "valueBrl": "3959,16"
+          },
+          {
+            "type": "Terreno",
+            "description": "TERRENO RECEBIDO EM DOAÇÃO",
+            "valueBrl": "70000,00"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "PARTICIPAÇÃO EM HOLDING FAMILIAR",
+            "valueBrl": "94498898,00"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "FUNDO DE INVESTIMENTO RENDA FIXA",
+            "valueBrl": "4306,56"
+          },
+          {
+            "type": "Fundos: Ações, Mútuos de Privatização, Invest. Empresas Emergentes, Invest.Participação e Invest. Índice Mercado",
+            "description": "FUNDO DE INVESTIMENTO EM COTAS",
+            "valueBrl": "397866,26"
           }
         ],
         "totalDeclaredAssetsBrl": 178707610.09,
-        "photoPath": "photos/b8fa2214-47f0-410f-bff9-c39f4b4021f4.jpg",
+        "photoPath": "photos/e0610c36-cdff-40ef-9bab-037b972d1595.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -2009,7 +2009,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -2020,7 +2020,7 @@
         }
       },
       "vicePresident": {
-        "id": "d2d55804-c436-4dac-9505-bf6aa975ec72",
+        "id": "67cf17c9-7e06-49ad-a6ca-58e98d675a6b",
         "fullName": "LUIS EDUARDO GRANGEIRO GIRÃO",
         "ballotName": "EDUARDO GIRÃO",
         "ballotNumber": "30",
@@ -2303,7 +2303,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 34117202.51,
-        "photoPath": "photos/d2d55804-c436-4dac-9505-bf6aa975ec72.jpg",
+        "photoPath": "photos/67cf17c9-7e06-49ad-a6ca-58e98d675a6b.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -2322,7 +2322,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -2345,7 +2345,7 @@
         "name": "PARTIDO ISOLADO"
       },
       "president": {
-        "id": "d8d8b546-2bd9-44c4-91de-cd6697aafae3",
+        "id": "2feb66fd-dd3d-4d94-a31d-3610a7621243",
         "fullName": "WILSON GRASSI JUNIOR",
         "ballotName": "VETERINÁRIO WILSON GRASSI",
         "ballotNumber": "35",
@@ -2383,7 +2383,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 50000000.0,
-        "photoPath": "photos/d8d8b546-2bd9-44c4-91de-cd6697aafae3.jpg",
+        "photoPath": "photos/2feb66fd-dd3d-4d94-a31d-3610a7621243.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -2402,7 +2402,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -2413,7 +2413,7 @@
         }
       },
       "vicePresident": {
-        "id": "05570e54-5662-4c2a-9c9b-c5dfd7a2ba28",
+        "id": "8f1e898b-1523-4988-84ed-57290f01df18",
         "fullName": "SUÊD HAIDAR NOGUEIRA",
         "ballotName": "SUÊD HAIDAR",
         "ballotNumber": "35",
@@ -2461,7 +2461,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 460000.0,
-        "photoPath": "photos/05570e54-5662-4c2a-9c9b-c5dfd7a2ba28.jpg",
+        "photoPath": "photos/8f1e898b-1523-4988-84ed-57290f01df18.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -2480,7 +2480,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -2503,7 +2503,7 @@
         "name": "PARTIDO ISOLADO"
       },
       "president": {
-        "id": "7ed2d2e1-d644-4604-b0bc-18003613773a",
+        "id": "cbd78ef3-57a6-41d7-933d-49d34129228b",
         "fullName": "RONALDO RAMOS CAIADO",
         "ballotName": "RONALDO CAIADO",
         "ballotNumber": "55",
@@ -2606,7 +2606,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 52557930.98,
-        "photoPath": "photos/7ed2d2e1-d644-4604-b0bc-18003613773a.jpg",
+        "photoPath": "photos/cbd78ef3-57a6-41d7-933d-49d34129228b.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -2625,7 +2625,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -2636,7 +2636,7 @@
         }
       },
       "vicePresident": {
-        "id": "8fa7d8d4-8093-4b86-a8d5-ef2be6632f2a",
+        "id": "8a0657b0-4c27-4b0e-8e81-cbe413fb78a1",
         "fullName": "GILBERTO KASSAB",
         "ballotName": "GILBERTO KASSAB",
         "ballotNumber": "55",
@@ -2689,7 +2689,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 20994349.0,
-        "photoPath": "photos/8fa7d8d4-8093-4b86-a8d5-ef2be6632f2a.jpg",
+        "photoPath": "photos/8a0657b0-4c27-4b0e-8e81-cbe413fb78a1.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -2708,7 +2708,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -2731,7 +2731,7 @@
         "name": "PARTIDO ISOLADO"
       },
       "president": {
-        "id": "9a666e10-6bd2-44bb-a36b-bd0332dd623f",
+        "id": "19fe6606-fc1f-45dd-8cd3-c8094024a989",
         "fullName": "AUGUSTO JORGE CURY",
         "ballotName": "ESCRITOR AUGUSTO CURY",
         "ballotNumber": "70",
@@ -2762,6 +2762,11 @@
           "pending_determination": true
         },
         "declaredAssets": [
+          {
+            "type": "Outros bens imóveis",
+            "description": "FAZENDA SERRA BRANCA",
+            "valueBrl": "14535,70"
+          },
           {
             "type": "Outros créditos e poupança vinculados",
             "description": "CRÉDITOS EM TRÂNSITO",
@@ -2881,11 +2886,6 @@
             "type": "Casa",
             "description": "18,25% DE IMÓVEL",
             "valueBrl": "26597,48"
-          },
-          {
-            "type": "Outros bens imóveis",
-            "description": "FAZENDA SERRA BRANCA",
-            "valueBrl": "14535,70"
           },
           {
             "type": "Outros bens móveis",
@@ -3044,7 +3044,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 242281162.52,
-        "photoPath": "photos/9a666e10-6bd2-44bb-a36b-bd0332dd623f.jpg",
+        "photoPath": "photos/19fe6606-fc1f-45dd-8cd3-c8094024a989.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -3063,7 +3063,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -3074,7 +3074,7 @@
         }
       },
       "vicePresident": {
-        "id": "ca64679f-0b12-4259-84fe-365434016f27",
+        "id": "173a939e-9b62-4ff2-8a17-5a3a20488fff",
         "fullName": "JULIO CESAR DELGADO",
         "ballotName": "JÚLIO DELGADO",
         "ballotNumber": "70",
@@ -3106,6 +3106,11 @@
         },
         "declaredAssets": [
           {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "VEÍCULO AUTOMOTOR TERRESTRE: AUTOMÓVEL",
+            "valueBrl": "120000,00"
+          },
+          {
             "type": "Apartamento",
             "description": "IMÓVEL BELO HORIZONTE",
             "valueBrl": "1500000,00"
@@ -3119,15 +3124,10 @@
             "type": "Casa",
             "description": "IMÓVEL OURO PRETO",
             "valueBrl": "1500000,00"
-          },
-          {
-            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
-            "description": "VEÍCULO AUTOMOTOR TERRESTRE: AUTOMÓVEL",
-            "valueBrl": "120000,00"
           }
         ],
         "totalDeclaredAssetsBrl": 3520000.0,
-        "photoPath": "photos/ca64679f-0b12-4259-84fe-365434016f27.jpg",
+        "photoPath": "photos/173a939e-9b62-4ff2-8a17-5a3a20488fff.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -3146,7 +3146,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -3169,7 +3169,7 @@
         "name": "PARTIDO ISOLADO"
       },
       "president": {
-        "id": "60c17438-e8d2-4671-b95e-e853e936cbc3",
+        "id": "2d3c7020-b9fc-418b-9ee7-8672effb28d8",
         "fullName": "SAMARA MARTINS DA SILVA FEITOSA",
         "ballotName": "SAMARA",
         "ballotNumber": "80",
@@ -3212,7 +3212,7 @@
           }
         ],
         "totalDeclaredAssetsBrl": 33000.0,
-        "photoPath": "photos/60c17438-e8d2-4671-b95e-e853e936cbc3.jpg",
+        "photoPath": "photos/2d3c7020-b9fc-418b-9ee7-8672effb28d8.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -3231,7 +3231,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
@@ -3242,7 +3242,7 @@
         }
       },
       "vicePresident": {
-        "id": "f5477061-578d-4578-a092-3c0aeb14bd42",
+        "id": "6b6101d4-9e3c-4a0e-8650-418c4c46b844",
         "fullName": "RAQUEL NONATO DE BRICIO",
         "ballotName": "RAQUEL BRÍCIO",
         "ballotNumber": "80",
@@ -3274,7 +3274,7 @@
         },
         "declaredAssets": [],
         "totalDeclaredAssetsBrl": 0.0,
-        "photoPath": "photos/f5477061-578d-4578-a092-3c0aeb14bd42.jpg",
+        "photoPath": "photos/6b6101d4-9e3c-4a0e-8650-418c4c46b844.jpg",
         "campaignFinance": {
           "status": "not_found"
         },
@@ -3293,7 +3293,7 @@
         "meta": {
           "source": "Tribunal Superior Eleitoral",
           "sourceGeneratedAt": "27/08/2026",
-          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "lastroProcessedAt": "2026-08-28T10:56:53-03:00",
           "datasetHash": {
             "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
             "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",

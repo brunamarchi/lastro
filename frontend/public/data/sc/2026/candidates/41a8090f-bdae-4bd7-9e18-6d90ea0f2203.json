@@ -1,0 +1,149 @@
+{
+  "id": "41a8090f-bdae-4bd7-9e18-6d90ea0f2203",
+  "fullName": "GERRI ADRIANI CONSOLI",
+  "ballotName": "CONSOLI GERRI CONSOLI",
+  "ballotNumber": "10000",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "22/11/1974",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "SÃO LOURENÇO DO OESTE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "101020,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "EMPRESA",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO",
+      "valueBrl": "35000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 156020.0,
+  "photoPath": "photos/41a8090f-bdae-4bd7-9e18-6d90ea0f2203.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 18759.55,
+    "totalExpenseBrl": 18330.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 18759.55
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 10330.0
+      },
+      {
+        "origem": "Serviços contábeis",
+        "totalBrl": 8000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "8a4a480710455b7885a32715e95d920ff3371c8e69825e31e92754a87bb2a0f3",
+        "type": "PF",
+        "name": "JONI GILMAR CONSOLI",
+        "isCandidateOrParty": true,
+        "totalBrl": 12000.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "6f3018be6f69795cca2fcebf7283f05f8af738d204f0e874d4afd7711ded1f8c",
+        "type": "PF",
+        "name": "MAX CONSOLI",
+        "isCandidateOrParty": true,
+        "totalBrl": 6759.55,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "063b108f86d6830a0d8acecbfb984dcbb4128e6586563c01d8cad2ba7f17508b",
+        "type": "PJ",
+        "name": "JAWI INDUSTRIA GRAFICA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 10330.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "156e26566614ddd2f972379c8805e6d8740dcf785847c8ff9c5b817c8bc195d3",
+        "type": "PF",
+        "name": "JOSIANI DA ROCHA",
+        "isCandidateOrParty": true,
+        "totalBrl": 8000.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 5
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PSD",
+          "name": "PARTIDO SOCIAL DEMOCRÁTICO"
+        },
+        "ballotNumber": "55155",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

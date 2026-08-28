@@ -1,0 +1,117 @@
+{
+  "id": "bab31e60-c0f8-40f3-bdda-8a8360b35914",
+  "fullName": "MARIA REGINA DE SOUZA SOAR",
+  "ballotName": "MARIA REGINA DE SOUZA SOAR",
+  "ballotNumber": "1020",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "04/01/1971",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BLUMENAU"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "OUTROS",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "50% CASA",
+      "valueBrl": "415000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "PEUGEOT 208 ACTIVE 1.6 AT (2022/2023)",
+      "valueBrl": "71903,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 486903.0,
+  "photoPath": "photos/bab31e60-c0f8-40f3-bdda-8a8360b35914.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 70000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 70000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "85bea6438e3821e14883c1b40ce01d240d31b83175d8c7db9874d109f558ee04",
+        "type": "PF",
+        "name": "ARANY GUSTAVO DE BRITO LAUTH",
+        "isCandidateOrParty": true,
+        "totalBrl": 50000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "375e51865e9aeab082869af0408623cb85771ec1cc92234c6f64b2d1b4ffda62",
+        "type": "PF",
+        "name": "IVONIR ZANATTA WEBSTER",
+        "isCandidateOrParty": true,
+        "totalBrl": 20000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

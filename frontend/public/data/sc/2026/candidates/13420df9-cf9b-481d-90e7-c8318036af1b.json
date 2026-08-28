@@ -1,0 +1,169 @@
+{
+  "id": "13420df9-cf9b-481d-90e7-c8318036af1b",
+  "fullName": "SOLANGE APARECIDA BITENCOURT SCHLICHTING",
+  "ballotName": "CHICA DO ESKUDLARK",
+  "ballotNumber": "22822",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "23/11/1969",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "TAIÓ"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "SALDO CAPITAL SOCIAL -SICCOB",
+      "valueBrl": "5619,34"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "SALDO CAPITAL SOCIAL",
+      "valueBrl": "493,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "JEEP COMPASS LIMITED 2021/2022",
+      "valueBrl": "209800,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PARTICIPAÇAO CAPITAL SOCIAL EMPRESA SOLANGE",
+      "valueBrl": "10000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE",
+      "valueBrl": "10,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "TOYOTA HILUX 2019/2019",
+      "valueBrl": "290000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 515922.34,
+  "photoPath": "photos/13420df9-cf9b-481d-90e7-c8318036af1b.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 153000.0,
+    "totalExpenseBrl": 27140.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 150000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 3000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 26140.0
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 1000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "9c3750b8743778d9d582fe71c8baee69016f6432b1bbe7fc14f8aa0d8a948125",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL (PL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 150000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "e5d89de97403322907f90f03fd4ef0e2154320043e3e81a6f967da662dc87ac7",
+        "type": "PF",
+        "name": "ROBERTO SCHLICHTING NETO",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "063b108f86d6830a0d8acecbfb984dcbb4128e6586563c01d8cad2ba7f17508b",
+        "type": "PJ",
+        "name": "JAWI INDUSTRIA GRAFICA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 11640.0,
+        "transactionCount": 2
+      },
+      {
+        "supplierId": "132c2b708ae53fe8e4de63ebadaac12a818bbb886c80e1de6c95a269fd52278a",
+        "type": "PJ",
+        "name": "INDUSTRIA GRAFICA ESCALA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 8000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "d8a588dc55e0e70265e550eab904f18b14c4434879c62c3f458e5c4a94c0ed04",
+        "type": "PJ",
+        "name": "GRAFICA TAIOENSE LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 3
+      },
+      {
+        "supplierId": "ef354aa81c8ff3545ec7d709efdd3e03c9a8829ff89960096e9ac28613a644ea",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 9
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

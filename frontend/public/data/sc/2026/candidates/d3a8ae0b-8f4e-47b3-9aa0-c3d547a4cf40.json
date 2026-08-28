@@ -1,0 +1,266 @@
+{
+  "id": "d3a8ae0b-8f4e-47b3-9aa0-c3d547a4cf40",
+  "fullName": "FRANCISCO DE ASSIS NUNES",
+  "ballotName": "FRANCISCO DE ASSIS",
+  "ballotNumber": "1304",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "08/09/1962",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "IMARUÍ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "OUTROS",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "120000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "400000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO",
+      "valueBrl": "103930,88"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "110000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "900000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "950000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2583930.88,
+  "photoPath": "photos/d3a8ae0b-8f4e-47b3-9aa0-c3d547a4cf40.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 792000.0,
+    "totalExpenseBrl": 26037.4,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 790000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 2000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 17015.0
+      },
+      {
+        "origem": "Locação/cessão de bens imóveis",
+        "totalBrl": 7000.0
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 2000.0
+      },
+      {
+        "origem": "Encargos financeiros, taxas bancárias e/ou op. cartão de crédito",
+        "totalBrl": 22.4
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "de4a394cb8681e7935753e1d9946e122420c0b80ec7f633333aee814f2ac0cca",
+        "type": "PJ",
+        "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 790000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "52031d299d81ae220a060fec6136c5a1287b8217f3bfffd731940b315b7cbf7c",
+        "type": "PF",
+        "name": "FRANCISCO DE ASSIS NUNES",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "1a03a9da43841a33de2701d0dcd38411d3a2e57113b59c0070be571e03da7af4",
+        "type": "PJ",
+        "name": "GRAFICA WILLEJACK LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 13965.0,
+        "transactionCount": 4
+      },
+      {
+        "supplierId": "59016568fc094fde8898149c08dd1adbad6259285c3386368aa098768954101d",
+        "type": "PF",
+        "name": "ANA CRISTINA RUZA LOHMANN",
+        "isCandidateOrParty": true,
+        "totalBrl": 7000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "959bd204d21ed25f7063fec3029b6506e67ee1f3cabf6e945c222b80afed04d4",
+        "type": "PJ",
+        "name": "NEON JOINVILLE LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 2500.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "ef354aa81c8ff3545ec7d709efdd3e03c9a8829ff89960096e9ac28613a644ea",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "480c945458c33748a7c542502e83df8858878569082a3d4562c5a3a1b8476b39",
+        "type": "PJ",
+        "name": "JONES TOMAZ DA SILVA",
+        "isCandidateOrParty": true,
+        "totalBrl": 550.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": null,
+        "type": "PF",
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 22.4,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 11
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PT",
+          "name": "PARTIDO DOS TRABALHADORES"
+        },
+        "ballotNumber": "1312",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=796916",
+        "type": "PL",
+        "year": 2014,
+        "number": 8159,
+        "summary": "Denomina João Batista Menegatti o viaduto na Rodovia BR-282, na travessia urbana de Xanxerê/SC.",
+        "presentedAt": "2014-12-01T14:26",
+        "propositionId": "796916"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=796914",
+        "type": "PL",
+        "year": 2014,
+        "number": 8158,
+        "summary": "Proíbe a cobrança de taxas associativas à empresas que não tenham aderido à Entidades de maneira formal.",
+        "presentedAt": "2014-12-01T14:25",
+        "propositionId": "796914"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=777633",
+        "type": "PL",
+        "year": 2014,
+        "number": 8101,
+        "summary": "Altera o Código Brasileiro de Trânsito, obrigando o uso de limitador de velocidade nos veículos em circulação no Brasil, e dá outras providências.",
+        "presentedAt": "2014-11-14T10:02",
+        "propositionId": "777633"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=777632",
+        "type": "PL",
+        "year": 2014,
+        "number": 8100,
+        "summary": "Dispõe sobre normas relativas à prestação de serviços de cartões de crédito e débito.",
+        "presentedAt": "2014-11-14T10:00",
+        "propositionId": "777632"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=623385",
+        "type": "PL",
+        "year": 2014,
+        "number": 8014,
+        "summary": "Dispõe sobre a obrigatoriedade de comercialização de apenas uma unidade de calçado para pessoas com prótese em um dos membros inferiores ou com um dos membros inferiores amputado.",
+        "presentedAt": "2014-10-14T16:50",
+        "propositionId": "623385"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=614730",
+        "type": "EMC",
+        "year": 2014,
+        "number": 65,
+        "summary": "Dá nova redação à MPV 632/2013",
+        "presentedAt": "2014-02-10T00:00",
+        "propositionId": "614730"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "not_found",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

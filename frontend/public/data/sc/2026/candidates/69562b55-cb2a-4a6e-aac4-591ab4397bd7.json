@@ -1,0 +1,279 @@
+{
+  "id": "69562b55-cb2a-4a6e-aac4-591ab4397bd7",
+  "fullName": "SANTIAGO DA SILVA CESAR",
+  "ballotName": "SANTIAGO CESAR",
+  "ballotNumber": "1477",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MISSÃO",
+    "name": "PARTIDO MISSÃO",
+    "number": "14"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "25/09/1995",
+  "bornInMunicipality": {
+    "uf": "RJ",
+    "municipality_name": "RIO DE JANEIRO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO MÉDIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "REALTY INCOME CORPORATION (O): 2,28169 ACOES NO\nVALOR DE $ 140",
+      "valueBrl": "672,56"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "INTERNATIONAL BUSINESS MACHINES: 1 ACAO NO VALOR\n$125,11",
+      "valueBrl": "669,86"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOTEAMENTO PARQUE NOVO RINCAO",
+      "valueBrl": "63000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "UNO VIVACE CELEBRATION 1.0 CINZA 2013",
+      "valueBrl": "35000,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "EASTERLY GOVERNMENT PROPERTIES INC.: 5.9277 ACOES\nNO VALOR DE $102,50",
+      "valueBrl": "535,57"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 99877.99,
+  "photoPath": "photos/69562b55-cb2a-4a6e-aac4-591ab4397bd7.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 1002.0,
+    "totalExpenseBrl": 14.86,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 1002.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 14.86
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "084b5b3bdd37c662e45fa25bcdb19c10039d91787de0b3fe5b8a5ec894c1a834",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1002.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "084b5b3bdd37c662e45fa25bcdb19c10039d91787de0b3fe5b8a5ec894c1a834",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 14.86,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "d094079765098a9984027eb3088a64072043f1a05baaab30fdeac3acc68e92f7",
+        "type": "PF",
+        "name": "MATHEUS RODRIGUES STAUFFERT",
+        "amountBrl": 50.0,
+        "date": "06/07/2026"
+      },
+      {
+        "donorId": "322735a5220325605b33a25f0569bb8948e27e21bd47690cb80254f916f906a6",
+        "type": "PF",
+        "name": "FERNANDO DE PAULA JUNIOR",
+        "amountBrl": 10.0,
+        "date": "06/07/2026"
+      },
+      {
+        "donorId": "3b48117d90b0bd4a01737b857590a518beece710047da85a0bbb132aa9ad4cb6",
+        "type": "PF",
+        "name": "EDUARDO DOS SANTOS BITTENCOURT",
+        "amountBrl": 10.0,
+        "date": "10/07/2026"
+      },
+      {
+        "donorId": "7ec93ee21a1fe53b9edf2ea05d8f64558071655bdc6f34307c9b0a0a4ead1a1c",
+        "type": "PF",
+        "name": "ARTHUR DE ARAUJO JUNGES",
+        "amountBrl": 50.0,
+        "date": "13/07/2026"
+      },
+      {
+        "donorId": "8e51e530236fa6a54e1c4f5346b2d8b4d4532a9ab7e91a0c092d6d5f7034935a",
+        "type": "PF",
+        "name": "ALESSANDRO CRUZ DE SOUZA",
+        "amountBrl": 25.0,
+        "date": "05/08/2026"
+      },
+      {
+        "donorId": "d36982e0406a6c053066fe9746abb048c4eb545dc8f56e7e14b3530fafba9dd8",
+        "type": "PF",
+        "name": "JESSICA BERNARDES DA SILVA BARON",
+        "amountBrl": 50.0,
+        "date": "05/08/2026"
+      },
+      {
+        "donorId": "7c1a7ef65657562de7981e725c2517fe9b99ad3b0fd0b2023c8854381f807ca3",
+        "type": "PF",
+        "name": "RANIERI LEAL OLIVEIRA",
+        "amountBrl": 15.0,
+        "date": "05/08/2026"
+      },
+      {
+        "donorId": "e47e6e97cb065ad1af41e4163038d4b29ae579382b83b0dd9c454daf5e4c2e28",
+        "type": "PF",
+        "name": "DIOGO RIFFEL",
+        "amountBrl": 100.0,
+        "date": "05/08/2026"
+      },
+      {
+        "donorId": "7286415e0004e60d698f87785ac9746e8f5fa304f8a683a684b2c6186b9a1350",
+        "type": "PF",
+        "name": "GABRIEL POPPER",
+        "amountBrl": 50.0,
+        "date": "07/08/2026"
+      },
+      {
+        "donorId": "eb17c26cd4b6fe6bdac0936764e3c50b1bde0d40f2246a84ddd2cac4a9c7642d",
+        "type": "PF",
+        "name": "THIAGO ZAMPROGNIO BAHIA",
+        "amountBrl": 50.0,
+        "date": "07/08/2026"
+      },
+      {
+        "donorId": "20ae82c31d669eee1e8bd4b9caf479c6f5df4cb3921fa6c16d61e3a19c244500",
+        "type": "PF",
+        "name": "LEONARDO VETTER RAMOS",
+        "amountBrl": 20.0,
+        "date": "10/08/2026"
+      },
+      {
+        "donorId": "4455bfd36966e630977496ade87ff17fd6c833296812d595d0aca957e430e3d5",
+        "type": "PF",
+        "name": "EDUARDA SCHWEIGERT",
+        "amountBrl": 50.0,
+        "date": "07/08/2026"
+      },
+      {
+        "donorId": "4188d9efbb421210795c8e0c68a813f49a51c47d7e8036e44dd79a8a9bf79aea",
+        "type": "PF",
+        "name": "GABRIEL GUSTAVO STUPP PEREIRA",
+        "amountBrl": 50.0,
+        "date": "10/08/2026"
+      },
+      {
+        "donorId": "2233a9855fb39793c8dc255a999a7b67a32441099d536755d9622134f730e0fd",
+        "type": "PF",
+        "name": "ANDRESSA DE OLIVEIRA",
+        "amountBrl": 100.0,
+        "date": "10/08/2026"
+      },
+      {
+        "donorId": "f8e895b92899ddfacfde1220aa5a66ca94f34c3a03641c49841cb8ee1fd7502c",
+        "type": "PF",
+        "name": "NATHAN CARLOS DE DEUS WESTPHAL",
+        "amountBrl": 28.0,
+        "date": "14/08/2026"
+      },
+      {
+        "donorId": "744803c0b9ba7e592745ecc0bd1c30a8bb9222e0b165bbfde305522bcc481aa2",
+        "type": "PF",
+        "name": "DANIEL FARIAS MARCHETTI",
+        "amountBrl": 10.0,
+        "date": "14/08/2026"
+      },
+      {
+        "donorId": "6e1b1ccdcfbd95addbe229857bcd74322ac150e32408dfb72e27f5aa8b5a625c",
+        "type": "PF",
+        "name": "DANIEL BATISTA ALVES",
+        "amountBrl": 50.0,
+        "date": "14/08/2026"
+      },
+      {
+        "donorId": "e234f4fa2b720dccad6428956b55729e322b2530d84c615bfad37cfda4bebd1e",
+        "type": "PF",
+        "name": "GABRIEL KRACZINSKI DUARTE",
+        "amountBrl": 100.0,
+        "date": "14/08/2026"
+      },
+      {
+        "donorId": "1a61b475dbdc2a9ab9dd6e134735165514c99dbf2dc341ba09692cd54b566609",
+        "type": "PF",
+        "name": "BRUNO VOLZ CASTRO",
+        "amountBrl": 14.0,
+        "date": "15/08/2026"
+      },
+      {
+        "donorId": "3732f0798685f7f72b056382375ac02afaa6b251a17b99e15ca33f3967a8bcd1",
+        "type": "PF",
+        "name": "ANTONIO DA SILVA JUNIOR",
+        "amountBrl": 20.0,
+        "date": "15/08/2026"
+      },
+      {
+        "donorId": "a7f707bcb589b9dcebc73f9f7dd54723e1de3f0d39d24a6ca3cd4a1e45f432cf",
+        "type": "PF",
+        "name": "GUSTAVO LEPKOSKI DE ARAUJO",
+        "amountBrl": 20.0,
+        "date": "15/08/2026"
+      },
+      {
+        "donorId": "f3c45f874c9b9813c2e00e8ac753d71be31832976acfdd2368609488e60fa4e5",
+        "type": "PF",
+        "name": "DANIEL GALLINA FELIPPI",
+        "amountBrl": 70.0,
+        "date": "15/08/2026"
+      }
+    ],
+    "recordCount": 24
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

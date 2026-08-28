@@ -1,0 +1,128 @@
+{
+  "id": "cebd3001-3867-4e86-b4fb-83be91a0b13c",
+  "fullName": "ROSENVALDO DA SILVA JUNIOR",
+  "ballotName": "ROSENVALDO JUNIOR",
+  "ballotNumber": "12789",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PDT",
+    "name": "PARTIDO DEMOCRÁTICO TRABALHISTA",
+    "number": "12"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "03/05/1974",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "IMARUÍ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "MÉDICO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "EM GUAIUBA COM CASA EM CONSTRUÇÃO",
+      "valueBrl": "785000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "1/3 DE TERRENO EM IMBITUBA",
+      "valueBrl": "93333,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "1/7 DE TERRENO EM IMBITUBA",
+      "valueBrl": "9000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SANTANDER",
+      "valueBrl": "471,74"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "HYUNDAI CRETA 2023",
+      "valueBrl": "130000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "TOYOTA YARIAS 2019",
+      "valueBrl": "80000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "CAPITALIZAÇÃO",
+      "valueBrl": "75,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SOCIAL UNICRED",
+      "valueBrl": "24497,65"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO",
+      "valueBrl": "4026,71"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RENDA FIXA",
+      "valueBrl": "851,94"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BANCO DO BRASIL",
+      "valueBrl": "0,43"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CAIXA",
+      "valueBrl": "5,10"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BANCO INTER",
+      "valueBrl": "15,04"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1127276.61,
+  "photoPath": "photos/cebd3001-3867-4e86-b4fb-83be91a0b13c.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

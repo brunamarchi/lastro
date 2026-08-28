@@ -1,0 +1,93 @@
+{
+  "id": "df255012-a9f1-437e-9574-4331cd444054",
+  "fullName": "BISMARK FABIO FUGAZZA",
+  "ballotName": "BISMARK DO CANAL HIPÓCRITAS",
+  "ballotNumber": "2026",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "05/05/1990",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BRUSQUE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO LOCALIZADO EM BALNEÁRIO CAMBORIU",
+      "valueBrl": "445317,42"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SOCIAL EMPRESA",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SOCIAL EMPRESA",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SOCIAL EMPRESA",
+      "valueBrl": "100000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO FIAT SPAZIO 1984/1984",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DINHEIRO EM ESPECIE",
+      "valueBrl": "150000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 710317.42,
+  "photoPath": "photos/df255012-a9f1-437e-9574-4331cd444054.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

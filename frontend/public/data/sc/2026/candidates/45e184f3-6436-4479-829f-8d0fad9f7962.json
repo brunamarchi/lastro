@@ -1,0 +1,299 @@
+{
+  "id": "45e184f3-6436-4479-829f-8d0fad9f7962",
+  "fullName": "CAREN SILVA MACHADO MEDEIROS",
+  "ballotName": "CAREN MACHADO",
+  "ballotNumber": "1340",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "20/01/1978",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "SANTA MARIA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "624000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "BOX",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PARTICIPAÇÃO EM ESCRITÓRIO DE ADVOCACIA",
+      "valueBrl": "4000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 648000.0,
+  "photoPath": "photos/45e184f3-6436-4479-829f-8d0fad9f7962.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 262846.0,
+    "totalExpenseBrl": 152.29,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 256750.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 6096.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 152.29
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "de4a394cb8681e7935753e1d9946e122420c0b80ec7f633333aee814f2ac0cca",
+        "type": "PJ",
+        "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 256750.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "084b5b3bdd37c662e45fa25bcdb19c10039d91787de0b3fe5b8a5ec894c1a834",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 6096.0,
+        "transactionCount": 4
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "084b5b3bdd37c662e45fa25bcdb19c10039d91787de0b3fe5b8a5ec894c1a834",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 152.29,
+        "transactionCount": 4
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "f1bdce5fb3e854b3927f96eae7e52405bffb6d5c1f33fd6dde2809b42d307802",
+        "type": "PF",
+        "name": "SILVANA TEREZINHA WINCKLER",
+        "amountBrl": 500.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "7dd5a03c9ae593ffa49cb65ac009291e5cfff9c4dd273c3d9eaefef7914978b3",
+        "type": "PF",
+        "name": "Diego Orgel Dal Bosco Almeida",
+        "amountBrl": 50.0,
+        "date": "25/08/2026"
+      },
+      {
+        "donorId": "21d4016c139c366d15f864fc338c0262fe5aef64ba457c1a6e5e28513dfa8eba",
+        "type": "PF",
+        "name": "Vitorio Sistherenn",
+        "amountBrl": 36.0,
+        "date": "20/08/2026"
+      },
+      {
+        "donorId": "94e41cf2dc094fed8896dbd72bcb9490136d46da1a14f305ec6920757fc8989a",
+        "type": "PF",
+        "name": "Geverson Ampolini",
+        "amountBrl": 50.0,
+        "date": "25/08/2026"
+      },
+      {
+        "donorId": "34e73c3b329eb6d8e5406c00b42f93156295716754f7905d910c6c256c9db6c2",
+        "type": "PF",
+        "name": "Maria Luiza de Souza Lajus",
+        "amountBrl": 100.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "91d7564e2d991f2d0d76c4d793d53d02d72e2eb8c6b2191174bddbdd6babc015",
+        "type": "PF",
+        "name": "JULIETI DE CESARO MACIEL",
+        "amountBrl": 350.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "2f596b3df7513ea5ea486ac32fd4f6f4c2ed5d5349bc01f827ced0253edb36fe",
+        "type": "PF",
+        "name": "Maria de Lurdes Ogliari",
+        "amountBrl": 100.0,
+        "date": "21/08/2026"
+      },
+      {
+        "donorId": "ef6c723f4bc42263eddd7114da68f87d6604745e1d18799289d4c4b0d3b70147",
+        "type": "PF",
+        "name": "Ivone Fusinatto",
+        "amountBrl": 100.0,
+        "date": "20/08/2026"
+      },
+      {
+        "donorId": "91d7564e2d991f2d0d76c4d793d53d02d72e2eb8c6b2191174bddbdd6babc015",
+        "type": "PF",
+        "name": "JULIETI DE CESARO MACIEL",
+        "amountBrl": 350.0,
+        "date": "18/08/2026"
+      },
+      {
+        "donorId": "ed42b14a861188f2ec945fa6f02e8187a61824ef541c740bcfbcc77a6b6d596e",
+        "type": "PF",
+        "name": "SERGIO MARTINS DE QUADROS",
+        "amountBrl": 300.0,
+        "date": "18/08/2026"
+      },
+      {
+        "donorId": "e43f0ad640de870d54296cb4e518939547101e523c2173897bb27839a4a7c721",
+        "type": "PF",
+        "name": "DEICY ISABEL WINCKLER",
+        "amountBrl": 100.0,
+        "date": "18/08/2026"
+      },
+      {
+        "donorId": "ae6089f920f247ec15dfd26489ec5862b51508b43ff41c572f9b3abe6572836e",
+        "type": "PF",
+        "name": "VERGINIO DE CESARO",
+        "amountBrl": 150.0,
+        "date": "18/08/2026"
+      },
+      {
+        "donorId": "b792649948f3d2f3e72b3bf4185b85b623faead3ecfdd988ace62eeab2f8fb49",
+        "type": "PF",
+        "name": "ADRIANA REMIAO LUZARDO",
+        "amountBrl": 500.0,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "e2b6f06e3031d2cddaa5f671f6fc12da8eff2ec09b286cad06388b7ab3d5cdf3",
+        "type": "PF",
+        "name": "SERGIO SCHUMACHER",
+        "amountBrl": 100.0,
+        "date": "08/08/2026"
+      },
+      {
+        "donorId": "d7e32e44089650bfa59e4a6ec85c2b2631b723e11f22550981a26ee1aa857440",
+        "type": "PF",
+        "name": "ADRIANA CRISTINA NASS",
+        "amountBrl": 300.0,
+        "date": "28/07/2026"
+      },
+      {
+        "donorId": "f1bdce5fb3e854b3927f96eae7e52405bffb6d5c1f33fd6dde2809b42d307802",
+        "type": "PF",
+        "name": "SILVANA TEREZINHA WINCKLER",
+        "amountBrl": 1000.0,
+        "date": "26/07/2026"
+      },
+      {
+        "donorId": "1c8a84942297ec3ab7e986b124c6ed6fa3bc68b3e5a103a9f3770f21baa7fa48",
+        "type": "PF",
+        "name": "DERLAN TROMBETTA",
+        "amountBrl": 100.0,
+        "date": "27/07/2026"
+      },
+      {
+        "donorId": "040e2ffb9fc32512e94faebb833a828b84e7b148997f38de92283b93271fda19",
+        "type": "PF",
+        "name": "RICARDO ANTONIO DE SOUZA",
+        "amountBrl": 10.0,
+        "date": "27/07/2026"
+      },
+      {
+        "donorId": "ee7bfe1a41aa1d8c61854a0a162116e8e3fd6a9fe39f891a5ff65cb25417c14a",
+        "type": "PF",
+        "name": "ROBERTA CAJASEIRAS DE CARVALHO",
+        "amountBrl": 100.0,
+        "date": "27/07/2026"
+      },
+      {
+        "donorId": "722fc1e11c0591ce8a084f00792bf24ea115877af0cff1c87539a36852a160e6",
+        "type": "PF",
+        "name": "CLOVIS DORIGON",
+        "amountBrl": 500.0,
+        "date": "18/08/2026"
+      },
+      {
+        "donorId": "aead92a601f2188883c3076e29e34071a084c221e32b9a2e2022a28f0e20773d",
+        "type": "PF",
+        "name": "MILTON KIST",
+        "amountBrl": 300.0,
+        "date": "17/08/2026"
+      },
+      {
+        "donorId": "f1bdce5fb3e854b3927f96eae7e52405bffb6d5c1f33fd6dde2809b42d307802",
+        "type": "PF",
+        "name": "SILVANA TEREZINHA WINCKLER",
+        "amountBrl": 1000.0,
+        "date": "17/08/2026"
+      }
+    ],
+    "recordCount": 31
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PSB",
+          "name": "PARTIDO SOCIALISTA BRASILEIRO"
+        },
+        "ballotNumber": "40999",
+        "electionResult": {
+          "tse_code": "4",
+          "description": "NÃO ELEITO",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

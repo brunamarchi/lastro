@@ -1,0 +1,202 @@
+{
+  "id": "2961bc7d-0d07-4df2-9165-b340a3c46d1d",
+  "fullName": "MARLENE FENGLER",
+  "ballotName": "MARLENE FENGLER",
+  "ballotNumber": "55123",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSD",
+    "name": "PARTIDO SOCIAL DEMOCRÁTICO",
+    "number": "55"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "08/06/1968",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "ITAPIRANGA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "SERVIDOR PÚBLICO ESTADUAL",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "50% TERRENO COM IMÓVEL  - RIBEIRÃO DA ILHA",
+      "valueBrl": "200000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO CAMPECHE",
+      "valueBrl": "411595,31"
+    },
+    {
+      "type": "Terreno",
+      "description": "12,5% LOTE IPORA DO OESTE",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "TOYOTA CROSS",
+      "valueBrl": "145000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO CENTRO",
+      "valueBrl": "927716,27"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO CENTRO",
+      "valueBrl": "250000,00"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONSÓRCIO ADEMICON",
+      "valueBrl": "4932,38"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "INVESTIMENTOS",
+      "valueBrl": "243015,15"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2232259.11,
+  "photoPath": "photos/2961bc7d-0d07-4df2-9165-b340a3c46d1d.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 67743.28,
+    "totalExpenseBrl": 5000.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 67743.28
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 5000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "b6694e37c77482a2c15465954ea428b3dde82576a9024f053842fb4471393121",
+        "type": "PF",
+        "name": "JEAN HENRIQUE DIAS CARNEIRO",
+        "isCandidateOrParty": true,
+        "totalBrl": 20000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "86507081d7e52b36c1e12a079cdbe293470240a59060970de50f94ac8232b48d",
+        "type": "PF",
+        "name": "VANDILSON IVO JUNQUEIRA FILHO",
+        "isCandidateOrParty": true,
+        "totalBrl": 13000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "808d6e759429e8e44703f112a2290e6cdc7b95b6c74c7346f68d4c25a5545431",
+        "type": "PF",
+        "name": "ROBERTO JOSE GOBBI",
+        "isCandidateOrParty": true,
+        "totalBrl": 10500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "18f2bfde043d2ba58c0b905df7847f54306b302371df315ab879473c258c4c86",
+        "type": "PF",
+        "name": "FABIO RAFAEL BOCK",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "07bac8056bc073601ae224ebe7c6cda2576842f71ce655eda2921e113aa555fd",
+        "type": "PF",
+        "name": "RODRIGO ALBERTO DE OLIVEIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "2c620b1a4f85dc2af307b5222de5f60cc3cdd24549f693234f7dd66824f1f9e3",
+        "type": "PF",
+        "name": "ALINOR GREIN BUENO",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "06b71b48040b5bd2885f394185cd0ea9a7f0331e8f2c6b57e5c43a487ae3277e",
+        "type": "PF",
+        "name": "TIAGO MARTINS",
+        "isCandidateOrParty": true,
+        "totalBrl": 4743.28,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "d79e814b988648f50817e7826c570b601d665bd5adf8a5554b8f38833e4327c0",
+        "type": "PJ",
+        "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 8
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PSD",
+          "name": "PARTIDO SOCIAL DEMOCRÁTICO"
+        },
+        "ballotNumber": "5555",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

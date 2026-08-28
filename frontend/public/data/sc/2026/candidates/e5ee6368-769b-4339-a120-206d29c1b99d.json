@@ -1,0 +1,129 @@
+{
+  "id": "e5ee6368-769b-4339-a120-206d29c1b99d",
+  "fullName": "GILIARDI DORN",
+  "ballotName": "GILIARDI DORN",
+  "ballotNumber": "2799",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "DC",
+    "name": "DEMOCRACIA CRISTÃ",
+    "number": "27"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "03/05/1985",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "GUARAMIRIM"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADMINISTRADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "SÍTIO",
+      "valueBrl": "1000000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMÓVEL",
+      "valueBrl": "45000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "SÍTIO",
+      "valueBrl": "500000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1545000.0,
+  "photoPath": "photos/e5ee6368-769b-4339-a120-206d29c1b99d.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 0.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": null,
+        "type": "PF",
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PATRIOTA",
+          "name": "PATRIOTA"
+        },
+        "ballotNumber": "5188",
+        "electionResult": {
+          "tse_code": "4",
+          "description": "NÃO ELEITO",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

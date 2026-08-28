@@ -1,0 +1,248 @@
+{
+  "id": "d2e72cf2-f117-48b5-94ec-54a66fcb8399",
+  "fullName": "CARLOS HUMBERTO METZNER SILVA",
+  "ballotName": "CARLOS HUMBERTO",
+  "ballotNumber": "22444",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "05/07/1981",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BALNEÁRIO CAMBORIÚ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "CONTA INVESTIMENTO ¿ BANCO XP",
+      "valueBrl": "1650000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CRÉDITO A RECEBER DE PESSOA JURÍDICA",
+      "valueBrl": "1500000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "CONTA INVESTIMENTO ¿ BANCO BTG (01)",
+      "valueBrl": "2820000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "OUTROS BENS E DIREITOS EM PODER DO DECLARANTE",
+      "valueBrl": "290000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CONTA CORRENTE ¿ BANCO DO BRASIL",
+      "valueBrl": "1800000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "TOYOTA COROLLA",
+      "valueBrl": "110000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "CONTA INVESTIMENTO ¿ BANCO BTG (02)",
+      "valueBrl": "4400000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS DE CAPITAL DE EMPRESA PESSOA JURÍDICA",
+      "valueBrl": "141500,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS DE CAPITAL DE EMPRESA PESSOA JURÍDICA",
+      "valueBrl": "4158000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CONTA CORRENTE ¿ BANCO BRADESCO",
+      "valueBrl": "1360000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 18229500.0,
+  "photoPath": "photos/d2e72cf2-f117-48b5-94ec-54a66fcb8399.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 470000.0,
+    "totalExpenseBrl": 90803.9,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 250000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 220000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Diversas a especificar",
+        "totalBrl": 70000.0
+      },
+      {
+        "origem": "Cessão ou locação de veículos",
+        "totalBrl": 16500.0
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 3000.0
+      },
+      {
+        "origem": "Publicidade por adesivos",
+        "totalBrl": 1290.0
+      },
+      {
+        "origem": "Encargos financeiros, taxas bancárias e/ou op. cartão de crédito",
+        "totalBrl": 13.9
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "9c3750b8743778d9d582fe71c8baee69016f6432b1bbe7fc14f8aa0d8a948125",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL (PL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 250000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "3279fbee6d9f008475315e6c18371886e1cc68b14982e727cc04e9d494d1e653",
+        "type": "PF",
+        "name": "JOAO PAULO PACKER SILVA",
+        "isCandidateOrParty": true,
+        "totalBrl": 150000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "05a92cf2b0894d00e0f9a0a0df92372fa6b390b87643def4e031889345cebcf9",
+        "type": "PF",
+        "name": "CARLOS HUMBERTO METZNER SILVA",
+        "isCandidateOrParty": true,
+        "totalBrl": 50000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "ce46f791cde11fb5c9eea3c3cc3293f009763d5b37ba00344742c8cb6fbfbf3f",
+        "type": "PF",
+        "name": "JEFFERSON ANDRE DE SA",
+        "isCandidateOrParty": true,
+        "totalBrl": 20000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "cd4d91244556237f7ff0e584ed2297810bae3c7510167d21386d93acb1535da8",
+        "type": "PJ",
+        "name": "PRECISA GESTAO LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 50000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "3967b29fb1eaaba98758200755bd050d4dde33877900d824057e31d2f536b41b",
+        "type": "PJ",
+        "name": "LIKE BUSINESS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 20000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "3de0d55fc51e43d0573a4a95dc97559f5503a1800346db7cbe135f40137ceef0",
+        "type": "PJ",
+        "name": "VORTEX FLORIPA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 16500.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "ef354aa81c8ff3545ec7d709efdd3e03c9a8829ff89960096e9ac28613a644ea",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "28b9ef1fc328f3ad0d7db9bb94ec331ca4e12ef96642d30cf236da5668345644",
+        "type": "PJ",
+        "name": "VELORA 360 SERVICOS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1290.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": null,
+        "type": "PF",
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 13.9,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 10
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL"
+        },
+        "ballotNumber": "22444",
+        "electionResult": {
+          "tse_code": "2",
+          "description": "ELEITO POR QP",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

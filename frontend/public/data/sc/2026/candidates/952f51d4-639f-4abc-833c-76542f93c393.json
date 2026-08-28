@@ -1,0 +1,209 @@
+{
+  "id": "952f51d4-639f-4abc-833c-76542f93c393",
+  "fullName": "TEREZINHA MARIA DYBAS",
+  "ballotName": "TEREZINHA DYBAS",
+  "ballotNumber": "5550",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSD",
+    "name": "PARTIDO SOCIAL DEMOCRÁTICO",
+    "number": "55"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "27/08/1971",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "TELÊMACO BORBA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "VGBL CEF",
+      "valueBrl": "25620,28"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "TRACKER 2024/2025",
+      "valueBrl": "118409,44"
+    },
+    {
+      "type": "Apartamento",
+      "description": "50% APARTAMENTO BAL. PIÇARRAS",
+      "valueBrl": "288915,52"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO CIVIA",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Fundo de Curto Prazo",
+      "description": "FUNDO DE INVESTIMENTO CEF",
+      "valueBrl": "22332,45"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA EM SÃO BENTO DO SUL",
+      "valueBrl": "550369,88"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA DE 43MTS EM SÃO BENTO DO SUL",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Sala ou conjunto",
+      "description": "SALA COMERCIAL",
+      "valueBrl": "111269,41"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "ADEMICON",
+      "valueBrl": "1619,04"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS CIVIA",
+      "valueBrl": "4006,38"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CAIXA ECONÔMICA FEDERAL",
+      "valueBrl": "912,41"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "LCI CEF",
+      "valueBrl": "169000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO ITAÚ",
+      "valueBrl": "11000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BANCO DO BRASIL",
+      "valueBrl": "918,17"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "SICREDI",
+      "valueBrl": "3571,06"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "ITAÚ",
+      "valueBrl": "16617,95"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "ADEMICON",
+      "valueBrl": "34979,74"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTASEMPRESA TECNOPISO",
+      "valueBrl": "15000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS EMPRESA DYBAS E JUNCKES",
+      "valueBrl": "7500,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "50% TERRENO EM SÃO BENTO DO SUL",
+      "valueBrl": "75000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SICREDI",
+      "valueBrl": "290,77"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "ITAÚ",
+      "valueBrl": "10,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1497342.5,
+  "photoPath": "photos/952f51d4-639f-4abc-833c-76542f93c393.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 20000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO PARTIDARIO",
+        "totalBrl": 20000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "5621c368c508303437525014a3a641faa2f5314dbc9b3ad91c6be42226a18297",
+        "type": "PJ",
+        "name": "PARTIDO SOCIAL DEMOCRATICO - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 20000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

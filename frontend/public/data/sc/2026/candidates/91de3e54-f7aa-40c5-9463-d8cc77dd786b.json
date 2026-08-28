@@ -1,0 +1,91 @@
+{
+  "id": "91de3e54-f7aa-40c5-9463-d8cc77dd786b",
+  "fullName": "RALF GUIMARAES ZIMMER JUNIOR",
+  "ballotName": "RALF ZIMMER",
+  "ballotNumber": "25",
+  "office": {
+    "name": "GOVERNADOR",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PRD",
+    "name": "PARTIDO RENOVACAO DEMOCRATICA",
+    "number": "25"
+  },
+  "federation": {
+    "acronym": "PRD/SOLIDARIEDADE",
+    "name": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "28/05/1979",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CHAPECÓ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "IMÓVEL",
+      "valueBrl": "1365726,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMOVEL",
+      "valueBrl": "60873,97"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1426599.97,
+  "photoPath": "photos/91de3e54-f7aa-40c5-9463-d8cc77dd786b.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "GOVERNADOR",
+        "party": {
+          "acronym": "PROS",
+          "name": "PARTIDO REPUBLICANO DA ORDEM SOCIAL"
+        },
+        "ballotNumber": "90",
+        "electionResult": {
+          "tse_code": "4",
+          "description": "NÃO ELEITO",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

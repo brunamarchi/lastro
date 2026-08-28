@@ -215,7 +215,10 @@ export interface RealRollCallVote {
   description: string;
   /** Valor oficial verbatim (ex.: "Sim", "Não", "Abstenção") — nunca traduzido pra orientação política. */
   officialVote: string;
+  /** Resultado da votação em si (aprovada/rejeitada) — distinto do voto individual do parlamentar (`officialVote`). */
   approved?: boolean;
+  /** Link pra Câmara — ficha da proposição quando `propositionId` existe, senão a busca de votações do Plenário (nunca uma URL inventada). */
+  sourceUrl: string;
 }
 
 export interface RollCallVotesSection {
@@ -294,7 +297,21 @@ export interface CampaignDonation {
   date: string;
 }
 
-export type ConnectionNodeType = "pessoa" | "partido" | "empresa" | "frente" | "orgao";
+/**
+ * Vocabulário 1:1 com `connection_type`/tipo de entidade do backend (ver
+ * docs/frontend-data-contract.md, "connections.json — conexões derivadas").
+ * Deliberadamente não-genérico ("doador"/"fornecedor", não "empresa") —
+ * cada tipo mapeia exatamente para o que o Evidence Engine derivou, sem
+ * reinterpretação nem agrupamento novo no frontend.
+ */
+export type ConnectionNodeType =
+  | "candidato"
+  | "partido"
+  | "vice"
+  | "suplente"
+  | "doador"
+  | "fornecedor"
+  | "projeto";
 
 export interface ConnectionNode {
   id: string;
@@ -305,18 +322,31 @@ export interface ConnectionNode {
   candidateId?: string;
 }
 
+/** Mesmos 6 tipos que `lastro_etl.export.connections_export` deriva — nenhum outro existe. */
 export type ConnectionEdgeType =
-  | "filiacao"
-  | "doacao"
-  | "participacao"
-  | "projeto-conjunto"
-  | "vinculo-institucional";
+  | "party_membership"
+  | "running_mate"
+  | "senate_alternate"
+  | "campaign_donor"
+  | "campaign_supplier"
+  | "authored_proposition";
+
+/**
+ * Categoria de exibição/filtro (agrupamento puramente visual, não um dado
+ * novo) — ver ConnectionTypeFilters. "Política" = filiação/chapa/suplência;
+ * "Campanha" = dinheiro; "Projetos" = autoria legislativa.
+ */
+export type ConnectionCategory = "politica" | "campanha" | "projetos";
 
 export interface EvidenceRef {
+  /** Rótulo amigável derivado da fonte (ex.: "TSE — Prestação de Contas") — nunca inventado, sempre a partir de `sourceUrl`/`sourceIdentifier` reais. */
   label: string;
-  detail: string;
-  /** Sempre um mock nesta fase — nunca um documento real. */
-  isDemo: true;
+  /** URL oficial real de onde o dado veio — sempre navegável, nunca um placeholder. */
+  sourceUrl: string;
+  /** Identificador do registro na fonte (ex. `SQ_RECEITA=...`) — não é PII, é a chave interna do dataset oficial. */
+  sourceIdentifier: string;
+  /** `true` só nas fixtures sintéticas (src/data/mock) — nunca no dado real do pipeline TSE. */
+  isDemo?: boolean;
 }
 
 export interface ConnectionEdge {
@@ -324,6 +354,7 @@ export interface ConnectionEdge {
   source: string;
   target: string;
   type: ConnectionEdgeType;
+  category: ConnectionCategory;
   label: string;
   description: string;
   date?: string;

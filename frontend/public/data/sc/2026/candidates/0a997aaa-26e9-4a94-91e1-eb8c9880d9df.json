@@ -1,0 +1,114 @@
+{
+  "id": "0a997aaa-26e9-4a94-91e1-eb8c9880d9df",
+  "fullName": "JAIR RENAN VALLE BOLSONARO",
+  "ballotName": "JAIR BOLSONARO",
+  "ballotNumber": "2222",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "10/04/1998",
+  "bornInMunicipality": {
+    "uf": "RJ",
+    "municipality_name": "RIO DE JANEIRO"
+  },
+  "educationLevel": "SUPERIOR INCOMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "INFORMADO POR CNPJ [CNPJ removido], C.E.F.",
+      "valueBrl": "52365,78"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "I/VW JETTA TL AC 2015/2015, AQUIRIDO DE DAVID WILLIAM ALVES FRANCO EM 01/2024, PELO VALOR DE R$ 65.000,00.",
+      "valueBrl": "65000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CONTA ESTILO BANCO DO BRASIL",
+      "valueBrl": "70000,50"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 187366.28,
+  "photoPath": "photos/0a997aaa-26e9-4a94-91e1-eb8c9880d9df.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 1500000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 1500000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "9c3750b8743778d9d582fe71c8baee69016f6432b1bbe7fc14f8aa0d8a948125",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL (PL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 1500000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

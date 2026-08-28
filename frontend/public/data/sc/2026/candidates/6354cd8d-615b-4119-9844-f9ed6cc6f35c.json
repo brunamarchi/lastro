@@ -1,0 +1,273 @@
+{
+  "id": "6354cd8d-615b-4119-9844-f9ed6cc6f35c",
+  "fullName": "ELSON MANOEL PEREIRA",
+  "ballotName": "PROFESSOR ELSON",
+  "ballotNumber": "5010",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSOL",
+    "name": "PARTIDO SOCIALISMO E LIBERDADE",
+    "number": "50"
+  },
+  "federation": {
+    "acronym": "PSOL/REDE",
+    "name": "FEDERAÇÃO PSOL REDE"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "01/02/1963",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO SUPERIOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO NA RUA LAURO LINHARES - FLORIANOPOLIS",
+      "valueBrl": "500000,00"
+    },
+    {
+      "type": "Embarcação",
+      "description": "BARCO DINGUE",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Ouro, ativo financeiro",
+      "description": "ATIVOS FINANCEIROS",
+      "valueBrl": "360000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMÓVEL CHEVROLET TRACKER 2023",
+      "valueBrl": "100000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA NO BAIRRO JOAO PAULO - FLORIANÓPOLIS",
+      "valueBrl": "2000000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2980000.0,
+  "photoPath": "photos/6354cd8d-615b-4119-9844-f9ed6cc6f35c.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 745700.0,
+    "totalExpenseBrl": 112.78,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 740600.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 5100.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 112.78
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "022e4cb66f2c80a3df8673cab4eaa00eaa9ef415cf354bf64017545833a04b79",
+        "type": "PJ",
+        "name": "PARTIDO SOCIALISMO E LIBERDADE (P-SOL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 740600.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "084b5b3bdd37c662e45fa25bcdb19c10039d91787de0b3fe5b8a5ec894c1a834",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 5100.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "084b5b3bdd37c662e45fa25bcdb19c10039d91787de0b3fe5b8a5ec894c1a834",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 112.78,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "8d1311206e81bd9f4a0295bf3ee0009ceb89306d14ae40d3e3bbfb657cb0a0b2",
+        "type": "PF",
+        "name": "FERNANDO CAMPOS MESQUITA",
+        "amountBrl": 25.0,
+        "date": "08/06/2026"
+      },
+      {
+        "donorId": "0f1ed66b8233046b4f75591cad6bb4001eef369b51fe9fc990e700a64aa03faf",
+        "type": "PF",
+        "name": "AMARILDO MADEIRA",
+        "amountBrl": 500.0,
+        "date": "09/06/2026"
+      },
+      {
+        "donorId": "7f82530f68cf2026aae009f229f55c5dbaa9a77872c70ede50a0444fc2a07d4d",
+        "type": "PF",
+        "name": "RODRIGO ALESSANDRO SARTOTI",
+        "amountBrl": 100.0,
+        "date": "22/05/2026"
+      },
+      {
+        "donorId": "173627971236363eb041b1b69371a69aa003fa50e57cc4c9eefbcde1450b249a",
+        "type": "PF",
+        "name": "MARCIA REGINA KOHLER",
+        "amountBrl": 100.0,
+        "date": "22/05/2026"
+      },
+      {
+        "donorId": "3faf78d3267b83b378dc6bdc0d9b53ae24aef23a749986af01184959f585e0d6",
+        "type": "PF",
+        "name": "SERGIO MURILLO DE ANDRADE",
+        "amountBrl": 100.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "797d4c8c263c4bd2d3ec016679fc48cfd29169bc26cfb74da546368d15d7c670",
+        "type": "PF",
+        "name": "ANTONIO XAVIER SPENGLER FILHO",
+        "amountBrl": 50.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "e4da2ab956f465cf098ad70b09a1d42915732543aa0cb55a732f07e9658bad56",
+        "type": "PF",
+        "name": "MARIO LUIZ ZIMMERMANN",
+        "amountBrl": 100.0,
+        "date": "03/06/2026"
+      },
+      {
+        "donorId": "c285facdac35342ed41a6b231d3ea98121c132e52614513d336fbcc2413eef5f",
+        "type": "PF",
+        "name": "FELIPE PASSOS BOPPRE",
+        "amountBrl": 200.0,
+        "date": "03/06/2026"
+      },
+      {
+        "donorId": "a1aa5a6844b6e781de86731aaeaa8c9b2f5fc874b289494daba7651cd6b3eb38",
+        "type": "PF",
+        "name": "CARLOS JOSE ESPINDOLA",
+        "amountBrl": 100.0,
+        "date": "03/06/2026"
+      },
+      {
+        "donorId": "f53644ea09fcd4266e1489c04977fe19b64af0b7accb5a91f6dcebb1ff427500",
+        "type": "PF",
+        "name": "CLAUDIA REGINA FERREIRA DA COSTA",
+        "amountBrl": 200.0,
+        "date": "03/06/2026"
+      },
+      {
+        "donorId": "43fd67dbc841214cd8853c22aedc24d962f72a2172c5dcce22c065396e6f3444",
+        "type": "PF",
+        "name": "CLAUDIA CRISTINA FRANCISCO",
+        "amountBrl": 25.0,
+        "date": "03/06/2026"
+      },
+      {
+        "donorId": "b6aefd6db6ee5ed229db06b77aaa0d6c886703653bafc01f4d80b01ac2c2df67",
+        "type": "PF",
+        "name": "ROBERTO TONERA",
+        "amountBrl": 100.0,
+        "date": "03/06/2026"
+      },
+      {
+        "donorId": "7553749230a1d07f2586f6f42ed4ec60407af2a61d30d75f20e7ad75257c2e65",
+        "type": "PF",
+        "name": "FLAVIO RICARDO LIBERALI MAGAJEWSKI",
+        "amountBrl": 100.0,
+        "date": "03/06/2026"
+      },
+      {
+        "donorId": "8cd2a1f4d2d453a18a333a86469c5e66ebce7af8a92228e330234480e4df82bf",
+        "type": "PF",
+        "name": "ALMEZI MACHADO",
+        "amountBrl": 1000.0,
+        "date": "03/06/2026"
+      },
+      {
+        "donorId": "5f7e61875e55b61595c012d67d553c90ffc5fea07fc1f24821d106cfb0ef1a0b",
+        "type": "PF",
+        "name": "MILDRED BALLIN HECKE",
+        "amountBrl": 300.0,
+        "date": "08/06/2026"
+      },
+      {
+        "donorId": "e3da6c6ba8c964cb81f61b8afd4d2a1baa039296338aeef0d73bd278a78f2c37",
+        "type": "PF",
+        "name": "ELSON MANOEL PEREIRA",
+        "amountBrl": 1000.0,
+        "date": "08/06/2026"
+      },
+      {
+        "donorId": "1d455f4b7977c59b24d3123ad451ec51741cf855d82b424fc5c42b36753a313c",
+        "type": "PF",
+        "name": "SILVIO DOMINGOS MENDES DA SILVA",
+        "amountBrl": 200.0,
+        "date": "09/06/2026"
+      },
+      {
+        "donorId": "3feb5ccefc06cf41df16d9f23fdcd2c2d0d2ec6db4e0a5253db1a0c1dd58da0e",
+        "type": "PF",
+        "name": "SAMUEL STEINER DOS SANTOS",
+        "amountBrl": 500.0,
+        "date": "22/06/2026"
+      },
+      {
+        "donorId": "b322c4160ce33fda03ec15af0884458b6f3d58040b03f02cbb379e03c3cab8e8",
+        "type": "PF",
+        "name": "LEILA CHRISTINA DUARTE DIAS",
+        "amountBrl": 300.0,
+        "date": "25/06/2026"
+      }
+    ],
+    "recordCount": 22
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

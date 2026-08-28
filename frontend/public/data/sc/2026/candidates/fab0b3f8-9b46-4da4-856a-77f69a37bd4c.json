@@ -1,0 +1,180 @@
+{
+  "id": "fab0b3f8-9b46-4da4-856a-77f69a37bd4c",
+  "fullName": "GILBERTO ALCEBIADES PINHEIRO",
+  "ballotName": "GEMADA",
+  "ballotNumber": "2050",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "25/04/1979",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA EM PALHOÇA",
+      "valueBrl": "30000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA EM FLORIANOPOLIS",
+      "valueBrl": "350000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO HYUNDAI/CRETA PLATINUM 2025",
+      "valueBrl": "87133,66"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO VW/FOX 2013/2014",
+      "valueBrl": "41000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO VW/KOMBI 2009/2010",
+      "valueBrl": "31000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 539133.66,
+  "photoPath": "photos/fab0b3f8-9b46-4da4-856a-77f69a37bd4c.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 409006.98,
+    "totalExpenseBrl": 22606.98,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 400000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 9006.98
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Cessão ou locação de veículos",
+        "totalBrl": 22106.98
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 500.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "f13e7bf33dca3ff18a06a8eaad4016c2f6d1dd8bfe69e7637b1b3cf4442c99c9",
+        "type": "PJ",
+        "name": "PODEMOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 400000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "bf2a6fda59ca5ca41ec89d209d33f40f9806210a8e1d93f1561fa399efb1d5ca",
+        "type": "PF",
+        "name": "ANDERSON ADILSON DE SOUZA",
+        "isCandidateOrParty": true,
+        "totalBrl": 5033.68,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "926a883f9fd04011e58f6236515f6cf5db73a7cc037c6568f883b51ab1dca3d7",
+        "type": "PF",
+        "name": "DOUGLAS FRUIATE MERCES",
+        "isCandidateOrParty": true,
+        "totalBrl": 3473.3,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "ba7f878a5930a80ec483807d678a03dfd54cac97b9e1a23eae5d31bddb18dbc5",
+        "type": "PF",
+        "name": "JULIA SOUZA FERNANDES",
+        "isCandidateOrParty": true,
+        "totalBrl": 500.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "6ce6778277bc000754a902dd7ca9bdf5b9ffe33b45684449573c28df008bbeef",
+        "type": "PJ",
+        "name": "AJR AGENCIA DE VIAGENS E SERVICOS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 13600.0,
+        "transactionCount": 2
+      },
+      {
+        "supplierId": "bf2a6fda59ca5ca41ec89d209d33f40f9806210a8e1d93f1561fa399efb1d5ca",
+        "type": "PF",
+        "name": "ANDERSON ADILSON DE SOUZA",
+        "isCandidateOrParty": true,
+        "totalBrl": 5033.68,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "926a883f9fd04011e58f6236515f6cf5db73a7cc037c6568f883b51ab1dca3d7",
+        "type": "PF",
+        "name": "DOUGLAS FRUIATE MERCES",
+        "isCandidateOrParty": true,
+        "totalBrl": 3473.3,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "ef354aa81c8ff3545ec7d709efdd3e03c9a8829ff89960096e9ac28613a644ea",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 500.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 9
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

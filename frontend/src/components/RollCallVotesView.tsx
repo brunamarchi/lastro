@@ -1,26 +1,45 @@
 "use client";
 
-import { useState } from "react";
+import { useMemo, useState } from "react";
 
 import type { RollCallVotesSection } from "@/types/domain";
 
 import styles from "./RollCallVotesView.module.css";
 
-interface RollCallVotesViewProps {
-  votes: RollCallVotesSection;
-}
-
-const VISIBLE_BY_DEFAULT = 10;
+const PAGE_SIZE = 20;
+const SEARCH_THRESHOLD = 15;
 
 /**
- * `not_found` NUNCA significa "este parlamentar nunca teve voto nominal" —
- * o backend hoje só investiga uma amostra limitada (proposições de autoria
- * do próprio deputado, ver docs/fase-1c-source-matrix.md); a cobertura
- * completa é trabalho futuro (Fase 1D). Por isso o texto abaixo é sobre o
- * estado da coleta, não uma conclusão sobre a atuação do parlamentar.
+ * `not_found` NUNCA significa "este parlamentar nunca teve voto nominal".
+ * Desde a Fase 1D o backend varre TODAS as votações do Plenário da
+ * legislatura corrente (não só matérias de autoria própria) — mesmo assim,
+ * a cobertura tem limites reais e documentados (só Plenário, só legislatura
+ * 57ª): ver docs/frontend-data-contract.md. Por isso o texto abaixo é sobre
+ * o escopo da coleta, nunca uma conclusão sobre a atuação do parlamentar.
  */
-export function RollCallVotesView({ votes }: RollCallVotesViewProps) {
-  const [showAll, setShowAll] = useState(false);
+export function RollCallVotesView({ votes }: { votes: RollCallVotesSection }) {
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const [query, setQuery] = useState("");
+
+  const sorted = useMemo(
+    () =>
+      [...votes.items].sort((a, b) => (b.date ?? "").localeCompare(a.date ?? "")),
+    [votes.items],
+  );
+
+  const summary = useMemo(() => {
+    const byVote = new Map<string, number>();
+    for (const vote of votes.items) {
+      byVote.set(vote.officialVote, (byVote.get(vote.officialVote) ?? 0) + 1);
+    }
+    return [...byVote.entries()].sort((a, b) => b[1] - a[1]);
+  }, [votes.items]);
+
+  const filtered = useMemo(() => {
+    const normalized = query.trim().toLowerCase();
+    if (!normalized) return sorted;
+    return sorted.filter((vote) => vote.description.toLowerCase().includes(normalized));
+  }, [sorted, query]);
 
   if (votes.status === "not_applicable") {
     return (
@@ -34,30 +53,80 @@ export function RollCallVotesView({ votes }: RollCallVotesViewProps) {
   if (votes.status === "not_found" || votes.items.length === 0) {
     return (
       <p className={styles.notice}>
-        Histórico de votações nominais ainda em processamento. O Lastro está ampliando a coleta de
-        votos registrados na Câmara dos Deputados para este parlamentar.
+        Nenhum voto nominal deste parlamentar foi encontrado na varredura de votações do Plenário
+        da Câmara (legislatura atual, desde fevereiro de 2023) até agora. A cobertura tem limites
+        reais — não inclui comissões nem legislaturas anteriores — e isso não significa que o
+        parlamentar nunca votou nominalmente.
       </p>
     );
   }
 
-  const visible = showAll ? votes.items : votes.items.slice(0, VISIBLE_BY_DEFAULT);
+  const visible = filtered.slice(0, visibleCount);
+  const canLoadMore = visibleCount < filtered.length;
 
   return (
     <div className={styles.wrapper}>
-      <ul className={styles.list}>
-        {visible.map((vote) => (
-          <li key={vote.id} className={styles.card}>
-            {vote.description && <p className={styles.description}>{vote.description}</p>}
-            <div className={styles.row}>
-              <span className={styles.voteBadge}>{vote.officialVote}</span>
-              {vote.date && <span className={styles.date}>{formatDate(vote.date)}</span>}
-            </div>
-          </li>
-        ))}
-      </ul>
-      {votes.items.length > VISIBLE_BY_DEFAULT && (
-        <button type="button" className={styles.toggle} onClick={() => setShowAll((value) => !value)}>
-          {showAll ? "Ver menos" : `Ver todos (${votes.items.length})`}
+      <div className={styles.summary}>
+        <p className={styles.summaryTotal}>{votes.items.length} votos registrados</p>
+        <div className={styles.summaryBreakdown}>
+          {summary.map(([vote, count]) => (
+            <span key={vote} className={styles.summaryChip}>
+              {count} {vote}
+            </span>
+          ))}
+        </div>
+      </div>
+
+      {votes.items.length > SEARCH_THRESHOLD && (
+        <label className={styles.searchField}>
+          <span className="visually-hidden">Buscar por matéria votada</span>
+          <input
+            type="search"
+            placeholder="Buscar por matéria votada"
+            value={query}
+            onChange={(event) => {
+              setQuery(event.target.value);
+              setVisibleCount(PAGE_SIZE);
+            }}
+          />
+        </label>
+      )}
+
+      {filtered.length === 0 ? (
+        <p className={styles.notice}>Nenhuma votação encontrada para essa busca.</p>
+      ) : (
+        <ul className={styles.list}>
+          {visible.map((vote) => (
+            <li key={vote.id} className={styles.card}>
+              {vote.description && <p className={styles.description}>{vote.description}</p>}
+              <div className={styles.row}>
+                <span className={styles.voteBadge}>Voto: {vote.officialVote}</span>
+                {vote.approved !== undefined && (
+                  <span className={styles.resultBadge}>
+                    Resultado: {vote.approved ? "Aprovada" : "Rejeitada"}
+                  </span>
+                )}
+              </div>
+              <div className={styles.row}>
+                {vote.date && <span className={styles.date}>{formatDate(vote.date)}</span>}
+                <a
+                  className={styles.sourceLink}
+                  href={vote.sourceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Fonte oficial — Câmara dos Deputados
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </li>
+          ))}
+        </ul>
+      )}
+
+      {canLoadMore && (
+        <button type="button" className={styles.toggle} onClick={() => setVisibleCount((n) => n + PAGE_SIZE)}>
+          Ver todas as votações ({filtered.length - visible.length} restantes)
         </button>
       )}
     </div>

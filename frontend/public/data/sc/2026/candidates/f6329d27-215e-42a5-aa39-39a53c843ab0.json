@@ -1,0 +1,109 @@
+{
+  "id": "f6329d27-215e-42a5-aa39-39a53c843ab0",
+  "fullName": "EVANDRO ACCADROLLI",
+  "ballotName": "PROF. EVANDRO ACCADROLLI",
+  "ballotNumber": "12640",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PDT",
+    "name": "PARTIDO DEMOCRÁTICO TRABALHISTA",
+    "number": "12"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "25/10/1973",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "SÃO MIGUEL DO OESTE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "SERVIDOR PÚBLICO ESTADUAL",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VW/NIVUS CL TSI",
+      "valueBrl": "105000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "HYUNDAI/CRETA 16A ACTION",
+      "valueBrl": "95000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 200000.0,
+  "photoPath": "photos/f6329d27-215e-42a5-aa39-39a53c843ab0.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 2000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 2000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "417f44c2ce02885d45d10e67eba4e9eed4ff416a4fcaa0f306aad874a589c94b",
+        "type": "PF",
+        "name": "EVANDRO ACCADROLLI",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

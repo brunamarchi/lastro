@@ -4,16 +4,18 @@ import type { ConnectionEdge, ConnectionGraphData, ConnectionNodeType } from "@/
 import styles from "./ConnectionNodeList.module.css";
 
 const TYPE_LABEL: Record<ConnectionNodeType, string> = {
-  pessoa: "Pessoa",
+  candidato: "Candidato",
   partido: "Partido",
-  empresa: "Empresa",
-  frente: "Frente Parlamentar",
-  orgao: "Órgão Público",
+  vice: "Vice",
+  suplente: "Suplente",
+  doador: "Doador",
+  fornecedor: "Fornecedor",
+  projeto: "Projeto",
 };
 
 interface ConnectionNodeListProps {
   data: ConnectionGraphData;
-  visibleTypes: ReadonlySet<string>;
+  visibleEdges: ConnectionEdge[];
   onSelect: (edge: ConnectionEdge) => void;
 }
 
@@ -23,15 +25,16 @@ interface ConnectionNodeListProps {
  * para abrir os mesmos detalhes que um tap no canvas abriria — o canvas do
  * Cytoscape não é nativamente operável por teclado.
  */
-export function ConnectionNodeList({ data, visibleTypes, onSelect }: ConnectionNodeListProps) {
-  const items = data.edges
+export function ConnectionNodeList({ data, visibleEdges, onSelect }: ConnectionNodeListProps) {
+  const centerLabel = data.nodes.find((n) => n.id === data.centerNodeId)?.label;
+
+  const items = visibleEdges
     .map((edge) => {
       const otherId = edge.source === data.centerNodeId ? edge.target : edge.source;
       const node = data.nodes.find((candidate) => candidate.id === otherId);
       return node ? { edge, node } : null;
     })
-    .filter((item): item is { edge: ConnectionEdge; node: (typeof data.nodes)[number] } => item !== null)
-    .filter((item) => visibleTypes.has(item.node.type));
+    .filter((item): item is { edge: ConnectionEdge; node: (typeof data.nodes)[number] } => item !== null);
 
   if (items.length === 0) {
     return <p className={styles.empty}>Nenhuma conexão para este filtro.</p>;
@@ -47,7 +50,7 @@ export function ConnectionNodeList({ data, visibleTypes, onSelect }: ConnectionN
           </div>
           {node.sublabel && <p className={styles.sublabel}>{node.sublabel}</p>}
           <dl className={styles.relation}>
-            <dt>Relação com {data.nodes.find((n) => n.id === data.centerNodeId)?.label}</dt>
+            <dt>Relação com {centerLabel}</dt>
             <dd>{edge.label}</dd>
           </dl>
           <button type="button" className={styles.action} onClick={() => onSelect(edge)}>

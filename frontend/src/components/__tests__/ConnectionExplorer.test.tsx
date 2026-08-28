@@ -11,6 +11,7 @@ import { getConnectionGraph } from "@/data/mock/connections";
 // e é o que testamos aqui — ver comentário em ConnectionNodeList.tsx.
 vi.mock("@/components/ConnectionGraph", () => ({
   ConnectionGraph: () => <div data-testid="graph-stub" />,
+  DENSE_GRAPH_THRESHOLD: 25,
 }));
 
 describe("ConnectionExplorer — seleção de conexão", () => {
@@ -40,15 +41,58 @@ describe("ConnectionExplorer — seleção de conexão", () => {
     expect(screen.queryByText("Detalhes da conexão")).not.toBeInTheDocument();
   });
 
-  it("filtra a lista de conexões por tipo", async () => {
+  it("filtra a lista de conexões por categoria (Política/Campanha/Projetos)", async () => {
     const user = userEvent.setup();
     render(<ConnectionExplorer data={data} />);
 
     expect(screen.getByText("Partido dos Trabalhadores (PT)")).toBeInTheDocument();
+    expect(screen.getByText("João Silva")).toBeInTheDocument();
 
-    await user.click(screen.getByRole("button", { name: "Pessoas" }));
+    await user.click(screen.getByRole("button", { name: "Política" }));
+
+    expect(screen.getByText("Partido dos Trabalhadores (PT)")).toBeInTheDocument();
+    expect(screen.queryByText("João Silva")).not.toBeInTheDocument();
+
+    await user.click(screen.getByRole("button", { name: "Campanha" }));
 
     expect(screen.queryByText("Partido dos Trabalhadores (PT)")).not.toBeInTheDocument();
-    expect(screen.getByText("Carlos Eduardo")).toBeInTheDocument();
+    expect(screen.getByText("João Silva")).toBeInTheDocument();
+  });
+
+  it("mostra estado vazio quando o candidato não tem conexões derivadas", () => {
+    render(<ConnectionExplorer data={{ centerNodeId: "sem-conexoes", nodes: [], edges: [] }} />);
+    expect(screen.getByText(/nenhuma conexão derivada foi encontrada/i)).toBeInTheDocument();
+  });
+
+  it("avisa quando o grafo sem filtro está denso demais pra ler de uma vez", async () => {
+    const user = userEvent.setup();
+    const centerNodeId = "denso";
+    const denseData = {
+      centerNodeId,
+      nodes: [
+        { id: centerNodeId, type: "candidato" as const, label: "Candidato Denso" },
+        ...Array.from({ length: 30 }, (_, i) => ({
+          id: `doador-${i}`,
+          type: "doador" as const,
+          label: `Doador ${i}`,
+        })),
+      ],
+      edges: Array.from({ length: 30 }, (_, i) => ({
+        id: `edge-${i}`,
+        source: `doador-${i}`,
+        target: centerNodeId,
+        type: "campaign_donor" as const,
+        category: "campanha" as const,
+        label: "Recebeu de",
+        description: "Doação de campanha.",
+        evidence: [],
+      })),
+    };
+
+    render(<ConnectionExplorer data={denseData} />);
+    expect(screen.getByText(/30 conexões neste candidato/i)).toBeInTheDocument();
+
+    await user.click(screen.getByRole("button", { name: "Campanha" }));
+    expect(screen.queryByText(/conexões neste candidato/i)).not.toBeInTheDocument();
   });
 });

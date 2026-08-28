@@ -1,0 +1,118 @@
+{
+  "id": "c78b6cb8-22fd-430c-98cb-3c6bd4cac2ab",
+  "fullName": "VINICIUS NUERNBERG BORGES",
+  "ballotName": "VINICIUS BORGES",
+  "ballotNumber": "30333",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "10/12/1985",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "LAGES"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "VETERINÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA QUINHÃO",
+      "valueBrl": "64000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA QUINHÃO",
+      "valueBrl": "61000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO MARCA HONDA 2010",
+      "valueBrl": "50000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 175000.0,
+  "photoPath": "photos/c78b6cb8-22fd-430c-98cb-3c6bd4cac2ab.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 20000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 10000.0
+      },
+      {
+        "fonte": "FUNDO PARTIDARIO",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "6815c9d23f5cef6def454bacad964c8d1b495346bb2c6499fea10ab4f4f29d59",
+        "type": "PJ",
+        "name": "ELEICAO 2026 ANDRE DE OLIVEIRA DEPUTADO FEDERAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 20000.0,
+        "transactionCount": 2
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

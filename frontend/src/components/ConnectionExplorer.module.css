@@ -5,6 +5,22 @@
   min-height: 0;
 }
 
+.empty {
+  color: var(--color-text-muted);
+  text-align: center;
+  padding: var(--space-6) var(--space-4);
+  line-height: 1.5;
+}
+
+.densityHint {
+  background: var(--color-accent-soft);
+  color: #8a6110;
+  font-size: 0.78rem;
+  padding: var(--space-2) var(--space-3);
+  margin: 0;
+  line-height: 1.4;
+}
+
 .layout {
   position: relative;
   display: flex;

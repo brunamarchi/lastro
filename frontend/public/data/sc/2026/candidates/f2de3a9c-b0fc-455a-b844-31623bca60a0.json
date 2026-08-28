@@ -1,0 +1,216 @@
+{
+  "id": "f2de3a9c-b0fc-455a-b844-31623bca60a0",
+  "fullName": "OSCAR GUTZ",
+  "ballotName": "OSCAR GUTZ",
+  "ballotNumber": "22470",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "04/06/1964",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "TAIÓ"
+  },
+  "educationLevel": "ENSINO FUNDAMENTAL INCOMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "SICREDI INVEST",
+      "valueBrl": "378,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS IDEM EM NOME DA ESPOSA ANDREIA ROLOF GUTZ",
+      "valueBrl": "750000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "OUROCAP UNICO",
+      "valueBrl": "17455,75"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "BRASILPREV",
+      "valueBrl": "950000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS CAPITAL SICREDI",
+      "valueBrl": "2778,35"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "RF SIMPLES AGIL BANCO DO BRASIL",
+      "valueBrl": "87891,12"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "BB CBB DI",
+      "valueBrl": "310000,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES NA EMPRESA GUTZ SERVIÇOS ADMINISTRATIVOS S/A",
+      "valueBrl": "67200,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÕES DE RENDA FIXA CDB",
+      "valueBrl": "282,97"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "CC SICREDI",
+      "valueBrl": "2144,44"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS NA FIRMA BEATRIZ IND E COM DE MADEIRAS LTDA",
+      "valueBrl": "750000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMÓVEL HULLUX SWR4FD",
+      "valueBrl": "163000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DISPONIBILIDADE EM MOEDA CORRENTE",
+      "valueBrl": "273000,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES NA EMPRESA GUTZ SERVIÇOS ADMINISTRATIVOS S/A  EM NOME DA ANDREIA GUTZ",
+      "valueBrl": "67200,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 3441330.63,
+  "photoPath": "photos/f2de3a9c-b0fc-455a-b844-31623bca60a0.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 300000.0,
+    "totalExpenseBrl": 49180.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 250000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 50000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 44000.0
+      },
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 5180.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "9c3750b8743778d9d582fe71c8baee69016f6432b1bbe7fc14f8aa0d8a948125",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL (PL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 250000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "a099f0c25fec01a093740cb2f2a4407776bd7aad859a5d910524722ad036ebcc",
+        "type": "PF",
+        "name": "OSCAR GUTZ",
+        "isCandidateOrParty": true,
+        "totalBrl": 50000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "ef354aa81c8ff3545ec7d709efdd3e03c9a8829ff89960096e9ac28613a644ea",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 44000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "063b108f86d6830a0d8acecbfb984dcbb4128e6586563c01d8cad2ba7f17508b",
+        "type": "PJ",
+        "name": "JAWI INDUSTRIA GRAFICA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3800.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "72b276900b919bc815623e6c049e0f292fa4a536ee8869009093dba6144ace26",
+        "type": "PJ",
+        "name": "VILMAR ROEDEL JUNIOR",
+        "isCandidateOrParty": true,
+        "totalBrl": 1380.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 5
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL"
+        },
+        "ballotNumber": "22470",
+        "electionResult": {
+          "tse_code": "3",
+          "description": "ELEITO POR MÉDIA",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

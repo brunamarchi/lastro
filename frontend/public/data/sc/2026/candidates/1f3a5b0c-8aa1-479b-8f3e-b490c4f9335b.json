@@ -1,0 +1,182 @@
+{
+  "id": "1f3a5b0c-8aa1-479b-8f3e-b490c4f9335b",
+  "fullName": "JOAO MARCOS MATOS",
+  "ballotName": "JOAO MATOS",
+  "ballotNumber": "1598",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "03/11/1973",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "RIO DO SUL"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CREDIFOZ",
+      "valueBrl": "587,93"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "COTA EMPRESARIAL",
+      "valueBrl": "996467,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS CAPITAL",
+      "valueBrl": "8886,01"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RF",
+      "valueBrl": "807,32"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RF",
+      "valueBrl": "526,28"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CREDITO A RECEBER",
+      "valueBrl": "80000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "UNICRED",
+      "valueBrl": "384,49"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS CAPITAL",
+      "valueBrl": "18995,53"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BB",
+      "valueBrl": "28844,34"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "116794,00"
+    },
+    {
+      "type": "Casa",
+      "description": "EM NAVEGANTES",
+      "valueBrl": "118440,26"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1370733.16,
+  "photoPath": "photos/1f3a5b0c-8aa1-479b-8f3e-b490c4f9335b.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 2500.0,
+    "totalExpenseBrl": 16529.91,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 2500.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 14029.91
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 2500.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "c528568fa30337bf6bb31d2c950d6a02da0337c2c5ae2a0f8105adbe3da39cb9",
+        "type": "PF",
+        "name": "JOAO MARCOS MATOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 2500.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "248cb43b1c1e2ef0c3cab3d99ce97826a1349c8f40903e463a5be7b842c84037",
+        "type": "PJ",
+        "name": "ARTES GRAFICAS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 6750.0,
+        "transactionCount": 3
+      },
+      {
+        "supplierId": "1a73d238b620739679815220349395f6a92c24eafdea4d1c5dfbe15300164a8b",
+        "type": "PJ",
+        "name": "IMPREGRAF INDUSTRIA E COMERCIO DE MATERIAL GRAFICO LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 4179.91,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "2189504c3192ba705bc66d1e388529ff4fe3b408bc659d4c645f89c7cc731f35",
+        "type": "PJ",
+        "name": "GRAFICA E EDITORA GANDREI LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3100.0,
+        "transactionCount": 3
+      },
+      {
+        "supplierId": "ef354aa81c8ff3545ec7d709efdd3e03c9a8829ff89960096e9ac28613a644ea",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 2500.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 9
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

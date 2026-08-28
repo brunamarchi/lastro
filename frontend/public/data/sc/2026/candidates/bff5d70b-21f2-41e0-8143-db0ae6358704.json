@@ -1,0 +1,113 @@
+{
+  "id": "bff5d70b-21f2-41e0-8143-db0ae6358704",
+  "fullName": "NEURI LUIZ MANTELLI",
+  "ballotName": "NEURI MANTELLI",
+  "ballotNumber": "55007",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSD",
+    "name": "PARTIDO SOCIAL DEMOCRÁTICO",
+    "number": "55"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "09/07/1969",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CHAPECÓ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "VALOR DISPONÍVEL PARA AQUISIÇÃO FUTURA",
+      "valueBrl": "75000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "AILOS",
+      "valueBrl": "10788,81"
+    },
+    {
+      "type": "Terreno",
+      "description": "DOAÇÃO DE TERRENO FRAÇÃO",
+      "valueBrl": "75000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "PERMUTA DE TERRENO FRAÇÃO",
+      "valueBrl": "600000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "JAECOO 7 LUXURY",
+      "valueBrl": "200000,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "BANCO DO BRASIL",
+      "valueBrl": "60,22"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RENDE FÁCIL BANCO DO BRASIL",
+      "valueBrl": "76,76"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 960925.79,
+  "photoPath": "photos/bff5d70b-21f2-41e0-8143-db0ae6358704.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL"
+        },
+        "ballotNumber": "22333",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

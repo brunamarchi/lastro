@@ -8,11 +8,12 @@ import type { ConnectionEdge, ConnectionNode } from "@/types/domain";
 import styles from "./ConnectionDetails.module.css";
 
 const EDGE_TYPE_LABEL: Record<ConnectionEdge["type"], string> = {
-  filiacao: "Filiação partidária",
-  doacao: "Doação",
-  participacao: "Participação",
-  "projeto-conjunto": "Projeto em conjunto",
-  "vinculo-institucional": "Vínculo institucional",
+  party_membership: "Filiação partidária",
+  running_mate: "Composição de chapa (Presidente/Vice)",
+  senate_alternate: "Suplência de Senador",
+  campaign_donor: "Doação de campanha",
+  campaign_supplier: "Fornecedor de campanha",
+  authored_proposition: "Autoria de projeto legislativo",
 };
 
 interface ConnectionDetailsProps {

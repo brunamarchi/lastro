@@ -1,0 +1,136 @@
+{
+  "id": "68e5a167-de46-4278-9098-d12c02e4d164",
+  "fullName": "TCHARLES PURIM",
+  "ballotName": "TCHARLES PURIM",
+  "ballotNumber": "45045",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSDB",
+    "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
+    "number": "45"
+  },
+  "federation": {
+    "acronym": "PSDB/CIDADANIA",
+    "name": "FEDERAÇÃO PSDB CIDADANIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "26/10/1989",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "RIO NEGRINHO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ARQUITETO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "SÓCIO-ADMINISTRADOR EMPRESA",
+      "valueBrl": "250000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 250000.0,
+  "photoPath": "photos/68e5a167-de46-4278-9098-d12c02e4d164.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 10000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "91ab2d4855dff726ff8e93f31728007fff4ddfc05b5807490de2019be69a22aa",
+        "type": "PJ",
+        "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "55bb8d870947abd1a89ab0040329f7d3802f3db737da5cd9b35a9efba2f67023",
+        "type": "PF",
+        "name": "EDMUNDO ALVES DE SA",
+        "amountBrl": 1000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "d4a45f7b29ae08d9eab596beb043cf9f58cb4f17d01fcdc6a2d1be199ce385da",
+        "type": "PF",
+        "name": "CARLOS JOSE STUPP",
+        "amountBrl": 2000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "4a72b064ccf4bbe550ee8aa6db2e96affa83e97d3229bd05a3d4a090fdfa03c2",
+        "type": "PF",
+        "name": "DANIEL DEGGAU BASTOS",
+        "amountBrl": 4000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "90d9b2e9723b50d8a885eabada2633a28d26a68b11890645445d96e444fdd755",
+        "type": "PF",
+        "name": "JOAO JOFFILY COUTINHO",
+        "amountBrl": 3000.0,
+        "date": "24/08/2026"
+      }
+    ],
+    "recordCount": 6
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

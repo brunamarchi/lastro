@@ -7,9 +7,15 @@ import type {
   CampaignDonation,
   CampaignFinance,
   CandidateProfile,
+  ConnectionCategory,
+  ConnectionEdge,
+  ConnectionEdgeType,
   ConnectionGraphData,
+  ConnectionNode,
+  ConnectionNodeType,
   ElectionConfig,
   ElectoralHistory,
+  EvidenceRef,
   FinanceParty,
   LegislativeProject,
   OfficeConfig,
@@ -25,6 +31,8 @@ import type { LastroRepository } from "./types";
 import type {
   TseCampaignFinance,
   TseCandidateProfile,
+  TseConnection,
+  TseConnectionsFile,
   TseDonorOrSupplier,
   TseElectoralHistory,
   TseIndex,
@@ -174,6 +182,8 @@ function toPropositions(props: TsePropositions): PropositionsSection {
   };
 }
 
+const CAMARA_ROLL_CALL_SEARCH_URL = "https://www.camara.leg.br/plenario/votacoes";
+
 function toRollCallVotes(votes: TseRollCallVotes): RollCallVotesSection {
   return {
     status: votes.status,
@@ -184,6 +194,12 @@ function toRollCallVotes(votes: TseRollCallVotes): RollCallVotesSection {
       description: v.description ?? "",
       officialVote: v.officialVote ?? "Não informado",
       approved: v.approved === 1 ? true : v.approved === 0 ? false : undefined,
+      // Ficha da proposição quando existe (mesmo padrão de `propositions.url`);
+      // sem propositionId, aponta pra busca de votações do Plenário — nunca
+      // uma URL inventada por votação individual (a API não expõe uma).
+      sourceUrl: v.propositionId
+        ? `https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=${v.propositionId}`
+        : CAMARA_ROLL_CALL_SEARCH_URL,
     })),
   };
 }
@@ -241,6 +257,96 @@ function toCandidateProfile(
     propositions: toPropositions(profile.propositions),
     rollCallVotes: toRollCallVotes(profile.rollCallVotes),
   };
+}
+
+const CONNECTION_CATEGORY: Record<ConnectionEdgeType, ConnectionCategory> = {
+  party_membership: "politica",
+  running_mate: "politica",
+  senate_alternate: "politica",
+  campaign_donor: "campanha",
+  campaign_supplier: "campanha",
+  authored_proposition: "projetos",
+};
+
+function connectionEdgeLabel(type: ConnectionEdgeType, centerIsSubject: boolean): string {
+  switch (type) {
+    case "party_membership":
+      return "Filiado a";
+    case "campaign_donor":
+      return "Recebeu de";
+    case "campaign_supplier":
+      return "Contratou";
+    case "authored_proposition":
+      return "Autor de";
+    case "running_mate":
+      return centerIsSubject ? "Vice" : "Presidente";
+    case "senate_alternate":
+      return centerIsSubject ? "Suplente" : "Senador";
+  }
+}
+
+function connectionOtherNodeType(type: ConnectionEdgeType, otherIsObject: boolean): ConnectionNodeType {
+  switch (type) {
+    case "party_membership":
+      return "partido";
+    case "campaign_donor":
+      return "doador";
+    case "campaign_supplier":
+      return "fornecedor";
+    case "authored_proposition":
+      return "projeto";
+    case "running_mate":
+      return otherIsObject ? "vice" : "candidato";
+    case "senate_alternate":
+      return otherIsObject ? "suplente" : "candidato";
+  }
+}
+
+function connectionEdgeDescription(
+  type: ConnectionEdgeType,
+  objectLabel: string,
+  centerIsSubject: boolean,
+): string {
+  switch (type) {
+    case "party_membership":
+      return `Filiação partidária a ${objectLabel}, conforme cadastro do TSE.`;
+    case "campaign_donor":
+      return "Doação de campanha registrada na prestação de contas eleitoral de 2026 (TSE).";
+    case "campaign_supplier":
+      return "Contratação de fornecedor de campanha registrada na prestação de contas eleitoral de 2026 (TSE).";
+    case "authored_proposition":
+      return "Projeto de autoria registrado na Câmara dos Deputados.";
+    case "running_mate":
+      return centerIsSubject
+        ? `Compõem a mesma chapa presidencial — vice desta candidatura.`
+        : "Compõem a mesma chapa presidencial.";
+    case "senate_alternate":
+      return centerIsSubject
+        ? "Compõem a mesma candidatura ao Senado, na condição de suplente."
+        : "Compõem a mesma candidatura ao Senado.";
+  }
+}
+
+/** Nunca inventa uma URL — só descreve, a partir do domínio real, de onde a evidência veio. */
+function describeEvidenceSource(sourceUrl: string): string {
+  if (sourceUrl.includes("camara.leg.br")) return "Câmara dos Deputados — API de Dados Abertos";
+  if (sourceUrl.includes("prestacao_contas")) return "TSE — Prestação de Contas Eleitorais";
+  if (sourceUrl.includes("consulta_cand")) return "TSE — Cadastro de Candidaturas";
+  return "Tribunal Superior Eleitoral";
+}
+
+function toEvidenceRefs(evidence: TseConnection["evidence"]): EvidenceRef[] {
+  return evidence.map((item) => ({
+    label: describeEvidenceSource(item.source_url),
+    sourceUrl: item.source_url,
+    sourceIdentifier: item.source_identifier,
+  }));
+}
+
+interface CandidacyDirectoryEntry {
+  label: string;
+  sublabel: string;
+  candidateId: string;
 }
 
 export class StaticTseRepository implements LastroRepository {
@@ -432,12 +538,13 @@ export class StaticTseRepository implements LastroRepository {
     return this.profilesFor(uf, entries);
   }
 
-  // As quatro seções abaixo (votações, projetos, doações, grafo de
-  // conexões) não têm fonte real ainda — nenhuma delas foi ingerida pelo
-  // pipeline TSE (Fase 1B.2 só cobre candidatura + patrimônio). Retornar
-  // vazio/undefined é intencional: a UI mostra "dados ainda não
-  // disponíveis" em vez de inventar ou reaproveitar fixture. O parâmetro
-  // fica sem uso de propósito — é exigido pela interface `LastroRepository`.
+  // As três seções abaixo (votações, projetos, doações "soltas") não têm
+  // método de listagem próprio no dado real — `rollCallVotes`/`propositions`/
+  // `campaignFinance` já vêm embutidos no perfil completo do candidato
+  // (`getCandidate`), que é o que as telas de Votações/Projetos/Dinheiro
+  // consomem hoje. Estes três métodos continuam existindo só pra satisfazer
+  // `LastroRepository` (usada também por `MockLastroRepository`, que ainda
+  // representa esses domínios como listas soltas nas fixtures sintéticas).
 
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
   async listVotesByCandidate(candidateId: string): Promise<VotingRecord[]> {
@@ -454,8 +561,171 @@ export class StaticTseRepository implements LastroRepository {
     return [];
   }
 
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars
-  async getConnectionGraph(candidateId: string): Promise<ConnectionGraphData | undefined> {
-    return undefined;
+  /**
+   * `connections.json` só existe por UF (ver contrato) — nesta fase, só
+   * "sc" tem dado real, então é a única fonte lida aqui. Já inclui as
+   * conexões nacionais (chapa presidencial) derivadas junto da UF (ver
+   * `export_connections`, nota sobre os dois `election_id`s).
+   */
+  private async loadConnectionsFile(): Promise<TseConnectionsFile | undefined> {
+    const ufs = await this.listUfsWithData();
+    if (ufs.length === 0) return undefined;
+    const year = await this.latestYearDir(ufs[0]);
+    if (!year) return undefined;
+    return readJson<TseConnectionsFile>(this.file(ufs[0], year, "connections.json"));
   }
+
+  /**
+   * candidacyId -> nome/partido/cargo, cobrindo os 695 candidatos de SC e as
+   * 26 pessoas das 13 chapas presidenciais — os dois universos que
+   * `connections.json` referencia como `subject_type`/`object_type`
+   * `"candidacy"`. Necessário porque `object_label` de conexões desse tipo
+   * é um RÓTULO DE PAPEL ("VICE-PRESIDENTE", "2º SUPLENTE"), não o nome da
+   * pessoa — o nome vem de cá.
+   */
+  private async buildCandidacyDirectory(): Promise<Map<string, CandidacyDirectoryEntry>> {
+    const directory = new Map<string, CandidacyDirectoryEntry>();
+    const ufs = await this.listUfsWithData();
+    for (const uf of ufs) {
+      const index = await this.loadIndex(uf);
+      if (!index) continue;
+      for (const entry of index.candidates) {
+        const name = entry.ballotName ?? entry.fullName ?? "Nome não informado";
+        directory.set(entry.id, {
+          label: name,
+          sublabel: `${entry.officeName} · ${entry.partyAcronym} · ${entry.ballotNumber ?? "—"}`,
+          candidateId: entry.id,
+        });
+      }
+      const year = await this.latestYearDir(uf);
+      if (!year) continue;
+      const ticketsFile = await readJson<TsePresidentialTicketsFile>(
+        this.file("br", year, "presidential-tickets.json"),
+      );
+      if (!ticketsFile) continue;
+      for (const ticket of ticketsFile.tickets) {
+        for (const person of [ticket.president, ticket.vicePresident]) {
+          if (!person) continue;
+          const name = person.ballotName ?? person.fullName ?? "Nome não informado";
+          directory.set(person.id, {
+            label: name,
+            sublabel: `${person.office.name} · ${person.party.acronym} · ${person.ballotNumber ?? "—"}`,
+            candidateId: person.id,
+          });
+        }
+      }
+    }
+    return directory;
+  }
+
+  async getConnectionGraph(candidateId: string): Promise<ConnectionGraphData | undefined> {
+    const file = await this.loadConnectionsFile();
+    if (!file) return undefined;
+
+    const [directory, candidate] = await Promise.all([
+      this.buildCandidacyDirectory(),
+      this.getCandidate(candidateId),
+    ]);
+    if (!candidate) return undefined;
+
+    // Bloco F liga `authored_proposition` à PESSOA (subject_type="person"),
+    // não à candidatura — a única chave em comum entre os dois universos é
+    // o `propositionId`, que já está em `candidate.propositions.items`
+    // (resolvido pelo próprio pipeline). Achar o `subject_id` (personId)
+    // desta candidatura via essa interseção — nunca inventando o vínculo,
+    // só resolvendo um identificador que os dois arquivos já concordam.
+    const ownPropositionIds = new Set((candidate.propositions?.items ?? []).map((p) => p.id));
+    let personSubjectId: string | undefined;
+    for (const connection of file.connections) {
+      if (connection.connection_type !== "authored_proposition") continue;
+      if (ownPropositionIds.has(connection.object_id)) {
+        personSubjectId = connection.subject_id;
+        break;
+      }
+    }
+
+    const relevant = file.connections.filter((connection) => {
+      if (connection.connection_type === "authored_proposition") {
+        return personSubjectId !== undefined && connection.subject_id === personSubjectId;
+      }
+      if (connection.subject_id === candidateId) return true;
+      return connection.object_type === "candidacy" && connection.object_id === candidateId;
+    });
+
+    if (relevant.length === 0) {
+      return { centerNodeId: candidateId, nodes: [], edges: [] };
+    }
+
+    const propositionLabel = new Map(
+      (candidate.propositions?.items ?? []).map((p) => [
+        p.id,
+        p.number ? `${p.type} ${p.number}/${p.year ?? ""}`.trim() : p.type,
+      ]),
+    );
+
+    const nodes = new Map<string, ConnectionNode>();
+    nodes.set(candidateId, {
+      id: candidateId,
+      type: "candidato",
+      label: candidate.name,
+      sublabel: `${candidate.party} · ${candidate.ballotNumber}`,
+      candidateId,
+    });
+
+    const edges: ConnectionEdge[] = relevant.map((connection) => {
+      const isAuthoredProposition = connection.connection_type === "authored_proposition";
+      const centerIsSubject = isAuthoredProposition || connection.subject_id === candidateId;
+      const otherId = isAuthoredProposition
+        ? connection.object_id
+        : centerIsSubject
+          ? connection.object_id
+          : connection.subject_id;
+      const otherType = connectionOtherNodeType(connection.connection_type, centerIsSubject);
+
+      if (!nodes.has(otherId)) {
+        if (otherType === "partido") {
+          nodes.set(otherId, { id: otherId, type: otherType, label: connection.object_id, sublabel: connection.object_label });
+        } else if (otherType === "projeto") {
+          nodes.set(otherId, {
+            id: otherId,
+            type: otherType,
+            label: propositionLabel.get(otherId) ?? truncate(connection.object_label, 40),
+            sublabel: connection.object_label,
+          });
+        } else if (otherType === "doador" || otherType === "fornecedor") {
+          nodes.set(otherId, { id: otherId, type: otherType, label: connection.object_label });
+        } else {
+          // "candidato" | "vice" | "suplente" — resolvidos via directory (nome real, não o rótulo de papel).
+          const entry = directory.get(otherId);
+          nodes.set(otherId, {
+            id: otherId,
+            type: otherType,
+            label: entry?.label ?? connection.object_label,
+            sublabel: entry?.sublabel,
+            candidateId: entry?.candidateId,
+          });
+        }
+      }
+
+      const source = centerIsSubject ? candidateId : otherId;
+      const target = centerIsSubject ? otherId : candidateId;
+
+      return {
+        id: `${connection.connection_type}:${connection.subject_id}:${connection.object_id}`,
+        source,
+        target,
+        type: connection.connection_type,
+        category: CONNECTION_CATEGORY[connection.connection_type],
+        label: connectionEdgeLabel(connection.connection_type, centerIsSubject),
+        description: connectionEdgeDescription(connection.connection_type, connection.object_label, centerIsSubject),
+        evidence: toEvidenceRefs(connection.evidence),
+      };
+    });
+
+    return { centerNodeId: candidateId, nodes: [...nodes.values()], edges };
+  }
+}
+
+function truncate(text: string, max: number): string {
+  return text.length > max ? `${text.slice(0, max - 1)}…` : text;
 }

@@ -1,24 +1,27 @@
-import type { ConnectionNodeType } from "@/types/domain";
+import type { ConnectionCategory } from "@/types/domain";
 
 import styles from "./ConnectionTypeFilters.module.css";
 
-const FILTERS: { id: "todos" | ConnectionNodeType; label: string }[] = [
+const FILTERS: { id: "todos" | ConnectionCategory; label: string }[] = [
   { id: "todos", label: "Todos" },
-  { id: "pessoa", label: "Pessoas" },
-  { id: "empresa", label: "Empresas" },
-  { id: "partido", label: "Partidos" },
-  { id: "frente", label: "Frentes" },
-  { id: "orgao", label: "Órgãos" },
+  { id: "politica", label: "Política" },
+  { id: "campanha", label: "Campanha" },
+  { id: "projetos", label: "Projetos" },
 ];
 
 interface ConnectionTypeFiltersProps {
-  active: "todos" | ConnectionNodeType;
-  onChange: (value: "todos" | ConnectionNodeType) => void;
+  active: "todos" | ConnectionCategory;
+  onChange: (value: "todos" | ConnectionCategory) => void;
 }
 
+/**
+ * Agrupamento puramente visual (ver ConnectionCategory em types/domain.ts)
+ * — não muda o significado dos dados, só organiza os 6 tipos de conexão
+ * reais em 3 grupos fáceis de navegar no celular.
+ */
 export function ConnectionTypeFilters({ active, onChange }: ConnectionTypeFiltersProps) {
   return (
-    <div className={styles.row} role="group" aria-label="Filtrar tipos de conexão">
+    <div className={styles.row} role="group" aria-label="Filtrar conexões por categoria">
       {FILTERS.map((filter) => (
         <button
           key={filter.id}

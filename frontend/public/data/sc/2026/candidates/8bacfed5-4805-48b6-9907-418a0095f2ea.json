@@ -1,0 +1,128 @@
+{
+  "id": "8bacfed5-4805-48b6-9907-418a0095f2ea",
+  "fullName": "MARCOS AUGUSTO KURTZ",
+  "ballotName": "MARQUINHO KURTZ",
+  "ballotNumber": "20456",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "26/08/1966",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BALNEÁRIO CAMBORIÚ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "LINHA TELEFONICA",
+      "valueBrl": "1370,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VW GOL",
+      "valueBrl": "37000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "BALNEÁRIO BALNEÁRIO CAMBORIÚ",
+      "valueBrl": "48271,35"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CAPITAL SOCIAL EMPRESA",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VW PARATI 1997",
+      "valueBrl": "12204,71"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENOS BALNEÁRIO CAMBORIÚ",
+      "valueBrl": "430502,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALA COMERCIAL BALNEÁRIO CAMBORIÚ",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DINHEIRO ESPÉCIE",
+      "valueBrl": "155000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "OUTROS INVESTIMENTOS",
+      "valueBrl": "15875,11"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO BALNEÁRIO CAMBORIÚ",
+      "valueBrl": "9583,63"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 734806.8,
+  "photoPath": "photos/8bacfed5-4805-48b6-9907-418a0095f2ea.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PODE",
+          "name": "PODEMOS"
+        },
+        "ballotNumber": "1919",
+        "electionResult": {
+          "tse_code": "4",
+          "description": "NÃO ELEITO",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

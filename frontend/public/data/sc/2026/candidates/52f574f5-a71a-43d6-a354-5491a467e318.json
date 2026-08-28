@@ -1,0 +1,142 @@
+{
+  "id": "52f574f5-a71a-43d6-a354-5491a467e318",
+  "fullName": "VINICIUS RODRIGUES RAMOS",
+  "ballotName": "VINI PROTETOR DE ANIMAIS",
+  "ballotNumber": "1588",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "27/11/1983",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "PORTO ALEGRE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CEF",
+      "valueBrl": "8588,96"
+    },
+    {
+      "type": "Apartamento",
+      "description": "01 APARTAMENTO - SÃO JOSÉ/SC",
+      "valueBrl": "450000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RF",
+      "valueBrl": "12,25"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "SICOOB",
+      "valueBrl": "2,61"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "SICOOB",
+      "valueBrl": "435,39"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "EM SOCIEDADE",
+      "valueBrl": "88000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "CRIPTOMOEDAS",
+      "valueBrl": "50,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 547089.21,
+  "photoPath": "photos/52f574f5-a71a-43d6-a354-5491a467e318.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 11000.0,
+    "totalExpenseBrl": 3000.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 11000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 3000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "c82bebad2211f29ed4c0d62a37441a53aa48d17f11fad175ea18ddfd2bd9c87a",
+        "type": "PF",
+        "name": "VINICIUS RODRIGUES RAMOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "605ac5f8a820b987ac64c0555016bd4a2f21a3a7d936de8440573eda5837d242",
+        "type": "PF",
+        "name": "GUSTAVO SOSSAI",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "ef354aa81c8ff3545ec7d709efdd3e03c9a8829ff89960096e9ac28613a644ea",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 4
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -7,20 +7,27 @@ import type { ConnectionEdge, ConnectionGraphData, ConnectionNodeType } from "@/
 
 import styles from "./ConnectionGraph.module.css";
 
+/** Acima disso, rótulos de texto no canvas somem (ver comentário no useEffect de layout). */
+export const DENSE_GRAPH_THRESHOLD = 25;
+
 const NODE_COLORS: Record<ConnectionNodeType, string> = {
-  pessoa: "#3D7EA6",
+  candidato: "#3D7EA6",
   partido: "#B5495B",
-  empresa: "#2E7D5B",
-  frente: "#6B4E9E",
-  orgao: "#A67C3D",
+  vice: "#5B7DA6",
+  suplente: "#5B7DA6",
+  doador: "#2E7D5B",
+  fornecedor: "#8A4B2E",
+  projeto: "#6B4E9E",
 };
 
 const NODE_SHAPES: Record<ConnectionNodeType, string> = {
-  pessoa: "ellipse",
+  candidato: "ellipse",
   partido: "diamond",
-  empresa: "round-rectangle",
-  frente: "hexagon",
-  orgao: "round-rectangle",
+  vice: "ellipse",
+  suplente: "ellipse",
+  doador: "round-rectangle",
+  fornecedor: "round-rectangle",
+  projeto: "hexagon",
 };
 
 export interface ConnectionGraphHandle {
@@ -31,7 +38,7 @@ export interface ConnectionGraphHandle {
 
 interface ConnectionGraphProps {
   data: ConnectionGraphData;
-  visibleTypes: ReadonlySet<string>;
+  visibleEdges: ConnectionEdge[];
   selectedId: string | null;
   onSelectNode: (nodeId: string) => void;
   onSelectEdge: (edge: ConnectionEdge) => void;
@@ -45,7 +52,7 @@ interface ConnectionGraphProps {
  */
 export function ConnectionGraph({
   data,
-  visibleTypes,
+  visibleEdges,
   selectedId,
   onSelectNode,
   onSelectEdge,
@@ -145,17 +152,27 @@ export function ConnectionGraph({
     const cy = cyRef.current;
     if (!cy) return;
 
-    const visibleNodes = data.nodes.filter((node) => visibleTypes.has(node.type) || node.id === data.centerNodeId);
-    const visibleNodeIds = new Set(visibleNodes.map((node) => node.id));
-    const visibleEdges = data.edges.filter(
-      (edge) => visibleNodeIds.has(edge.source) && visibleNodeIds.has(edge.target),
-    );
+    const visibleNodeIds = new Set<string>([data.centerNodeId]);
+    for (const edge of visibleEdges) {
+      visibleNodeIds.add(edge.source);
+      visibleNodeIds.add(edge.target);
+    }
+    const visibleNodes = data.nodes.filter((node) => visibleNodeIds.has(node.id));
+    const isFinancial = (type: ConnectionEdge["type"]) =>
+      type === "campaign_donor" || type === "campaign_supplier";
+    // Grafos muito densos (candidato com dezenas de conexões simultâneas)
+    // ficam ilegíveis com todo texto no canvas — acima do limiar, some só o
+    // RÓTULO (nunca a interação): nó/edge continuam tocáveis, a lista
+    // acessível abaixo do grafo (ConnectionNodeList) continua mostrando
+    // tudo por extenso. Ver docs — "não precisa mostrar todas as centenas
+    // de relações simultaneamente", só precisa continuar explorável.
+    const isDense = visibleEdges.length > DENSE_GRAPH_THRESHOLD;
 
     const elements: ElementDefinition[] = [
       ...visibleNodes.map((node) => ({
         data: {
           id: node.id,
-          label: node.label,
+          label: isDense && node.id !== data.centerNodeId ? "" : node.label,
           color: NODE_COLORS[node.type],
           shape: NODE_SHAPES[node.type],
           size: node.id === data.centerNodeId ? 56 : 40,
@@ -167,9 +184,9 @@ export function ConnectionGraph({
           id: edge.id,
           source: edge.source,
           target: edge.target,
-          label: edge.label,
-          color: edge.type === "doacao" ? "#d99a1f" : "#a9a59c",
-          lineStyle: edge.type === "doacao" ? "solid" : "dashed",
+          label: isDense ? "" : edge.label,
+          color: isFinancial(edge.type) ? "#d99a1f" : "#a9a59c",
+          lineStyle: isFinancial(edge.type) ? "solid" : "dashed",
           edge,
         },
       })),
@@ -185,7 +202,7 @@ export function ConnectionGraph({
       animate: false,
     }).run();
     cy.fit(undefined, 32);
-  }, [data, visibleTypes]);
+  }, [data, visibleEdges]);
 
   useEffect(() => {
     const cy = cyRef.current;

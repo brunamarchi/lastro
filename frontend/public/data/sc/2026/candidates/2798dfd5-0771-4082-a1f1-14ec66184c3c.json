@@ -1,0 +1,108 @@
+{
+  "id": "2798dfd5-0771-4082-a1f1-14ec66184c3c",
+  "fullName": "APARECIDO VOLTOLINI",
+  "ballotName": "VOLTOLINI TAXISTA",
+  "ballotNumber": "55678",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSD",
+    "name": "PARTIDO SOCIAL DEMOCRÁTICO",
+    "number": "55"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "18/01/1945",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "TIMBÓ"
+  },
+  "educationLevel": "ENSINO FUNDAMENTAL INCOMPLETO",
+  "occupation": "TAXISTA",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA ALVENARIA EM BENEDITO NOVO, SC",
+      "valueBrl": "57824,71"
+    },
+    {
+      "type": "Terreno",
+      "description": "3 TERRENOS URBANOS EM BENEDITO NOVO, SC",
+      "valueBrl": "8546,43"
+    },
+    {
+      "type": "Terreno",
+      "description": "EM TIMBO, SC",
+      "valueBrl": "107,20"
+    },
+    {
+      "type": "Linha telefônica",
+      "description": "Linha telefônica",
+      "valueBrl": "2775,90"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "Dinheiro",
+      "valueBrl": "9853,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VW Gol",
+      "valueBrl": "10000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 89107.24,
+  "photoPath": "photos/2798dfd5-0771-4082-a1f1-14ec66184c3c.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PSD",
+          "name": "PARTIDO SOCIAL DEMOCRÁTICO"
+        },
+        "ballotNumber": "55678",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "id": "e7eb7d54-3c02-48b5-a215-64868ef9e574",
+  "fullName": "LARISSA STEPHANIE PEREIRA",
+  "ballotName": "LARISSA STEPHANIE",
+  "ballotNumber": "65180",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PCDOB",
+    "name": "PARTIDO COMUNISTA DO BRASIL",
+    "number": "65"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "16/03/2001",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "JOINVILLE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ESTUDANTE, BOLSISTA, ESTAGIÁRIO E ASSEMELHADOS",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "42239,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 42239.0,
+  "photoPath": "photos/e7eb7d54-3c02-48b5-a215-64868ef9e574.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 60000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 50000.0
+      },
+      {
+        "fonte": "FUNDO PARTIDARIO",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "eb98051cbb68c180f9cc077c2762e33d42c919a18f4f0f902376d2858bfbbf2d",
+        "type": "PJ",
+        "name": "PARTIDO  COMUNISTA DO BRASIL - BRASIL - BR - NACIONAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 50000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "14fbb0e15e4ac774852684dc19c7622b365327831595a02ea2b05afe12f76d01",
+        "type": "PJ",
+        "name": "PARTIDO COMUNISTA DO BRASIL - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PCDOB",
+          "name": "PARTIDO COMUNISTA DO BRASIL"
+        },
+        "ballotNumber": "65180",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

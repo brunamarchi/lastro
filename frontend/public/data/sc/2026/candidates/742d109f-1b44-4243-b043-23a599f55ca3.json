@@ -1,0 +1,338 @@
+{
+  "id": "742d109f-1b44-4243-b043-23a599f55ca3",
+  "fullName": "JORGINHO DOS SANTOS MELLO",
+  "ballotName": "JORGINHO MELLO",
+  "ballotNumber": "22",
+  "office": {
+    "name": "GOVERNADOR",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "FÉ NO TRABALHO E PÉ NA TÁBUA"
+  },
+  "uf": "SC",
+  "birthDate": "15/07/1956",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "IBICARÉ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "GOVERNADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "CONTA REGISTRO DE FLUXO PAG BB",
+      "valueBrl": "42019,49"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTA PARTE NO CAPITAL SOCIAL DA FIRMA JSM.",
+      "valueBrl": "1688000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "AQUISIÇÃO DE 02 APARTAMENTOS, SITUADOS EM ITAPEMA/SC.",
+      "valueBrl": "380000,00"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "BRASILPREV VGBL",
+      "valueBrl": "4055,28"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "ADIANTAMENTO PARA FUTURO AUMENTO DE CAPITAL SOCIAL DA JSM PARTICIPAÇÕES SOCIETÁRIAS LTDA.",
+      "valueBrl": "164925,08"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "BB REF DI PLUS ÁGIL",
+      "valueBrl": "100,41"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO EM ARARANGUA, ADQUIRIDO NO ANO DE 1986.",
+      "valueBrl": "828,68"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO MARCA VW, MODELO KARMANN GHIA, ANO 1988.",
+      "valueBrl": "145000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "BB CDB RENDE FÁCIL",
+      "valueBrl": "43607,95"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BB CDB",
+      "valueBrl": "329500,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO MARCA DODGE, MODELO POLARA, ANO 1980.",
+      "valueBrl": "20000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2818036.89,
+  "photoPath": "photos/742d109f-1b44-4243-b043-23a599f55ca3.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 5790000.0,
+    "totalExpenseBrl": 35000.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 5700000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 80000.0
+      },
+      {
+        "fonte": "FUNDO PARTIDARIO",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 35000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "9c3750b8743778d9d582fe71c8baee69016f6432b1bbe7fc14f8aa0d8a948125",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL (PL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 5700000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "bde0b3df696ba8841a021484961b4028f2ac7060975e404614ee894d2b24a88a",
+        "type": "PF",
+        "name": "JORGINHO DOS SANTOS MELLO",
+        "isCandidateOrParty": true,
+        "totalBrl": 30000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "a30003f2c59dac3f9e418a300ed2f3f8accce23b8e72d007cd7bd8cdfa927387",
+        "type": "PF",
+        "name": "CRISTIANO PASSIG",
+        "isCandidateOrParty": true,
+        "totalBrl": 17800.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "f67e27e9189b8fd74558d2eaa6140ba6fdc2497b815789097276679fdd579952",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "5c13a91df346028c68ca94ff4b7d6c82f327b21fac376dbc848f94cb3708ddb1",
+        "type": "PF",
+        "name": "RICARDO MAFRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 9900.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "b3415d8b1914a2bfd0940a7bc9b1a2c4e4e864a5e5d86b4dad7c0e59d16d5330",
+        "type": "PF",
+        "name": "EDUARDO GILBERTO JANKE",
+        "isCandidateOrParty": true,
+        "totalBrl": 9600.0,
+        "transactionCount": 4
+      },
+      {
+        "donorId": "f8b4f3d7f6d0506ce9b7beb59337e8488cadf21edb14f94d94bc95f868f449fa",
+        "type": "PF",
+        "name": "MARCELO MAFRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 8500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "c6ef19a1956c0bce33587180ca769004897863ee790f6b693033aea4914132f7",
+        "type": "PF",
+        "name": "JORGE MAFRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 4200.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "ef354aa81c8ff3545ec7d709efdd3e03c9a8829ff89960096e9ac28613a644ea",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 35000.0,
+        "transactionCount": 4
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 15
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "GOVERNADOR",
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL"
+        },
+        "ballotNumber": "22",
+        "electionResult": {
+          "tse_code": "6",
+          "description": "2º TURNO",
+          "pending_determination": false
+        }
+      },
+      {
+        "year": 2022,
+        "office": "GOVERNADOR",
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL"
+        },
+        "ballotNumber": "22",
+        "electionResult": {
+          "tse_code": "1",
+          "description": "ELEITO",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2245442",
+        "type": "EMC",
+        "year": 2020,
+        "number": 282,
+        "summary": "Dá nova redação à MPV 927/2020",
+        "presentedAt": "2020-03-27T00:00",
+        "propositionId": "2245442"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2245441",
+        "type": "EMC",
+        "year": 2020,
+        "number": 281,
+        "summary": "Dá nova redação à MPV 927/2020",
+        "presentedAt": "2020-03-27T00:00",
+        "propositionId": "2245441"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2244837",
+        "type": "EMC",
+        "year": 2020,
+        "number": 61,
+        "summary": "Dá nova redação à MPV 915/2019",
+        "presentedAt": "2020-02-10T00:00",
+        "propositionId": "2244837"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2244836",
+        "type": "EMC",
+        "year": 2020,
+        "number": 60,
+        "summary": "Dá nova redação à MPV 915/2019",
+        "presentedAt": "2020-02-10T00:00",
+        "propositionId": "2244836"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2244835",
+        "type": "EMC",
+        "year": 2020,
+        "number": 59,
+        "summary": "Dá nova redação à MPV 915/2019",
+        "presentedAt": "2020-02-10T00:00",
+        "propositionId": "2244835"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2243335",
+        "type": "EMC",
+        "year": 2020,
+        "number": 18,
+        "summary": "Dá nova redação à MPV 907/2019",
+        "presentedAt": "2019-12-03T00:00",
+        "propositionId": "2243335"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2240505",
+        "type": "EMC",
+        "year": 2020,
+        "number": 821,
+        "summary": "Dá nova redação à MPV 905/2019",
+        "presentedAt": "2019-11-20T00:00",
+        "propositionId": "2240505"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2201654",
+        "type": "EMC",
+        "year": 2019,
+        "number": 89,
+        "summary": "Dá nova redação à MPV 869/2018",
+        "presentedAt": "2019-02-11T00:00",
+        "propositionId": "2201654"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190009",
+        "type": "PLP",
+        "year": 2018,
+        "number": 558,
+        "summary": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006 e dispositivos das Leis nº 10.735, de 11 de setembro de 2003, da Lei nº 13.483, de 21 de setembro de 2017, da Lei Complementar nº 101, de 4 de maio de 2000, da Lei Complementar nº 116, de 31 de julho de 2003, da Lei nº 5.143, de 20 de outubro de 1996, da Lei nº 11.101,de 9 de fevereiro de 2005, da Lei nº 10.668, de 14 de maio de 2003, da Lei nº 7.827, de 27 de setembro de 1989, da Lei nº 12.592, de 18 de janeiro de 2012, da Lei nº 10.522, de 19 de julho de 2002 e da Lei nº 11.196, de 21 de novembro de 2005.",
+        "presentedAt": "2018-12-19T17:07",
+        "propositionId": "2190009"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2189637",
+        "type": "EMC",
+        "year": 2018,
+        "number": 46,
+        "summary": "Dá nova redação à MPV 852/2018",
+        "presentedAt": "2018-10-01T00:00",
+        "propositionId": "2189637"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "not_found",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

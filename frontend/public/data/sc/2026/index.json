@@ -2,16 +2,18 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
     "datasetHash": {
-      "consultaCand": "h"
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
     },
     "uf": "SC",
     "year": 2026
   },
   "candidates": [
     {
-      "id": "351e6780-6c74-4d3e-babf-1073392cb286",
+      "id": "7b7bb45d-8c44-4186-95d5-0a8789dfb105",
       "fullName": "JEFERSON DA ROCHA",
       "ballotName": "JEFERSON ROCHA",
       "ballotNumber": "250",
@@ -21,7 +23,7 @@
       "uf": "SC"
     },
     {
-      "id": "25eaaea8-299e-4133-972f-a81b2dc1e5b9",
+      "id": "829d4c95-d603-4f0c-963d-a07aae75e739",
       "fullName": "FERNANDO KRELLING",
       "ballotName": "FERNANDO KRELLING",
       "ballotNumber": "15655",
@@ -31,7 +33,7 @@
       "uf": "SC"
     },
     {
-      "id": "3779be10-6637-4f99-b43c-e4f4e5e27349",
+      "id": "4797a65b-ec40-4f01-a4e5-20b20f779684",
       "fullName": "LEATRICE MENDONCA BEZ DE OLIVEIRA GOMES",
       "ballotName": "LEATRICE BEZ",
       "ballotNumber": "15104",
@@ -41,7 +43,7 @@
       "uf": "SC"
     },
     {
-      "id": "a86a4359-ba60-4dcf-9ee7-3aff6b469721",
+      "id": "9faafbf3-729e-4952-8825-3c9fe07a57fa",
       "fullName": "JOAO LUIZ AUGUSTO COBALCHINI",
       "ballotName": "JOÃO COBALCHINI",
       "ballotNumber": "15600",
@@ -51,7 +53,7 @@
       "uf": "SC"
     },
     {
-      "id": "3f652b00-0978-4f89-a9a1-3b870b4b68b3",
+      "id": "72dd73a1-45dc-4487-9dc6-597982a3f3e0",
       "fullName": "TIAGO ZILLI",
       "ballotName": "TIAGO ZILLI",
       "ballotNumber": "15789",
@@ -61,7 +63,7 @@
       "uf": "SC"
     },
     {
-      "id": "878923dd-8e03-45a3-b8d6-fc69123f606d",
+      "id": "d91b7adf-e68d-4ca2-a44d-708157258589",
       "fullName": "SIRLEI TERESINHA MULLER",
       "ballotName": "SIRLEI MULLER",
       "ballotNumber": "15555",
@@ -71,7 +73,7 @@
       "uf": "SC"
     },
     {
-      "id": "5d999c14-63f6-4d62-a0a7-12c463bd1eed",
+      "id": "b535726f-b7f9-42ac-b07c-240843582ed7",
       "fullName": "MARIA CRISTINA CORREA CLEMENTE",
       "ballotName": "CRIS DA SAUDE",
       "ballotNumber": "15700",
@@ -81,7 +83,7 @@
       "uf": "SC"
     },
     {
-      "id": "0fae49b7-efb4-4646-9464-cbfde68c0f74",
+      "id": "9c617afe-907e-4560-93a7-bd1f65876dbe",
       "fullName": "MARISTELA DA SILVA FRANCISCO",
       "ballotName": "MARISTELA FRANCISCO",
       "ballotNumber": "13007",
@@ -91,7 +93,7 @@
       "uf": "SC"
     },
     {
-      "id": "e3148508-b731-4b88-a100-b0a96001beeb",
+      "id": "a18c700c-c96d-4744-a9a1-6656f757f53a",
       "fullName": "JACIARA MACHUGA",
       "ballotName": "JACIARA MACHUGA",
       "ballotNumber": "13040",
@@ -101,7 +103,7 @@
       "uf": "SC"
     },
     {
-      "id": "ae556901-7a30-45e6-b25b-d47e3b79645e",
+      "id": "7c7fb5d4-bc64-448f-b4cc-768b95c7d967",
       "fullName": "FRANCISCO ASSIS ROCHA",
       "ballotName": "PROFESSOR CHICO",
       "ballotNumber": "13690",
@@ -111,7 +113,7 @@
       "uf": "SC"
     },
     {
-      "id": "2b0607c8-b82f-4f2a-b481-422f4950bea7",
+      "id": "6a52cce4-47ad-49a8-9e7f-c005b230f685",
       "fullName": "EVANDRO SCAINI",
       "ballotName": "EVANDRO SCAINI",
       "ballotNumber": "11234",
@@ -121,7 +123,7 @@
       "uf": "SC"
     },
     {
-      "id": "00738fd6-d5a9-43f3-bf7c-3ea478bce78c",
+      "id": "79170185-ab7b-47f8-a7b0-2199bd75d496",
       "fullName": "CARLOS CEZAR WAGNER",
       "ballotName": "ALEMÃO DA ALUMETAL",
       "ballotNumber": "44144",
@@ -131,7 +133,7 @@
       "uf": "SC"
     },
     {
-      "id": "fc774926-a42d-40da-b30a-392400394944",
+      "id": "594a502f-bfe9-43a9-bd32-ee6776b3b53d",
       "fullName": "FELIPPE LUIZ COLLACO",
       "ballotName": "PEPÊ COLLAÇO",
       "ballotNumber": "11223",
@@ -141,7 +143,7 @@
       "uf": "SC"
     },
     {
-      "id": "7377fcf9-d326-47bb-ae28-fd859f5463a6",
+      "id": "41c9064b-f2dd-4226-b046-edf7ddbda580",
       "fullName": "VICENTE AUGUSTO CAROPRESO",
       "ballotName": "DR. VICENTE",
       "ballotNumber": "44000",
@@ -151,7 +153,7 @@
       "uf": "SC"
     },
     {
-      "id": "6be255e1-e858-43e8-921f-d9570b1223df",
+      "id": "4d693d01-2b2b-4075-a5f6-bb92e940f898",
       "fullName": "IRANI VALENTIN ALBERTON JUNIOR",
       "ballotName": "DR. IRANI",
       "ballotNumber": "11111",
@@ -161,7 +163,7 @@
       "uf": "SC"
     },
     {
-      "id": "4da54a04-f80b-41a7-96d0-28ec1149c4b1",
+      "id": "be74973d-bd6a-47c0-9f1a-5a38b1215436",
       "fullName": "CLEITON SIQUEIRA",
       "ballotName": "CLEITON SIQUEIRA",
       "ballotNumber": "14001",
@@ -171,7 +173,7 @@
       "uf": "SC"
     },
     {
-      "id": "bf1e1aa2-4016-4836-85af-2c4785d1a3f1",
+      "id": "d35204b2-3a40-44c2-b6eb-dea76e4ff9ee",
       "fullName": "NILSON VICENTI",
       "ballotName": "NILSON VICENTI",
       "ballotNumber": "14100",
@@ -181,7 +183,7 @@
       "uf": "SC"
     },
     {
-      "id": "2c381f8f-428c-48a7-89ed-134c8b48acc1",
+      "id": "e956f6e2-26cd-4069-8786-b03f73be8499",
       "fullName": "CARLOS MAGNO DA CRUZ JUNIOR",
       "ballotName": "MAGNO JÚNIOR",
       "ballotNumber": "12191",
@@ -191,7 +193,7 @@
       "uf": "SC"
     },
     {
-      "id": "b470edc2-5e4b-4498-b15e-360e05e79fe1",
+      "id": "71e4cc28-5fd2-4a61-b0a9-9c8cfdd9f673",
       "fullName": "VICTOR HUGO BRANCO PICCOLI",
       "ballotName": "VICTOR PICCOLI",
       "ballotNumber": "12555",
@@ -201,7 +203,7 @@
       "uf": "SC"
     },
     {
-      "id": "1c1767f7-62f4-4478-8084-5aa15e715414",
+      "id": "44845c99-8a39-46d9-8250-f373fc1abf26",
       "fullName": "FABRÍCIO DALCASTAGNÉ",
       "ballotName": "PROF. FABRICIO",
       "ballotNumber": "12500",
@@ -211,7 +213,7 @@
       "uf": "SC"
     },
     {
-      "id": "c94a72e2-1474-488d-a73b-7da0f56fd194",
+      "id": "972743f1-6a11-475f-b26f-917e57da5665",
       "fullName": "LUCIANO JOSÉ BULIGON",
       "ballotName": "LUCIANO BULIGON",
       "ballotNumber": "12123",
@@ -221,7 +223,7 @@
       "uf": "SC"
     },
     {
-      "id": "1112cb01-a44e-4646-a687-92240b595d26",
+      "id": "335c06be-1e16-49a2-92bf-f289423f2a89",
       "fullName": "ADALBERTO DOS SANTOS JÚNIOR",
       "ballotName": "JUNIOR DO ESPORTE",
       "ballotNumber": "12220",
@@ -231,7 +233,7 @@
       "uf": "SC"
     },
     {
-      "id": "3099232d-f09b-4fde-a4ff-ec479abd0b91",
+      "id": "a27cd96f-d410-4473-8fe9-236e9d4a9f35",
       "fullName": "RODRIGO KAUER DE BARROS",
       "ballotName": "RODRIGO BARROS",
       "ballotNumber": "12111",
@@ -241,7 +243,7 @@
       "uf": "SC"
     },
     {
-      "id": "495084a4-571c-4d3a-aea1-aef1bb9fb134",
+      "id": "70734ef3-b257-475e-afc4-a33a10ffe9c9",
       "fullName": "CARLOS ROBERTO DE CASTRO",
       "ballotName": "CARLOS CASTRO",
       "ballotNumber": "12055",
@@ -251,7 +253,7 @@
       "uf": "SC"
     },
     {
-      "id": "2f35eab5-e3ed-4886-a87b-5de0b099f65c",
+      "id": "eb9c772c-980c-4456-9c7c-b59818b1871d",
       "fullName": "ANDRÉ XAVIER ALVES",
       "ballotName": "ANDRÉ XAVIER",
       "ballotNumber": "12121",
@@ -261,7 +263,7 @@
       "uf": "SC"
     },
     {
-      "id": "e7d6526f-4f37-4cab-8cb2-d7bad642a5a0",
+      "id": "4f28a8f6-e11a-46f6-98cf-a3bde551f614",
       "fullName": "JÚLIA DOS SANTOS OPUSKI DE ALMEIDA",
       "ballotName": "A JÚLIA DA CAUSA ANIMAL",
       "ballotNumber": "12022",
@@ -271,7 +273,7 @@
       "uf": "SC"
     },
     {
-      "id": "63631bc1-5f99-49d7-be15-dcffe791e3ca",
+      "id": "b06d4b0b-9ee2-4874-b8a9-059a2d2abbb9",
       "fullName": "JAIR ANTONIO MIOTTO",
       "ballotName": "JAIR MIOTTO",
       "ballotNumber": "22422",
@@ -281,7 +283,7 @@
       "uf": "SC"
     },
     {
-      "id": "a6b06448-cd5c-4e86-87dd-8c9ce5e7c2a8",
+      "id": "c4188798-56c9-43bb-befb-013021e8de38",
       "fullName": "ONIR MOCELLIN",
       "ballotName": "CORONEL MOCELLIN",
       "ballotNumber": "22193",
@@ -291,7 +293,7 @@
       "uf": "SC"
     },
     {
-      "id": "4fd61394-0cf7-47cd-a6e4-c6a9a5afb7f1",
+      "id": "e816b1c0-74a3-450e-84cd-0eebf15a2dd6",
       "fullName": "CARLA REGINA RUDOLF",
       "ballotName": "CARLA ENFERMEIRA",
       "ballotNumber": "22522",
@@ -301,7 +303,7 @@
       "uf": "SC"
     },
     {
-      "id": "424facfa-ba09-4796-bf4e-55f3c7441c2a",
+      "id": "d865a445-a8b7-4cdb-9f6f-320e9270804f",
       "fullName": "ERONI FORESTI",
       "ballotName": "ERONI FORESTI",
       "ballotNumber": "20400",
@@ -311,7 +313,7 @@
       "uf": "SC"
     },
     {
-      "id": "61f5ce12-7f49-4c7b-9a44-570fcb0bfccd",
+      "id": "a595a61e-ad0f-4a5d-86ea-cf8c60101aad",
       "fullName": "LUIZ FELIPE FERREIRA",
       "ballotName": "FELIPE FERREIRA (GÊMEOS)",
       "ballotNumber": "20800",
@@ -321,7 +323,7 @@
       "uf": "SC"
     },
     {
-      "id": "ae4c15b4-9fb3-4f56-a63e-a73aa6b70f28",
+      "id": "2961bc7d-0d07-4df2-9165-b340a3c46d1d",
       "fullName": "MARLENE FENGLER",
       "ballotName": "MARLENE FENGLER",
       "ballotNumber": "55123",
@@ -331,7 +333,7 @@
       "uf": "SC"
     },
     {
-      "id": "72e557d7-be9c-41c2-9994-a5131933bfd4",
+      "id": "dbef9de0-314c-4fa7-be6f-6ff34bba8c5f",
       "fullName": "NAPOLEÃO BERNARDES NETO",
       "ballotName": "NAPOLEÃO BERNARDES",
       "ballotNumber": "55777",
@@ -341,7 +343,7 @@
       "uf": "SC"
     },
     {
-      "id": "0c1ef294-86a4-44c6-ac66-fd9dd2fbc521",
+      "id": "2798dfd5-0771-4082-a1f1-14ec66184c3c",
       "fullName": "APARECIDO VOLTOLINI",
       "ballotName": "VOLTOLINI TAXISTA",
       "ballotNumber": "55678",
@@ -351,7 +353,7 @@
       "uf": "SC"
     },
     {
-      "id": "1b27bddc-d5ed-4fa6-bff0-ec50c53e2e30",
+      "id": "2755605f-45b7-4b95-9e26-198b04e50b57",
       "fullName": "LIBARDONI LAURO CLAUDINO FRONZA",
       "ballotName": "LIBA",
       "ballotNumber": "55470",
@@ -361,7 +363,7 @@
       "uf": "SC"
     },
     {
-      "id": "6b560ab2-89cd-47c3-a61c-20328b32a1cf",
+      "id": "0034875b-6887-4838-8631-123f8b03fc13",
       "fullName": "EDSON ALIPE CAPISTRANO",
       "ballotName": "GELEIA",
       "ballotNumber": "50550",
@@ -371,7 +373,7 @@
       "uf": "SC"
     },
     {
-      "id": "5a146d6b-af78-434b-ab3b-297e69fa9c10",
+      "id": "6ff9c1f2-e711-4b64-8404-e6229df486da",
       "fullName": "LEONEL DAVID JESUS CAMASÃO CORDEIRO",
       "ballotName": "CAMASÃO",
       "ballotNumber": "50500",
@@ -381,7 +383,7 @@
       "uf": "SC"
     },
     {
-      "id": "f1d417cf-b4cd-4ae9-b77d-be33fd5794eb",
+      "id": "76c00dab-d906-49ea-9088-9023634d0608",
       "fullName": "ANA PAULA GODOI VAZ",
       "ballotName": "ANA VAZ",
       "ballotNumber": "50123",
@@ -391,7 +393,7 @@
       "uf": "SC"
     },
     {
-      "id": "90547070-b419-45f4-b578-9963c69dd500",
+      "id": "2d50cc11-14eb-4255-9f6a-85859ef8ecba",
       "fullName": "ÂNGELO MÁXIMO DE LIMA",
       "ballotName": "ÂNGELO CHOCOLATE",
       "ballotNumber": "50333",
@@ -401,7 +403,7 @@
       "uf": "SC"
     },
     {
-      "id": "53a708f9-a17f-4a79-803b-a5bc803d7fda",
+      "id": "f1da1e8e-ccef-419e-99d3-86629c7351e7",
       "fullName": "INGRID SILVA DE ASSIS",
       "ballotName": "INGRID SATERÉ MAWÉ",
       "ballotNumber": "50180",
@@ -411,7 +413,7 @@
       "uf": "SC"
     },
     {
-      "id": "68b02fbf-1876-43ce-95c9-2d7a436ad032",
+      "id": "bffa42e7-3751-4c76-a8e7-9438737bf326",
       "fullName": "RAMON TARTARI",
       "ballotName": "RAMON TARTARI",
       "ballotNumber": "30147",
@@ -421,7 +423,7 @@
       "uf": "SC"
     },
     {
-      "id": "3c492def-7f54-4155-9fc3-03362356ff42",
+      "id": "e962e080-2955-4b52-9e98-27eaa5d1c7a0",
       "fullName": "MATHEUS ANDREIS CADORIN",
       "ballotName": "MATHEUS CADORIN",
       "ballotNumber": "30000",
@@ -431,7 +433,7 @@
       "uf": "SC"
     },
     {
-      "id": "414eac2f-41d2-4351-9fdc-666e98ffd15f",
+      "id": "f8df606b-fced-4b9e-84fc-7ba5f98ce910",
       "fullName": "GILSON JOEL CICONET",
       "ballotName": "GILSON CICONET",
       "ballotNumber": "30033",
@@ -441,7 +443,7 @@
       "uf": "SC"
     },
     {
-      "id": "3ffbaef9-695f-4bf5-9495-6fc678227058",
+      "id": "8e0e8374-9e85-4192-b30f-3151ca6ee6e0",
       "fullName": "MARIA BERNADETE DE SOUZA",
       "ballotName": "BERNADETE SOUZA",
       "ballotNumber": "30003",
@@ -451,7 +453,7 @@
       "uf": "SC"
     },
     {
-      "id": "8500bc86-47e4-4db4-ac42-c52c25abee27",
+      "id": "4f49ca02-065d-427b-bd0c-2341f987d40c",
       "fullName": "JOÃO BATISTA RAMOS DE ALMEIDA",
       "ballotName": "TITA ALMEIDA",
       "ballotNumber": "30001",
@@ -461,7 +463,7 @@
       "uf": "SC"
     },
     {
-      "id": "ba3b038a-3dc9-448f-a48c-ae34317a4a0c",
+      "id": "a58a6b73-4b7a-4fda-94b5-0f669031f99a",
       "fullName": "CAROLINE SIMÃO MATOS",
       "ballotName": "CAROL MATOS",
       "ballotNumber": "30567",
@@ -471,7 +473,7 @@
       "uf": "SC"
     },
     {
-      "id": "093ff495-b3b6-40ef-9517-dcbcfefa13ca",
+      "id": "5ca5d722-25d5-4f32-a5f8-b726dc680cc2",
       "fullName": "JULIANA REGINA TOMAZ MOSER",
       "ballotName": "JULIANA TOMAZ",
       "ballotNumber": "25550",
@@ -481,7 +483,7 @@
       "uf": "SC"
     },
     {
-      "id": "7397a3ce-d743-4594-8118-4836dc4d07aa",
+      "id": "6c820d4a-0a4d-4145-95dd-f8f2180e7f12",
       "fullName": "LUIZ RENATO LUCIO",
       "ballotName": "PASTOR RENATO",
       "ballotNumber": "77725",
@@ -491,7 +493,7 @@
       "uf": "SC"
     },
     {
-      "id": "2a2878fe-0f80-412e-a44e-77650f59054b",
+      "id": "9addc5b2-ca1b-471e-bfba-f158da493471",
       "fullName": "SIMONE ALVES SIQUEIRA",
       "ballotName": "SIMONE DO CALDO DE CANA",
       "ballotNumber": "25122",
@@ -501,7 +503,7 @@
       "uf": "SC"
     },
     {
-      "id": "964da7d5-13cb-4ac9-8372-aec5f6e16de3",
+      "id": "30578667-2225-4276-becf-dfbab622f106",
       "fullName": "ADRIANO MACHADO",
       "ballotName": "DR ADRIANO MACHADO (CHIQUINHO)",
       "ballotNumber": "25225",
@@ -511,7 +513,7 @@
       "uf": "SC"
     },
     {
-      "id": "49aa92d6-6acb-4823-ab16-f6e74bd417f4",
+      "id": "b61fcf82-3d98-4f3c-a5db-496de9159031",
       "fullName": "JANAINA SABINO MEDEIROS",
       "ballotName": "JANA MEDEIROS",
       "ballotNumber": "77773",
@@ -521,7 +523,7 @@
       "uf": "SC"
     },
     {
-      "id": "d5f84b63-b894-4c6a-b690-22a8b3fdf42c",
+      "id": "8dcf7b2b-5cc4-4516-8c34-87af7c50e3e4",
       "fullName": "JESSICA DEGERING RODRIGUES",
       "ballotName": "JESSICA RODRIGUES",
       "ballotNumber": "45199",
@@ -531,7 +533,7 @@
       "uf": "SC"
     },
     {
-      "id": "3de8631b-1323-41c5-b13c-96f39cb0f7e6",
+      "id": "a6ead383-d025-45b8-84ad-35ba1ce6811b",
       "fullName": "SARA RICARDO DE MELO PEREIRA",
       "ballotName": "SARA MELO",
       "ballotNumber": "70222",
@@ -541,7 +543,7 @@
       "uf": "SC"
     },
     {
-      "id": "73a38fe4-4e0e-4e90-bf8b-0109617d8c44",
+      "id": "4a093582-e03a-45ed-aedd-494df5207a8a",
       "fullName": "ELEANE CARMELA RAULINO",
       "ballotName": "ELEANE PATRIOTA",
       "ballotNumber": "70022",
@@ -551,7 +553,7 @@
       "uf": "SC"
     },
     {
-      "id": "83e55ed8-a660-4cff-b51e-5a5a0840c9ba",
+      "id": "2cc1af2d-7b1b-4bd5-b534-dc173ac51e77",
       "fullName": "NILSON JOSÉ DE BORBA",
       "ballotName": "NILSON JOSÉ",
       "ballotNumber": "70999",
@@ -561,7 +563,7 @@
       "uf": "SC"
     },
     {
-      "id": "805ee041-722c-4f1c-8828-8929a044123a",
+      "id": "fc3f7abb-b811-465f-b85c-18284900fe26",
       "fullName": "EVERSON WILLIAN ESTEVES GALDINO",
       "ballotName": "WILLIAN ESTEVES",
       "ballotNumber": "70700",
@@ -571,7 +573,7 @@
       "uf": "SC"
     },
     {
-      "id": "8fc99c7b-c076-4374-b945-0f200a58df4a",
+      "id": "8f11342f-ab37-41f9-a9b2-e261b932f75b",
       "fullName": "JEFFERSON DAMIN MONTEIRO",
       "ballotName": "JEFFERSON MONTEIRO",
       "ballotNumber": "10333",
@@ -581,7 +583,7 @@
       "uf": "SC"
     },
     {
-      "id": "596aa54f-77d2-4c93-9e3b-d95480f379f5",
+      "id": "4b37896d-2c16-4b38-ad6e-d781cbb200ea",
       "fullName": "SALMIR DA SILVA",
       "ballotName": "SALMIR DA SILVA",
       "ballotNumber": "10789",
@@ -591,7 +593,7 @@
       "uf": "SC"
     },
     {
-      "id": "ae52daa6-cce3-4af6-a3d1-fb74f466f999",
+      "id": "5b78eb0c-953e-4b6b-a008-b62a9f7058a0",
       "fullName": "SÉRGIO MOTTA RIBEIRO",
       "ballotName": "SERGIO MOTTA",
       "ballotNumber": "10123",
@@ -601,7 +603,7 @@
       "uf": "SC"
     },
     {
-      "id": "d678bedd-86d5-486c-a61a-204aedbebd8f",
+      "id": "8a692621-71b5-43cd-b122-5c1d09f024d7",
       "fullName": "RONI FRANCISCO BATISTA RIBEIRO",
       "ballotName": "DR. RONI RIBEIRO",
       "ballotNumber": "10999",
@@ -611,7 +613,7 @@
       "uf": "SC"
     },
     {
-      "id": "cbb559d6-8fd8-4685-ad43-310c63371e60",
+      "id": "8bbc6644-1103-439f-87b2-fe3714c8dc4e",
       "fullName": "MELISSA DO AMARAL RIBEIRO DE MEDEIROS",
       "ballotName": "MELISSA MEDEIROS",
       "ballotNumber": "2030",
@@ -621,7 +623,7 @@
       "uf": "SC"
     },
     {
-      "id": "bcc3be0a-3b4c-4d97-93af-b473bc54cdcc",
+      "id": "6890c0a7-afb8-4a02-a7c1-906330541fe8",
       "fullName": "REGINA APARECIDA GUZZI",
       "ballotName": "REGINA GUZZI",
       "ballotNumber": "2021",
@@ -631,7 +633,7 @@
       "uf": "SC"
     },
     {
-      "id": "07ff9211-e7a6-4628-a7dd-2b88f19ec425",
+      "id": "ba859258-2543-41ad-a22d-599b012797ff",
       "fullName": "FABIANO DA SILVA",
       "ballotName": "FABIANO PATRIOTA",
       "ballotNumber": "2500",
@@ -641,7 +643,7 @@
       "uf": "SC"
     },
     {
-      "id": "d6169e9d-7c40-4e38-bce3-282cd0a0547f",
+      "id": "11714e9f-de4a-4832-aed6-c5f792510264",
       "fullName": "CLEBER LUCIANO SANTANA",
       "ballotName": "CABO SANTANA",
       "ballotNumber": "7777",
@@ -651,7 +653,7 @@
       "uf": "SC"
     },
     {
-      "id": "82703fd0-7f1a-40d8-b113-2cdad274f08c",
+      "id": "0db87095-0073-433c-8f55-2b9c759aaf47",
       "fullName": "DINARA CAROLINE DE OLIVEIRA",
       "ballotName": "CAROL UBER",
       "ballotNumber": "2575",
@@ -661,7 +663,7 @@
       "uf": "SC"
     },
     {
-      "id": "0b447044-c2e3-444f-8d57-58f5ba27a2e2",
+      "id": "8173318a-0e3d-45a1-ad3e-b0561184d9ef",
       "fullName": "ANNA CAROLINA GHIORZI VALENTE",
       "ballotName": "ANNA VALENTE",
       "ballotNumber": "3031",
@@ -671,7 +673,7 @@
       "uf": "SC"
     },
     {
-      "id": "ad4ec8e0-0270-4cea-be0b-20e1b3e6d834",
+      "id": "19405433-2d9a-47b7-810e-8b327cd99f20",
       "fullName": "AMANDA GEHLEN TEIXEIRA",
       "ballotName": "AMANDA TEIXEIRA",
       "ballotNumber": "3008",
@@ -681,7 +683,7 @@
       "uf": "SC"
     },
     {
-      "id": "f8901b13-84b6-4c9f-9983-86ca7a4f0665",
+      "id": "88c4a37f-7c65-4652-a460-36371c3bb0f1",
       "fullName": "PAMELYS DE BARROS",
       "ballotName": "PAMELYS BARROS",
       "ballotNumber": "3099",
@@ -691,7 +693,7 @@
       "uf": "SC"
     },
     {
-      "id": "89155511-1843-4fd1-9a7b-61397c7a5326",
+      "id": "c4c966af-6772-4693-b7e7-b2dac70e1cc2",
       "fullName": "RODRIGO LIVRAMENTO ARAUJO",
       "ballotName": "RODRIGO LIVRAMENTO",
       "ballotNumber": "3030",
@@ -701,7 +703,7 @@
       "uf": "SC"
     },
     {
-      "id": "c8c19908-3c44-46ce-8859-21cb48c79ea2",
+      "id": "d7af973f-c21e-4b3c-a549-9a448137ea18",
       "fullName": "LUCIO VANDERLINDE",
       "ballotName": "LUCIO VANDERLINDE",
       "ballotNumber": "3021",
@@ -711,7 +713,7 @@
       "uf": "SC"
     },
     {
-      "id": "91cbcdfe-3965-4058-a908-eeaf5a3ab274",
+      "id": "f2f37ae9-f606-4e7d-944d-40dc858baa0a",
       "fullName": "RICARDO SOARES DE OLIVEIRA",
       "ballotName": "RICARDO OLIVEIRA",
       "ballotNumber": "3060",
@@ -721,7 +723,7 @@
       "uf": "SC"
     },
     {
-      "id": "fb3d4e38-8a80-4996-9e81-6a4398866efb",
+      "id": "a865e8a1-9720-4f11-9355-673f40995f68",
       "fullName": "LEONHARD BRAVO SEYBOTH",
       "ballotName": "DRAG URBANA",
       "ballotNumber": "5005",
@@ -731,7 +733,7 @@
       "uf": "SC"
     },
     {
-      "id": "6e160902-a5fa-4f95-bb47-4e35439c751f",
+      "id": "e76f6ba7-aac1-44d0-9180-55153ea8c4a1",
       "fullName": "VALMIR BRAZ DE SOUZA",
       "ballotName": "VALMIR BRAZ NENA",
       "ballotNumber": "5050",
@@ -741,7 +743,7 @@
       "uf": "SC"
     },
     {
-      "id": "5f7e65e1-dd6c-49ff-ba5b-bd32b58e8e1d",
+      "id": "222b47a0-82e8-40d9-b8d5-ec297587ae05",
       "fullName": "FRANCISCA KRUCK RODRIGUES DA SILVA",
       "ballotName": "FRAN KRUCK",
       "ballotNumber": "2777",
@@ -751,7 +753,7 @@
       "uf": "SC"
     },
     {
-      "id": "2052e058-a754-4406-abbd-3d2d0499f121",
+      "id": "3feee7e0-a578-4577-a194-fd1868460b39",
       "fullName": "ANTONIO ALBERTO MOREIRA RAMOS",
       "ballotName": "TONY RAMOS",
       "ballotNumber": "2712",
@@ -761,7 +763,7 @@
       "uf": "SC"
     },
     {
-      "id": "425331d1-625c-4b96-8df1-90367665fbe1",
+      "id": "8305e702-a92c-4b5e-9d22-ca26f4844f71",
       "fullName": "LETÍCIA PALOMA KWOLL VARGAS",
       "ballotName": "LETICIA PALOMA",
       "ballotNumber": "2733",
@@ -771,7 +773,7 @@
       "uf": "SC"
     },
     {
-      "id": "f4147ca0-7b24-48b0-9e5c-7cee90022429",
+      "id": "6db3f306-094f-4209-876a-b9dd2fe791c2",
       "fullName": "FERNANDA DE SOUZA CORDOVA",
       "ballotName": "FERNANDA CÓRDOVA",
       "ballotNumber": "2201",
@@ -781,7 +783,7 @@
       "uf": "SC"
     },
     {
-      "id": "ebfb31bb-3ca2-4ee1-8f08-160b7f4c4fd4",
+      "id": "d3f9f811-3723-4ba3-a33c-7a189e01c249",
       "fullName": "MARCOS ANTONIO PEREIRA GOMES",
       "ballotName": "ZÉ TROVÃO",
       "ballotNumber": "2220",
@@ -791,7 +793,7 @@
       "uf": "SC"
     },
     {
-      "id": "bd86ea79-cb79-4644-b049-0b798eb19df7",
+      "id": "f3b7e0d5-f16a-47c3-ac3a-29ceab9f96fa",
       "fullName": "CARLOS HENRIQUE DE LIMA",
       "ballotName": "SARGENTO LIMA",
       "ballotNumber": "2212",
@@ -801,7 +803,7 @@
       "uf": "SC"
     },
     {
-      "id": "41b71035-0b57-4704-a460-850335dd490a",
+      "id": "98db0f6b-018a-4d36-add9-7663a4356a50",
       "fullName": "AUGUSTO LUIZ FERNANDES JUNIOR",
       "ballotName": "JUNINHO MAMÃO",
       "ballotNumber": "1033",
@@ -811,7 +813,7 @@
       "uf": "SC"
     },
     {
-      "id": "6f9f7bf4-ca6a-49bc-a501-55e3a16f6e26",
+      "id": "71e48c5d-5901-452d-8155-8834c2fe0af9",
       "fullName": "MIRIA DE PAULA PADILHA",
       "ballotName": "MIRIA PADILHA",
       "ballotNumber": "1040",
@@ -821,7 +823,7 @@
       "uf": "SC"
     },
     {
-      "id": "229c9c10-01be-4ec8-b71b-f83882c3f6dd",
+      "id": "03825d27-6ec1-4617-92c7-b43fe62ed58a",
       "fullName": "JULIANA ANDOZIO",
       "ballotName": "PROF JU ANDOZIO",
       "ballotNumber": "1333",
@@ -831,7 +833,7 @@
       "uf": "SC"
     },
     {
-      "id": "69ccfd10-8b2a-4624-9913-d02be5c15ce4",
+      "id": "888eec8d-0968-46f5-9b99-110ed565c3ec",
       "fullName": "EDUARDO ZANATTA DE CARVALHO",
       "ballotName": "EDUARDO ZANATTA",
       "ballotNumber": "1331",
@@ -841,7 +843,7 @@
       "uf": "SC"
     },
     {
-      "id": "07f6edd4-f9cd-4b0c-8aaf-f22ee6288bdb",
+      "id": "402c32a9-556d-418c-a7a9-d13dd886a03a",
       "fullName": "EUNICE ANTUNES",
       "ballotName": "KEREXU",
       "ballotNumber": "1388",
@@ -851,7 +853,7 @@
       "uf": "SC"
     },
     {
-      "id": "21f4510e-5da5-48d1-86d8-86f532de7779",
+      "id": "04978d79-669f-4aa5-81a8-e401d853d78e",
       "fullName": "GIOVANA VITO MONDARDO",
       "ballotName": "GIOVANA MONDARDO",
       "ballotNumber": "6565",
@@ -861,7 +863,7 @@
       "uf": "SC"
     },
     {
-      "id": "aeb46c6b-6dd2-43be-8d40-8e1f1c3fef69",
+      "id": "3c08a3a3-85c0-4441-9a67-c3bb444f43f8",
       "fullName": "NATALIA LUCIA PETRY",
       "ballotName": "PROFESSORA NATÁLIA",
       "ballotNumber": "1523",
@@ -871,7 +873,7 @@
       "uf": "SC"
     },
     {
-      "id": "ed8b3365-f897-4d82-8720-d8fa055032c4",
+      "id": "8701f238-0cb5-4dba-8149-eeb6f9a79576",
       "fullName": "MARCO ANTÔNIO BUZZI",
       "ballotName": "ADVOGADO MARCO BUZZI",
       "ballotNumber": "1233",
@@ -881,7 +883,7 @@
       "uf": "SC"
     },
     {
-      "id": "360a2b76-9606-479d-b80c-4bdc0119335c",
+      "id": "52b73d24-3326-4b32-bc45-684ee9a3ccce",
       "fullName": "GRACIELA WIEMES RIBEIRO",
       "ballotName": "GRACI DA SAÚDE",
       "ballotNumber": "1213",
@@ -891,7 +893,7 @@
       "uf": "SC"
     },
     {
-      "id": "976020fa-25c6-46af-874f-cda503b1065b",
+      "id": "544cec75-87cc-45c1-8f5a-c62ef23376af",
       "fullName": "ADILSON DE SOUZA",
       "ballotName": "ADILSON DA SAÚDE",
       "ballotNumber": "1245",
@@ -901,7 +903,7 @@
       "uf": "SC"
     },
     {
-      "id": "d3e02941-f453-4f57-911a-34db32fa3e28",
+      "id": "35d6bc64-9a5a-4608-a9b0-5986252033b0",
       "fullName": "ANDRESSA DE OLIVEIRA",
       "ballotName": "ANDRESSA DE OLIVEIRA",
       "ballotNumber": "1422",
@@ -911,7 +913,7 @@
       "uf": "SC"
     },
     {
-      "id": "8a136eec-4417-4a31-911f-2b63540304b4",
+      "id": "952f51d4-639f-4abc-833c-76542f93c393",
       "fullName": "TEREZINHA MARIA DYBAS",
       "ballotName": "TEREZINHA DYBAS",
       "ballotNumber": "5550",
@@ -921,7 +923,7 @@
       "uf": "SC"
     },
     {
-      "id": "96e60527-b16e-4740-9c40-a7b834f60d32",
+      "id": "1647571e-cd43-4dbe-9841-bab9cd25625a",
       "fullName": "HENRIQUE GERALDO FOLSTER JUNIOR",
       "ballotName": "HENRIQUE FOLSTER",
       "ballotNumber": "5510",
@@ -931,7 +933,7 @@
       "uf": "SC"
     },
     {
-      "id": "f2f1386a-8ba4-41a3-8716-b58952a8933d",
+      "id": "d9ee29f8-10a8-42ab-a173-c129ded97ec2",
       "fullName": "DERIAN DE OLIVEIRA CAMPOS",
       "ballotName": "DERIAN CAMPOS",
       "ballotNumber": "4467",
@@ -941,7 +943,7 @@
       "uf": "SC"
     },
     {
-      "id": "a38fd38e-c3a7-48fe-a123-ce4fcc970ee2",
+      "id": "7100f706-9c44-4053-99cb-2d39a78c09eb",
       "fullName": "ROSEMAR SANTOS DE FREITAS",
       "ballotName": "ROSE DA ITOUPAVAZINHA",
       "ballotNumber": "1102",
@@ -951,7 +953,7 @@
       "uf": "SC"
     },
     {
-      "id": "4b0547a5-38f9-4c2a-aec6-1a86e40ac2ae",
+      "id": "742d109f-1b44-4243-b043-23a599f55ca3",
       "fullName": "JORGINHO DOS SANTOS MELLO",
       "ballotName": "JORGINHO MELLO",
       "ballotNumber": "22",
@@ -961,7 +963,7 @@
       "uf": "SC"
     },
     {
-      "id": "ea2a83c9-73a2-4a41-9f2f-8eeca2d9095b",
+      "id": "cdcb2e0b-2037-4ed9-ae52-c7a5a8061c4f",
       "fullName": "CLENILTON CARLOS PEREIRA",
       "ballotName": "CLENILTON",
       "ballotNumber": "155",
@@ -971,7 +973,7 @@
       "uf": "SC"
     },
     {
-      "id": "8e450607-ebc6-4575-a8e3-39471480719c",
+      "id": "172b4186-a622-46d7-945b-d7b248b74690",
       "fullName": "GERALDO WETZEL NETO",
       "ballotName": "GERALDO WETZEL NETO",
       "ballotNumber": "221",
@@ -981,7 +983,7 @@
       "uf": "SC"
     },
     {
-      "id": "838ac98e-ed22-4127-bc3d-75c229d6c69f",
+      "id": "b7148d42-59a9-418d-99bb-8a74a4d307f8",
       "fullName": "ADRIANA ALVES DA SILVA",
       "ballotName": "ADRIANA RIO",
       "ballotNumber": "808",
@@ -991,7 +993,7 @@
       "uf": "SC"
     },
     {
-      "id": "1797f646-2884-4b40-a385-12ffb5151a37",
+      "id": "58e1e20d-29b3-4ad7-963c-eeddaab1a6af",
       "fullName": "LUCI TERESINHA KOSWOSKI CHOINACKI",
       "ballotName": "LUCI CHOINACKI",
       "ballotNumber": "500",
@@ -1001,7 +1003,7 @@
       "uf": "SC"
     },
     {
-      "id": "53c15d39-aa00-44a5-a5a5-76d487422f5f",
+      "id": "bc1b3c17-7007-4725-9b12-cfb2531b5158",
       "fullName": "ANGELA ALBINO",
       "ballotName": "ANGELA ALBINO",
       "ballotNumber": "40",
@@ -1011,7 +1013,7 @@
       "uf": "SC"
     },
     {
-      "id": "cab9e687-edfc-4f0f-8308-011ee4ca4d29",
+      "id": "76888a36-6abd-4711-9828-4c184416fde2",
       "fullName": "ANA LUCIA DA SILVEIRA MACHADO",
       "ballotName": "ANA LUCIA DA SILVEIRA MACHADO",
       "ballotNumber": "800",
@@ -1021,7 +1023,7 @@
       "uf": "SC"
     },
     {
-      "id": "1305d8de-8ab8-4a2a-a6af-d2859ed2d62d",
+      "id": "ca889145-bf7d-497b-b2fb-b38783e62013",
       "fullName": "MARCELO ACHUTTI",
       "ballotName": "MARCELO ACHUTTI",
       "ballotNumber": "15444",
@@ -1031,7 +1033,7 @@
       "uf": "SC"
     },
     {
-      "id": "53c8acd3-8550-47bd-9c22-c55194f349f1",
+      "id": "120d1c6f-a800-4e8b-be5c-e0af61e5ef3b",
       "fullName": "PEDRO BALDISSERA",
       "ballotName": "PADRE PEDRO",
       "ballotNumber": "13987",
@@ -1041,7 +1043,7 @@
       "uf": "SC"
     },
     {
-      "id": "785c84be-aaaf-48f2-b9e6-acea296e8091",
+      "id": "774cb8bf-6518-4a3d-b3a5-1d1e7ac6e115",
       "fullName": "DIONÍSIO LUIS BERTOLDI",
       "ballotName": "DIONÍSIO BERTOLDI",
       "ballotNumber": "13456",
@@ -1051,7 +1053,7 @@
       "uf": "SC"
     },
     {
-      "id": "8d713dfc-49c2-413c-a70b-da455c3df79f",
+      "id": "fdfa5ad3-b024-4168-a9b2-fca6ee3654c4",
       "fullName": "CLAUDIO LUIZ BIANCHINI FREITAS",
       "ballotName": "CLAUDIO BIANCHINI",
       "ballotNumber": "11022",
@@ -1061,7 +1063,7 @@
       "uf": "SC"
     },
     {
-      "id": "e30a5da1-2ef7-4364-a4a5-cb61d70de573",
+      "id": "fee96924-9eb9-4d0a-93b6-fe9c38b9cd07",
       "fullName": "SERGIO JOAO WILDNER",
       "ballotName": "MANJUVA CAMINHONEIRO",
       "ballotNumber": "11112",
@@ -1071,7 +1073,7 @@
       "uf": "SC"
     },
     {
-      "id": "ec56030a-c0d0-40df-9daa-c1693dd03e25",
+      "id": "17506695-09cf-4e3c-95da-2a74f6e4c70b",
       "fullName": "EMILY ROSANE PEREIRA",
       "ballotName": "POLICIAL EMILY PEREIRA",
       "ballotNumber": "44047",
@@ -1081,7 +1083,7 @@
       "uf": "SC"
     },
     {
-      "id": "20dab0b1-d93a-431f-829a-f9cc36d7884c",
+      "id": "a1b34d5e-71dd-4c2b-8a7b-ad808a66d871",
       "fullName": "MAURÍCIO SOUZA COUTO",
       "ballotName": "MAURÍCIO COUTO",
       "ballotNumber": "14555",
@@ -1091,7 +1093,7 @@
       "uf": "SC"
     },
     {
-      "id": "f3b10136-1439-4152-9602-5efa3a959245",
+      "id": "b7d9fc06-6b93-4c1b-b5e1-48475ba3a4c4",
       "fullName": "BYANCA APARECIDA MENDES DOLZAN MORITZ",
       "ballotName": "BYANCA DOLZAN",
       "ballotNumber": "14141",
@@ -1101,7 +1103,7 @@
       "uf": "SC"
     },
     {
-      "id": "e05e7ad7-b8a3-4f56-b41c-95fa56cb8384",
+      "id": "f096147a-0c64-4422-9dce-ade463514e8e",
       "fullName": "RICARDO BECKER",
       "ballotName": "RICARDO BECKER",
       "ballotNumber": "14777",
@@ -1111,7 +1113,7 @@
       "uf": "SC"
     },
     {
-      "id": "b6273e18-aaff-4678-b59e-3bd12db0105c",
+      "id": "57697f12-c803-4b98-afa5-97aa4b50b252",
       "fullName": "GABRIEL FELIPE DE OLIVEIRA",
       "ballotName": "GABRIEL OLIVEIRA",
       "ballotNumber": "14140",
@@ -1121,7 +1123,7 @@
       "uf": "SC"
     },
     {
-      "id": "33225ac8-663b-4616-a0b6-d5eb4318e3b7",
+      "id": "9091c998-3e6d-443f-9ca7-1fd9186ba66b",
       "fullName": "ALEXANDRE PEREIRA CAMINHA",
       "ballotName": "ALEXANDRE CAMINHA",
       "ballotNumber": "12222",
@@ -1131,7 +1133,7 @@
       "uf": "SC"
     },
     {
-      "id": "5daa08f0-ba46-49ce-8ca9-6e2404e801f1",
+      "id": "5be45184-3130-4e46-8666-99ed0631a37d",
       "fullName": "RODRIGO MINOTTO",
       "ballotName": "RODRIGO MINOTTO",
       "ballotNumber": "12345",
@@ -1141,7 +1143,7 @@
       "uf": "SC"
     },
     {
-      "id": "2c0c36d9-3e49-4bfa-92ec-d4c1cb4c70c9",
+      "id": "94f71400-b78d-44f4-b3f2-542419b6c46c",
       "fullName": "CAROLINE FERNANDES DA ROCHA",
       "ballotName": "CAROL DA ROCHA",
       "ballotNumber": "12333",
@@ -1151,7 +1153,7 @@
       "uf": "SC"
     },
     {
-      "id": "73bcaf9e-004b-4ede-90ec-4e98e8e655ee",
+      "id": "343c876c-d01e-4a71-8fc2-cc77ddfcaaa1",
       "fullName": "JANETE SUELI KRUEGER",
       "ballotName": "JANETE KRUEGER",
       "ballotNumber": "12102",
@@ -1161,7 +1163,7 @@
       "uf": "SC"
     },
     {
-      "id": "d8d958bf-4b66-424a-a293-fc33d82a21b7",
+      "id": "ccda3744-a014-403e-b5c6-f6481255e258",
       "fullName": "JEFERSON CHUPEL",
       "ballotName": "JEFINHO CHUPEL",
       "ballotNumber": "12001",
@@ -1171,7 +1173,7 @@
       "uf": "SC"
     },
     {
-      "id": "52f65fc6-32b9-4547-8c64-6be6b9af8b61",
+      "id": "5f9907c5-0cf5-4dc2-a8e6-afcde68ef33c",
       "fullName": "JOÃO MARIA ROQUE",
       "ballotName": "JOÃO ROQUE",
       "ballotNumber": "12320",
@@ -1181,7 +1183,7 @@
       "uf": "SC"
     },
     {
-      "id": "5718049e-1f50-4827-92f4-76eb0a423dab",
+      "id": "5a6efb55-fa33-440e-a397-ed2f3382509e",
       "fullName": "MARIANA FRANCO FUCKNER",
       "ballotName": "MARIANA FRANCO",
       "ballotNumber": "12180",
@@ -1191,7 +1193,7 @@
       "uf": "SC"
     },
     {
-      "id": "072507dd-e29f-4ba7-b01f-6ff638ce9918",
+      "id": "f6329d27-215e-42a5-aa39-39a53c843ab0",
       "fullName": "EVANDRO ACCADROLLI",
       "ballotName": "PROF. EVANDRO ACCADROLLI",
       "ballotNumber": "12640",
@@ -1201,7 +1203,7 @@
       "uf": "SC"
     },
     {
-      "id": "66fcfcd1-1d0f-4f7a-a1e0-493364e8ca5e",
+      "id": "c719b412-d318-470d-9490-d964fc5410b5",
       "fullName": "TIAGO BOLAN FRIGO",
       "ballotName": "FRIGO",
       "ballotNumber": "22100",
@@ -1211,7 +1213,7 @@
       "uf": "SC"
     },
     {
-      "id": "d4d39eb3-d3fc-4281-9deb-ff342ccb63d5",
+      "id": "76b4aa53-d880-4efe-921b-e20fab3ccfb5",
       "fullName": "MAURICIO FERNANDO PEIXER",
       "ballotName": "MAURÍCIO PEIXER",
       "ballotNumber": "22122",
@@ -1221,7 +1223,7 @@
       "uf": "SC"
     },
     {
-      "id": "058ee57a-282a-4552-a76e-e71eabd48a41",
+      "id": "1660233e-470c-4b16-8b2a-141a186a8116",
       "fullName": "FABIOLA MARILENE DE SOUZA SESTREN VENERA",
       "ballotName": "A FABI VENERA",
       "ballotNumber": "22357",
@@ -1231,7 +1233,7 @@
       "uf": "SC"
     },
     {
-      "id": "fb356a5e-169e-40b9-8098-88af0116deb0",
+      "id": "9db18d43-ad60-48f9-bc5c-b78926669301",
       "fullName": "SILVIO CARDOSO JUNIOR",
       "ballotName": "JUNIOR CARDOSO",
       "ballotNumber": "22322",
@@ -1241,7 +1243,7 @@
       "uf": "SC"
     },
     {
-      "id": "7c3c7905-2653-468d-8709-7935fccbb0e3",
+      "id": "ec1ddf96-4242-47d6-b31c-2a04ea5db8c8",
       "fullName": "LETÍCIA MADUELL DE MATTOS",
       "ballotName": "LETÍCIA MATTOS",
       "ballotNumber": "22888",
@@ -1251,7 +1253,7 @@
       "uf": "SC"
     },
     {
-      "id": "3f4d7abc-1449-4cc3-94e8-da21c41f78c4",
+      "id": "43e7c7f1-c9cd-4ced-8f2d-d8600958e14e",
       "fullName": "WAGNER DARLIS DE ARAUJO",
       "ballotName": "WAGNER ARAÚJO",
       "ballotNumber": "20220",
@@ -1261,7 +1263,7 @@
       "uf": "SC"
     },
     {
-      "id": "9d51ebfa-92bf-4e15-900e-faabeafc5625",
+      "id": "90ea8a45-f3b3-4a41-bd07-be1ecb9aadff",
       "fullName": "RUDINEI LUIS FLORIANO",
       "ballotName": "SARGENTO FLORIANO",
       "ballotNumber": "20190",
@@ -1271,7 +1273,7 @@
       "uf": "SC"
     },
     {
-      "id": "3ac8c409-72db-4dac-9edf-79552ae6ae6c",
+      "id": "1957f256-ae28-4aca-a8de-5907e26e1f10",
       "fullName": "THIAGO AUGUSTO VIEIRA",
       "ballotName": "THIAGO VIEIRA",
       "ballotNumber": "20000",
@@ -1281,7 +1283,7 @@
       "uf": "SC"
     },
     {
-      "id": "b5eb1ea4-57a9-4604-a514-29ba9f2d94ab",
+      "id": "d4db332e-6d90-4d5e-80b6-e62c9a0f8d7f",
       "fullName": "LUCAS ALVES DE MELLO ROSA",
       "ballotName": "LUCAS MELLO",
       "ballotNumber": "20316",
@@ -1291,7 +1293,7 @@
       "uf": "SC"
     },
     {
-      "id": "870be407-98e4-49d8-a4fa-bd503edb2407",
+      "id": "ae4553e2-8738-4e7a-8975-981e39fb0838",
       "fullName": "ALEXANDRE JOSE PIAZ",
       "ballotName": "ALEXANDRE JOSÉ",
       "ballotNumber": "20300",
@@ -1301,7 +1303,7 @@
       "uf": "SC"
     },
     {
-      "id": "aaa54ca5-44e1-4c2c-b1ec-ac4bce71388a",
+      "id": "017ed06e-3513-49d0-9ba0-3a6d74881b50",
       "fullName": "WALLACE AVANIR DE SOUZA",
       "ballotName": "TETÊ PRO CONSUMIDOR",
       "ballotNumber": "20151",
@@ -1311,7 +1313,7 @@
       "uf": "SC"
     },
     {
-      "id": "32ddadaf-5d9f-4715-b88c-622acdd625c2",
+      "id": "f319f728-6a14-4ad5-9a43-ce82c0715a7f",
       "fullName": "PRISCILA FERNANDES FARIAS",
       "ballotName": "PRI FERNANDES ADOTE",
       "ballotNumber": "55444",
@@ -1321,7 +1323,7 @@
       "uf": "SC"
     },
     {
-      "id": "5dfe15a7-7a7d-4c8c-93f0-b1fd62856839",
+      "id": "2e0e9e4b-3b1a-4d2c-b61f-f533ca08f7e0",
       "fullName": "EOLANDA TEREZINHA DA ROSA COSTA",
       "ballotName": "LANDA DA ROSA COSTA",
       "ballotNumber": "55232",
@@ -1331,7 +1333,7 @@
       "uf": "SC"
     },
     {
-      "id": "ca4ae298-25a2-4d06-b39c-221c6bb697ac",
+      "id": "4e13b088-aa94-4115-a6fc-1618f2c5e3ee",
       "fullName": "MARCELO HENRIQUE PEREIRA",
       "ballotName": "PROFESSOR MARCELO",
       "ballotNumber": "50600",
@@ -1341,7 +1343,7 @@
       "uf": "SC"
     },
     {
-      "id": "7c21d4be-0e7f-49a0-9a54-26ed39f3643c",
+      "id": "3f029b18-a5e4-4775-a516-a261bbde5637",
       "fullName": "AMANDA RIBEIRO DE PROENÇA",
       "ballotName": "AMANDA RIBEIRO",
       "ballotNumber": "18180",
@@ -1351,7 +1353,7 @@
       "uf": "SC"
     },
     {
-      "id": "1ef2391e-d61b-4bb7-b1dd-a90c59e272e5",
+      "id": "cf50a458-b2ac-4e79-a529-2462ebc54099",
       "fullName": "ODAIR TRAMONTIN",
       "ballotName": "ODAIR TRAMONTIN",
       "ballotNumber": "30300",
@@ -1361,7 +1363,7 @@
       "uf": "SC"
     },
     {
-      "id": "b092692f-120f-43f4-b500-de3cff547941",
+      "id": "50a64911-4145-409a-85f4-8bf3a3ba43e6",
       "fullName": "CÉSAR DAMIANI",
       "ballotName": "CÉSAR DAMIANI",
       "ballotNumber": "30789",
@@ -1371,7 +1373,7 @@
       "uf": "SC"
     },
     {
-      "id": "2e411a63-6283-4983-87e8-72214f165caa",
+      "id": "53ba1072-bf2e-4f0c-9cc9-2368db8d45d8",
       "fullName": "ELY EDSON SILVEIRA MELO FILHO",
       "ballotName": "ELY SILVEIRA",
       "ballotNumber": "30777",
@@ -1381,7 +1383,7 @@
       "uf": "SC"
     },
     {
-      "id": "bf25d4f9-42b4-42a8-9ebf-defa5947acc7",
+      "id": "9ed2a899-fe8a-4e3d-9d13-1b00e2993c2c",
       "fullName": "TATIANE BUHLER SANT ANA",
       "ballotName": "TATIANE SANTANA",
       "ballotNumber": "30800",
@@ -1391,7 +1393,7 @@
       "uf": "SC"
     },
     {
-      "id": "a16650ef-d901-4719-8b97-f67c129c53f9",
+      "id": "e13e26c6-140a-4b4a-a539-c9daf6c9aeb5",
       "fullName": "CRISTIANNE MILLI DA SILVA",
       "ballotName": "CRIS MILLI",
       "ballotNumber": "30180",
@@ -1401,7 +1403,7 @@
       "uf": "SC"
     },
     {
-      "id": "82109e6a-6b78-4920-ab56-504e3dfa34e5",
+      "id": "a667712a-8da5-42a9-8b1c-45f99ffe32d5",
       "fullName": "CILIANE RAQUEL WILLE AUGUSTIN",
       "ballotName": "CILIANE AUGUSTIN",
       "ballotNumber": "30130",
@@ -1411,7 +1413,7 @@
       "uf": "SC"
     },
     {
-      "id": "4bad0df6-cd58-46c1-8dfb-2eeaf4dc0410",
+      "id": "b0f4bcb4-bbac-49ce-80fd-0514ff119ccf",
       "fullName": "ALCIR MANOEL MARCOS",
       "ballotName": "ALCIR MARCOS",
       "ballotNumber": "77007",
@@ -1421,7 +1423,7 @@
       "uf": "SC"
     },
     {
-      "id": "3329cbe0-85d4-4cfd-9352-cc6e2bdd450f",
+      "id": "5beffcd4-4d20-4d96-ba3c-fd607680d380",
       "fullName": "RICARDO JOAO PELUSO ALBA",
       "ballotName": "ALBA",
       "ballotNumber": "25222",
@@ -1431,7 +1433,7 @@
       "uf": "SC"
     },
     {
-      "id": "05b35de8-e698-4e56-8d31-c89c5cc3de86",
+      "id": "71742e4a-1301-4bcd-9cdc-1a599b021235",
       "fullName": "JUCINEIA RIBEIRO ECKART",
       "ballotName": "JUCY ECKART",
       "ballotNumber": "25256",
@@ -1441,7 +1443,7 @@
       "uf": "SC"
     },
     {
-      "id": "4d4d6f75-dbf9-4164-b5ed-9ca4cedf4ea8",
+      "id": "c52c48b5-1407-4e38-b07b-45d3883cb610",
       "fullName": "SERGIO FREITAS",
       "ballotName": "SERGINHO",
       "ballotNumber": "45555",
@@ -1451,7 +1453,7 @@
       "uf": "SC"
     },
     {
-      "id": "0435d1da-2ceb-4b2d-b0d7-50336d158c01",
+      "id": "0c4beec8-c06f-435d-82d7-19c571b71e7d",
       "fullName": "EDSON LUIZ DUARTE",
       "ballotName": "EDINHO DA CASA AZUL",
       "ballotNumber": "45444",
@@ -1461,7 +1463,7 @@
       "uf": "SC"
     },
     {
-      "id": "c0cbad92-136f-4206-be9f-b51b6716ca6b",
+      "id": "81e8437c-2a7b-4c04-8a37-d1d0ff46d2fb",
       "fullName": "SONIA SALETE VEDOVATTO",
       "ballotName": "SONIA VEDOVATTO",
       "ballotNumber": "45450",
@@ -1471,7 +1473,7 @@
       "uf": "SC"
     },
     {
-      "id": "518ecf07-412f-4489-807f-b7b13230d5bc",
+      "id": "fc021af1-52ff-487c-a161-d21d3f20e115",
       "fullName": "JUCEMAR CUSTÓDIO",
       "ballotName": "JUCEMAR CUSTÓDIO (BUJÃO)",
       "ballotNumber": "45222",
@@ -1481,7 +1483,7 @@
       "uf": "SC"
     },
     {
-      "id": "fa65b714-1ff7-4071-a4c7-21c03d50e957",
+      "id": "f0136300-08cd-4e73-a9db-617bc234efc9",
       "fullName": "IDESIO FERNANDES",
       "ballotName": "NEGÃO BARATA",
       "ballotNumber": "70888",
@@ -1491,7 +1493,7 @@
       "uf": "SC"
     },
     {
-      "id": "c0dfbbb5-8533-4cc1-a6a3-ba87f492311e",
+      "id": "089bf11a-5fe9-4b25-a7d9-f08833109be9",
       "fullName": "GABRIEL MARTINS CARRARA",
       "ballotName": "GABRIEL CARRARA",
       "ballotNumber": "10101",
@@ -1501,7 +1503,7 @@
       "uf": "SC"
     },
     {
-      "id": "6790e458-60e1-4d61-8715-b6e0ec95c714",
+      "id": "6759d7ee-39d3-46e5-adf7-4819497467b7",
       "fullName": "JEAN JACKSON KUHLMANN",
       "ballotName": "JEAN KUHLMANN",
       "ballotNumber": "10022",
@@ -1511,7 +1513,7 @@
       "uf": "SC"
     },
     {
-      "id": "42d02157-863c-44a0-989b-aefce6351278",
+      "id": "07dcccb4-e975-43ca-bc99-57533aa6f610",
       "fullName": "EDSON RENATO DIAS",
       "ballotName": "EDSON PIRIQUITO",
       "ballotNumber": "10015",
@@ -1521,7 +1523,7 @@
       "uf": "SC"
     },
     {
-      "id": "00dd667e-02a7-4913-b842-96ba1aa6aa3d",
+      "id": "89939e88-ddb0-4edb-ba1a-f28830f8f3cd",
       "fullName": "LILIANE FREITAS LOVATO TISSEI",
       "ballotName": "LILIANE DA FRADA",
       "ballotNumber": "2007",
@@ -1531,7 +1533,7 @@
       "uf": "SC"
     },
     {
-      "id": "9fca0a2a-8390-4e27-abbb-230c9800c80f",
+      "id": "fab0b3f8-9b46-4da4-856a-77f69a37bd4c",
       "fullName": "GILBERTO ALCEBIADES PINHEIRO",
       "ballotName": "GEMADA",
       "ballotNumber": "2050",
@@ -1541,7 +1543,7 @@
       "uf": "SC"
     },
     {
-      "id": "3582bd60-ce91-4694-9b50-e6d2be3d3155",
+      "id": "30b780d8-b3fd-4e69-8c95-7110d9221890",
       "fullName": "GUILHERME HENRIQUE DE OLIVEIRA",
       "ballotName": "GUILHERME HENRIQUE",
       "ballotNumber": "2520",
@@ -1551,7 +1553,7 @@
       "uf": "SC"
     },
     {
-      "id": "ebf2fd7b-8576-4462-9fd2-9df001df04ec",
+      "id": "2e1b27f7-3816-44f4-ac76-db26166c540c",
       "fullName": "GLENDA CATIUSSALA CABRERA DA SILVA BONI",
       "ballotName": "GLENDA BONI",
       "ballotNumber": "7767",
@@ -1561,7 +1563,7 @@
       "uf": "SC"
     },
     {
-      "id": "655cf31e-4ec9-4168-984f-10ccd0f786cc",
+      "id": "f3f61198-622f-4f47-935e-b905a3d8169c",
       "fullName": "MICHELLE SCHWANKE",
       "ballotName": "MICHELLE SCHWANKE",
       "ballotNumber": "2552",
@@ -1571,7 +1573,7 @@
       "uf": "SC"
     },
     {
-      "id": "531bc33a-5a0b-47e0-ae5f-f2684cdf3b3b",
+      "id": "097275fa-cd72-4f06-b050-d0426b5129d3",
       "fullName": "ANA PAULA ADAO",
       "ballotName": "ANA PAULA ADÃO",
       "ballotNumber": "2999",
@@ -1581,7 +1583,7 @@
       "uf": "SC"
     },
     {
-      "id": "8042fc77-83dd-4b40-8a10-a25a292c686b",
+      "id": "79156503-d0f7-4ef2-9d46-beb59291257b",
       "fullName": "ARTHUR CESCONETTO SOUZA",
       "ballotName": "ARTHUR CESCONETTO",
       "ballotNumber": "2929",
@@ -1591,7 +1593,7 @@
       "uf": "SC"
     },
     {
-      "id": "5fe36c4e-4b1a-4da6-8969-49970e88c3c0",
+      "id": "ea174875-4e96-42ea-9ffc-75a5eb36f6a7",
       "fullName": "SAMARA MADUREIRA MORAIS",
       "ballotName": "SAMARA MADUREIRA",
       "ballotNumber": "5077",
@@ -1601,7 +1603,7 @@
       "uf": "SC"
     },
     {
-      "id": "801c56dc-110d-4d0c-962b-1368a08f62fb",
+      "id": "0998c5e6-d39d-4ae9-90b2-34df207181e6",
       "fullName": "BEATRIZ ALVES",
       "ballotName": "BIA ALVES",
       "ballotNumber": "5008",
@@ -1611,7 +1613,7 @@
       "uf": "SC"
     },
     {
-      "id": "72d86587-4969-49e9-b51d-c02e3923200e",
+      "id": "bec030bc-a1fa-4c1d-9b46-3d06a53b3301",
       "fullName": "MARIANA SOUZA HREISEMNOU",
       "ballotName": "MARI SOUZA",
       "ballotNumber": "5055",
@@ -1621,7 +1623,7 @@
       "uf": "SC"
     },
     {
-      "id": "559f48f1-96be-4724-961b-9a3177aff173",
+      "id": "23eb74cb-14dd-4656-9803-8eea51ab528d",
       "fullName": "MARCOS VINICIUS SODRÉ E SILVA SILVESTRE",
       "ballotName": "SODRÉ",
       "ballotNumber": "5042",
@@ -1631,7 +1633,7 @@
       "uf": "SC"
     },
     {
-      "id": "5ad779a7-68c7-47a0-81d3-70a3790963da",
+      "id": "e5ee6368-769b-4339-a120-206d29c1b99d",
       "fullName": "GILIARDI DORN",
       "ballotName": "GILIARDI DORN",
       "ballotNumber": "2799",
@@ -1641,7 +1643,7 @@
       "uf": "SC"
     },
     {
-      "id": "f75bcef5-e671-480e-b9b5-4dc647edd84c",
+      "id": "4877ecd4-0536-4596-8f8f-4e3c97c73b53",
       "fullName": "DJEIKSSON FELIPE PRIOR STRINGHINI",
       "ballotName": "DJEIKSSON STRINGHINI",
       "ballotNumber": "2730",
@@ -1651,7 +1653,7 @@
       "uf": "SC"
     },
     {
-      "id": "237e9a92-303d-4edf-b83c-d19235356d9c",
+      "id": "42232500-acc5-4744-97c6-a365ab2aff41",
       "fullName": "MARCELO LEMOS DOS REIS",
       "ballotName": "DR. MARCELO REIS",
       "ballotNumber": "2223",
@@ -1661,7 +1663,7 @@
       "uf": "SC"
     },
     {
-      "id": "da3d7db9-b828-4b66-8238-a00e26b304c9",
+      "id": "8e9214ce-6245-41d1-96ba-9436c94f5880",
       "fullName": "JOAO PAULO KARAM KLEINUBING",
       "ballotName": "JOÃO PAULO KLEINÜBING",
       "ballotNumber": "2288",
@@ -1671,7 +1673,7 @@
       "uf": "SC"
     },
     {
-      "id": "23d87e54-98f7-4640-b337-e92c1dc501d0",
+      "id": "97a8795a-7a63-4a20-b1ed-c0b9591076aa",
       "fullName": "JULIA PEDROSO ZANATTA",
       "ballotName": "JULIA ZANATTA",
       "ballotNumber": "2233",
@@ -1681,7 +1683,7 @@
       "uf": "SC"
     },
     {
-      "id": "1bdb2fbe-1436-4e30-8751-9c08a9e30410",
+      "id": "0a997aaa-26e9-4a94-91e1-eb8c9880d9df",
       "fullName": "JAIR RENAN VALLE BOLSONARO",
       "ballotName": "JAIR BOLSONARO",
       "ballotNumber": "2222",
@@ -1691,7 +1693,7 @@
       "uf": "SC"
     },
     {
-      "id": "4d0bfbed-c177-4c9a-8a97-bc32c4f421a4",
+      "id": "b5d61ffa-36c4-4d0f-b4fc-cc8c56aeb397",
       "fullName": "SABRINA DA CONCEICAO",
       "ballotName": "SABRINA DA CONCEIÇÃO",
       "ballotNumber": "1007",
@@ -1701,7 +1703,7 @@
       "uf": "SC"
     },
     {
-      "id": "f5f177ae-aa15-4fed-a5f4-ddf8eb1ec8d9",
+      "id": "620bef70-8571-41bf-a60a-8617fe7d96a6",
       "fullName": "PEDRO FRANCISCO UCZAI",
       "ballotName": "PROFESSOR PEDRO UCZAI",
       "ballotNumber": "1350",
@@ -1711,7 +1713,7 @@
       "uf": "SC"
     },
     {
-      "id": "41049f85-b37f-4883-ac0c-30694dca0b62",
+      "id": "45e184f3-6436-4479-829f-8d0fad9f7962",
       "fullName": "CAREN SILVA MACHADO MEDEIROS",
       "ballotName": "CAREN MACHADO",
       "ballotNumber": "1340",
@@ -1721,7 +1723,7 @@
       "uf": "SC"
     },
     {
-      "id": "76aa8406-4a39-4c2b-8739-bed77f3f516f",
+      "id": "518911aa-3b39-40c5-bb34-022959197046",
       "fullName": "RAQUEL CRISTINA BÄCHTOLD",
       "ballotName": "RAQUEL DA REURB",
       "ballotNumber": "1527",
@@ -1731,7 +1733,7 @@
       "uf": "SC"
     },
     {
-      "id": "c5a29fc6-5bf3-4ee9-87cf-49bb87f56184",
+      "id": "d450feff-b612-446d-9904-a9dc449d7d81",
       "fullName": "ELOI JOSE QUEGE",
       "ballotName": "DR.ELOI",
       "ballotNumber": "1570",
@@ -1741,7 +1743,7 @@
       "uf": "SC"
     },
     {
-      "id": "c8d1855c-d8ad-4b9a-bcf6-e604ecd4a120",
+      "id": "518cd19a-1e40-4313-bd72-7eb63e374586",
       "fullName": "VALDIR VITAL COBALCHINI",
       "ballotName": "VALDIR COBALCHINI",
       "ballotNumber": "1560",
@@ -1751,7 +1753,7 @@
       "uf": "SC"
     },
     {
-      "id": "3c118e16-ba99-477e-b6e8-ec7089bcd8ce",
+      "id": "157ade4d-9175-4e2b-907a-4327708bd21f",
       "fullName": "CLOSMAR ZAGONEL",
       "ballotName": "ZAGONEL",
       "ballotNumber": "1590",
@@ -1761,7 +1763,7 @@
       "uf": "SC"
     },
     {
-      "id": "514acf50-69a2-48a1-bfca-fa811068147b",
+      "id": "52f574f5-a71a-43d6-a354-5491a467e318",
       "fullName": "VINICIUS RODRIGUES RAMOS",
       "ballotName": "VINI PROTETOR DE ANIMAIS",
       "ballotNumber": "1588",
@@ -1771,7 +1773,7 @@
       "uf": "SC"
     },
     {
-      "id": "4ae04f2f-1536-4aed-8367-7c38f0cab537",
+      "id": "ad5a8000-7e01-4ed3-bbb8-206a766e1e7b",
       "fullName": "RICARDO JOSÉ RODRIGUES",
       "ballotName": "RICARDO RODRIGUES",
       "ballotNumber": "7044",
@@ -1781,7 +1783,7 @@
       "uf": "SC"
     },
     {
-      "id": "ee09b23b-5965-4159-adc8-164ea0befb73",
+      "id": "49e0a310-7bbf-4d57-97d1-0a28b661e67f",
       "fullName": "MICHELLE SILVIA PAIVA",
       "ballotName": "MICHELLE PAIVA",
       "ballotNumber": "7072",
@@ -1791,7 +1793,7 @@
       "uf": "SC"
     },
     {
-      "id": "6b088a32-19b2-4e34-b4c3-43fbe59467bc",
+      "id": "226a5a7a-f26c-4392-80a8-321ea20a7181",
       "fullName": "CLAUDIO WESLEY DA SILVA",
       "ballotName": "CLAUDINHO DO FUTEBOL",
       "ballotNumber": "7040",
@@ -1801,7 +1803,7 @@
       "uf": "SC"
     },
     {
-      "id": "797120f3-d8f5-41bb-a075-6f266930c5de",
+      "id": "c9486281-74c5-44f2-b0cb-7afdf6e95c9d",
       "fullName": "ANDERSON ANTÔNIO MATTOS MARTINS",
       "ballotName": "REITOR ANDERSON",
       "ballotNumber": "1234",
@@ -1811,7 +1813,7 @@
       "uf": "SC"
     },
     {
-      "id": "a771ea40-e3a7-4ae0-abb1-d02bd67aa2e2",
+      "id": "2a3035ba-570a-4e25-8dea-6f91686fe203",
       "fullName": "ADRIANA SANTOS TOMAZONI",
       "ballotName": "INDÍGENA ADRIANA",
       "ballotNumber": "1210",
@@ -1821,7 +1823,7 @@
       "uf": "SC"
     },
     {
-      "id": "35a6dcd3-59a1-4aca-91c0-2dfaaeaa4cc3",
+      "id": "50ed597d-de4e-4cd2-82ed-95485562978b",
       "fullName": "LARISSA BECKER KAMERS",
       "ballotName": "LARISSA BECKER KAMERS",
       "ballotNumber": "1444",
@@ -1831,7 +1833,7 @@
       "uf": "SC"
     },
     {
-      "id": "e4be3c96-7352-466b-9ce1-039551943d11",
+      "id": "363e1915-a391-4397-a330-de469bc54fe2",
       "fullName": "ANDIARA RAFAELA FERREIRA NOGUEIRA",
       "ballotName": "ANDIARA FERREIRA",
       "ballotNumber": "1400",
@@ -1841,7 +1843,7 @@
       "uf": "SC"
     },
     {
-      "id": "45b61169-c6cf-4175-b8cb-ce1142bb7e2f",
+      "id": "30c8e9d3-4666-4358-aa8b-79ca31f14afc",
       "fullName": "BRUNO HENRIQUE DIAS DE SOUZA",
       "ballotName": "BRUNO DIAS",
       "ballotNumber": "1450",
@@ -1851,7 +1853,7 @@
       "uf": "SC"
     },
     {
-      "id": "5a87826f-1a70-41d2-951e-93c9c9f725f8",
+      "id": "8922d780-659f-41f6-83c6-673a4e7a687f",
       "fullName": "JULIO CESAR GARCIA",
       "ballotName": "JULIO GARCIA",
       "ballotNumber": "5511",
@@ -1861,7 +1863,7 @@
       "uf": "SC"
     },
     {
-      "id": "6926e22d-078e-4d96-b1c1-90b99143f02e",
+      "id": "5176db04-4d17-4a7c-8bde-77a368975f85",
       "fullName": "PATRICIA LISBOA SANTOS BISSONI",
       "ballotName": "PATRICIA LISBOA",
       "ballotNumber": "5525",
@@ -1871,7 +1873,7 @@
       "uf": "SC"
     },
     {
-      "id": "a49e741c-073b-4245-a38b-4db41d23ca50",
+      "id": "13a64de9-04a5-436d-980e-e3c663853014",
       "fullName": "TANIA REGINA LARSON",
       "ballotName": "TÂNIA REGINA LARSON",
       "ballotNumber": "4455",
@@ -1881,7 +1883,7 @@
       "uf": "SC"
     },
     {
-      "id": "e2b60d89-75b5-42dd-8ab9-b5b413ea67c1",
+      "id": "a88f27db-85b0-463c-8244-b535c56ac28f",
       "fullName": "ANGELA REGINA HEINZEN AMIN HELOU",
       "ballotName": "ANGELA AMIN",
       "ballotNumber": "1133",
@@ -1891,7 +1893,7 @@
       "uf": "SC"
     },
     {
-      "id": "0f6a4f57-f761-4c3e-8c8a-08548064f913",
+      "id": "1b0cc944-0afb-483c-ad63-9d5594cc973f",
       "fullName": "DOMINGOS LUIZ PRESTES",
       "ballotName": "DOMINGOS",
       "ballotNumber": "290",
@@ -1901,7 +1903,7 @@
       "uf": "SC"
     },
     {
-      "id": "b6ba00e2-a822-45da-9727-d73d83c64329",
+      "id": "c628c439-7c2c-4667-a947-213743a90139",
       "fullName": "MARCELO RODRIGUES",
       "ballotName": "CORONEL RODRIGUES",
       "ballotNumber": "14",
@@ -1911,7 +1913,7 @@
       "uf": "SC"
     },
     {
-      "id": "19314e3f-b0a7-4ac5-bf44-d83fe7065d79",
+      "id": "84d627a2-8404-4448-bcc4-ff2bda48eddd",
       "fullName": "JÁCSON DA SILVA DOS SANTOS",
       "ballotName": "PROFESSOR JACSON",
       "ballotNumber": "808",
@@ -1921,7 +1923,7 @@
       "uf": "SC"
     },
     {
-      "id": "b4732573-a0a4-4f09-9a9f-718e93057ee1",
+      "id": "2e6f059f-7408-4415-9967-d9fafc7af2b6",
       "fullName": "WAGNER LUIZ BETTO",
       "ballotName": "WAGNER BETTO",
       "ballotNumber": "161",
@@ -1931,7 +1933,7 @@
       "uf": "SC"
     },
     {
-      "id": "41eb7c79-a988-4781-bee5-48de5147b64f",
+      "id": "be40440f-2257-4af9-9e0c-e7047ba96f78",
       "fullName": "FERNANDA KLITZKE",
       "ballotName": "FERNANDA KLITZKE",
       "ballotNumber": "133",
@@ -1941,7 +1943,7 @@
       "uf": "SC"
     },
     {
-      "id": "37a113a4-3e94-4b5a-b5b2-a218304d4edf",
+      "id": "c50a9155-a0f6-4bc3-82d2-1dbc0ecc8e8b",
       "fullName": "CAROLINE RODRIGUES DE TONI",
       "ballotName": "CAROL DE TONI",
       "ballotNumber": "221",
@@ -1951,7 +1953,7 @@
       "uf": "SC"
     },
     {
-      "id": "0db47d02-39ce-4345-8b4e-852ad124dba2",
+      "id": "1715f309-68a4-4124-a477-c24c387f2fc9",
       "fullName": "CARLOS NANTES BOLSONARO",
       "ballotName": "CARLOS BOLSONARO",
       "ballotNumber": "222",
@@ -1961,7 +1963,7 @@
       "uf": "SC"
     },
     {
-      "id": "afe91bf6-d123-4179-b23e-883bad69276f",
+      "id": "066efb79-e7fd-4c88-9719-f7ab1ef00872",
       "fullName": "MARLENE DE SOUZA SOCCAS",
       "ballotName": "MARLENE SOCCAS",
       "ballotNumber": "808",
@@ -1971,7 +1973,7 @@
       "uf": "SC"
     },
     {
-      "id": "fb85145b-2f25-4763-869a-e6a28bea9334",
+      "id": "a06b2247-d744-46be-99e6-d86966d4e1ef",
       "fullName": "ELIZEU MATTOS",
       "ballotName": "ELIZEU MATTOS",
       "ballotNumber": "15001",
@@ -1981,7 +1983,7 @@
       "uf": "SC"
     },
     {
-      "id": "67e613bc-d693-4cb7-b79c-72c961bd996a",
+      "id": "09ebebf0-b8ee-475f-8af3-0fd6439f7aa5",
       "fullName": "JORGE LUIZ KOCH",
       "ballotName": "DELEGADO JORGE KOCH",
       "ballotNumber": "15000",
@@ -1991,7 +1993,7 @@
       "uf": "SC"
     },
     {
-      "id": "c32ca06a-838f-46d3-b884-63560f135ebf",
+      "id": "252f4d40-db8e-408b-bf2e-479a70f1ee87",
       "fullName": "JEAN VOLPATO",
       "ballotName": "JEAN VOLPATO",
       "ballotNumber": "13313",
@@ -2001,7 +2003,7 @@
       "uf": "SC"
     },
     {
-      "id": "c2d7cd03-718d-411b-9da3-98280c239d92",
+      "id": "f2a4db3b-27ac-4134-9710-fc9e94f0f022",
       "fullName": "ERICK CALEB MAGALHÃES CLARINDO",
       "ballotName": "PROF CALEB CLARINDO",
       "ballotNumber": "13321",
@@ -2011,7 +2013,7 @@
       "uf": "SC"
     },
     {
-      "id": "bc33cf84-5582-4db9-8639-1970387aff1f",
+      "id": "a42b7f16-ea08-4cb8-aeb2-1f5ef0420b1f",
       "fullName": "RODOLFO DE RAMOS",
       "ballotName": "RODOLFO DE RAMOS",
       "ballotNumber": "13045",
@@ -2021,7 +2023,7 @@
       "uf": "SC"
     },
     {
-      "id": "a7444d7d-a773-439d-a18d-a019c533b78e",
+      "id": "f2830fab-b6fe-4f5d-9ccc-b0a73262ea01",
       "fullName": "LEANDRO PUTTKAMMER",
       "ballotName": "SARGENTO PUTTKAMMER O ALEMÃO",
       "ballotNumber": "11369",
@@ -2031,7 +2033,7 @@
       "uf": "SC"
     },
     {
-      "id": "dc36552b-2544-4741-b4bf-2196911090d0",
+      "id": "ffba7f05-3760-4280-b3b7-130ed7b0100f",
       "fullName": "IVALDO PIZZINATTO",
       "ballotName": "GRINGO LADOMENEGA",
       "ballotNumber": "44555",
@@ -2041,7 +2043,7 @@
       "uf": "SC"
     },
     {
-      "id": "6bbc24e5-eaae-4eb7-9e76-39833fda8717",
+      "id": "bca8dfff-257b-4704-8e70-2dde487cfa82",
       "fullName": "JUCEIA DOS SANTOS LUCAS",
       "ballotName": "JU DO TAXI",
       "ballotNumber": "44042",
@@ -2051,7 +2053,7 @@
       "uf": "SC"
     },
     {
-      "id": "cf10ee64-cc49-4341-afb1-64a130a66e8a",
+      "id": "7894deed-774c-4a30-847d-255fdd576887",
       "fullName": "YOLANDA CARGNIN DA SILVA",
       "ballotName": "YOLANDA SILVA",
       "ballotNumber": "14111",
@@ -2061,7 +2063,7 @@
       "uf": "SC"
     },
     {
-      "id": "679a5634-9801-4fde-8895-9d00d6ade1d9",
+      "id": "8bdf7c03-978b-423b-b8c9-de354eeedcb8",
       "fullName": "LEONARDO LOPES DOS SANTOS",
       "ballotName": "LÉO LAMERA",
       "ballotNumber": "14444",
@@ -2071,7 +2073,7 @@
       "uf": "SC"
     },
     {
-      "id": "d4b3f7c1-a684-428b-bc4a-011ce20751ad",
+      "id": "cd003081-3a69-42a4-978a-608dedbebf24",
       "fullName": "VICTORIA SALGADO FIGUEIREDO GOMES",
       "ballotName": "VICTORIA SALGADO",
       "ballotNumber": "12112",
@@ -2081,7 +2083,7 @@
       "uf": "SC"
     },
     {
-      "id": "dbdda18d-baea-4cef-b35f-51e8eb1da3c6",
+      "id": "9abe0739-f507-4436-8762-15264104ac95",
       "fullName": "ANDRÉ GUESSER",
       "ballotName": "ANDRÉ GUESSER",
       "ballotNumber": "12456",
@@ -2091,7 +2093,7 @@
       "uf": "SC"
     },
     {
-      "id": "dc8f5ad9-86df-4050-8152-f8f018673a89",
+      "id": "8c4f86e2-07d8-4924-aa7d-5ae055ff6ef9",
       "fullName": "ELIANE DE ARAÚJO SILVA",
       "ballotName": "ELIANE ARAÚJO",
       "ballotNumber": "12444",
@@ -2101,7 +2103,7 @@
       "uf": "SC"
     },
     {
-      "id": "473f6ca7-8d71-4bb5-8711-44c2c0a5c48f",
+      "id": "bae2d66e-1804-475b-9aec-87d57e40593d",
       "fullName": "DORLEI JOÃO ANTUNES",
       "ballotName": "DORLEI",
       "ballotNumber": "12678",
@@ -2111,7 +2113,7 @@
       "uf": "SC"
     },
     {
-      "id": "971873b8-634a-46b2-8208-5148983106db",
+      "id": "3459a5cc-bbb2-45bf-8c04-c8bb3a07c040",
       "fullName": "DAGMAR CLARISSA BASSEGGIO MULLER",
       "ballotName": "CIÇA MÜLLER",
       "ballotNumber": "12012",
@@ -2121,7 +2123,7 @@
       "uf": "SC"
     },
     {
-      "id": "39e00268-ea6e-4514-9a8d-73beeac8e57e",
+      "id": "b4ee8409-2e9f-4b54-ad2b-d91ad96ecf8d",
       "fullName": "ANIBAL JOSÉ SIEBER DARIO",
       "ballotName": "DR. ANIBAL DARIO",
       "ballotNumber": "12999",
@@ -2131,7 +2133,7 @@
       "uf": "SC"
     },
     {
-      "id": "49c84945-e293-4c74-a8de-b08db85258e0",
+      "id": "aaa8d4b6-4469-4486-b046-48c45a84d7cb",
       "fullName": "JESSE DE FARIA LOPES",
       "ballotName": "JESSÉ LOPES",
       "ballotNumber": "22022",
@@ -2141,7 +2143,7 @@
       "uf": "SC"
     },
     {
-      "id": "2e10edd6-49d4-43ab-b4f7-511296fb292c",
+      "id": "871abd67-5502-4cd4-a61f-22a93f26c772",
       "fullName": "WILIAN MARTINI TONEZI",
       "ballotName": "WILIAN TONEZI",
       "ballotNumber": "22001",
@@ -2151,7 +2153,7 @@
       "uf": "SC"
     },
     {
-      "id": "82a49c40-0973-4b2e-a2a3-384aa834a542",
+      "id": "8a5a97c0-e5aa-4fcf-b1ff-9f4bba6e85fa",
       "fullName": "IVAN NAATZ",
       "ballotName": "IVAN NAATZ",
       "ballotNumber": "22555",
@@ -2161,7 +2163,7 @@
       "uf": "SC"
     },
     {
-      "id": "861a4818-fb33-45c1-8a4e-1b2ca48c0b75",
+      "id": "75d2263e-d975-4574-8f95-17093a0c736d",
       "fullName": "GUILHERME HORACIO COLOMBO",
       "ballotName": "GUILHERME COLOMBO",
       "ballotNumber": "22333",
@@ -2171,7 +2173,7 @@
       "uf": "SC"
     },
     {
-      "id": "6a7bc0f9-9388-4e2b-8fb9-4fa0d905e0ef",
+      "id": "74a4985c-241f-47d2-ad99-3660cdcb9464",
       "fullName": "CLECI APARECIDA VERONEZI",
       "ballotName": "CLECI VERONEZI",
       "ballotNumber": "22282",
@@ -2181,7 +2183,7 @@
       "uf": "SC"
     },
     {
-      "id": "7b796729-21dd-4809-aa18-5adfdfa65a4f",
+      "id": "9b0b1cd8-3382-4d22-95de-e23ec933cb1b",
       "fullName": "SAULO SPEROTTO",
       "ballotName": "SAULO SPEROTTO",
       "ballotNumber": "22245",
@@ -2191,7 +2193,7 @@
       "uf": "SC"
     },
     {
-      "id": "876c29f6-24d1-4232-b09c-7b22e446f1fe",
+      "id": "f5086008-1e9a-4c1a-b591-3611aa4e5f08",
       "fullName": "CASSIANO TAVARES",
       "ballotName": "CACÁ TAVARES",
       "ballotNumber": "20111",
@@ -2201,7 +2203,7 @@
       "uf": "SC"
     },
     {
-      "id": "a3701b0c-9525-441f-bc79-a9744ce90c38",
+      "id": "89c1b163-3b87-4bf4-988e-214176f47c63",
       "fullName": "FLAVIANA SPERANSA ROCHO",
       "ballotName": "FLAVIANA ROCHO",
       "ballotNumber": "20250",
@@ -2211,7 +2213,7 @@
       "uf": "SC"
     },
     {
-      "id": "069736ec-935a-485c-9210-a0f14f71e976",
+      "id": "119a817b-6253-4280-a4b5-26a560b8e5e2",
       "fullName": "MARIEL DE CARVALHO COELHO GRANDO",
       "ballotName": "MARIEL GRANDO",
       "ballotNumber": "20522",
@@ -2221,7 +2223,7 @@
       "uf": "SC"
     },
     {
-      "id": "a9b8ba94-49db-483d-9320-4740faae7524",
+      "id": "915d02c8-1ef6-4ac3-8a98-01793d1e8e84",
       "fullName": "LUCIANA INDALECIO",
       "ballotName": "LU INDALÉCIO",
       "ballotNumber": "20010",
@@ -2231,7 +2233,7 @@
       "uf": "SC"
     },
     {
-      "id": "e64d5152-b174-4ccb-8cc7-3a1d9d300af3",
+      "id": "916600d5-7a65-4c05-8b9b-03e7b12425d6",
       "fullName": "CIDNEY MACHADO WALTRICK",
       "ballotName": "CIDE MACHADO",
       "ballotNumber": "55000",
@@ -2241,7 +2243,7 @@
       "uf": "SC"
     },
     {
-      "id": "9a50a4a4-6d6a-4ae3-b69f-25f38d01768b",
+      "id": "accda399-5714-45f5-a6e1-04ef956e20af",
       "fullName": "ALEX SANDRO GONZAGA STEIN",
       "ballotName": "ALEX STEIN",
       "ballotNumber": "50005",
@@ -2251,7 +2253,7 @@
       "uf": "SC"
     },
     {
-      "id": "1fdc8f5f-2bc2-48fa-b568-edca4c7f22ae",
+      "id": "5ed18eb2-ff20-4753-96ad-df4d2e848e4d",
       "fullName": "NORMA RODRIGUES DOS SANTOS",
       "ballotName": "PROF NORMA RODRIGUES",
       "ballotNumber": "30050",
@@ -2261,7 +2263,7 @@
       "uf": "SC"
     },
     {
-      "id": "652a1a20-748d-47a3-b7e4-481b0eedf6d1",
+      "id": "52387bd5-8835-47d3-90ab-2bbfcbc19bd9",
       "fullName": "CRISTIANO RAFAEL FLORENCIO",
       "ballotName": "PROFESSOR CRISTIANO FLORÊNCIO",
       "ballotNumber": "16000",
@@ -2271,7 +2273,7 @@
       "uf": "SC"
     },
     {
-      "id": "64eda6a7-1fa5-46f5-b743-39bb3bcc8fdf",
+      "id": "cfda710b-643f-4306-b11a-8cabf082105a",
       "fullName": "MARIO CESAR FELIPPI FILHO",
       "ballotName": "MARIO FELIPPI",
       "ballotNumber": "30007",
@@ -2281,7 +2283,7 @@
       "uf": "SC"
     },
     {
-      "id": "fe979987-3d98-44ff-9ba1-f5f1832e4e74",
+      "id": "1bee1fa8-08eb-46fe-91bf-fd1c581c19e7",
       "fullName": "MICHELE MARQUES SILVA SCOTTI",
       "ballotName": "MICHELE MARQUES",
       "ballotNumber": "30600",
@@ -2291,7 +2293,7 @@
       "uf": "SC"
     },
     {
-      "id": "dd6cd78a-2489-4e03-bde1-b914ce2a52f1",
+      "id": "e208de0b-6e79-45a7-a9cb-ee41d32bcd31",
       "fullName": "EMMANUEL ANTONIO SILVÉRIO DOS SANTOS",
       "ballotName": "EMMANUEL TUCA",
       "ballotNumber": "25000",
@@ -2301,7 +2303,7 @@
       "uf": "SC"
     },
     {
-      "id": "7f631b5f-1292-4f8b-a4a0-cebce6044f89",
+      "id": "9e1bfe00-5ba6-429a-b77f-a439e41bfb0b",
       "fullName": "FABIANA DA SILVA",
       "ballotName": "FABI DA EDUCAÇÃO",
       "ballotNumber": "23456",
@@ -2311,7 +2313,7 @@
       "uf": "SC"
     },
     {
-      "id": "731fc26b-c80f-441e-868d-84056f0b05e9",
+      "id": "42e36447-a154-42e4-92a4-3942d438876a",
       "fullName": "RENATO GESKE",
       "ballotName": "RENATO DA FARMÁCIA",
       "ballotNumber": "45051",
@@ -2321,7 +2323,7 @@
       "uf": "SC"
     },
     {
-      "id": "58429e34-6673-4d6d-aba5-3efdeeafd420",
+      "id": "ae26d7bd-f5c3-4f9e-8df0-52f5118a7c47",
       "fullName": "KARINY NAIARA MULLER BRUM",
       "ballotName": "KARINY NAIARA MULLER",
       "ballotNumber": "45888",
@@ -2331,7 +2333,7 @@
       "uf": "SC"
     },
     {
-      "id": "df706eac-7401-4128-a453-4d5b3735f810",
+      "id": "5356cff8-49f8-4553-a78a-ac9490b2bf1f",
       "fullName": "HEDERALDO MAMEDE DO ROSÁRIO",
       "ballotName": "MAMEDE",
       "ballotNumber": "70777",
@@ -2341,7 +2343,7 @@
       "uf": "SC"
     },
     {
-      "id": "929afb1a-1e58-49a4-a613-84470951e3e5",
+      "id": "b51a1111-de3a-4004-a603-f6349317a112",
       "fullName": "PAULO HENRIQUE NOBREGA CORAL",
       "ballotName": "DR. PAULO CORAL",
       "ballotNumber": "10555",
@@ -2351,7 +2353,7 @@
       "uf": "SC"
     },
     {
-      "id": "19fb07d5-9340-4548-a413-b1c6d44889bf",
+      "id": "822edb07-7f13-4751-bf99-a6def0b28f35",
       "fullName": "EXPEDITO MICHELS",
       "ballotName": "EXPEDITO MICHELS DA FUCAP",
       "ballotNumber": "10110",
@@ -2361,7 +2363,7 @@
       "uf": "SC"
     },
     {
-      "id": "dd2e2a01-0c5f-490f-b401-213a019f212d",
+      "id": "ec02644e-ecf5-4139-98cd-021d432c494c",
       "fullName": "PEDRO DE ASSIS SILVESTRE",
       "ballotName": "PEDRÃO",
       "ballotNumber": "10033",
@@ -2371,7 +2373,7 @@
       "uf": "SC"
     },
     {
-      "id": "81be235b-4d21-49e8-99a9-a1cfebcca201",
+      "id": "d476c51b-34c4-407c-b105-ae38df5057ce",
       "fullName": "SANDRA ANDRÉA VELOSO",
       "ballotName": "SANDRA",
       "ballotNumber": "10017",
@@ -2381,7 +2383,7 @@
       "uf": "SC"
     },
     {
-      "id": "32701ffc-ec7d-495d-bede-aa7638dcf9e0",
+      "id": "41a8090f-bdae-4bd7-9e18-6d90ea0f2203",
       "fullName": "GERRI ADRIANI CONSOLI",
       "ballotName": "CONSOLI GERRI CONSOLI",
       "ballotNumber": "10000",
@@ -2391,7 +2393,7 @@
       "uf": "SC"
     },
     {
-      "id": "295b3907-188b-4798-ba96-76b410ca942f",
+      "id": "91a50e62-e374-4dae-b467-36cf1783a9aa",
       "fullName": "NOEMIA LEONIDA CABRAL BORGES",
       "ballotName": "CABRAL",
       "ballotNumber": "10144",
@@ -2401,7 +2403,7 @@
       "uf": "SC"
     },
     {
-      "id": "6460f1e0-286d-483d-be2f-215ba22676e7",
+      "id": "1b109ba2-559f-481a-a4a8-ad981dde0b43",
       "fullName": "EDUARDO CESCONETTO DE SOUZA",
       "ballotName": "CESCONETTO",
       "ballotNumber": "10220",
@@ -2411,7 +2413,7 @@
       "uf": "SC"
     },
     {
-      "id": "9e5172b8-0083-488b-b987-382592ace28c",
+      "id": "52edd3c7-a862-40d6-be6b-6ae9e6a68ed3",
       "fullName": "ANA PAULA DE SOUZA",
       "ballotName": "PAULINHA",
       "ballotNumber": "10008",
@@ -2421,7 +2423,7 @@
       "uf": "SC"
     },
     {
-      "id": "dbbc147f-f24a-4ac9-879c-ad3905ce03d9",
+      "id": "8c09132d-c513-40e2-93da-b15f3a55ad52",
       "fullName": "AYNOÃ THAYSSA LIMA DE MELLO",
       "ballotName": "DRA AYNOÃ MELLO",
       "ballotNumber": "10500",
@@ -2431,7 +2433,7 @@
       "uf": "SC"
     },
     {
-      "id": "50ad1df4-b46f-4312-af5c-a27466afdadc",
+      "id": "faa53e79-0d52-4ff4-8dd3-f5fd287371d0",
       "fullName": "GRAZIELA DOS SANTOS",
       "ballotName": "NEGA GRAZI",
       "ballotNumber": "2014",
@@ -2441,7 +2443,7 @@
       "uf": "SC"
     },
     {
-      "id": "7ee85f1c-8ae6-4369-93ac-c20496bb883d",
+      "id": "df255012-a9f1-437e-9574-4331cd444054",
       "fullName": "BISMARK FABIO FUGAZZA",
       "ballotName": "BISMARK DO CANAL HIPÓCRITAS",
       "ballotNumber": "2026",
@@ -2451,7 +2453,7 @@
       "uf": "SC"
     },
     {
-      "id": "a4c32ea8-1457-44fd-96dc-f4353710ff73",
+      "id": "5349f954-51ee-4e2e-a90d-630857a4f80c",
       "fullName": "DANILO VISCONTI",
       "ballotName": "DANILO VISCONTI",
       "ballotNumber": "2000",
@@ -2461,7 +2463,7 @@
       "uf": "SC"
     },
     {
-      "id": "fda748a6-d843-4f90-bb1a-34b58b300af4",
+      "id": "ab06baf2-29bd-41a9-beac-a9f45dbdf48b",
       "fullName": "ANDRE LUIZ MAYKOT FILHO",
       "ballotName": "ANDRE DREJAN",
       "ballotNumber": "8080",
@@ -2471,7 +2473,7 @@
       "uf": "SC"
     },
     {
-      "id": "2d545d3c-d839-4e73-b58a-87de777ef41c",
+      "id": "a922c171-f19c-482d-8baf-aba1aa732b04",
       "fullName": "DECIO ANTONIO MOSER",
       "ballotName": "DECIO MOSER",
       "ballotNumber": "2555",
@@ -2481,7 +2483,7 @@
       "uf": "SC"
     },
     {
-      "id": "50dfbe89-834e-4a71-b943-c885996a5cf2",
+      "id": "c01a1472-a8ad-4299-b884-f5560ded3aaa",
       "fullName": "MORGANA COSTA DANIEL KINDERMANN",
       "ballotName": "MORGANA DANIEL",
       "ballotNumber": "3033",
@@ -2491,7 +2493,7 @@
       "uf": "SC"
     },
     {
-      "id": "161486e2-7b90-47fe-9364-8b96d87bb9fc",
+      "id": "143a6c5e-0ca2-4bb5-9554-434e485b6462",
       "fullName": "GILSON MARQUES VIEIRA",
       "ballotName": "GILSON MARQUES",
       "ballotNumber": "3050",
@@ -2501,7 +2503,7 @@
       "uf": "SC"
     },
     {
-      "id": "1170ddd9-a17f-4473-97d5-f82fa45a48b7",
+      "id": "e480db64-cba7-402e-b76b-e2f2ecf9d7c0",
       "fullName": "ÉRICO VINICIUS PEREIRA",
       "ballotName": "ÉRICO VINICIUS",
       "ballotNumber": "3000",
@@ -2511,7 +2513,7 @@
       "uf": "SC"
     },
     {
-      "id": "6fcdaa4d-2d3f-470f-a9c0-26a263896220",
+      "id": "4b513ccd-3de0-4671-b632-9a68f0483b19",
       "fullName": "BARBARA KAWALL CONNOLLY",
       "ballotName": "DRA. BARBARA KAWALL",
       "ballotNumber": "2323",
@@ -2521,7 +2523,7 @@
       "uf": "SC"
     },
     {
-      "id": "2e7a412d-e87a-4fa3-86de-d06ae9c4f689",
+      "id": "5061dd77-aad1-426f-9122-dab35f95654f",
       "fullName": "GIVALDO SANTOS SANTANA",
       "ballotName": "GIL SANTOS",
       "ballotNumber": "5093",
@@ -2531,7 +2533,7 @@
       "uf": "SC"
     },
     {
-      "id": "e8e94b2f-c368-41e7-b288-5149dd5d6c6a",
+      "id": "51fc6b04-dc49-4e6d-876e-7e7a6e5c4a35",
       "fullName": "MARCOS CORDEIRO BUENO",
       "ballotName": "PROFESSOR CANGURU",
       "ballotNumber": "5013",
@@ -2541,7 +2543,7 @@
       "uf": "SC"
     },
     {
-      "id": "bd79f9d9-f136-4483-bd80-695e0789e35b",
+      "id": "029bbb2c-0196-421a-b739-3bbb9f0d693b",
       "fullName": "SIMONE APARECIDA XAVIER",
       "ballotName": "SIMONE XAVIER",
       "ballotNumber": "2788",
@@ -2551,7 +2553,7 @@
       "uf": "SC"
     },
     {
-      "id": "9a935b51-67b4-4c67-985f-d311dc925337",
+      "id": "21919da9-472a-4519-9eef-fa0ea62e96f0",
       "fullName": "JOÃO MARCELO GALBIATTI BIAGIOTTI",
       "ballotName": "MARCELO BIAGIOTTI",
       "ballotNumber": "2707",
@@ -2561,7 +2563,7 @@
       "uf": "SC"
     },
     {
-      "id": "55f87441-b582-4471-bf97-464d1e57c1b5",
+      "id": "11192b6c-7243-4b72-90c6-d83b00ca745c",
       "fullName": "ELIAS DE LIMA",
       "ballotName": "ELIAS DE LIMA",
       "ballotNumber": "2727",
@@ -2571,7 +2573,7 @@
       "uf": "SC"
     },
     {
-      "id": "a4b8beff-f3d8-4c66-b338-69a52b294583",
+      "id": "45ee55f6-0071-4233-ac88-0a05e474eef7",
       "fullName": "MANOELLA VIEIRA DA SILVA",
       "ballotName": "MANU VIEIRA",
       "ballotNumber": "2248",
@@ -2581,7 +2583,7 @@
       "uf": "SC"
     },
     {
-      "id": "a2548a6d-3347-4d1f-beab-5338df690c66",
+      "id": "15d58924-d7d6-4af2-bd32-0fe144d707aa",
       "fullName": "DANIEL COSTA DE FREITAS",
       "ballotName": "DANIEL FREITAS",
       "ballotNumber": "2211",
@@ -2591,7 +2593,7 @@
       "uf": "SC"
     },
     {
-      "id": "0dd3664c-f29f-4774-afb9-39e48643eadf",
+      "id": "0981d7eb-16e4-4d8b-b41f-d6524a67aa85",
       "fullName": "ISMAEL DOS SANTOS",
       "ballotName": "ISMAEL DOS SANTOS",
       "ballotNumber": "2277",
@@ -2601,7 +2603,7 @@
       "uf": "SC"
     },
     {
-      "id": "ee1fbcd2-cccc-4d38-9f97-2424f9757e5a",
+      "id": "d0f4a349-569b-4040-a4c7-6dbe2091da2a",
       "fullName": "VALDIR COLATTO",
       "ballotName": "VALDIR COLATTO",
       "ballotNumber": "2216",
@@ -2611,7 +2613,7 @@
       "uf": "SC"
     },
     {
-      "id": "da87bba6-2287-4310-857f-5531e612b1bd",
+      "id": "bb309139-1124-48f8-b685-927c59d5fe9b",
       "fullName": "RUBENS ANGIOLETTI",
       "ballotName": "ANGIOLETTI RUBENS",
       "ballotNumber": "2299",
@@ -2621,7 +2623,7 @@
       "uf": "SC"
     },
     {
-      "id": "8a19c75b-5f15-4f9d-802b-e0c36f144711",
+      "id": "f7d7c67e-247a-4735-8830-5daaab56c54f",
       "fullName": "RICARDO ZANATTA GUIDI",
       "ballotName": "RICARDO GUIDI",
       "ballotNumber": "2200",
@@ -2631,7 +2633,7 @@
       "uf": "SC"
     },
     {
-      "id": "0aa8348c-712c-46ad-9641-bf3af68fc95f",
+      "id": "727d179b-7d12-4ff6-8b64-2a55286e6624",
       "fullName": "MARTA FERREIRA DA LUZ",
       "ballotName": "MARTINHA FERREIRA",
       "ballotNumber": "2202",
@@ -2641,7 +2643,7 @@
       "uf": "SC"
     },
     {
-      "id": "4b57f973-e5ce-4000-9396-6b1072fc4822",
+      "id": "72915279-cde3-4071-b993-5549fe005541",
       "fullName": "FABRICIO JOSE SATIRO DE OLIVEIRA",
       "ballotName": "FABRICIO OLIVEIRA",
       "ballotNumber": "1000",
@@ -2651,7 +2653,7 @@
       "uf": "SC"
     },
     {
-      "id": "0fb09772-3bc1-44a2-95bf-01b510f69180",
+      "id": "87fda10a-4467-44d4-a72c-f0229472cc60",
       "fullName": "DARCI DE MATOS",
       "ballotName": "DARCI DE MATOS",
       "ballotNumber": "1022",
@@ -2661,7 +2663,7 @@
       "uf": "SC"
     },
     {
-      "id": "adc5a8ae-63fc-4899-a0ee-1a935a490796",
+      "id": "d3a8ae0b-8f4e-47b3-9aa0-c3d547a4cf40",
       "fullName": "FRANCISCO DE ASSIS NUNES",
       "ballotName": "FRANCISCO DE ASSIS",
       "ballotNumber": "1304",
@@ -2671,7 +2673,7 @@
       "uf": "SC"
     },
     {
-      "id": "71d27b3d-e066-487a-8fd4-8f1da5f23ef3",
+      "id": "137a2f3d-61f3-4b17-afc7-9adc89fa4dba",
       "fullName": "LIROUS K  YO FONSECA ÁVILA",
       "ballotName": "LIROUS K YO",
       "ballotNumber": "1303",
@@ -2681,7 +2683,7 @@
       "uf": "SC"
     },
     {
-      "id": "9d39d813-8ba8-48f5-8a21-07f1e4fe3be8",
+      "id": "ca29abff-e65a-4c1f-852a-994c77da2c32",
       "fullName": "ÉDINA RAQUEL RUAS",
       "ballotName": "PROF.. ÉDINA",
       "ballotNumber": "1509",
@@ -2691,7 +2693,7 @@
       "uf": "SC"
     },
     {
-      "id": "ed574efa-3b1c-4301-9de1-9b12d948df30",
+      "id": "0765418b-5e0d-4d77-8ce0-4d9eafd12c43",
       "fullName": "CLEITON MÁRCIO FOSSÁ",
       "ballotName": "CLEITON FOSSÁ",
       "ballotNumber": "1500",
@@ -2701,7 +2703,7 @@
       "uf": "SC"
     },
     {
-      "id": "86f293d0-7d52-4d73-9879-c5a2b5c6ba64",
+      "id": "ce5d90f0-59ae-42f6-949a-56a593b45d40",
       "fullName": "DAVI MESQUITA LOPES DE ALMEIDA",
       "ballotName": "DAVI ALMEIDA",
       "ballotNumber": "7070",
@@ -2711,7 +2713,7 @@
       "uf": "SC"
     },
     {
-      "id": "8213af5a-2688-4769-b428-ac0eb291cd5c",
+      "id": "69562b55-cb2a-4a6e-aac4-591ab4397bd7",
       "fullName": "SANTIAGO DA SILVA CESAR",
       "ballotName": "SANTIAGO CESAR",
       "ballotNumber": "1477",
@@ -2721,7 +2723,7 @@
       "uf": "SC"
     },
     {
-      "id": "62b7b8ad-51c9-4c38-91ea-630e3b1bc8a5",
+      "id": "e8b12bf8-b5d1-4b56-8d05-d3f79c2c288b",
       "fullName": "RODRIGO BARZOTTO PEREIRA DE SOUZA",
       "ballotName": "RODRIGO BARZOTTO",
       "ballotNumber": "1230",
@@ -2731,7 +2733,7 @@
       "uf": "SC"
     },
     {
-      "id": "a5896887-afd7-4242-a8a8-944eab66fe9e",
+      "id": "fc664e5a-1fd8-4a27-8381-ecbbec3cb69a",
       "fullName": "JODY FRANK ROMEIRO ALVES QUEIROZ",
       "ballotName": "FRANK LÔBO",
       "ballotNumber": "1401",
@@ -2741,7 +2743,7 @@
       "uf": "SC"
     },
     {
-      "id": "b87936af-71fb-4ee5-be62-4c21a52e7815",
+      "id": "a054ab8c-e1df-4ddd-a898-ba4a7e49ce59",
       "fullName": "ANNA PAOLA REICHERT PINHEIRO ALVES VARGAS",
       "ballotName": "ANNA VARGAS",
       "ballotNumber": "1407",
@@ -2751,7 +2753,7 @@
       "uf": "SC"
     },
     {
-      "id": "bc146699-bd97-471d-b33a-bfc0d5431403",
+      "id": "850717ec-51fd-44d0-8b0c-0199dafec808",
       "fullName": "FABIO LUIZ SCHIOCHET FILHO",
       "ballotName": "FABIO SCHIOCHET",
       "ballotNumber": "4444",
@@ -2761,7 +2763,7 @@
       "uf": "SC"
     },
     {
-      "id": "d704757c-e6bd-4b30-8296-224f1f211951",
+      "id": "a309e5bd-7bbd-492e-9be5-e866a4abcf2f",
       "fullName": "DEBORA ANGELICA PARISOTTO",
       "ballotName": "DÉBORA PARISOTTO",
       "ballotNumber": "4410",
@@ -2771,7 +2773,7 @@
       "uf": "SC"
     },
     {
-      "id": "4a305621-0d9f-4663-ba28-d60dd1cbceec",
+      "id": "0c50db78-b30c-43d3-991e-050fd92ae05d",
       "fullName": "LISIANE ANZANELLO",
       "ballotName": "DRA. LISIANE ANZANELLO",
       "ballotNumber": "4407",
@@ -2781,7 +2783,7 @@
       "uf": "SC"
     },
     {
-      "id": "0f8d8485-eca1-45c8-b609-34d5aef015e9",
+      "id": "1e19ec5e-4458-4d58-ac72-f08cb3b05c87",
       "fullName": "SERGIO LUIZ SEVERINO",
       "ballotName": "SERGINHO ADVOGADO",
       "ballotNumber": "1112",
@@ -2791,7 +2793,7 @@
       "uf": "SC"
     },
     {
-      "id": "3949fbc1-cee2-4fbe-a35f-bf070bd2a1eb",
+      "id": "f6bd7475-b671-4583-a121-268ce569f3e8",
       "fullName": "BRUNNO ANDRADE DIAS",
       "ballotName": "BRUNO PEDREIRO DO PCO",
       "ballotNumber": "29",
@@ -2801,7 +2803,7 @@
       "uf": "SC"
     },
     {
-      "id": "aace7712-37d6-4ce2-b56d-f7897e0156d6",
+      "id": "9858c0c2-cd3c-4d73-aa40-25bd85297e27",
       "fullName": "RAFAEL CALEFFI",
       "ballotName": "RAFAEL CALEFFI",
       "ballotNumber": "222",
@@ -2811,7 +2813,7 @@
       "uf": "SC"
     },
     {
-      "id": "452638e0-a2e8-44d7-88d2-f5b5ad41d3a8",
+      "id": "aff310fa-a4e1-4691-a3d7-45230dda45bc",
       "fullName": "FLÁVIO FERREIRA AMARAL",
       "ballotName": "FLÁVIO AMARAL",
       "ballotNumber": "29",
@@ -2821,7 +2823,7 @@
       "uf": "SC"
     },
     {
-      "id": "fcb52ae1-5c5c-4553-a870-bb6dc54c1ab0",
+      "id": "2fbf560b-bead-4fbb-9936-f418dffb4385",
       "fullName": "NATHÁLIA TARSES GOMES DE MELO",
       "ballotName": "NATHÁLIA MELO",
       "ballotNumber": "80",
@@ -2831,7 +2833,7 @@
       "uf": "SC"
     },
     {
-      "id": "a965eecd-7da5-43fe-87d0-0aa46b8a27f2",
+      "id": "c8960288-7a03-42f1-9454-e2a050ae32c5",
       "fullName": "JORGE LUIZ ADÃO",
       "ballotName": "JORGE LUIZ ADÃO",
       "ballotNumber": "800",
@@ -2841,7 +2843,7 @@
       "uf": "SC"
     },
     {
-      "id": "dc73a078-3ce8-4ce2-8919-a9b4da2d2cae",
+      "id": "9a620977-f2f6-4d43-b8b7-194e3f4b622a",
       "fullName": "EMERSON MAAS",
       "ballotName": "EMERSON MAAS",
       "ballotNumber": "15670",
@@ -2851,7 +2853,7 @@
       "uf": "SC"
     },
     {
-      "id": "23206f7b-8725-4511-be66-684d8c23cb96",
+      "id": "97279b36-baa2-4e12-b3a6-eac8bf160a13",
       "fullName": "JOAO NATEL POLLONIO MACHADO",
       "ballotName": "DR NATEL",
       "ballotNumber": "15055",
@@ -2861,7 +2863,7 @@
       "uf": "SC"
     },
     {
-      "id": "46135fc1-3acc-4219-ae54-3e13bb51a2c1",
+      "id": "f02f84b1-ee28-4510-a18e-dce50b15812c",
       "fullName": "MARINEZ CASAGRANDE",
       "ballotName": "MARINÊZ DOS IDOSOS",
       "ballotNumber": "15215",
@@ -2871,7 +2873,7 @@
       "uf": "SC"
     },
     {
-      "id": "ae86d83e-5f4f-4d7f-bb44-355425baa518",
+      "id": "c485066a-1883-4526-9f33-ab1cbaf3d9a4",
       "fullName": "TÚLIO TAVARES SANTOS",
       "ballotName": "TULIO VETERINARIO",
       "ballotNumber": "15022",
@@ -2881,7 +2883,7 @@
       "uf": "SC"
     },
     {
-      "id": "f3d5464e-a86c-4de5-b738-13b17d96df21",
+      "id": "5fac8ac4-56f6-4446-8d1c-d4f4ce2a8091",
       "fullName": "ISAURA CANDIDA PROVIN",
       "ballotName": "ISAURA",
       "ballotNumber": "15234",
@@ -2891,7 +2893,7 @@
       "uf": "SC"
     },
     {
-      "id": "a2d1edcd-f019-447b-b930-8f5ae6ae6d67",
+      "id": "67e5c6cc-5c28-4d32-bedc-dfe71b98ebe0",
       "fullName": "CLAUDIO MARCIO ARAUJO DA GAMA",
       "ballotName": "CLÁUDIO MÁRCIO",
       "ballotNumber": "13100",
@@ -2901,7 +2903,7 @@
       "uf": "SC"
     },
     {
-      "id": "b1adb33f-68a4-467c-93f9-991a39c3a8d9",
+      "id": "5a106d73-0f5f-4f47-aca5-ba41041f21f6",
       "fullName": "FABIANO DA LUZ",
       "ballotName": "FABIANO DA LUZ",
       "ballotNumber": "13500",
@@ -2911,7 +2913,7 @@
       "uf": "SC"
     },
     {
-      "id": "ded3b25a-8988-4fde-b062-fac36555f5d1",
+      "id": "485a20eb-50ce-49a4-b20d-6c060220e4ed",
       "fullName": "ELIZETE ANTUNES",
       "ballotName": "CACICA ELIARA",
       "ballotNumber": "13524",
@@ -2921,7 +2923,7 @@
       "uf": "SC"
     },
     {
-      "id": "ad8269b6-f701-471b-bd7a-67bf984aa600",
+      "id": "df0a0521-8aef-4dcf-a2ad-6588cd62395e",
       "fullName": "MARA LUCIA XAVIER DA COSTA DOS SANTOS",
       "ballotName": "MARA DA SAÚDE",
       "ballotNumber": "11020",
@@ -2931,7 +2933,7 @@
       "uf": "SC"
     },
     {
-      "id": "66ecf6f6-4622-4cc8-a86f-61aa23d8f177",
+      "id": "945e2d02-df9b-46b9-aeeb-82d681259c49",
       "fullName": "SILVIO DREVECK",
       "ballotName": "SILVIO DREVECK",
       "ballotNumber": "11222",
@@ -2941,7 +2943,7 @@
       "uf": "SC"
     },
     {
-      "id": "0f7ac489-cf22-4f1c-aee3-684129b2cec5",
+      "id": "d1b764f2-a0db-49f4-8c3f-69f077d808b4",
       "fullName": "ANDRE LUIS LIVRAMENTO",
       "ballotName": "ANDRÉ LIVRAMENTO",
       "ballotNumber": "11470",
@@ -2951,7 +2953,7 @@
       "uf": "SC"
     },
     {
-      "id": "86927f5d-7a2f-4358-86da-bb64a95659c1",
+      "id": "eb3fc469-a039-4c08-847e-210d8df887e3",
       "fullName": "ALTAIR DA SILVA",
       "ballotName": "ALTAIR SILVA",
       "ballotNumber": "11130",
@@ -2961,7 +2963,7 @@
       "uf": "SC"
     },
     {
-      "id": "24723405-b666-4308-a911-f009b629cf83",
+      "id": "6f75d921-4cbc-4ea3-a780-97c42599ec97",
       "fullName": "KELLY TATIANE SILVA DA PAZ",
       "ballotName": "KELLY PAZ",
       "ballotNumber": "44411",
@@ -2971,7 +2973,7 @@
       "uf": "SC"
     },
     {
-      "id": "42de37c9-37c7-4e73-a918-35836699274d",
+      "id": "be51a5e0-fb1d-492a-89ef-c846a7509f8a",
       "fullName": "SAULO SALUSTIANO RAMOS NETO",
       "ballotName": "RAMOS POLICIAL",
       "ballotNumber": "44190",
@@ -2981,7 +2983,7 @@
       "uf": "SC"
     },
     {
-      "id": "d5a0b58d-8651-4812-9734-005375ef4d46",
+      "id": "e2999768-21a2-4b7d-bfda-cb069788324c",
       "fullName": "MARCIO ANTONIO DE ARAUJO",
       "ballotName": "MARCIO TINTE",
       "ballotNumber": "44110",
@@ -2991,7 +2993,7 @@
       "uf": "SC"
     },
     {
-      "id": "6cfe2220-3967-4ed9-a17e-2dfff81ad7ed",
+      "id": "eb48cd22-2bba-4009-87dc-0b0e1e88349f",
       "fullName": "ANELISIO MACHADO",
       "ballotName": "ANELISIO DA ASSESSORITEC",
       "ballotNumber": "11000",
@@ -3001,7 +3003,7 @@
       "uf": "SC"
     },
     {
-      "id": "330fb03b-21c0-493a-bf49-cd77ca26cebc",
+      "id": "5ffa756e-bcc0-4c91-81cd-b3830885226b",
       "fullName": "JAIRO FORTUNATO",
       "ballotName": "JAIRO",
       "ballotNumber": "14999",
@@ -3011,7 +3013,7 @@
       "uf": "SC"
     },
     {
-      "id": "4c643a8f-0243-49aa-88ae-8362336f6c07",
+      "id": "d0568872-70f2-43cb-a103-fecd745b5162",
       "fullName": "LUCINÉIA APARECIDA DIAS RODRIGUES",
       "ballotName": "LU DIAS",
       "ballotNumber": "12300",
@@ -3021,7 +3023,7 @@
       "uf": "SC"
     },
     {
-      "id": "47051528-c935-492b-a257-9420e967eab5",
+      "id": "7c83a5df-2e6a-4e60-a5ac-bd49d420a412",
       "fullName": "SELMA TEREZINHA ADÃO",
       "ballotName": "SELMA ADÃO",
       "ballotNumber": "12612",
@@ -3031,7 +3033,7 @@
       "uf": "SC"
     },
     {
-      "id": "28c3c2df-e322-4dc1-b916-e2c8536c5bec",
+      "id": "728a451e-b4f0-462c-8d61-5e02faa6493e",
       "fullName": "JULIANO BATISTA DE LIMA",
       "ballotName": "JULIANO DA EMUVI",
       "ballotNumber": "12400",
@@ -3041,7 +3043,7 @@
       "uf": "SC"
     },
     {
-      "id": "15f7aced-c877-41ae-8509-cf1fa1038f48",
+      "id": "f2de3a9c-b0fc-455a-b844-31623bca60a0",
       "fullName": "OSCAR GUTZ",
       "ballotName": "OSCAR GUTZ",
       "ballotNumber": "22470",
@@ -3051,7 +3053,7 @@
       "uf": "SC"
     },
     {
-      "id": "446d7efa-78cb-4b64-9b12-9b8b71d21418",
+      "id": "179c81de-23f5-4763-a473-3e4de27c4539",
       "fullName": "ANA CAROLINE CAMPAGNOLO GALVAO",
       "ballotName": "ANA CAMPAGNOLO",
       "ballotNumber": "22222",
@@ -3061,7 +3063,7 @@
       "uf": "SC"
     },
     {
-      "id": "2621a697-30e7-4bc9-bf87-685ad280fdf6",
+      "id": "7b1d63c8-c41f-4fa2-b2b0-e9ba05662ad9",
       "fullName": "ANDRE BATISTI",
       "ballotName": "A. DECO BATISTI",
       "ballotNumber": "22999",
@@ -3071,7 +3073,7 @@
       "uf": "SC"
     },
     {
-      "id": "2317aac4-180f-47e4-acd2-1c1391ca5bb5",
+      "id": "862622df-2c4a-4f76-be74-0acc64c8f0aa",
       "fullName": "ANDRE LUIZ PACHECO",
       "ballotName": "SARGENTO PACHECO",
       "ballotNumber": "22190",
@@ -3081,7 +3083,7 @@
       "uf": "SC"
     },
     {
-      "id": "bae8df0b-4520-4c47-80e5-9d3be982de51",
+      "id": "a96f6720-80c0-467a-a70a-c851fb0c88ff",
       "fullName": "MARCOS DA ROSA",
       "ballotName": "MARCOS DA ROSA",
       "ballotNumber": "22077",
@@ -3091,7 +3093,7 @@
       "uf": "SC"
     },
     {
-      "id": "d36a2ce2-645c-4f08-9cda-62dbf7b03a23",
+      "id": "608fec4d-977b-4443-9999-00f693aecac9",
       "fullName": "ULISSES GABRIEL",
       "ballotName": "DELEGADO ULISSES GABRIEL",
       "ballotNumber": "22111",
@@ -3101,7 +3103,7 @@
       "uf": "SC"
     },
     {
-      "id": "24d82e95-cce6-4319-a007-b8e063751d50",
+      "id": "d23cde93-e12c-4df2-83d7-87a366fdcb9c",
       "fullName": "LAIRTON JOSÉ BÓLICO JOAQUIM",
       "ballotName": "LAIRTON BOLICO DA SAUDE",
       "ballotNumber": "20120",
@@ -3111,7 +3113,7 @@
       "uf": "SC"
     },
     {
-      "id": "c722edd5-98d6-48be-bfb7-b57c91be68b7",
+      "id": "0a579c09-9bef-4c81-abe4-6b67bc592793",
       "fullName": "ALEX SANDER GODINHO CORREA",
       "ballotName": "ALEX CORRÊA",
       "ballotNumber": "20620",
@@ -3121,7 +3123,7 @@
       "uf": "SC"
     },
     {
-      "id": "977173c0-010e-46d9-82ab-09b232a49d79",
+      "id": "0196a23c-6538-4945-b871-536530092880",
       "fullName": "JESSICA EMANUELE PRISCILA PRADO HERBER",
       "ballotName": "JESSICA PRADO",
       "ballotNumber": "20777",
@@ -3131,7 +3133,7 @@
       "uf": "SC"
     },
     {
-      "id": "a1f1e132-3623-4803-b4da-fb9f1f87af8a",
+      "id": "21420e01-80a6-4383-b0dc-cf573d46ead8",
       "fullName": "LUCAS LUCINDO VIEIRA",
       "ballotName": "LUCAS LUCINDO",
       "ballotNumber": "20005",
@@ -3141,7 +3143,7 @@
       "uf": "SC"
     },
     {
-      "id": "2f43335a-3b74-4b81-9947-4b5eba2de1c0",
+      "id": "455c5200-8134-4fd5-ab5f-12e4bc5efb69",
       "fullName": "ROBSON ZAGRE",
       "ballotName": "ROBSON ZAGRE",
       "ballotNumber": "36123",
@@ -3151,7 +3153,7 @@
       "uf": "SC"
     },
     {
-      "id": "4a7fb49e-1c64-462a-b6f2-585fe1b7f380",
+      "id": "6f4e8b53-76be-4c84-8bea-2af73255f12c",
       "fullName": "KÉRLY SIMONE KOCH",
       "ballotName": "KERLY KOCH",
       "ballotNumber": "36358",
@@ -3161,7 +3163,7 @@
       "uf": "SC"
     },
     {
-      "id": "bd7f88e0-d7f2-4829-9fbe-45c1f38afd30",
+      "id": "3fa632f4-1faa-4d61-a6a1-42b0b16d715d",
       "fullName": "VIVIAN CRISTINE QUIQUIO",
       "ballotName": "VIVIAN QUIQUIO",
       "ballotNumber": "55852",
@@ -3171,7 +3173,7 @@
       "uf": "SC"
     },
     {
-      "id": "cb143ba1-049d-43e1-b374-f9fb9094114e",
+      "id": "8dfa02c7-2084-4ee3-b31b-0ab57fa08cc4",
       "fullName": "DIEGO MACHADO",
       "ballotName": "DIEGO MACHADO",
       "ballotNumber": "55100",
@@ -3181,7 +3183,7 @@
       "uf": "SC"
     },
     {
-      "id": "5c2545fe-7bbe-4c2f-b9b9-d432e5b385c5",
+      "id": "8e4e8116-da4f-464d-a508-4b0bd5f57404",
       "fullName": "AMARILDO NARCISO",
       "ballotName": "AMARILDO NARCISO",
       "ballotNumber": "50789",
@@ -3191,7 +3193,7 @@
       "uf": "SC"
     },
     {
-      "id": "fad5993c-d1d1-46aa-97d9-957621276d19",
+      "id": "e5d10804-6a26-429b-afe0-ea52e7bab0d7",
       "fullName": "GENÉSIO ADOLFO DA SILVA",
       "ballotName": "PROF. GENÉSIO ADOLFO",
       "ballotNumber": "50054",
@@ -3201,7 +3203,7 @@
       "uf": "SC"
     },
     {
-      "id": "c13b748c-be98-485a-a7e7-89ff8606d0cc",
+      "id": "437bc1ef-9597-4d49-9742-4c5a14d6c2ea",
       "fullName": "ANA FLÁVIA LUIZ",
       "ballotName": "ANA FLÁVIA",
       "ballotNumber": "50777",
@@ -3211,7 +3213,7 @@
       "uf": "SC"
     },
     {
-      "id": "13205d09-2d4b-4c7a-9c1a-5baf49c583ba",
+      "id": "a814890b-b66f-41b6-93b2-d3d807f6dfb6",
       "fullName": "DOUGLAS MERIZ",
       "ballotName": "DOUGLAS MERIZ",
       "ballotNumber": "50505",
@@ -3221,7 +3223,7 @@
       "uf": "SC"
     },
     {
-      "id": "ae09a407-1933-4ee4-ab3a-5015b6e8131d",
+      "id": "c2b78ab6-1a66-42b5-a551-a0931b96b4e0",
       "fullName": "RENATA VIEIRA FERREIRA",
       "ballotName": "RENATA FERREIRA",
       "ballotNumber": "30220",
@@ -3231,7 +3233,7 @@
       "uf": "SC"
     },
     {
-      "id": "8e5880cf-3a6f-4a2e-863a-5f47e0f7535c",
+      "id": "fe2d24cf-32ab-4f6a-a07c-f3cc6712a5a4",
       "fullName": "GUILHERME MARTINS PASSOS",
       "ballotName": "GUILHERME MARTINS",
       "ballotNumber": "30190",
@@ -3241,7 +3243,7 @@
       "uf": "SC"
     },
     {
-      "id": "918ce318-1567-4d4c-9af7-b48132e8e449",
+      "id": "67786c28-156e-41dc-b6fc-39e45a31f192",
       "fullName": "ROBSON CALIXTO DOS REIS",
       "ballotName": "ROBSON CALIXTO",
       "ballotNumber": "30555",
@@ -3251,7 +3253,7 @@
       "uf": "SC"
     },
     {
-      "id": "a0d61e48-d549-40dd-a4f1-0dff00612767",
+      "id": "7373dfb5-8669-4d90-8653-3e261ebe999e",
       "fullName": "CRYSLAN JORJAN DE MORAES",
       "ballotName": "CRYSLAN",
       "ballotNumber": "30500",
@@ -3261,7 +3263,7 @@
       "uf": "SC"
     },
     {
-      "id": "a14fbf05-0823-4820-8972-b63c0cdf94bf",
+      "id": "325b233f-5262-41d8-9075-1ca941f096b6",
       "fullName": "JULIA RUSCHEL CORREA DE OLIVEIRA JULIANO",
       "ballotName": "JÚLIA ILHA",
       "ballotNumber": "30321",
@@ -3271,7 +3273,7 @@
       "uf": "SC"
     },
     {
-      "id": "bcb6dff8-9a51-4172-ad52-861a591508a7",
+      "id": "753dc768-4d40-4c3d-828a-7fec14bb5fbf",
       "fullName": "ITALMAR JOSE PETTERS NETO",
       "ballotName": "NETO PETTERS DO NOVO",
       "ballotNumber": "30456",
@@ -3281,7 +3283,7 @@
       "uf": "SC"
     },
     {
-      "id": "7e07d597-bcb5-463c-be7c-4d48232f8526",
+      "id": "c78b6cb8-22fd-430c-98cb-3c6bd4cac2ab",
       "fullName": "VINICIUS NUERNBERG BORGES",
       "ballotName": "VINICIUS BORGES",
       "ballotNumber": "30333",
@@ -3291,7 +3293,7 @@
       "uf": "SC"
     },
     {
-      "id": "72ad7607-868e-4780-852b-b92a9b611efb",
+      "id": "4226027b-60ac-4e7c-86d6-2c029e10bcee",
       "fullName": "ROGERIO NUNES DE SOUZA",
       "ballotName": "ROGERIO SOUZA",
       "ballotNumber": "30100",
@@ -3301,7 +3303,7 @@
       "uf": "SC"
     },
     {
-      "id": "9d838104-2cb5-4b49-bfb3-82be4b501ec4",
+      "id": "bdc35bdc-b6e7-40c6-9427-d6fba82fbf3d",
       "fullName": "JAIRO ANTÔNIO TEIXEIRA",
       "ballotName": "JAIRO TEIXEIRA",
       "ballotNumber": "30200",
@@ -3311,7 +3313,7 @@
       "uf": "SC"
     },
     {
-      "id": "edab0b6c-b430-453d-9536-5b580c1b75e7",
+      "id": "21d3c33c-8f2e-4b4d-8d66-40b2af94bb09",
       "fullName": "OROZIMBO FURLAN JUNIOR",
       "ballotName": "PROFESSOR OZZY",
       "ballotNumber": "25025",
@@ -3321,7 +3323,7 @@
       "uf": "SC"
     },
     {
-      "id": "21eb46dd-a0db-446a-91ca-7a891c24012c",
+      "id": "9bfe4c12-d114-43b7-896d-3724c5e90cef",
       "fullName": "ADELINA MARTINS",
       "ballotName": "ADELINA MARTINS",
       "ballotNumber": "77111",
@@ -3331,7 +3333,7 @@
       "uf": "SC"
     },
     {
-      "id": "58f9c688-03fb-47a5-9dd9-94e9061f4885",
+      "id": "45bc03fa-25a1-448e-aff4-16fc57e32c6a",
       "fullName": "MICHEL JHONNATAN DA COSTA",
       "ballotName": "MICHEL COSTA",
       "ballotNumber": "25255",
@@ -3341,7 +3343,7 @@
       "uf": "SC"
     },
     {
-      "id": "20fcd33a-4505-48c9-bfa8-2dde652b6c9a",
+      "id": "6a007dca-4786-47a2-8a01-31eb75baac98",
       "fullName": "VILSON CAETANO ESTEVAO",
       "ballotName": "LOBÃO SEGURANÇA",
       "ballotNumber": "25023",
@@ -3351,7 +3353,7 @@
       "uf": "SC"
     },
     {
-      "id": "0515e006-276d-42f4-bee0-4f5330e56ff9",
+      "id": "287d2ff8-3d89-472f-b9d8-63b2fefaeb14",
       "fullName": "JOAO BATISTA DA SILVA",
       "ballotName": "JOAO DO POSTO",
       "ballotNumber": "25123",
@@ -3361,7 +3363,7 @@
       "uf": "SC"
     },
     {
-      "id": "c2e1d8ff-284d-40ae-85df-47ebe8e586f7",
+      "id": "43d5480e-e53a-4210-aab6-824e4fbfb183",
       "fullName": "GUILHERME SANTIAGO DUARTE",
       "ballotName": "GUILHERME DUARTE",
       "ballotNumber": "25250",
@@ -3371,7 +3373,7 @@
       "uf": "SC"
     },
     {
-      "id": "1c1710c7-96da-45e7-accf-30dac48eb8be",
+      "id": "5bb8efc5-da36-4dd2-be9e-dd3905d8b5f0",
       "fullName": "MARCOS LUIZ VIEIRA",
       "ballotName": "DEPUTADO MARCOS VIEIRA",
       "ballotNumber": "45699",
@@ -3381,7 +3383,7 @@
       "uf": "SC"
     },
     {
-      "id": "de3f9c95-39ce-4d2c-93fa-9a0adb86bf5b",
+      "id": "7a339e5c-c5ba-4d05-8a82-5ca64931da02",
       "fullName": "MIRNA RUBIA DA SILVA COMMANDULLI",
       "ballotName": "MIRNA RUBIA",
       "ballotNumber": "23000",
@@ -3391,7 +3393,7 @@
       "uf": "SC"
     },
     {
-      "id": "5dee18cd-dc51-42b1-8cfb-26663cc50820",
+      "id": "b41a7991-0c90-457f-94bd-e55f5ab3e6b6",
       "fullName": "LEONARDO GARCIA HEINZEN",
       "ballotName": "LEONARDO HEINZEN",
       "ballotNumber": "45455",
@@ -3401,7 +3403,7 @@
       "uf": "SC"
     },
     {
-      "id": "cc97c8d2-b999-487a-91cc-cf7790d1a7aa",
+      "id": "e74f469e-6c32-4a3a-a2b9-09188ca7c45d",
       "fullName": "ARILDO FERNANDES DA SILVA",
       "ballotName": "ARILDO FERNANDES",
       "ballotNumber": "45777",
@@ -3411,7 +3413,7 @@
       "uf": "SC"
     },
     {
-      "id": "ae770935-c54d-4f20-a888-dc5afcd0fdbb",
+      "id": "ff381c30-e095-42ed-80f4-5b6abfe67728",
       "fullName": "ROBERTO AGENOR DE QUEIROZ SARTORI",
       "ballotName": "BETÃO DO IMPOSTO",
       "ballotNumber": "70123",
@@ -3421,7 +3423,7 @@
       "uf": "SC"
     },
     {
-      "id": "415714bc-142c-40fe-a2dc-9b0b0a918a2b",
+      "id": "9ac002eb-380b-48dc-9df7-d3a2c4e97300",
       "fullName": "ACELIO CASAGRANDE",
       "ballotName": "ACÉLIO CASAGRANDE",
       "ballotNumber": "10100",
@@ -3431,7 +3433,7 @@
       "uf": "SC"
     },
     {
-      "id": "646090e6-5418-4b57-94ec-23086d405139",
+      "id": "5ec31c9d-9563-4cfe-bf2b-ebd8a308721d",
       "fullName": "ANNA CAROLINA CRISTOFOLINI MARTINS",
       "ballotName": "ANNA CAROLINA",
       "ballotNumber": "10200",
@@ -3441,7 +3443,7 @@
       "uf": "SC"
     },
     {
-      "id": "6f520698-ed0d-4fdb-9691-c675ee72c809",
+      "id": "4bdb24a5-0fc4-4f5a-8459-2ff34367029c",
       "fullName": "JEFERSON CARDOZO",
       "ballotName": "JEFERSON CARDOZO",
       "ballotNumber": "10444",
@@ -3451,7 +3453,7 @@
       "uf": "SC"
     },
     {
-      "id": "544fb423-23c8-43d2-a761-354a85acab85",
+      "id": "30aacd4b-d2bc-43dd-bfdc-20310a01b043",
       "fullName": "GIMAR PICCOLI",
       "ballotName": "PICCOLI",
       "ballotNumber": "10800",
@@ -3461,7 +3463,7 @@
       "uf": "SC"
     },
     {
-      "id": "1a499941-693d-4053-a3bf-47085d333ad2",
+      "id": "ef2f1b3f-31da-4457-81bc-e9faaee4eccd",
       "fullName": "ROSINEI DE SOUZA HORACIO",
       "ballotName": "ROSINEY HORACIO",
       "ballotNumber": "2022",
@@ -3471,7 +3473,7 @@
       "uf": "SC"
     },
     {
-      "id": "783a6ead-dc3a-4c0f-ab83-32e405a7705f",
+      "id": "23ef1b66-1d87-4224-bb75-80a2cd7a5f22",
       "fullName": "LINDAMERI DE OLIVEIRA RODRIGUES",
       "ballotName": "LINDAMERI RODRIGUES",
       "ballotNumber": "2557",
@@ -3481,7 +3483,7 @@
       "uf": "SC"
     },
     {
-      "id": "1b4c5c52-b228-4cf8-99dc-ede2e94d5c83",
+      "id": "d2dd1b6c-cb6f-4df4-80e7-ab09b8606703",
       "fullName": "JORGE GODINHO DA SILVA",
       "ballotName": "GODINHO",
       "ballotNumber": "7722",
@@ -3491,7 +3493,7 @@
       "uf": "SC"
     },
     {
-      "id": "c38c8f73-654a-49ac-8077-358d3c7989e3",
+      "id": "e061a2dc-7154-41b8-bf76-907020d985e8",
       "fullName": "ADRIANA MAZZUCCO ZANELATO",
       "ballotName": "ADRIANA ZANELATO",
       "ballotNumber": "7707",
@@ -3501,7 +3503,7 @@
       "uf": "SC"
     },
     {
-      "id": "fa7e4ef4-0d6c-4f6f-8761-a1ef860c4872",
+      "id": "1972c5c5-1596-4535-a4c8-e0d6ad69256b",
       "fullName": "MARCOS ROGERIO COLARES",
       "ballotName": "MARCOS COLARES",
       "ballotNumber": "2510",
@@ -3511,7 +3513,7 @@
       "uf": "SC"
     },
     {
-      "id": "b51cd236-02f3-4415-9aa8-c33242c2e312",
+      "id": "edaceb40-c04e-40d3-9d2e-57d6d44ab708",
       "fullName": "ANDRÉ DE OLIVEIRA",
       "ballotName": "ANDRÉ DE OLIVEIRA",
       "ballotNumber": "3010",
@@ -3521,7 +3523,7 @@
       "uf": "SC"
     },
     {
-      "id": "24c5449c-22f3-41f7-9f51-15c54272477f",
+      "id": "c3c3a9cb-49c3-47ed-91c1-75ca7193fa8e",
       "fullName": "GLENDA SILVA DOS SANTOS GERBER",
       "ballotName": "GLENDA GERBER",
       "ballotNumber": "3007",
@@ -3531,7 +3533,7 @@
       "uf": "SC"
     },
     {
-      "id": "fac27762-c66e-4f88-bf45-4b0a8371badb",
+      "id": "cf6a433a-7b89-4947-8f51-f939420071be",
       "fullName": "KAUE LUIZ DE OLIVEIRA",
       "ballotName": "KAUE OLIVEIRA",
       "ballotNumber": "3049",
@@ -3541,7 +3543,7 @@
       "uf": "SC"
     },
     {
-      "id": "6f97787d-d7be-48a1-8c10-2642c93277b4",
+      "id": "374ccf0b-0baa-4608-8657-5d75e6fc44bf",
       "fullName": "RAFAEL NOGUEIRA ALVES TAVARES DA SILVA",
       "ballotName": "RAFAEL NOGUEIRA",
       "ballotNumber": "3006",
@@ -3551,7 +3553,7 @@
       "uf": "SC"
     },
     {
-      "id": "182356da-cf01-4f72-b9d6-ac7b89999da6",
+      "id": "b46d3184-cbc6-4d92-adf2-ec1333aa5506",
       "fullName": "ARLEI DA SILVA",
       "ballotName": "ARLEI",
       "ballotNumber": "2345",
@@ -3561,7 +3563,7 @@
       "uf": "SC"
     },
     {
-      "id": "22c785ba-c2cb-4c30-a0f9-ecd3436caba4",
+      "id": "3cfe5c51-1ef3-4814-814e-3b258e464a73",
       "fullName": "SIMONE MEDEIROS MARTINS",
       "ballotName": "SIMONE MEDEIROS",
       "ballotNumber": "5018",
@@ -3571,7 +3573,7 @@
       "uf": "SC"
     },
     {
-      "id": "50e96fbc-ef67-464a-bd18-e85e8edf0e17",
+      "id": "7932fec6-dd9b-42cb-9208-ff1d1d24d08a",
       "fullName": "VICTOR DELLA GIUSTINA GASPODINI",
       "ballotName": "VICTOR GASPODINI",
       "ballotNumber": "5000",
@@ -3581,7 +3583,7 @@
       "uf": "SC"
     },
     {
-      "id": "16a75b99-791d-4588-aa27-fb6778854d22",
+      "id": "b3d02163-c900-4c73-832e-084b6af490e4",
       "fullName": "LIVIA FERREIRA PESSOA SANTOS",
       "ballotName": "LÍVIA - COLETIVA SC PLURAL",
       "ballotNumber": "5020",
@@ -3591,7 +3593,7 @@
       "uf": "SC"
     },
     {
-      "id": "4f7527ac-3128-41be-87e7-04a099c7ccda",
+      "id": "0ec0c6e7-539c-462b-96c0-748c60331221",
       "fullName": "FRANCISCO FIGURA NETO",
       "ballotName": "FRANCIS NETO",
       "ballotNumber": "2723",
@@ -3601,7 +3603,7 @@
       "uf": "SC"
     },
     {
-      "id": "f6fa6b18-c75a-42c4-b137-83024f5b50b9",
+      "id": "6894bef5-700b-4bbb-a01d-6bc89dc7952c",
       "fullName": "DANIELA CRISTINA REINEHR",
       "ballotName": "DANIELA REINEHR",
       "ballotNumber": "2210",
@@ -3611,7 +3613,7 @@
       "uf": "SC"
     },
     {
-      "id": "68e30919-1651-477c-8dd7-23cb695d5499",
+      "id": "b2382a9a-5377-48d9-9f53-6774e4bcd093",
       "fullName": "GUARACI EDSON FAGUNDES",
       "ballotName": "GUARACI FAGUNDES",
       "ballotNumber": "4343",
@@ -3621,7 +3623,7 @@
       "uf": "SC"
     },
     {
-      "id": "5040ca72-a595-40f4-88f4-ca81486bb53f",
+      "id": "d6b8a269-feba-4df2-9021-ca043d5963c1",
       "fullName": "VANESSA DA ROSA",
       "ballotName": "PROF. VANESSA DA ROSA",
       "ballotNumber": "1326",
@@ -3631,7 +3633,7 @@
       "uf": "SC"
     },
     {
-      "id": "f0286974-b44b-4e6d-a8e2-fa5b6ca0cc3e",
+      "id": "037d5689-8c15-44d4-9e76-f10280839383",
       "fullName": "IGOR MUNIZ MARAFIGO",
       "ballotName": "IGOR MARAFIGO",
       "ballotNumber": "1349",
@@ -3641,7 +3643,7 @@
       "uf": "SC"
     },
     {
-      "id": "15906736-6dc5-4eb2-b6f2-84e0307c5b32",
+      "id": "446b9ed0-83ff-4ed1-b82d-5602cc828bd4",
       "fullName": "ROSANA VARGAS PEREIRA SCHLICHTA",
       "ballotName": "DOUTORA ROSANA",
       "ballotNumber": "4321",
@@ -3651,7 +3653,7 @@
       "uf": "SC"
     },
     {
-      "id": "8c11d5a5-803c-44cb-bafd-60a64e79e9e6",
+      "id": "49c40aae-4762-4df1-87fb-520154335ab2",
       "fullName": "ANGELA DOS SANTOS OLIVEIRA RODRIGUES",
       "ballotName": "ANGELA CAD UNICO",
       "ballotNumber": "1555",
@@ -3661,7 +3663,7 @@
       "uf": "SC"
     },
     {
-      "id": "28d97787-9395-4044-8dc4-5ab6951049c9",
+      "id": "1f3a5b0c-8aa1-479b-8f3e-b490c4f9335b",
       "fullName": "JOAO MARCOS MATOS",
       "ballotName": "JOAO MATOS",
       "ballotNumber": "1598",
@@ -3671,7 +3673,7 @@
       "uf": "SC"
     },
     {
-      "id": "9ea37b98-732c-464a-aa8d-d6727ba48372",
+      "id": "ae2235e0-2b56-4fdb-87ce-744522ec1f21",
       "fullName": "JOAO MARCELO FRETTA ZAPPELINI",
       "ballotName": "JOMA FRETTA",
       "ballotNumber": "1515",
@@ -3681,7 +3683,7 @@
       "uf": "SC"
     },
     {
-      "id": "ca34c032-c808-4d79-9b19-b7a14846e0d6",
+      "id": "2171f8e2-c726-4837-8880-7f619e5439cd",
       "fullName": "RUTINEIA FONSECA QUINZEN KOPP",
       "ballotName": "RUTI QUINZEN",
       "ballotNumber": "7077",
@@ -3691,7 +3693,7 @@
       "uf": "SC"
     },
     {
-      "id": "e92b2f4e-c2ed-43bf-b819-a5237c5ca836",
+      "id": "ff26dc75-3156-4fea-b850-2b6e24546e14",
       "fullName": "SABRINA DA CONCEICAO ANTONIO",
       "ballotName": "SABRINA DA CONCEIÇÃO",
       "ballotNumber": "7013",
@@ -3701,7 +3703,7 @@
       "uf": "SC"
     },
     {
-      "id": "4839ee4a-2fa1-4f1f-9bb5-0eab09c54805",
+      "id": "92bcc870-7130-44db-a17a-2ec6183abe8d",
       "fullName": "PAULO JOSUÉ LIMA PEREIRA",
       "ballotName": "PAULO JOSUÉ",
       "ballotNumber": "1456",
@@ -3711,7 +3713,7 @@
       "uf": "SC"
     },
     {
-      "id": "aecda9e4-b61b-4d20-a8fe-ba1f817d3ef1",
+      "id": "82aa0208-2896-4a22-8de1-b77c8135af41",
       "fullName": "JHORDAM BRITO DOS SANTOS",
       "ballotName": "JORDAM BRITO",
       "ballotNumber": "1430",
@@ -3721,7 +3723,7 @@
       "uf": "SC"
     },
     {
-      "id": "f7c94bf9-5e17-4489-a136-b88e33c01a23",
+      "id": "f51d01e9-4df7-4322-a968-cf610a11832a",
       "fullName": "PABLO HENRIQUE CARVALHO TESSARI",
       "ballotName": "PABLO TESSARI",
       "ballotNumber": "1440",
@@ -3731,7 +3733,7 @@
       "uf": "SC"
     },
     {
-      "id": "0eabbb61-c0bc-41af-94df-1e9e5853b832",
+      "id": "eaf426b9-32dc-4265-ad81-3fab039064a7",
       "fullName": "ASCENDINO BATISTA OLIVEIRA",
       "ballotName": "PASTOR ASCENDINO BATISTA",
       "ballotNumber": "5508",
@@ -3741,7 +3743,7 @@
       "uf": "SC"
     },
     {
-      "id": "e360e1e1-80d4-41d2-a001-ec5d73cc3952",
+      "id": "3181e38a-ee34-4c71-bd86-dbe642bb3523",
       "fullName": "EDIANE APARECIDA FOLLE",
       "ballotName": "EDI FOLLE",
       "ballotNumber": "5533",
@@ -3751,7 +3753,7 @@
       "uf": "SC"
     },
     {
-      "id": "a044ab00-b7e2-4ca0-a464-f7ca3515ac24",
+      "id": "b23e8154-ce47-4065-8a08-2b5d9de12f9f",
       "fullName": "DEISE DAIANA XAVIER CARDOSO",
       "ballotName": "DEISE CARDOSO",
       "ballotNumber": "5515",
@@ -3761,7 +3763,7 @@
       "uf": "SC"
     },
     {
-      "id": "eee3986b-45fc-47e4-8057-fdc280ae6d5b",
+      "id": "3d1bae83-78a3-4d44-9e4a-9601692238a4",
       "fullName": "LUIZ ARMANDO SCHROEDER REIS",
       "ballotName": "CORONEL ARMANDO",
       "ballotNumber": "1122",
@@ -3771,7 +3773,7 @@
       "uf": "SC"
     },
     {
-      "id": "6f272dea-204d-4769-8473-a7c53e01603c",
+      "id": "f2b3b8d9-aa2d-437a-893c-737ff54afcb7",
       "fullName": "ANDRE RICARDO CALLAI",
       "ballotName": "ANDRÉ CALLAI",
       "ballotNumber": "1130",
@@ -3781,7 +3783,7 @@
       "uf": "SC"
     },
     {
-      "id": "c068d5ae-0e93-418b-a52b-842b1ad079e9",
+      "id": "bb5ecc22-ca5a-4b74-b1cb-65e2971e7f7d",
       "fullName": "JOCEMIR ADENILSON DE SOUZA",
       "ballotName": "JOCEMIR",
       "ballotNumber": "160",
@@ -3791,7 +3793,7 @@
       "uf": "SC"
     },
     {
-      "id": "67c4e93a-5740-47e2-b30a-8adc3556f958",
+      "id": "aa90a95c-486c-4303-891f-7af5d77b85fc",
       "fullName": "MARCOS BECKER",
       "ballotName": "MARCOS BECKER",
       "ballotNumber": "161",
@@ -3801,7 +3803,7 @@
       "uf": "SC"
     },
     {
-      "id": "7bb9e5ad-d663-4777-82df-ea339d5696eb",
+      "id": "fbcc6f34-7f43-4980-af2e-c4cc8b39ce61",
       "fullName": "EDUPERCIO PRATTS",
       "ballotName": "COMANDANTE EDUPERCIO PRATTS",
       "ballotNumber": "144",
@@ -3811,7 +3813,7 @@
       "uf": "SC"
     },
     {
-      "id": "55048386-23b7-4a9b-88a6-931e354107a3",
+      "id": "2d0a2984-a792-4e0b-b9c5-bed8a68797d1",
       "fullName": "JEANN SOUZA LISBOA",
       "ballotName": "JEANN LISBOA",
       "ballotNumber": "250",
@@ -3821,7 +3823,7 @@
       "uf": "SC"
     },
     {
-      "id": "c3ee12e8-4b11-49f8-b638-09e5cbd8aeb2",
+      "id": "810f324c-81ea-46e9-bd8a-8d7c7882f697",
       "fullName": "ANTIDIO ALEIXO LUNELLI",
       "ballotName": "LUNELLI",
       "ballotNumber": "155",
@@ -3831,7 +3833,7 @@
       "uf": "SC"
     },
     {
-      "id": "c77e2c71-a849-4248-99f2-d5df01f86e80",
+      "id": "c5a4bf1a-f7b2-439b-bd3c-628d2c0c2b6f",
       "fullName": "ESPERIDIAO AMIN HELOU FILHO",
       "ballotName": "ESPERIDIÃO AMIN",
       "ballotNumber": "111",
@@ -3841,7 +3843,7 @@
       "uf": "SC"
     },
     {
-      "id": "10ffbe12-c2ec-441c-88ff-aaa1cd5bf32c",
+      "id": "723f94be-da9e-466e-b6db-f554939c9eea",
       "fullName": "TÚLIO DE AMORIM PFUETZENREITER",
       "ballotName": "TÚLIO DE AMORIM PFUETZENREITER",
       "ballotNumber": "144",
@@ -3851,7 +3853,7 @@
       "uf": "SC"
     },
     {
-      "id": "e7d519f1-ec23-492a-bd7b-bde77b436819",
+      "id": "d4b86f6e-358f-4e4f-ad9b-c6d1aacf2553",
       "fullName": "DECIO NERY DE LIMA",
       "ballotName": "DÉCIO LIMA",
       "ballotNumber": "133",
@@ -3861,7 +3863,7 @@
       "uf": "SC"
     },
     {
-      "id": "e01f7dab-ea82-4f02-b98a-a45376646d1d",
+      "id": "5cebfc55-e0c5-4c5a-9b14-73aea0fa0fbd",
       "fullName": "ADILSON LUIZ GIRARDI",
       "ballotName": "ADILSON GIRARDI",
       "ballotNumber": "15123",
@@ -3871,7 +3873,7 @@
       "uf": "SC"
     },
     {
-      "id": "e78e2ca2-a379-40e2-866b-ca01f4ce8560",
+      "id": "20ebf69f-549b-419d-8230-c176493d6a4f",
       "fullName": "ELCIO ROGERIO KUHNEN",
       "ballotName": "DR.ELCIO",
       "ballotNumber": "15777",
@@ -3881,7 +3883,7 @@
       "uf": "SC"
     },
     {
-      "id": "7d1dd160-cd44-4576-bb7a-a393fd9c773b",
+      "id": "ef743057-b89f-49f5-b87b-b6407c465322",
       "fullName": "ANA LUCIA MARTINS ROSSKAMP",
       "ballotName": "PROFESSORA ANA LUCIA MARTINS",
       "ballotNumber": "13180",
@@ -3891,7 +3893,7 @@
       "uf": "SC"
     },
     {
-      "id": "1d9d1a3f-c43e-4735-891c-50d2012578d1",
+      "id": "5475986a-08b5-4220-a4ef-7d8a24b860ac",
       "fullName": "RAFAEL CONSUL DE ALMEIDA",
       "ballotName": "RAFAEL CONSUL COLETIVO DE AXÉ",
       "ballotNumber": "13137",
@@ -3901,7 +3903,7 @@
       "uf": "SC"
     },
     {
-      "id": "c46d17fb-536b-4329-a936-6e0dd11358f2",
+      "id": "231f1e4a-3107-4755-a66e-56f8169c91db",
       "fullName": "CARLOS EDUARDO DE SOUZA",
       "ballotName": "PROFESSOR CADU",
       "ballotNumber": "13123",
@@ -3911,7 +3913,7 @@
       "uf": "SC"
     },
     {
-      "id": "9d08346b-c5d5-485e-a6b7-75f776bfeefd",
+      "id": "2e2e4363-8774-4f11-ab8f-923a630c2a62",
       "fullName": "OSMAR BARCARO",
       "ballotName": "OSMAR BARCARO",
       "ballotNumber": "13999",
@@ -3921,7 +3923,7 @@
       "uf": "SC"
     },
     {
-      "id": "d44b656b-18a8-4770-a8c3-d6fa5da99fea",
+      "id": "9f38d06c-2e1c-4567-8985-f87894d9c50c",
       "fullName": "LINDOMAR FERREIRA",
       "ballotName": "LINDOMAR FERREIRA",
       "ballotNumber": "11123",
@@ -3931,7 +3933,7 @@
       "uf": "SC"
     },
     {
-      "id": "b02b6ccb-5af0-4b3c-aec6-aaaa50d4b96f",
+      "id": "0f23d956-1013-4f91-ab82-594640c4e37e",
       "fullName": "NARCIZO LUIZ PARISOTTO",
       "ballotName": "PARISOTTO",
       "ballotNumber": "44104",
@@ -3941,7 +3943,7 @@
       "uf": "SC"
     },
     {
-      "id": "86df2217-c2c9-4c9e-85eb-aec788ef5ff1",
+      "id": "3198b5a1-17a4-4d95-8021-b95a021c3679",
       "fullName": "SERGIO DA ROSA GUIMARAES",
       "ballotName": "SÉRGIO GUIMARÃES",
       "ballotNumber": "44500",
@@ -3951,7 +3953,7 @@
       "uf": "SC"
     },
     {
-      "id": "0f11c081-7963-49b5-9a1c-b2db06173f5c",
+      "id": "fc7a250c-c708-4827-b5a5-7acbb0cf2016",
       "fullName": "GEAN MARQUES LOUREIRO",
       "ballotName": "GEAN LOUREIRO",
       "ballotNumber": "44123",
@@ -3961,7 +3963,7 @@
       "uf": "SC"
     },
     {
-      "id": "d44a7335-25b8-4df7-9f26-72ace5163540",
+      "id": "7055c51a-5163-4138-b789-2414397d99f6",
       "fullName": "SIMONE CRISTINA ANDRADE",
       "ballotName": "SIMONE ANDRADE",
       "ballotNumber": "11777",
@@ -3971,7 +3973,7 @@
       "uf": "SC"
     },
     {
-      "id": "63a3a5d7-ed7b-4e95-8b49-f066f73d9b6d",
+      "id": "125d3cce-4d2f-49ec-b84a-e61d09c880b7",
       "fullName": "ANDERSON LUZ DOS SANTOS",
       "ballotName": "AANDERSON BATATA",
       "ballotNumber": "11456",
@@ -3981,7 +3983,7 @@
       "uf": "SC"
     },
     {
-      "id": "17e2e955-996a-45a3-9791-a9737a458f57",
+      "id": "e8d1afb1-6df2-4aca-b99c-4af9b8b89154",
       "fullName": "CAROLINE FORMIGONI ALVES",
       "ballotName": "CAROL FORMIGONI",
       "ballotNumber": "14014",
@@ -3991,7 +3993,7 @@
       "uf": "SC"
     },
     {
-      "id": "79fc01eb-e24d-4deb-8305-0fcd8f8653b9",
+      "id": "cd70939d-8f1e-4642-bda9-d2503fbab25e",
       "fullName": "ORLEI CORREIA",
       "ballotName": "ORLEI CORREIA",
       "ballotNumber": "14123",
@@ -4001,7 +4003,7 @@
       "uf": "SC"
     },
     {
-      "id": "bd21c7af-1928-43a5-9e2b-644d476f4744",
+      "id": "990ab1ac-baa1-4a84-8ca8-5e35d5a50902",
       "fullName": "GUILHERME PEREIRA DE PAULO",
       "ballotName": "GUI PEREIRA",
       "ballotNumber": "12100",
@@ -4011,7 +4013,7 @@
       "uf": "SC"
     },
     {
-      "id": "957b8278-5847-4dfb-a6be-60553e765dd0",
+      "id": "c976a85b-4755-4f57-8e01-64b7b296161f",
       "fullName": "JOSÉ CARLOS SILVA JÚNIOR",
       "ballotName": "JUNINHO",
       "ballotNumber": "12095",
@@ -4021,7 +4023,7 @@
       "uf": "SC"
     },
     {
-      "id": "16fc58b1-b089-4c83-b72a-f9eba58383af",
+      "id": "65e3d06a-8a0e-4d47-b328-3394ec4cb777",
       "fullName": "RODRIGO PEDRINI",
       "ballotName": "RODRIGO PEDRINI",
       "ballotNumber": "22233",
@@ -4031,7 +4033,7 @@
       "uf": "SC"
     },
     {
-      "id": "262e8762-c239-476d-881b-12cd07230eb4",
+      "id": "13420df9-cf9b-481d-90e7-c8318036af1b",
       "fullName": "SOLANGE APARECIDA BITENCOURT SCHLICHTING",
       "ballotName": "CHICA DO ESKUDLARK",
       "ballotNumber": "22822",
@@ -4041,7 +4043,7 @@
       "uf": "SC"
     },
     {
-      "id": "3e72473d-9ffb-4bc7-9ebc-025e9fc2c4e0",
+      "id": "4a39874c-0946-4558-b67b-ab84807c5994",
       "fullName": "ALEXANDER BRASIL ALVES PEREIRA",
       "ballotName": "ALEX BRASIL",
       "ballotNumber": "22000",
@@ -4051,7 +4053,7 @@
       "uf": "SC"
     },
     {
-      "id": "3f6684b8-4a94-47ab-bbf6-42339ff9255b",
+      "id": "11102c06-23ad-4c51-a194-857f6c98e0e6",
       "fullName": "LAVINYA APARECIDA COSTA DEALIS",
       "ballotName": "LAVINYA DEALIS",
       "ballotNumber": "22005",
@@ -4061,7 +4063,7 @@
       "uf": "SC"
     },
     {
-      "id": "04ae2e53-13b9-4215-96c5-5055cb5adce6",
+      "id": "6d69d51e-cdff-49b5-a75c-30c5e7d02e6b",
       "fullName": "GILBERTO DE SOUZA LEAL JUNIOR",
       "ballotName": "GILBERTO LEAL - GIBA",
       "ballotNumber": "20333",
@@ -4071,7 +4073,7 @@
       "uf": "SC"
     },
     {
-      "id": "77eddef8-eaa3-4a23-b330-895f139ea100",
+      "id": "b72dfdde-f5ba-45d4-8fa7-1531d6e741c6",
       "fullName": "VALMIR JOAO ZANIN",
       "ballotName": "TITO ZANIN",
       "ballotNumber": "20222",
@@ -4081,7 +4083,7 @@
       "uf": "SC"
     },
     {
-      "id": "c07f16d9-d9a3-40d3-b37a-abf4a683773a",
+      "id": "4d412fc1-9e14-464a-8af5-9ef60eb44676",
       "fullName": "ADRIANE BIAVA",
       "ballotName": "PRETA",
       "ballotNumber": "20600",
@@ -4091,7 +4093,7 @@
       "uf": "SC"
     },
     {
-      "id": "1e5b3e8a-a652-497a-873d-dfd4a238c722",
+      "id": "5f3e1994-b714-40c9-876b-23e396c11e07",
       "fullName": "CATERINE NOGUEIRA MENDES",
       "ballotName": "PROFESSORA CATERINE",
       "ballotNumber": "20200",
@@ -4101,7 +4103,7 @@
       "uf": "SC"
     },
     {
-      "id": "f529f946-0321-46e8-8310-9bbae740ad5b",
+      "id": "17fef20c-f77c-41b7-ae4c-807818239664",
       "fullName": "VINICIUS GANEM SANCHES FAILE",
       "ballotName": "VINICIUS GANEM",
       "ballotNumber": "20100",
@@ -4111,7 +4113,7 @@
       "uf": "SC"
     },
     {
-      "id": "3fa83a0d-7695-47e0-a0b0-5041864af18a",
+      "id": "eae10ada-40c0-45eb-bf07-0b102e2900e9",
       "fullName": "PEDRO LUIS SABACIAUSKIS PEREIRA",
       "ballotName": "PEDRO SANTACANNABIS",
       "ballotNumber": "20420",
@@ -4121,7 +4123,7 @@
       "uf": "SC"
     },
     {
-      "id": "a38dc919-2284-4830-aad8-9e40ac2231cd",
+      "id": "e8e93621-b2d2-48bc-bb21-99b47b73e321",
       "fullName": "RENATA AGUIAR",
       "ballotName": "RENATA AGUIAR - KIDA",
       "ballotNumber": "20999",
@@ -4131,7 +4133,7 @@
       "uf": "SC"
     },
     {
-      "id": "c5384480-5155-4cda-9afd-8a4e371dd1c8",
+      "id": "92d00abd-1d6f-4ad6-83a8-771b7bd319c9",
       "fullName": "OSMAR ANIBAL TEIXEIRA JUNIOR",
       "ballotName": "OSMAR TEIXEIRA",
       "ballotNumber": "20106",
@@ -4141,7 +4143,7 @@
       "uf": "SC"
     },
     {
-      "id": "71b3e9fc-5f13-4b63-b4c1-04c6c4a1f0c2",
+      "id": "e226a555-b58a-45d1-9a18-a1423b21b23a",
       "fullName": "JOEL LEAL DOS SANTOS JUNIOR",
       "ballotName": "JOEL SANTOS DA RÁDIO",
       "ballotNumber": "20007",
@@ -4151,7 +4153,7 @@
       "uf": "SC"
     },
     {
-      "id": "1be2f4b7-4f03-4b03-b73b-ed9b86c5e320",
+      "id": "8bf470dc-3055-4035-82fa-a3ecb7a82917",
       "fullName": "ATANIR ANTUNES",
       "ballotName": "SUBTENENTE ANTUNES DO TRÂNSITO",
       "ballotNumber": "20500",
@@ -4161,7 +4163,7 @@
       "uf": "SC"
     },
     {
-      "id": "6324e213-a112-4e1e-b1be-e48826311065",
+      "id": "010a2413-0cf9-4aee-8cda-ca68484fa084",
       "fullName": "AGUINALDO VARGAS DE VARGAS",
       "ballotName": "AGUINALDO VARGAS",
       "ballotNumber": "36222",
@@ -4171,7 +4173,7 @@
       "uf": "SC"
     },
     {
-      "id": "0009a091-0ac1-4f65-90a4-cdf45a2daa0e",
+      "id": "f7dae53c-d119-44f3-8475-2024e9dfd0c1",
       "fullName": "SILVANA WALGER",
       "ballotName": "SILVANA",
       "ballotNumber": "36022",
@@ -4181,7 +4183,7 @@
       "uf": "SC"
     },
     {
-      "id": "bfd10288-b467-46d5-9e2b-e4f40db9510b",
+      "id": "14c9eec6-e240-407b-aaf0-d87b9a4eabbc",
       "fullName": "NILSO JOSE BERLANDA",
       "ballotName": "BERLANDA",
       "ballotNumber": "55055",
@@ -4191,7 +4193,7 @@
       "uf": "SC"
     },
     {
-      "id": "69c89f22-5a31-4f99-8645-c2e2c2af6358",
+      "id": "fd8d022f-9b7f-4adc-a410-e1f9c11290b1",
       "fullName": "RICARDO LUIZ DE SOUZA",
       "ballotName": "RICARDO PASTRANA",
       "ballotNumber": "55153",
@@ -4201,7 +4203,7 @@
       "uf": "SC"
     },
     {
-      "id": "fcb3cf28-cffd-454f-977b-d741b9b64ed1",
+      "id": "09c000dd-7097-4ca1-9df7-9cea277a9051",
       "fullName": "VALDEMIR ANTONIO STOBE",
       "ballotName": "TIGRÃO",
       "ballotNumber": "55800",
@@ -4211,7 +4213,7 @@
       "uf": "SC"
     },
     {
-      "id": "61696ad4-7258-44d7-8507-2a34fa81aadc",
+      "id": "a2fc15ef-0ee6-497a-8037-53cff8210633",
       "fullName": "MARIO PINTO DA MOTTA JUNIOR",
       "ballotName": "MÁRIO MOTTA",
       "ballotNumber": "55555",
@@ -4221,7 +4223,7 @@
       "uf": "SC"
     },
     {
-      "id": "d7af36f5-ea9e-472f-a91f-3faf88e719c7",
+      "id": "180d1812-6edf-41ed-b0f6-4e6629c47bde",
       "fullName": "IZABELE CRISTINI DA SILVA",
       "ballotName": "PROF. IZA",
       "ballotNumber": "50555",
@@ -4231,7 +4233,7 @@
       "uf": "SC"
     },
     {
-      "id": "7ffb0265-f3cc-4a4b-82dd-c73bc797886a",
+      "id": "414a2062-1d35-43d4-a332-f43899978380",
       "fullName": "JOSIANE DOS SANTOS MARQUES",
       "ballotName": "JÔ MARQUEZ",
       "ballotNumber": "50096",
@@ -4241,7 +4243,7 @@
       "uf": "SC"
     },
     {
-      "id": "c4a3b360-0e3e-4593-99d7-6ebc5fff1544",
+      "id": "bd7cd35e-8f9e-45e9-87c9-16f1f8f2531d",
       "fullName": "MARCOS JOSÉ DE ABREU",
       "ballotName": "MARQUITO",
       "ballotNumber": "50150",
@@ -4251,7 +4253,7 @@
       "uf": "SC"
     },
     {
-      "id": "2afaae41-f4de-40db-9c5a-f8376fafa008",
+      "id": "601f6430-d5f1-4a8e-9d9e-aa2dcb5ef77a",
       "fullName": "LIZANDRA DADAM",
       "ballotName": "LIZANDRA DADAM",
       "ballotNumber": "30123",
@@ -4261,7 +4263,7 @@
       "uf": "SC"
     },
     {
-      "id": "d480cca4-1599-4a46-8ab6-1e357466f07b",
+      "id": "6ad2b99a-840b-479e-9781-b71e4ac837a8",
       "fullName": "ROBERTO CHAVES PEREIRA",
       "ballotName": "ROBERTO PEREIRA",
       "ballotNumber": "30999",
@@ -4271,7 +4273,7 @@
       "uf": "SC"
     },
     {
-      "id": "cf414e97-f437-4a45-9189-38e615fe2a99",
+      "id": "8188a41a-b864-4c4a-bdb2-b37de48b83c6",
       "fullName": "NADIR FERNANDES",
       "ballotName": "PROFESSORA NADIR FERNANDES",
       "ballotNumber": "16016",
@@ -4281,7 +4283,7 @@
       "uf": "SC"
     },
     {
-      "id": "bb07285c-0e3d-411b-a9b1-80ec6f5d6f92",
+      "id": "4ee9afd3-b2be-443a-bc22-48b3a780cd70",
       "fullName": "THAYSE HELENA DOMINGOS DE SOUZA",
       "ballotName": "THAYSE HELENA",
       "ballotNumber": "30707",
@@ -4291,7 +4293,7 @@
       "uf": "SC"
     },
     {
-      "id": "57721c00-b63b-466d-8d37-266560a8350c",
+      "id": "651d4e79-2c3e-46f4-8b7c-e5f01561922e",
       "fullName": "ISADORA ROMANATTO PIANA",
       "ballotName": "ISADORA PIANA",
       "ballotNumber": "30900",
@@ -4301,7 +4303,7 @@
       "uf": "SC"
     },
     {
-      "id": "bbb7c571-993a-4113-92a0-fd456a9dad1f",
+      "id": "788f47a1-fd9c-4345-8979-bbc2578df73e",
       "fullName": "JORGE GODINHO DA SILVA JUNIOR",
       "ballotName": "JORGE JUNIOR",
       "ballotNumber": "77777",
@@ -4311,7 +4313,7 @@
       "uf": "SC"
     },
     {
-      "id": "a6263db7-77b4-4d39-ab35-4dd6172826d0",
+      "id": "c31bf58b-c058-448e-9254-0354d5be5282",
       "fullName": "ANFRÍSIO GOMES FERREIRA",
       "ballotName": "SUBOFICIAL ANFRISIO",
       "ballotNumber": "25100",
@@ -4321,7 +4323,7 @@
       "uf": "SC"
     },
     {
-      "id": "00dc4271-580c-4af6-98c0-aa5c7dd7bcd8",
+      "id": "0784e63c-251e-454c-a8a4-6781f53c55b0",
       "fullName": "RONAN CLEITON DE SOUZA",
       "ballotName": "RONAN SOUZA",
       "ballotNumber": "25555",
@@ -4331,7 +4333,7 @@
       "uf": "SC"
     },
     {
-      "id": "9c1d786c-e106-406e-9919-36a1b354fb7e",
+      "id": "1ab5a08f-a9d6-435a-b06e-fb4ae952f0d8",
       "fullName": "BÁRBARA KAROLINE COSTA",
       "ballotName": "BARBARA COSTA",
       "ballotNumber": "25296",
@@ -4341,7 +4343,7 @@
       "uf": "SC"
     },
     {
-      "id": "de759396-481f-4096-b97f-89054f691d31",
+      "id": "1fd7acdf-cf2a-4630-8b63-da6812798d44",
       "fullName": "CRISLANE EVARISTO FERNANDES",
       "ballotName": "CRISLANE FERNANDES",
       "ballotNumber": "45333",
@@ -4351,7 +4353,7 @@
       "uf": "SC"
     },
     {
-      "id": "156a2c28-6d61-42d8-bae3-cdd5120f9622",
+      "id": "562df41b-6656-4b5f-87c3-70e3d289036a",
       "fullName": "JEFFERSON SCHMIDT",
       "ballotName": "CORONEL JEFFERSON SCHMIDT",
       "ballotNumber": "45678",
@@ -4361,7 +4363,7 @@
       "uf": "SC"
     },
     {
-      "id": "d8804013-e78c-4b3b-b9ca-d4cd79f1bd7f",
+      "id": "6ecf8e36-0866-42f6-8874-28cf9bfd64f0",
       "fullName": "MARCILENE MARIA MENEGASSI",
       "ballotName": "MARCILENE MISS",
       "ballotNumber": "10111",
@@ -4371,7 +4373,7 @@
       "uf": "SC"
     },
     {
-      "id": "9bfa1c0b-2f5c-4997-8436-0f45e5692ac7",
+      "id": "d6a5c3a4-6fa2-4275-b467-098edc2b856b",
       "fullName": "SUELEN GEREMIA",
       "ballotName": "SUELEN GEREMIA",
       "ballotNumber": "10456",
@@ -4381,7 +4383,7 @@
       "uf": "SC"
     },
     {
-      "id": "d2be6c50-1357-4b2f-909a-4527d79823be",
+      "id": "92852864-1735-4a51-8f6e-06dab8fd122e",
       "fullName": "JOAB HAMILTON DA COSTA",
       "ballotName": "JOAB DA PESCA",
       "ballotNumber": "2077",
@@ -4391,7 +4393,7 @@
       "uf": "SC"
     },
     {
-      "id": "3234a9f1-4684-4107-8239-d86ceeabbf55",
+      "id": "6b312882-eb4b-4148-a7fb-0d0e4ec8d727",
       "fullName": "ROSANGELA CARMINATTI",
       "ballotName": "ROSANGELA CARMINATTI",
       "ballotNumber": "2525",
@@ -4401,7 +4403,7 @@
       "uf": "SC"
     },
     {
-      "id": "7fd1e610-1b7c-4ca6-a220-bee71b6cff83",
+      "id": "1a605a5a-97dc-4ec6-8531-8356de75a260",
       "fullName": "ROSELI MORAES SILVA",
       "ballotName": "ROSELI MORAES (ROSE)",
       "ballotNumber": "2322",
@@ -4411,7 +4413,7 @@
       "uf": "SC"
     },
     {
-      "id": "2433fff8-9f8a-4aa9-982e-256b87d2e988",
+      "id": "d289d3dc-41e9-4b00-872c-535734ca7113",
       "fullName": "JESSICA MICHELS",
       "ballotName": "JÉSSICA MICHELS",
       "ballotNumber": "5080",
@@ -4421,7 +4423,7 @@
       "uf": "SC"
     },
     {
-      "id": "a0eef372-754a-40b2-bd4a-8d130386d7c2",
+      "id": "100d4e25-ec81-4c94-aa49-142527995371",
       "fullName": "JULIETHE NITZ WANDALEN",
       "ballotName": "JULIETHE NITZ",
       "ballotNumber": "2244",
@@ -4431,7 +4433,7 @@
       "uf": "SC"
     },
     {
-      "id": "4df38c62-69ae-459d-9f3d-41786cb9b9cf",
+      "id": "a3d541e8-ea2c-4fb8-8e59-7497f90bce66",
       "fullName": "JORGE GOETTEN DE LIMA",
       "ballotName": "JORGE GOETTEN",
       "ballotNumber": "1001",
@@ -4441,7 +4443,7 @@
       "uf": "SC"
     },
     {
-      "id": "65039138-718a-454e-b907-e2db4b2faa9d",
+      "id": "7733824e-824b-476d-b313-48f65ccedb89",
       "fullName": "EGIDIO DA ROSA BECKHAUSER",
       "ballotName": "EGIDIO BECKHAUSER",
       "ballotNumber": "1025",
@@ -4451,7 +4453,7 @@
       "uf": "SC"
     },
     {
-      "id": "0243fb9b-0e8f-4e1a-af60-d66b595476d1",
+      "id": "893a0ed0-261d-49d8-a799-d95490e53c7b",
       "fullName": "PAULO ALCEU DORIA VAN LEEUWEN",
       "ballotName": "PAULO ALCEU",
       "ballotNumber": "1011",
@@ -4461,7 +4463,7 @@
       "uf": "SC"
     },
     {
-      "id": "855431a9-5f78-47b1-9649-62f87c783176",
+      "id": "f93f9b4b-676b-47a3-9cb0-c65469173a1d",
       "fullName": "ODAIR GARBILA",
       "ballotName": "SARGENTO GARBILA",
       "ballotNumber": "1090",
@@ -4471,7 +4473,7 @@
       "uf": "SC"
     },
     {
-      "id": "2eea0ccb-dbc3-43ff-81af-f9e9db7a4e21",
+      "id": "9ec2a908-c4dd-4ed8-9304-89d4de995322",
       "fullName": "CARLA SIMARA LUCIANA DA SILVA AYRES",
       "ballotName": "CARLA AYRES",
       "ballotNumber": "1344",
@@ -4481,7 +4483,7 @@
       "uf": "SC"
     },
     {
-      "id": "b4b46d4f-fe2a-423d-a793-97d9a1009931",
+      "id": "58f0d8f7-042a-4024-89a1-04c5a0f24103",
       "fullName": "ANGEL MIGUEL GOMES SCHON",
       "ballotName": "ANGEL",
       "ballotNumber": "7007",
@@ -4491,7 +4493,7 @@
       "uf": "SC"
     },
     {
-      "id": "7f841bd3-e0f2-4fdd-a0d2-f6404d863c5e",
+      "id": "49f5f8cf-3638-42a1-a9e3-ee10c14e140b",
       "fullName": "DAIANE CAMPOS AMERICO",
       "ballotName": "DAIANE AMERICO",
       "ballotNumber": "7012",
@@ -4501,7 +4503,7 @@
       "uf": "SC"
     },
     {
-      "id": "7ff764a6-28e9-492e-a144-f4885ce1b0e9",
+      "id": "184be09a-cd63-4f08-93a3-9febee331a39",
       "fullName": "MARIA ANGÉLICA COSTA",
       "ballotName": "PROFESSORA ANGÉLICA",
       "ballotNumber": "7055",
@@ -4511,7 +4513,7 @@
       "uf": "SC"
     },
     {
-      "id": "1264e175-2f50-46f1-902e-8a72026531e2",
+      "id": "369d5aad-12d1-4975-8793-eb11ee1736a0",
       "fullName": "ALEX ALEXANDRE DALLA VECCHIO RUDNISKI",
       "ballotName": "POLAQUINHO",
       "ballotNumber": "7001",
@@ -4521,7 +4523,7 @@
       "uf": "SC"
     },
     {
-      "id": "c14558d1-50e0-4ece-9fae-53778c52eb82",
+      "id": "b65ac330-f4b7-4c85-b491-53eebafd709f",
       "fullName": "IVO PAULINO MACHADO",
       "ballotName": "IVO MACHADO",
       "ballotNumber": "7088",
@@ -4531,7 +4533,7 @@
       "uf": "SC"
     },
     {
-      "id": "148e6595-25cd-4294-96b5-70dcf9989f94",
+      "id": "f9a0dd01-7b97-4c46-ae8f-af73d3b0a2ec",
       "fullName": "LUIZ HENRIQUE BERNARDO DA SILVA",
       "ballotName": "LUIZÃO DE CHAPECÓ",
       "ballotNumber": "7080",
@@ -4541,7 +4543,7 @@
       "uf": "SC"
     },
     {
-      "id": "23c39d4f-09f7-4ea2-abc5-e88f0302e6d8",
+      "id": "1229bc88-0270-4470-b937-77aaedc9a30e",
       "fullName": "MAURI JOSÉ DARTORA",
       "ballotName": "MAURI DAS LAJOTAS",
       "ballotNumber": "7000",
@@ -4551,7 +4553,7 @@
       "uf": "SC"
     },
     {
-      "id": "5ed78fe8-6e46-4ad9-9097-3b2b8cdc5af9",
+      "id": "2e7fdf1c-c8e3-474a-8502-961cdc42451e",
       "fullName": "SILVIO ALEXANDRE ZANCANARO",
       "ballotName": "SILVIO ALEXANDRE ZANCANARO",
       "ballotNumber": "5555",
@@ -4561,7 +4563,7 @@
       "uf": "SC"
     },
     {
-      "id": "ba77cfbb-fe0c-4ca2-a83d-9c8d33fc10ed",
+      "id": "5f0e7835-5106-49c3-8053-996d9a46e105",
       "fullName": "WILSON TREVISAN",
       "ballotName": "TREVISAN",
       "ballotNumber": "5580",
@@ -4571,7 +4573,7 @@
       "uf": "SC"
     },
     {
-      "id": "95f063ee-9338-4ae9-b825-e7ecc2fdc4f1",
+      "id": "ac867a95-5142-47c9-aacc-29d02a3c7a85",
       "fullName": "JOAO BAPTISTA MARTINS NETO",
       "ballotName": "JOÃO MARTINS",
       "ballotNumber": "5522",
@@ -4581,7 +4583,7 @@
       "uf": "SC"
     },
     {
-      "id": "b943d51d-ec08-4737-90c0-8dba9beef8b7",
+      "id": "b447f98f-0eb5-4bca-833a-edc13ad19d2c",
       "fullName": "SIMONE KATSWINCKEL DA SILVA",
       "ballotName": "SIMONE KATSWINCKEL",
       "ballotNumber": "1172",
@@ -4591,7 +4593,7 @@
       "uf": "SC"
     },
     {
-      "id": "0eecb97c-047f-47eb-b405-8af7cf9b4ff6",
+      "id": "b9d2554c-ae89-412f-be0a-b35bcbd82fea",
       "fullName": "MARCELO MARCEL FRANCO JOSE DA SILVA",
       "ballotName": "MARCELO BRIGADEIRO",
       "ballotNumber": "14",
@@ -4601,7 +4603,7 @@
       "uf": "SC"
     },
     {
-      "id": "29975609-2724-4708-ad1a-c486ff44eb05",
+      "id": "91de3e54-f7aa-40c5-9463-d8cc77dd786b",
       "fullName": "RALF GUIMARAES ZIMMER JUNIOR",
       "ballotName": "RALF ZIMMER",
       "ballotNumber": "25",
@@ -4611,7 +4613,7 @@
       "uf": "SC"
     },
     {
-      "id": "5cd52e68-7540-4d36-8610-dd2bd7b7136f",
+      "id": "203ac96d-d14a-44ef-b703-47df36185914",
       "fullName": "JAQUELINE ALMEIDA CAMARGO",
       "ballotName": "JAQUELINE ALMEIDA CAMARGO",
       "ballotNumber": "800",
@@ -4621,7 +4623,7 @@
       "uf": "SC"
     },
     {
-      "id": "5a29151b-1b74-46f5-a3a5-c57625dddf62",
+      "id": "70301e57-3fb9-4ff0-9dd6-3a06c5a38e61",
       "fullName": "TATIANE PASDIORA",
       "ballotName": "PROFESSORA TATY",
       "ballotNumber": "16",
@@ -4631,7 +4633,7 @@
       "uf": "SC"
     },
     {
-      "id": "5409799e-2d78-4c20-aac0-56454facd308",
+      "id": "3758cc73-000d-491a-9c25-25bf6da83830",
       "fullName": "ADRIANO BORNSCHEIN SILVA",
       "ballotName": "ADRIANO SILVA",
       "ballotNumber": "22",
@@ -4641,7 +4643,7 @@
       "uf": "SC"
     },
     {
-      "id": "6c1ea0e4-6c70-4efe-92ac-34222f6bad0a",
+      "id": "0557ef9f-9fc3-490a-a189-9fdabe5717f1",
       "fullName": "ADRIANA FARIAS PEREIRA",
       "ballotName": "ADRIANA",
       "ballotNumber": "160",
@@ -4651,7 +4653,7 @@
       "uf": "SC"
     },
     {
-      "id": "a995d562-1d7d-4903-8d1c-517c8cd14b13",
+      "id": "ee7a0fe3-65ba-4f1f-98fa-fc6a62b89192",
       "fullName": "INAJARA RODRIGUES DOS SANTOS",
       "ballotName": "INAJARA RODRIGUES",
       "ballotNumber": "15180",
@@ -4661,7 +4663,7 @@
       "uf": "SC"
     },
     {
-      "id": "de3a09ac-43a9-436a-a71a-b1ffa5eb6ab5",
+      "id": "dae0c5ee-5a28-4a3b-8a9e-da8dbe2a6bf0",
       "fullName": "MONICA SILVA",
       "ballotName": "MONICA BORGES",
       "ballotNumber": "15111",
@@ -4671,7 +4673,7 @@
       "uf": "SC"
     },
     {
-      "id": "6b9cbdde-1a4d-41b4-a689-e8b5f539b832",
+      "id": "a49ecf14-81ee-4302-b22c-c0138c1a1d07",
       "fullName": "JOSIANE FREITAS NETO MENESTRINA",
       "ballotName": "JOSI MENESTRINA",
       "ballotNumber": "15844",
@@ -4681,7 +4683,7 @@
       "uf": "SC"
     },
     {
-      "id": "6e0f83e9-9e89-45b7-b8e9-7d3ea8d35afb",
+      "id": "f58866a8-7478-4671-87ca-d8d78b7e6f0d",
       "fullName": "VITOR ROLLIN PRUDÊNCIO",
       "ballotName": "PROFESSOR VITOR XUXA",
       "ballotNumber": "13000",
@@ -4691,7 +4693,7 @@
       "uf": "SC"
     },
     {
-      "id": "f31a1489-0762-4117-9beb-bfda57dfa9ee",
+      "id": "e7eb7d54-3c02-48b5-a215-64868ef9e574",
       "fullName": "LARISSA STEPHANIE PEREIRA",
       "ballotName": "LARISSA STEPHANIE",
       "ballotNumber": "65180",
@@ -4701,7 +4703,7 @@
       "uf": "SC"
     },
     {
-      "id": "0597c233-c266-4f45-ada2-f57c431b6f44",
+      "id": "bb4077d7-1ce5-43e8-a9e5-78f535c72212",
       "fullName": "LINDOMAR VIANNA NOGUEIRA",
       "ballotName": "LINNO VIANNA",
       "ballotNumber": "13131",
@@ -4711,7 +4713,7 @@
       "uf": "SC"
     },
     {
-      "id": "edc8b1e4-e03f-487d-8536-9accbfb691df",
+      "id": "b7c3043f-7c37-40d4-9cbe-335e6544766c",
       "fullName": "PAULINHO DA SILVA",
       "ballotName": "PAULINHO DA SILVA",
       "ballotNumber": "65500",
@@ -4721,7 +4723,7 @@
       "uf": "SC"
     },
     {
-      "id": "223aefd0-7280-4f4c-86f1-ca23ea2a05df",
+      "id": "a50b998a-df4b-42db-bde9-73c9f2cee8ee",
       "fullName": "ARLINDO ROCHA",
       "ballotName": "ARLINDO ROCHA",
       "ballotNumber": "13013",
@@ -4731,7 +4733,7 @@
       "uf": "SC"
     },
     {
-      "id": "d6553896-4931-4a91-95a2-a400be696008",
+      "id": "d11d03e7-f54f-4a7b-9e7b-a85e24788f5b",
       "fullName": "MILTON RANGEL CONSTANTI",
       "ballotName": "TOM DA BARRA PCD",
       "ballotNumber": "13613",
@@ -4741,7 +4743,7 @@
       "uf": "SC"
     },
     {
-      "id": "963ed11b-ff60-4af4-ab34-10269c86861f",
+      "id": "7caceb4f-348a-4950-a06d-b413ab8bf760",
       "fullName": "LUCIANE MARIA CARMINATTI",
       "ballotName": "LUCIANE CARMINATTI",
       "ballotNumber": "13601",
@@ -4751,7 +4753,7 @@
       "uf": "SC"
     },
     {
-      "id": "6fbace7e-c683-4fac-8e59-5aeaa978f91d",
+      "id": "029c9891-34d6-419e-bff6-2fbf506779f1",
       "fullName": "NEODI SARETTA",
       "ballotName": "NEODI SARETTA",
       "ballotNumber": "13120",
@@ -4761,7 +4763,7 @@
       "uf": "SC"
     },
     {
-      "id": "590307f5-6ea8-4fba-a920-43949d82a603",
+      "id": "089ca5d7-6af2-4478-b07f-bd001c20a57b",
       "fullName": "ALESSANDRA DA ROSA PAVELSKI PAOLAZZI",
       "ballotName": "ALE PAOLAZZI",
       "ballotNumber": "44789",
@@ -4771,7 +4773,7 @@
       "uf": "SC"
     },
     {
-      "id": "e97f36a9-46eb-4200-8a41-0196b5ecb495",
+      "id": "07def817-7d7c-4e45-ba53-c7bf9450a474",
       "fullName": "PRISCILA DAL BOSCO",
       "ballotName": "PRISCILA DAL BOSCO",
       "ballotNumber": "11233",
@@ -4781,7 +4783,7 @@
       "uf": "SC"
     },
     {
-      "id": "4312266f-8eef-41f0-9adf-6fbe80a0e1c9",
+      "id": "c2445ed4-57f3-4097-878b-6cb5102aa8d2",
       "fullName": "JACIARA DI SANTO SANTOS",
       "ballotName": "JACIARA DI SANTO",
       "ballotNumber": "44055",
@@ -4791,7 +4793,7 @@
       "uf": "SC"
     },
     {
-      "id": "c7799994-091f-4992-be3b-0fbd1bde9d40",
+      "id": "27b98460-05db-45de-a936-33bad618f2b1",
       "fullName": "CRISANIA DANTAS BRILHANTE",
       "ballotName": "CRIS BRILHANTE",
       "ballotNumber": "11011",
@@ -4801,7 +4803,7 @@
       "uf": "SC"
     },
     {
-      "id": "203ca179-7e84-4e73-a500-02dbdb45d00f",
+      "id": "87ca1365-4d16-444c-ba3c-94668a20f92a",
       "fullName": "PAULO RICARDO DRUMM",
       "ballotName": "PAULO DRUMM",
       "ballotNumber": "44111",
@@ -4811,7 +4813,7 @@
       "uf": "SC"
     },
     {
-      "id": "dfdf508a-95d2-44f8-ad08-30bc6d701c37",
+      "id": "29092ece-691f-43ba-8da3-9d74de30fa58",
       "fullName": "JOSÉ NAPOLEÃO BONAPARTE MAIA RODRIGUES",
       "ballotName": "PASTOR NAPOLEÃO BONAPARTE",
       "ballotNumber": "44777",
@@ -4821,7 +4823,7 @@
       "uf": "SC"
     },
     {
-      "id": "db48cb71-d1a6-452d-bd89-4d65aec3bd11",
+      "id": "fcf453e1-9de8-45d5-9aec-dfe962a72a12",
       "fullName": "ADEMIR LIMA DOS ANJOS",
       "ballotName": "ADEMIR LIMA",
       "ballotNumber": "14500",
@@ -4831,7 +4833,7 @@
       "uf": "SC"
     },
     {
-      "id": "d271bd02-c634-43dd-aadc-c709e8646295",
+      "id": "aa94c282-c4b2-43ae-8d58-1b2ad558afda",
       "fullName": "EVALDO JOÃO JUNCKES",
       "ballotName": "PUPO JUNCKES",
       "ballotNumber": "12280",
@@ -4841,7 +4843,7 @@
       "uf": "SC"
     },
     {
-      "id": "633dd5e8-50cd-4fd9-bcfe-a903e0f0fa98",
+      "id": "c22678ae-7c86-428c-92e3-729f81303582",
       "fullName": "HILDA CAROLINA DEOLA",
       "ballotName": "HILDA DEOLA",
       "ballotNumber": "12000",
@@ -4851,7 +4853,7 @@
       "uf": "SC"
     },
     {
-      "id": "fdd1b789-6073-42f3-ac9f-c3a78e166d4a",
+      "id": "cebd3001-3867-4e86-b4fb-83be91a0b13c",
       "fullName": "ROSENVALDO DA SILVA JUNIOR",
       "ballotName": "ROSENVALDO JUNIOR",
       "ballotNumber": "12789",
@@ -4861,7 +4863,7 @@
       "uf": "SC"
     },
     {
-      "id": "9a0e6ffa-37b9-47ab-8d0c-a8f004fa8eaa",
+      "id": "6eb4c838-cc10-4ee0-9aaa-08a64c079291",
       "fullName": "FLAVIA MARIS MULLER RIBAS",
       "ballotName": "FLÁVIA RIBAS",
       "ballotNumber": "22211",
@@ -4871,7 +4873,7 @@
       "uf": "SC"
     },
     {
-      "id": "f2809295-a10d-4657-9e24-20d3a124cfe5",
+      "id": "d2e72cf2-f117-48b5-94ec-54a66fcb8399",
       "fullName": "CARLOS HUMBERTO METZNER SILVA",
       "ballotName": "CARLOS HUMBERTO",
       "ballotNumber": "22444",
@@ -4881,7 +4883,7 @@
       "uf": "SC"
     },
     {
-      "id": "ca90aa53-a2cc-4818-8e28-11ca0e1b701e",
+      "id": "46cd5fb2-5dc5-45e6-855a-5b968cd44cd8",
       "fullName": "EVERALDO DI BERTI",
       "ballotName": "EVERALDO DI BERTI",
       "ballotNumber": "22007",
@@ -4891,7 +4893,7 @@
       "uf": "SC"
     },
     {
-      "id": "3b6c2621-f47d-486f-b0f3-0752206dcd4f",
+      "id": "19abb024-47af-4074-ab17-74c3c09442c3",
       "fullName": "ADRIANA CORREA",
       "ballotName": "ADRIANINHA DA SAÚDE",
       "ballotNumber": "22192",
@@ -4901,7 +4903,7 @@
       "uf": "SC"
     },
     {
-      "id": "65b7ecae-d6df-426f-8583-47970986fcc4",
+      "id": "a84b6028-62d6-4c6f-a36f-53f73a702723",
       "fullName": "MARIO HILDEBRANDT",
       "ballotName": "MÁRIO HILDEBRANDT",
       "ballotNumber": "22199",
@@ -4911,7 +4913,7 @@
       "uf": "SC"
     },
     {
-      "id": "9393ae7f-d2f7-4199-a362-f8891feff27b",
+      "id": "71afdb0a-6609-4a94-95f6-d78a444216d4",
       "fullName": "RENATO CRISTOPHER DOS SANTOS",
       "ballotName": "PROF. RENATO",
       "ballotNumber": "20321",
@@ -4921,7 +4923,7 @@
       "uf": "SC"
     },
     {
-      "id": "c525ca3e-56c7-4a2e-b9a3-c8849884b9fe",
+      "id": "876f8e06-b9ad-42b6-ac2c-cbbe576f585c",
       "fullName": "MARTINA DOMINGUES CHIARADIA",
       "ballotName": "MARTINA DOMINGUES",
       "ballotNumber": "20444",
@@ -4931,7 +4933,7 @@
       "uf": "SC"
     },
     {
-      "id": "4c8bc046-b6f7-430a-a2d9-b8964851f63c",
+      "id": "cd834974-d984-4483-b486-ede485e54e8d",
       "fullName": "FABIO MURILO BOTELHO",
       "ballotName": "FABIO BOTELHO",
       "ballotNumber": "20020",
@@ -4941,7 +4943,7 @@
       "uf": "SC"
     },
     {
-      "id": "2ea5c6d5-f8e8-4ecd-9026-3aa7efc71125",
+      "id": "e5b5edb1-ab31-4e21-bf86-d368946ccc3b",
       "fullName": "EDISON PIMENTEL MACIEL",
       "ballotName": "PIMENTEL",
       "ballotNumber": "36007",
@@ -4951,7 +4953,7 @@
       "uf": "SC"
     },
     {
-      "id": "6fb6bc5b-d392-4f24-aebf-1b9599d83432",
+      "id": "00890635-52a2-4f76-b565-67ceda31fa5c",
       "fullName": "SHEYLA CRISTINA CHAVES",
       "ballotName": "SHEYLA CHAVES",
       "ballotNumber": "55155",
@@ -4961,7 +4963,7 @@
       "uf": "SC"
     },
     {
-      "id": "bfbe3a04-8684-4d01-8f58-10a6dd9d049e",
+      "id": "6ee32386-c236-4bf7-a8e6-952e6d17e4af",
       "fullName": "ROBERTO KUERTEN MARCELINO",
       "ballotName": "BETO KUERTEN MARCELINO",
       "ballotNumber": "55789",
@@ -4971,7 +4973,7 @@
       "uf": "SC"
     },
     {
-      "id": "a58d9748-c227-4388-b0f4-a356ae8b0d89",
+      "id": "5cb8fc92-7f20-4671-b52d-b15922d5d729",
       "fullName": "MOZARA CARVALHO SCHADECK",
       "ballotName": "MOZARA SCHADECK",
       "ballotNumber": "55500",
@@ -4981,7 +4983,7 @@
       "uf": "SC"
     },
     {
-      "id": "2a4188d3-c508-4296-b360-9b67576aac9e",
+      "id": "9a7c4c79-e38f-4f9f-97af-e7234b876b2e",
       "fullName": "VITÓRIA PEDRONI",
       "ballotName": "VIVI DO JUNTOS",
       "ballotNumber": "50999",
@@ -4991,7 +4993,7 @@
       "uf": "SC"
     },
     {
-      "id": "012cb987-5a26-4944-a948-79d1cf3b2421",
+      "id": "67dafb88-f952-4e6f-81cf-fa96855cfc05",
       "fullName": "FÁBIO SILVEIRA DE OLIVEIRA",
       "ballotName": "FÁBIO DE OLIVEIRA",
       "ballotNumber": "50369",
@@ -5001,7 +5003,7 @@
       "uf": "SC"
     },
     {
-      "id": "b486b23f-44db-43bf-abc6-14e2c2e41fff",
+      "id": "68c9c070-d3dc-49d7-882d-6e4757d792c2",
       "fullName": "WILSON JUNIOR CIDRÃO",
       "ballotName": "WILSON CIDRÃO",
       "ballotNumber": "30022",
@@ -5011,7 +5013,7 @@
       "uf": "SC"
     },
     {
-      "id": "b2a435c9-d535-4d0f-9cbf-8d27f4677de4",
+      "id": "6141d795-4f22-48b5-be46-04db170e0a1d",
       "fullName": "LUCIANO PEREIRA",
       "ballotName": "LUCIANO PEREIRA",
       "ballotNumber": "30030",
@@ -5021,7 +5023,7 @@
       "uf": "SC"
     },
     {
-      "id": "ad67f313-ab66-4773-9ec3-d615d02adbf9",
+      "id": "cd6ee2cd-fef7-4d6c-bfba-cdd9c3523f5e",
       "fullName": "MARIA APARECIDA TELLES DE BARROS",
       "ballotName": "MARIA BARROS",
       "ballotNumber": "30128",
@@ -5031,7 +5033,7 @@
       "uf": "SC"
     },
     {
-      "id": "0dce6a0a-5eb3-4362-ada4-4f7cb1e5c657",
+      "id": "dcda98fa-f21b-48ac-8a22-587b6e5a67c7",
       "fullName": "LUCAS JEAN SLONCZEWSKI",
       "ballotName": "LUCAS JEAN",
       "ballotNumber": "30700",
@@ -5041,7 +5043,7 @@
       "uf": "SC"
     },
     {
-      "id": "1c799709-f6b4-4718-b625-f30cc05a4330",
+      "id": "00520d7e-0fae-41be-90dd-fbd569eff0fe",
       "fullName": "RICARDO GIANESINI",
       "ballotName": "RICK ZANATA",
       "ballotNumber": "30222",
@@ -5051,7 +5053,7 @@
       "uf": "SC"
     },
     {
-      "id": "053ab963-5cd7-4c0f-b13d-5869b1c845eb",
+      "id": "1b3bbfb1-ae49-4208-985d-36982a1bc866",
       "fullName": "MARIA LUIZA FERREIRA DE OLIVEIRA",
       "ballotName": "MALU",
       "ballotNumber": "77002",
@@ -5061,7 +5063,7 @@
       "uf": "SC"
     },
     {
-      "id": "10d00c84-d9b3-4fa3-a9d1-bee42632ef54",
+      "id": "80748d4a-4c3f-4ba4-9317-e166cffedfb7",
       "fullName": "JULIANO DA SILVA MARTINS",
       "ballotName": "JULIANO MARTINS",
       "ballotNumber": "25022",
@@ -5071,7 +5073,7 @@
       "uf": "SC"
     },
     {
-      "id": "9d7516e9-27c5-4e7c-a450-53400ec41b0a",
+      "id": "de859a06-9a1c-46c0-8521-ac92d9118dbf",
       "fullName": "ROSINHA NICHELATTI MACHADO",
       "ballotName": "ROSINHA PELO POVO",
       "ballotNumber": "25549",
@@ -5081,7 +5083,7 @@
       "uf": "SC"
     },
     {
-      "id": "2d0fde61-3feb-469d-98ef-9f967a2079c0",
+      "id": "f7b883d6-f2b6-40dc-a835-cd664f405c20",
       "fullName": "EDINELSON MIRANDA",
       "ballotName": "MIRANDA",
       "ballotNumber": "25888",
@@ -5091,7 +5093,7 @@
       "uf": "SC"
     },
     {
-      "id": "d62971ff-1278-4fce-a31b-01c8d6935bbf",
+      "id": "490f6415-704e-4f56-841e-e6152486645b",
       "fullName": "LUCAS FELIPE MELO NEVES",
       "ballotName": "LUCAS NEVES",
       "ballotNumber": "10282",
@@ -5101,7 +5103,7 @@
       "uf": "SC"
     },
     {
-      "id": "6205b157-8efc-4451-8d8b-6b5837e72c62",
+      "id": "bcfa26d3-0848-4a08-9eea-54662907fa28",
       "fullName": "SANDRA MACHADO DE FIGUEIREDO",
       "ballotName": "DRA. SANDRA",
       "ballotNumber": "2002",
@@ -5111,7 +5113,7 @@
       "uf": "SC"
     },
     {
-      "id": "0531c2ed-6de7-4c18-b00d-01fa60555298",
+      "id": "dff4f9f1-fcfd-4a41-8aee-e260d29f8105",
       "fullName": "AILTON DE SOUZA",
       "ballotName": "ITO DE SOUZA",
       "ballotNumber": "2055",
@@ -5121,7 +5123,7 @@
       "uf": "SC"
     },
     {
-      "id": "19875d92-ae6e-4443-95bb-97f93f06422c",
+      "id": "85641d12-ddaa-4809-97ed-4d9dc327e656",
       "fullName": "RICARDO COSTA FRANCO DE CAMARGO",
       "ballotName": "RICARDO GANEM",
       "ballotNumber": "2010",
@@ -5131,7 +5133,7 @@
       "uf": "SC"
     },
     {
-      "id": "e12cad4e-930a-48ff-8c4f-9725ca974cba",
+      "id": "ce02f14a-0919-45db-bbaf-31dc60c29dcf",
       "fullName": "VAGNER BRAGA TEBALDE",
       "ballotName": "VAGNÃO DO TÊXTIL",
       "ballotNumber": "2526",
@@ -5141,7 +5143,7 @@
       "uf": "SC"
     },
     {
-      "id": "244c074f-76ee-4c18-b673-681c6d157692",
+      "id": "1ea89e1f-3d66-446d-a6e9-bdc57a00763d",
       "fullName": "LUCAS WILSON GOTARDO",
       "ballotName": "LUCAS GOTARDO",
       "ballotNumber": "3088",
@@ -5151,7 +5153,7 @@
       "uf": "SC"
     },
     {
-      "id": "e937b8b4-08a4-40a4-a584-e8e09363b553",
+      "id": "360ce3fd-ea42-47cb-92ea-628311f5fdd8",
       "fullName": "NANDJA SCHIRLEI DA ROCHA",
       "ballotName": "NANDJA XOKLENG",
       "ballotNumber": "5040",
@@ -5161,7 +5163,7 @@
       "uf": "SC"
     },
     {
-      "id": "5603bdb7-8710-4c69-b8ac-4f51728ce862",
+      "id": "790d54da-76b3-4969-811f-6355916ad15a",
       "fullName": "LUCIANA LOPES FERREIRA",
       "ballotName": "LUCIANA LOPES",
       "ballotNumber": "2711",
@@ -5171,7 +5173,7 @@
       "uf": "SC"
     },
     {
-      "id": "8ec81ce9-128a-4037-8772-49778d2dbe0e",
+      "id": "9cf48c29-c228-4a0d-8489-40eb01b515ca",
       "fullName": "CLAUDIOMIR CASTILHO RAMOS",
       "ballotName": "CLAUDIOMIR CASTILHO RAMOS",
       "ballotNumber": "2739",
@@ -5181,7 +5183,7 @@
       "uf": "SC"
     },
     {
-      "id": "4aa92e96-55c3-477a-aa0f-79c021f54629",
+      "id": "ed4aa746-a832-4a0e-a08a-900503604854",
       "fullName": "JOÃO NATANAEL DORNELLES DA FONTOURA",
       "ballotName": "JOÃO FONTOURA",
       "ballotNumber": "2700",
@@ -5191,7 +5193,7 @@
       "uf": "SC"
     },
     {
-      "id": "fa565d8c-d924-4cf8-a3cb-162c3ba90be1",
+      "id": "9dae2d20-b447-40c1-a8fe-c3e7de7d17d0",
       "fullName": "SERGIO DE GIACOMETTI",
       "ballotName": "SERGIO DA FARMACIA",
       "ballotNumber": "2722",
@@ -5201,7 +5203,7 @@
       "uf": "SC"
     },
     {
-      "id": "84ad5089-d774-4451-b6f8-5f6bb13f1d14",
+      "id": "26dc08a2-dfe5-4a14-826f-a818b6867c37",
       "fullName": "ZILANE NUNES DE SOUZA FERNANDES",
       "ballotName": "ZILANE NUNES",
       "ballotNumber": "1023",
@@ -5211,7 +5213,7 @@
       "uf": "SC"
     },
     {
-      "id": "43269081-fd9c-465b-a22c-f3a89d776ffc",
+      "id": "9aff0754-c01e-40d6-8ca5-d111ca3671b9",
       "fullName": "VERA DO NASCIMENTO PINHEIRO GONÇALVES",
       "ballotName": "VERA PINHEIRO",
       "ballotNumber": "1010",
@@ -5221,7 +5223,7 @@
       "uf": "SC"
     },
     {
-      "id": "139ca67d-8596-4eb1-b7db-34b983a02881",
+      "id": "ecabdc18-feb0-47c2-b051-d6fd36faf7c0",
       "fullName": "MARIA JOSE PAULO DA ROSA",
       "ballotName": "MARIA JOSE",
       "ballotNumber": "1550",
@@ -5231,7 +5233,7 @@
       "uf": "SC"
     },
     {
-      "id": "083cafbf-8074-4f64-9317-7613025c6307",
+      "id": "6d783f74-dd01-4525-a260-f78c1231bc55",
       "fullName": "ALAN ALVES MOREIRA",
       "ballotName": ".ALAN ALVES MOREIRA",
       "ballotNumber": "4033",
@@ -5241,7 +5243,7 @@
       "uf": "SC"
     },
     {
-      "id": "dc40ad9c-60c8-4127-a12d-f99047e06eef",
+      "id": "e7b0ff1f-6abe-465b-b001-004f4c82c22d",
       "fullName": "ARTUR DE FARIAS VIEIRA",
       "ballotName": "TUCO FARIAS",
       "ballotNumber": "1415",
@@ -5251,7 +5253,7 @@
       "uf": "SC"
     },
     {
-      "id": "0e2e253e-3d89-42d4-936c-f827a4f97899",
+      "id": "d178424e-92f8-417c-b0e4-4601112860ed",
       "fullName": "VANESSA WITIUK FERREIRA",
       "ballotName": "VANESSA WITIUK DA CAUSA ANIMAL",
       "ballotNumber": "5504",
@@ -5261,7 +5263,7 @@
       "uf": "SC"
     },
     {
-      "id": "c2a56f72-3698-40c0-ba82-d3d30a61598b",
+      "id": "98320357-c245-444b-9d08-4f0528bebb6e",
       "fullName": "HORTENCIA SALETT MULLER TIERLING",
       "ballotName": "HORTÊNCIA TIERLING",
       "ballotNumber": "4477",
@@ -5271,7 +5273,7 @@
       "uf": "SC"
     },
     {
-      "id": "cdb34200-5f4d-4aa1-961f-5b6f95e9a16f",
+      "id": "0882f27a-f798-4f55-8894-8fa2cdea640b",
       "fullName": "JANE STEFENN",
       "ballotName": "JANE STEFFEN",
       "ballotNumber": "4400",
@@ -5281,7 +5283,7 @@
       "uf": "SC"
     },
     {
-      "id": "254e3f3e-a134-4399-9926-04393be4b6f0",
+      "id": "d297b02d-b84c-44b2-a1c5-02d8116ea091",
       "fullName": "MARCUS ALEXANDRE SODRE",
       "ballotName": "PROFESSOR MARCUS SODRÉ",
       "ballotNumber": "16",
@@ -5291,7 +5293,7 @@
       "uf": "SC"
     },
     {
-      "id": "c2482163-a046-4802-9bf5-c9c687de9de9",
+      "id": "1ccd5430-647f-4b94-9ab6-48a161d3add7",
       "fullName": "VOLNEI WEBER",
       "ballotName": "VOLNEI WEBER",
       "ballotNumber": "111",
@@ -5301,7 +5303,7 @@
       "uf": "SC"
     },
     {
-      "id": "d911166f-18e5-472d-9467-502c525e1844",
+      "id": "728d4a54-8860-4166-ae42-9eeb12616368",
       "fullName": "CAMILA GUIMARÃES MOREIRA ZIMMER",
       "ballotName": "CAMILA ZIMMER",
       "ballotNumber": "250",
@@ -5311,7 +5313,7 @@
       "uf": "SC"
     },
     {
-      "id": "3412f024-146d-43e8-a1bb-c9994c8d3a46",
+      "id": "226dca70-6941-4474-94a3-8fb678e8d4f8",
       "fullName": "ELAINE CRISTINA HUBER",
       "ballotName": "ELAINE BERGER",
       "ballotNumber": "133",
@@ -5321,7 +5323,7 @@
       "uf": "SC"
     },
     {
-      "id": "45d700c6-3c9f-49ea-a559-460f620f1465",
+      "id": "bd8d29da-846d-48f9-98b7-024540b2e55b",
       "fullName": "CARLOS ALBERTO SOUZA BORDIN",
       "ballotName": "CARLOS BORDIN",
       "ballotNumber": "25",
@@ -5331,7 +5333,7 @@
       "uf": "SC"
     },
     {
-      "id": "3cb8ed48-c028-4056-96e4-995b82fbd05c",
+      "id": "b75fbb9f-0013-4809-b01f-0a58435f5648",
       "fullName": "DIEGO SANTOS VIEIRA",
       "ballotName": "DIEGO VIEIRA",
       "ballotNumber": "144",
@@ -5341,7 +5343,7 @@
       "uf": "SC"
     },
     {
-      "id": "e5f7b1cb-9cdc-4e4e-bf99-43735c92a1dc",
+      "id": "76303f92-7206-42ae-bce9-6ba6dc050f45",
       "fullName": "APARECIDA DA SILVA",
       "ballotName": "CIDA DA SILVA",
       "ballotNumber": "500",
@@ -5351,7 +5353,7 @@
       "uf": "SC"
     },
     {
-      "id": "7404a13a-6cbd-4133-9ea2-69498ee63cde",
+      "id": "af19f9f5-1ff7-4499-9e9c-184e8fe6d883",
       "fullName": "CAROLINE SANT ANNA",
       "ballotName": "CAROL",
       "ballotNumber": "290",
@@ -5361,7 +5363,7 @@
       "uf": "SC"
     },
     {
-      "id": "2d5a5b92-d1c8-403a-bf1e-a0f1f8e2b8d5",
+      "id": "4dd562a6-b4fa-43c5-9d65-9dc1b5be3757",
       "fullName": "AFRANIO TADEU BOPPRE",
       "ballotName": "AFRÂNIO BOPPRÉ",
       "ballotNumber": "500",
@@ -5371,7 +5373,7 @@
       "uf": "SC"
     },
     {
-      "id": "7e386b48-5acf-4e02-99a1-7df947fe1682",
+      "id": "0c4633ed-a5f1-48b1-be86-a9265b57142d",
       "fullName": "MAURO DE NADAL",
       "ballotName": "MAURO DE NADAL",
       "ballotNumber": "15220",
@@ -5381,7 +5383,7 @@
       "uf": "SC"
     },
     {
-      "id": "a55571f3-9da5-4a33-baa5-506f3ab72b29",
+      "id": "48f55798-ba50-4975-b512-e4354d86b2e3",
       "fullName": "MARCOS RAFAEL PIACENTINI BOTH",
       "ballotName": "MARCOS BOTH",
       "ballotNumber": "15115",
@@ -5391,7 +5393,7 @@
       "uf": "SC"
     },
     {
-      "id": "81d1c5ed-7ebd-48e4-8b9c-f8e29f3a3629",
+      "id": "7ec3f12c-661c-4a4c-b034-5609a1bc0a8e",
       "fullName": "VILMAR ASTROGILDO TUTA DE SOUZA",
       "ballotName": "TUTA",
       "ballotNumber": "15015",
@@ -5401,7 +5403,7 @@
       "uf": "SC"
     },
     {
-      "id": "8afd64b8-ece5-4780-91cc-34a158aef007",
+      "id": "80c9e178-d696-41e9-b18f-c53475218d0e",
       "fullName": "BEATRIZ DA SILVA VARGAS",
       "ballotName": "BIA VARGAS",
       "ballotNumber": "13620",
@@ -5411,7 +5413,7 @@
       "uf": "SC"
     },
     {
-      "id": "acd0c12d-3ed8-4bc9-892c-cf931d23744d",
+      "id": "f9e8dd87-0757-4d8a-8c63-d885aa879ae4",
       "fullName": "JUMERI ZANETTI",
       "ballotName": "JUMERI ZANETTI",
       "ballotNumber": "13044",
@@ -5421,7 +5423,7 @@
       "uf": "SC"
     },
     {
-      "id": "94d0ee28-d2d4-43e0-87aa-004e7e7b7761",
+      "id": "56122bc6-03ce-41a6-926d-6fd4763007c3",
       "fullName": "GISLAINE CARDOSO DURSKI",
       "ballotName": "GISLAINE DURSKI",
       "ballotNumber": "13113",
@@ -5431,7 +5433,7 @@
       "uf": "SC"
     },
     {
-      "id": "9aa0c800-ce3e-424a-b8ad-cad916407e94",
+      "id": "76324e1a-75d7-4c9c-bbdb-d8df204cf6d5",
       "fullName": "RAFAEL DE LIMA OECHSLER",
       "ballotName": "RAFAEL LIMA",
       "ballotNumber": "13777",
@@ -5441,7 +5443,7 @@
       "uf": "SC"
     },
     {
-      "id": "d14133e9-09c3-47b3-b18a-91fcc8749838",
+      "id": "b736ea35-d7e9-4a51-b0a2-5d9109b084af",
       "fullName": "RODRIGO PREIS",
       "ballotName": "RODRIGO PREIS",
       "ballotNumber": "13470",
@@ -5451,7 +5453,7 @@
       "uf": "SC"
     },
     {
-      "id": "a18825d8-51c9-4f90-9524-362b4d0a5a1c",
+      "id": "406c3dd2-80eb-49d7-9285-32763b12e5a2",
       "fullName": "JOÃO PAULO TAVARES BASTOS GAMA",
       "ballotName": "JOÃO PAULO",
       "ballotNumber": "13200",
@@ -5461,7 +5463,7 @@
       "uf": "SC"
     },
     {
-      "id": "b8d9c6ed-3ac4-4ac7-8bcf-e993813551ef",
+      "id": "6d9a136f-bf50-4fdb-9c39-a689ada16e83",
       "fullName": "ADRIANA FERNANDA SAVI FERNANDES",
       "ballotName": "ADRI",
       "ballotNumber": "11999",
@@ -5471,7 +5473,7 @@
       "uf": "SC"
     },
     {
-      "id": "bd784be9-216f-44d0-8fa6-f817cef37edf",
+      "id": "839c76ac-f57f-4e76-8cff-7002986c3984",
       "fullName": "SANDRA COLAÇO FERREIRA SCHEFFER",
       "ballotName": "SANDRA SCHEFFER",
       "ballotNumber": "44122",
@@ -5481,7 +5483,7 @@
       "uf": "SC"
     },
     {
-      "id": "eb9f7320-58cd-4cf1-aff4-f76d62a438ab",
+      "id": "6e070e62-bbf2-47ca-b852-1e638d75886b",
       "fullName": "MARCIO JOSE GONCALVES",
       "ballotName": "MARCIO DEDÉ",
       "ballotNumber": "44444",
@@ -5491,7 +5493,7 @@
       "uf": "SC"
     },
     {
-      "id": "50594837-dfc9-45a9-9391-0b056f47156d",
+      "id": "50d7eaf1-48ff-4f1b-bfcc-7f99e5610c2d",
       "fullName": "SILVERIA SOELI ZANCHI",
       "ballotName": "SILVÉRIA ZANCHI",
       "ballotNumber": "11622",
@@ -5501,7 +5503,7 @@
       "uf": "SC"
     },
     {
-      "id": "80c75a3c-340d-45c9-a8bc-0d4c8982583c",
+      "id": "8966a35e-5327-4c35-bb22-72d39266611c",
       "fullName": "CELSO MATTIOLO",
       "ballotName": "MATTIOLO",
       "ballotNumber": "11322",
@@ -5511,7 +5513,7 @@
       "uf": "SC"
     },
     {
-      "id": "b38e1311-63bb-4d57-bfc4-45fea050fb70",
+      "id": "3646424d-988a-4837-bc46-4de2b644eae0",
       "fullName": "FRANCIELE CRISTINA VILLANI",
       "ballotName": "FRAN VILLANI",
       "ballotNumber": "14007",
@@ -5521,7 +5523,7 @@
       "uf": "SC"
     },
     {
-      "id": "cccc9e3e-16b9-4688-bada-1cccb6cf2c06",
+      "id": "4d3a4602-9669-4755-9f58-abedbebbb882",
       "fullName": "MAURICIO DE ALMEIDA CORREA",
       "ballotName": "MAURICIO CORREA",
       "ballotNumber": "14077",
@@ -5531,7 +5533,7 @@
       "uf": "SC"
     },
     {
-      "id": "644e5ddf-323a-4ecb-bb9d-12277161a2c6",
+      "id": "a7e82184-aa81-4228-9f13-4088ed617a50",
       "fullName": "RITA DE CÁSSIA LANG",
       "ballotName": "RITA LANG",
       "ballotNumber": "12282",
@@ -5541,7 +5543,7 @@
       "uf": "SC"
     },
     {
-      "id": "deb52392-6316-4b7f-937f-87211ced22ec",
+      "id": "de42a2ad-e807-410f-8c57-15489b78b834",
       "fullName": "ANA MARIS DE LIZ",
       "ballotName": "ANA LIZ",
       "ballotNumber": "12777",
@@ -5551,7 +5553,7 @@
       "uf": "SC"
     },
     {
-      "id": "5b253fe1-fef9-4224-92b5-a1f0984e267d",
+      "id": "973cd630-5a8e-438e-ba8a-052643e928b6",
       "fullName": "JOSÉ CARLOS JANTSCH",
       "ballotName": "JOSÉ CARLOS",
       "ballotNumber": "12321",
@@ -5561,7 +5563,7 @@
       "uf": "SC"
     },
     {
-      "id": "2d4406ad-fcd5-42e4-950b-5c56e38e7257",
+      "id": "54eb8f22-fe79-4cda-b8cd-8e3718457c03",
       "fullName": "HANERON VICTOR MARCOS",
       "ballotName": "HANERON",
       "ballotNumber": "12200",
@@ -5571,7 +5573,7 @@
       "uf": "SC"
     },
     {
-      "id": "ad606237-2d46-4104-8d59-425302c49a24",
+      "id": "077b5f83-d74c-40a0-ab09-239bc0980393",
       "fullName": "MICHEL DA SILVA SCHLEMPER",
       "ballotName": "MICHEL",
       "ballotNumber": "22456",
@@ -5581,7 +5583,7 @@
       "uf": "SC"
     },
     {
-      "id": "80278499-ef08-4631-b475-9c87288a23da",
+      "id": "c6c22a2a-d69d-4b42-a20e-30817f13f459",
       "fullName": "BRUNI HUBNER",
       "ballotName": "PROFESSORA BRUNI",
       "ballotNumber": "22002",
@@ -5591,7 +5593,7 @@
       "uf": "SC"
     },
     {
-      "id": "06245a26-cc9a-42d5-bb14-f9646f705018",
+      "id": "6ad6e7a0-0e2f-41af-915e-695c692eb96b",
       "fullName": "BRUNO ANDRÉ DE SOUZA",
       "ballotName": "BRUNO SOUZA",
       "ballotNumber": "22722",
@@ -5601,7 +5603,7 @@
       "uf": "SC"
     },
     {
-      "id": "d6d8566d-0081-4526-9f40-83fbcfab6318",
+      "id": "dcfc9050-2c94-474c-98e7-d272e2526cb8",
       "fullName": "NILZA NILDA SIMAS",
       "ballotName": "NILZA SIMAS",
       "ballotNumber": "22777",
@@ -5611,7 +5613,7 @@
       "uf": "SC"
     },
     {
-      "id": "f0798289-becc-4c17-9fb2-ce683b4b65f2",
+      "id": "f8f186d3-dc67-48f2-a3e2-3296e26e999c",
       "fullName": "CAMILO NAZARENO PAGANI MARTINS",
       "ballotName": "CAMILO MARTINS",
       "ballotNumber": "22369",
@@ -5621,7 +5623,7 @@
       "uf": "SC"
     },
     {
-      "id": "9d474dbd-d28a-4c82-ad30-143b41b0cd6b",
+      "id": "b8bcfaad-887e-4dff-974f-d4ffd91f72de",
       "fullName": "EDILSON MASSOCCO",
       "ballotName": "MASSOCCO",
       "ballotNumber": "22150",
@@ -5631,7 +5633,7 @@
       "uf": "SC"
     },
     {
-      "id": "f565844a-cb40-4244-b755-4c671f23d7b0",
+      "id": "8bacfed5-4805-48b6-9907-418a0095f2ea",
       "fullName": "MARCOS AUGUSTO KURTZ",
       "ballotName": "MARQUINHO KURTZ",
       "ballotNumber": "20456",
@@ -5641,7 +5643,7 @@
       "uf": "SC"
     },
     {
-      "id": "b00caee7-eec5-4017-b3b5-423b46342ecf",
+      "id": "70670622-6b63-437d-8e3d-764bc1c327dc",
       "fullName": "RAQUEL DA SILVA AFONSO",
       "ballotName": "RAQUEL AFONSO",
       "ballotNumber": "20021",
@@ -5651,7 +5653,7 @@
       "uf": "SC"
     },
     {
-      "id": "b5c77259-4ba0-4717-9fcc-f64174ccc3a6",
+      "id": "934005fb-06bb-4f43-b58b-e7ed1913ee80",
       "fullName": "ANDERSON SANDMANN",
       "ballotName": "ANDERSON SANDMANN",
       "ballotNumber": "20888",
@@ -5661,7 +5663,7 @@
       "uf": "SC"
     },
     {
-      "id": "967ca480-2286-4a29-834c-5ee4d556db1d",
+      "id": "22304676-9598-4629-aba8-c6e8e499e3ac",
       "fullName": "VALDEMAR IGNACZUK",
       "ballotName": "RABUJA",
       "ballotNumber": "20470",
@@ -5671,7 +5673,7 @@
       "uf": "SC"
     },
     {
-      "id": "60a2d973-b004-4526-ac9f-ea5dee93301f",
+      "id": "c27524f9-545a-4b12-89ff-f40de7a033db",
       "fullName": "HENRIQUE TODESCHINI DA SILVA",
       "ballotName": "HENRIQUE TODESCHINI",
       "ballotNumber": "36777",
@@ -5681,7 +5683,7 @@
       "uf": "SC"
     },
     {
-      "id": "5aae557b-409d-4123-92c5-2cde0e5fca2a",
+      "id": "bff5d70b-21f2-41e0-8143-db0ae6358704",
       "fullName": "NEURI LUIZ MANTELLI",
       "ballotName": "NEURI MANTELLI",
       "ballotNumber": "55007",
@@ -5691,7 +5693,7 @@
       "uf": "SC"
     },
     {
-      "id": "8aaf881d-cba9-4a57-833b-6371d2134736",
+      "id": "ad941bb0-7203-4e13-8508-0a198be53ae1",
       "fullName": "ROGERIO LUCIANO PACHECO",
       "ballotName": "PACHECO",
       "ballotNumber": "55655",
@@ -5701,7 +5703,7 @@
       "uf": "SC"
     },
     {
-      "id": "57d01b57-2dce-4fd8-a1fe-00766a0a968c",
+      "id": "9bd75b69-6ef4-4c28-b872-4c25506e432e",
       "fullName": "MARIANA FURLAN SARTOR",
       "ballotName": "MARIANA SARTOR",
       "ballotNumber": "50100",
@@ -5711,7 +5713,7 @@
       "uf": "SC"
     },
     {
-      "id": "565ba6b6-2407-45f0-9e84-87d70a898012",
+      "id": "ec051a9c-cac3-4a54-98ae-1932f6f605dd",
       "fullName": "JOSE JULIO GUAHNON",
       "ballotName": "JOSÉ JÚLIO GUAHNON",
       "ballotNumber": "18800",
@@ -5721,7 +5723,7 @@
       "uf": "SC"
     },
     {
-      "id": "476e7af2-13c3-464b-825d-7b50b9535552",
+      "id": "83954ebf-8e38-43c2-a957-c1b306a0745f",
       "fullName": "EVERTON MEIRINHO DE OLIVEIRA",
       "ballotName": "MEIRINHO",
       "ballotNumber": "50456",
@@ -5731,7 +5733,7 @@
       "uf": "SC"
     },
     {
-      "id": "c1fccbe3-93c7-4547-9b18-13ad4ec91cc0",
+      "id": "7174c4ff-b9d9-4392-ab8f-c681f1e8c438",
       "fullName": "SIMONE MOREDO",
       "ballotName": "SIMONE MOREDO",
       "ballotNumber": "18018",
@@ -5741,7 +5743,7 @@
       "uf": "SC"
     },
     {
-      "id": "cd93e91f-ac3e-4518-8459-1f08dbd53e95",
+      "id": "a6914694-aa6a-4c29-990a-31f2e3caca11",
       "fullName": "ANDREW LEAL",
       "ballotName": "PROFESSOR ANDREW LEAL",
       "ballotNumber": "50321",
@@ -5751,7 +5753,7 @@
       "uf": "SC"
     },
     {
-      "id": "75a3c4e3-cfaf-47a9-8e09-8094bac88afa",
+      "id": "6e82b800-bf2a-426a-b10a-851fa321ee6d",
       "fullName": "CARLOS SILVA",
       "ballotName": "CARLOS SILVA",
       "ballotNumber": "50900",
@@ -5761,7 +5763,7 @@
       "uf": "SC"
     },
     {
-      "id": "36ed3023-2c8e-432e-b569-14f8e001e7e0",
+      "id": "2fed3aab-815f-4ea1-b77c-ed4e05760a18",
       "fullName": "CARLA DANIELLE CORRÊA",
       "ballotName": "CARLA CORRÊA",
       "ballotNumber": "30227",
@@ -5771,7 +5773,7 @@
       "uf": "SC"
     },
     {
-      "id": "b6a96e39-51fa-467f-8b82-2edc0304c056",
+      "id": "b3a0727c-b915-450a-9f12-cf4bdfd2a734",
       "fullName": "JULIO STRATE BOLFE",
       "ballotName": "JULIO BOLFE",
       "ballotNumber": "30021",
@@ -5781,7 +5783,7 @@
       "uf": "SC"
     },
     {
-      "id": "d1822e58-c20a-4e84-8de8-1bc6893ce5c3",
+      "id": "d6b4ac97-0712-4992-92a6-814098f1b62a",
       "fullName": "ALAN MARTINS DOS SANTOS",
       "ballotName": "BOMBEIRO ALAN MARTINS",
       "ballotNumber": "25193",
@@ -5791,7 +5793,7 @@
       "uf": "SC"
     },
     {
-      "id": "ccc67cf4-c092-410f-a96c-5dcc95859955",
+      "id": "2c3f9321-73d7-4e6d-a1c6-6af6bf7559b2",
       "fullName": "JOELMA CARDOSO",
       "ballotName": "JOELMA CARDOSO",
       "ballotNumber": "25079",
@@ -5801,7 +5803,7 @@
       "uf": "SC"
     },
     {
-      "id": "ab91f866-9fe7-4903-88e6-5907c4da1cdc",
+      "id": "59c29d1f-bea7-40f1-a036-d83443bae83c",
       "fullName": "PATRICIA DA SILVA SOBREDA",
       "ballotName": "PATRICIA SOBREDA",
       "ballotNumber": "45000",
@@ -5811,7 +5813,7 @@
       "uf": "SC"
     },
     {
-      "id": "947310dc-4d72-4357-a94b-9c0a49a3e45e",
+      "id": "cf9f5c07-f836-4b8f-952a-fea76671d976",
       "fullName": "BRUNO HORWATITSCH CUNHA",
       "ballotName": "BRUNO CUNHA",
       "ballotNumber": "23123",
@@ -5821,7 +5823,7 @@
       "uf": "SC"
     },
     {
-      "id": "2435b15a-b552-4251-bd7d-3b0e8d936823",
+      "id": "30816f52-38c5-4374-baf7-6d9076f79f30",
       "fullName": "PAULO SPENGLER",
       "ballotName": "PAULINHO",
       "ballotNumber": "45145",
@@ -5831,7 +5833,7 @@
       "uf": "SC"
     },
     {
-      "id": "d73e271b-82bd-4596-8795-919b043eb1d5",
+      "id": "7e6992e4-7668-4b48-a9de-389b39efb49b",
       "fullName": "ADELAR JOSÉ TOLFO",
       "ballotName": "TOLFO",
       "ballotNumber": "45345",
@@ -5841,7 +5843,7 @@
       "uf": "SC"
     },
     {
-      "id": "52fb8642-79f2-4f86-bcd5-3605b41db94a",
+      "id": "2321991a-3b84-46d6-9119-9ee33727270c",
       "fullName": "MICHELI DE LIMA",
       "ballotName": "MICHELI DE LIMA",
       "ballotNumber": "70000",
@@ -5851,7 +5853,7 @@
       "uf": "SC"
     },
     {
-      "id": "462be430-f8d9-4469-ba1e-86f4c53ff668",
+      "id": "11979d31-b68b-4089-9bca-eefafbebb22e",
       "fullName": "EDILBERTO DOS SANTOS",
       "ballotName": "ALEMÃO GOLEIRO",
       "ballotNumber": "70300",
@@ -5861,7 +5863,7 @@
       "uf": "SC"
     },
     {
-      "id": "3b7056fa-1209-4077-8adb-abc8e00ac471",
+      "id": "51a62ac5-4522-4499-aba1-1987e0741d13",
       "fullName": "JOSIAS BRANDEL JUNIOR",
       "ballotName": "BRANDEL JUNIOR",
       "ballotNumber": "10010",
@@ -5871,7 +5873,7 @@
       "uf": "SC"
     },
     {
-      "id": "a4e53386-443b-42d9-befc-7b30497e99af",
+      "id": "24d4661c-9cd8-4853-afcf-59dcea9f1bdf",
       "fullName": "JORGE ANTONIO LOPES OLIVEIRA",
       "ballotName": "DR. JORGE",
       "ballotNumber": "10210",
@@ -5881,7 +5883,7 @@
       "uf": "SC"
     },
     {
-      "id": "f59b7245-bda4-4195-9891-16d3e4dde717",
+      "id": "2eb0e48f-5b44-4942-9229-873d6ab22abd",
       "fullName": "ANA PAULA DA SILVA",
       "ballotName": "PAULINHA",
       "ballotNumber": "2020",
@@ -5891,7 +5893,7 @@
       "uf": "SC"
     },
     {
-      "id": "dcf224ed-5450-4f78-82d1-9c5bb3b8ea25",
+      "id": "55cc262f-3542-4d01-abf2-8824db3a1080",
       "fullName": "CRISTIANE MARTA LOUREIRO",
       "ballotName": "CRISTIANE LOUREIRO",
       "ballotNumber": "2040",
@@ -5901,7 +5903,7 @@
       "uf": "SC"
     },
     {
-      "id": "6c856129-dbbf-43b6-bc78-4494172ac818",
+      "id": "ab53ed36-926c-4c53-9f9e-ebde2463a5f5",
       "fullName": "ELAINE CRISTINA CASAS FLORIANO",
       "ballotName": "ELAINE CASAS",
       "ballotNumber": "2090",
@@ -5911,7 +5913,7 @@
       "uf": "SC"
     },
     {
-      "id": "9a4ec601-bfff-4193-b5b6-6b9177427553",
+      "id": "4c8ddc9e-faf6-4483-adef-6db34b5ea69b",
       "fullName": "AMANDA CARDOSO WENCESLAU",
       "ballotName": "AMANDA WENCESLAU",
       "ballotNumber": "8000",
@@ -5921,7 +5923,7 @@
       "uf": "SC"
     },
     {
-      "id": "89fc3c12-0133-4523-8ea6-10824b8254e0",
+      "id": "03b4f293-f034-4930-a3b8-5075c731e96c",
       "fullName": "MARIA ANGELITA BURGEL FRANKE",
       "ballotName": "ANGEL",
       "ballotNumber": "2577",
@@ -5931,7 +5933,7 @@
       "uf": "SC"
     },
     {
-      "id": "1914f7c5-2914-48d2-86e1-ca6b317f911d",
+      "id": "63e3398b-dc81-4b85-9339-3e2e19ca5b0f",
       "fullName": "SILVANA DA SILVA SILVANO",
       "ballotName": "ENGENHEIRA SILVANA SILVANO",
       "ballotNumber": "7712",
@@ -5941,7 +5943,7 @@
       "uf": "SC"
     },
     {
-      "id": "4b997eec-91ca-458c-b3d1-256a4708e45f",
+      "id": "fb23220b-75aa-40af-80cb-6df4bf46487e",
       "fullName": "THIAGO DE CASTRO MORETI",
       "ballotName": "THIAGO MORETI - PROF. TATUADO",
       "ballotNumber": "5001",
@@ -5951,7 +5953,7 @@
       "uf": "SC"
     },
     {
-      "id": "f0613986-63ac-46c5-ad0f-d4b1c07a414e",
+      "id": "218e077c-33f6-432f-9c02-6c8d75d6ee1b",
       "fullName": "MIRÊ SANCHEZ CHAGAS",
       "ballotName": "MIRÊ CHAGAS",
       "ballotNumber": "5075",
@@ -5961,7 +5963,7 @@
       "uf": "SC"
     },
     {
-      "id": "3beb882c-dd65-46fe-a2a8-6cc1c9a3ded1",
+      "id": "1c330825-e25c-4114-ab33-f447293c0c6c",
       "fullName": "TAIZE ZAGONEL",
       "ballotName": "TAIZE ZAGONEL",
       "ballotNumber": "2744",
@@ -5971,7 +5973,7 @@
       "uf": "SC"
     },
     {
-      "id": "99fdad60-5bb1-4457-b7f6-132bba224f3a",
+      "id": "543e84b2-1ad9-4a7e-bba1-c039bfdc7828",
       "fullName": "JACKSON SOARES DA SILVA",
       "ballotName": "JACKSON SOARES",
       "ballotNumber": "2789",
@@ -5981,7 +5983,7 @@
       "uf": "SC"
     },
     {
-      "id": "131d62ef-a84c-4ecb-8b22-f94a05f51b19",
+      "id": "d255f54a-8f37-4c3d-b42a-1ac69deaeae5",
       "fullName": "GEOVANIA DE SÁ",
       "ballotName": "GEOVANIA DE SÁ",
       "ballotNumber": "1077",
@@ -5991,7 +5993,7 @@
       "uf": "SC"
     },
     {
-      "id": "4381a84f-eca7-4975-838a-eb716e56c2fe",
+      "id": "bab31e60-c0f8-40f3-bdda-8a8360b35914",
       "fullName": "MARIA REGINA DE SOUZA SOAR",
       "ballotName": "MARIA REGINA DE SOUZA SOAR",
       "ballotNumber": "1020",
@@ -6001,7 +6003,7 @@
       "uf": "SC"
     },
     {
-      "id": "c75771cb-373e-4da4-b715-73bb78194cb7",
+      "id": "b7b0ec9c-3706-4ddd-aa8d-769f67d3cd7f",
       "fullName": "KARINNE TAVARES DOS SANTOS",
       "ballotName": "KARINNE TAVARES",
       "ballotNumber": "1300",
@@ -6011,7 +6013,7 @@
       "uf": "SC"
     },
     {
-      "id": "4ae2206d-e4dd-4dae-abc5-6a91501bb855",
+      "id": "84339ca0-51d1-43fd-8444-9ef270e8146e",
       "fullName": "ROBERTO LUIZ SALUM",
       "ballotName": "ROBERTO SALUM",
       "ballotNumber": "1522",
@@ -6021,7 +6023,7 @@
       "uf": "SC"
     },
     {
-      "id": "1c8393f0-a06a-4fb7-8ab3-57bed3b2e84f",
+      "id": "0cd43153-0454-4c9e-b50f-7f6ac0f90920",
       "fullName": "RAFAEL PEZENTI",
       "ballotName": "PEZENTI",
       "ballotNumber": "1510",
@@ -6031,7 +6033,7 @@
       "uf": "SC"
     },
     {
-      "id": "5187d0aa-cfc6-4a74-9a31-0d2a2912b847",
+      "id": "d26537df-cb98-4856-ad64-e5fba4667f25",
       "fullName": "DANUBIA MANARIN SANT ANNA",
       "ballotName": "DANI SANT ANNA",
       "ballotNumber": "1516",
@@ -6041,7 +6043,7 @@
       "uf": "SC"
     },
     {
-      "id": "6ed189f8-2f1f-4e71-9b86-d604ffcb4539",
+      "id": "3912eb79-3ffc-416b-b57c-6a2fdcff780a",
       "fullName": "RODRIGO COELHO",
       "ballotName": "RODRIGO COELHO",
       "ballotNumber": "1540",
@@ -6051,7 +6053,7 @@
       "uf": "SC"
     },
     {
-      "id": "f0ba32b3-c3cb-45ba-933e-bb274a8225c8",
+      "id": "78424d71-5684-4018-97f1-bc1d924066e6",
       "fullName": "TEODORO MARCELO ADAO",
       "ballotName": "TEODORO",
       "ballotNumber": "1551",
@@ -6061,7 +6063,7 @@
       "uf": "SC"
     },
     {
-      "id": "442ee64e-7412-43a4-addd-6a4afa53f6d8",
+      "id": "83a31342-7851-4f9f-a916-ee8ae75ed41b",
       "fullName": "RODRIGO MICHALSKI SIMÃO",
       "ballotName": "RODRIGO SIMÃO",
       "ballotNumber": "7017",
@@ -6071,7 +6073,7 @@
       "uf": "SC"
     },
     {
-      "id": "bcff2e49-d382-4227-b989-515a343f20d5",
+      "id": "e4f9e2b8-6d72-4e0d-9c6b-74b4107f6160",
       "fullName": "SERGIO FIORE DOS SANTOS MARINELLO",
       "ballotName": "SERGIO MARINELLO",
       "ballotNumber": "7010",
@@ -6081,7 +6083,7 @@
       "uf": "SC"
     },
     {
-      "id": "ddec940b-df37-43e3-a2ea-6c64e0dd6b3e",
+      "id": "56e9f906-b22a-4a8b-b5eb-be46a002ce69",
       "fullName": "FELIPE BARCELLOS MONTE RASO",
       "ballotName": "FELIPE BARCELLOS",
       "ballotNumber": "1414",
@@ -6091,7 +6093,7 @@
       "uf": "SC"
     },
     {
-      "id": "43304e98-eb91-4074-8de9-4c539f80d30b",
+      "id": "2dc3c2f8-4cc9-489d-982d-6918ef886fde",
       "fullName": "ANA BEATRIZ KOERICH",
       "ballotName": "ANA BEATRIZ KOERICH",
       "ballotNumber": "1404",
@@ -6101,7 +6103,7 @@
       "uf": "SC"
     },
     {
-      "id": "ebe1235a-3107-4590-9ef0-c618aadedb51",
+      "id": "1056dec3-dbfc-4a78-85a2-00107628bfa1",
       "fullName": "VAGNER VISOLI",
       "ballotName": "VAGNER VISOLI",
       "ballotNumber": "1410",
@@ -6111,7 +6113,7 @@
       "uf": "SC"
     },
     {
-      "id": "799b1edb-80ca-48fe-aac9-01d2305032bc",
+      "id": "b376c62c-e7c6-40e6-82da-7eb343a92c66",
       "fullName": "LUCAS FERREIRA SILVEIRA",
       "ballotName": "LUCAS SILVEIRA",
       "ballotNumber": "1494",
@@ -6121,7 +6123,7 @@
       "uf": "SC"
     },
     {
-      "id": "9cd2e883-297a-4512-8f97-9b7109468262",
+      "id": "a744e7b3-76b8-42b5-80f7-1eb17e3dd7c6",
       "fullName": "ADRIANA CUSTODIO LINO",
       "ballotName": "ADRIANA CUSTODIO LINO",
       "ballotNumber": "1426",
@@ -6131,7 +6133,7 @@
       "uf": "SC"
     },
     {
-      "id": "67549b05-7016-4c99-bb49-2f4a938c79aa",
+      "id": "06d17f0c-c61e-480f-af8c-d32af6c474c4",
       "fullName": "CRISTIANO JOSE DOS SANTOS",
       "ballotName": "CRISTIANO DA PROTEÇÃO ANIMAL",
       "ballotNumber": "5500",
@@ -6141,7 +6143,7 @@
       "uf": "SC"
     },
     {
-      "id": "1249230d-8f63-4033-8d98-9dfc717b9076",
+      "id": "cc51b0a3-4220-4bd5-a167-6a0342a54233",
       "fullName": "CARLOS MOISES DA SILVA",
       "ballotName": "CARLOS MOISÉS",
       "ballotNumber": "4411",
@@ -6151,7 +6153,7 @@
       "uf": "SC"
     },
     {
-      "id": "3829cf95-7ed1-4d3a-ae31-9e8a4066dce8",
+      "id": "6c3a1084-783b-4398-a08b-bd802fd0f8a8",
       "fullName": "JOSE MILTON SCHEFFER",
       "ballotName": "ZÉ MILTON",
       "ballotNumber": "1111",
@@ -6161,7 +6163,7 @@
       "uf": "SC"
     },
     {
-      "id": "3b237e21-9c9d-44f9-a913-b390bd7547a0",
+      "id": "5f3a15b1-7cf2-49c4-a62b-2070c318bfa3",
       "fullName": "LAÍS PAGANELLI CHAUD",
       "ballotName": "LAÍS CHAUD",
       "ballotNumber": "80",
@@ -6171,7 +6173,7 @@
       "uf": "SC"
     },
     {
-      "id": "abf910b6-2a4c-45f5-8570-0476fb335b17",
+      "id": "81a94d9f-5f86-4220-928e-d6317fd86635",
       "fullName": "CARLOS ALBERTO CHIODINI",
       "ballotName": "CARLOS CHIODINI",
       "ballotNumber": "55",
@@ -6181,7 +6183,7 @@
       "uf": "SC"
     },
     {
-      "id": "cc016227-4615-4348-93cd-915e0bc2b42f",
+      "id": "b22b4705-9f55-43f4-b85c-f9ce1b02e2dd",
       "fullName": "GENESIO MOISES SPILLERE",
       "ballotName": "GENESIO SPILLERE",
       "ballotNumber": "155",
@@ -6191,7 +6193,7 @@
       "uf": "SC"
     },
     {
-      "id": "a7518f3b-d05b-4bdd-85ff-c94461aaeb1b",
+      "id": "0487b155-8062-4e29-b6f9-14050284f01b",
       "fullName": "GILBERTO SILVEIRA DOS SANTOS",
       "ballotName": "GILBERTO SILVEIRA",
       "ballotNumber": "290",
@@ -6201,7 +6203,7 @@
       "uf": "SC"
     },
     {
-      "id": "ade3bdcc-33cc-44f6-a9f1-404597f415d5",
+      "id": "8a1eb387-5598-4023-b8d8-22715a2c547e",
       "fullName": "JOANINHA DE OLIVEIRA",
       "ballotName": "JOANINHA DE OLIVEIRA",
       "ballotNumber": "160",
@@ -6211,7 +6213,7 @@
       "uf": "SC"
     },
     {
-      "id": "aa9847df-021b-4b68-8936-dbb28a35a473",
+      "id": "877f1112-7d4c-45a9-a985-0b7655674d90",
       "fullName": "MARCOS DORVAL SCHMITZ",
       "ballotName": "MARCOS DORVAL",
       "ballotNumber": "161",
@@ -6221,7 +6223,7 @@
       "uf": "SC"
     },
     {
-      "id": "eb19ef26-7a10-45e8-a35a-bfe7e1a89834",
+      "id": "26b72265-408f-4f00-ac43-b8ee88f02089",
       "fullName": "LUCIANE GOMES DE LIMA COOPER",
       "ballotName": "LUCIANE COOPER",
       "ballotNumber": "15715",
@@ -6231,7 +6233,7 @@
       "uf": "SC"
     },
     {
-      "id": "e4a51644-b7ae-4ce9-9271-fa873f86fb17",
+      "id": "6988d2b4-9cb8-44b5-80ef-dd29a9c27416",
       "fullName": "EMERSON LUCIANO STEIN",
       "ballotName": "EMERSON STEIN",
       "ballotNumber": "15100",
@@ -6241,7 +6243,7 @@
       "uf": "SC"
     },
     {
-      "id": "d22f4544-59cb-4f0e-bf45-4ce0b8869bba",
+      "id": "b8022231-cc4c-4df2-be99-086b29e14043",
       "fullName": "PAULO COELHO",
       "ballotName": "PAULO COELHO",
       "ballotNumber": "15077",
@@ -6251,7 +6253,7 @@
       "uf": "SC"
     },
     {
-      "id": "196161f6-38eb-4e20-b998-39508a028b5c",
+      "id": "ba8ca916-9cd7-482a-9223-49220f5d98a8",
       "fullName": "JERRY EDSON COMPER",
       "ballotName": "JERRY COMPER",
       "ballotNumber": "15010",
@@ -6261,7 +6263,7 @@
       "uf": "SC"
     },
     {
-      "id": "35478657-c2fc-4186-acb3-659a75d0f780",
+      "id": "33f2c430-9976-4625-931e-f1bc885d7400",
       "fullName": "MARISA ZANONI FERNANDES",
       "ballotName": "MARISA ZANONI - NÓS JUNTAS",
       "ballotNumber": "13300",
@@ -6271,7 +6273,7 @@
       "uf": "SC"
     },
     {
-      "id": "df6aa98f-9793-4b3a-a02a-86875609e5ba",
+      "id": "1b572d01-5566-4769-941d-a92f04f3a02c",
       "fullName": "CLAUDIA LUCIA BRATTI",
       "ballotName": "CLAUDIA BRATTI",
       "ballotNumber": "13130",
@@ -6281,7 +6283,7 @@
       "uf": "SC"
     },
     {
-      "id": "716bb3e0-d16f-4ba4-bebd-c1a8d1bd6fbc",
+      "id": "c33db239-cba0-43b0-bdf0-b2bf39fc605d",
       "fullName": "PAULO ROBERTO ECCEL",
       "ballotName": "PAULO ECCEL",
       "ballotNumber": "13030",
@@ -6291,7 +6293,7 @@
       "uf": "SC"
     },
     {
-      "id": "83db4fbd-5b9d-4e52-8c1e-8a222a5d911e",
+      "id": "1ce3d027-fd29-40fc-b017-1311d3427425",
       "fullName": "JACKSON DE SOUZA GOETTEN",
       "ballotName": "JACKSON GOETTEN",
       "ballotNumber": "44333",
@@ -6301,7 +6303,7 @@
       "uf": "SC"
     },
     {
-      "id": "faea3c50-9e8f-4187-ad28-7224cf0d6515",
+      "id": "20c79e29-a8eb-47c6-9e7b-5b5a15c12d10",
       "fullName": "DALTON PARUCKER LUEDERS",
       "ballotName": "DALTON LUEDERS",
       "ballotNumber": "11033",
@@ -6311,7 +6313,7 @@
       "uf": "SC"
     },
     {
-      "id": "f95a4bb1-0dd2-4dae-9960-b9dfc253723b",
+      "id": "7000980e-ab11-4364-8903-a752568a7a8a",
       "fullName": "DAVID CHRISTIAN BUSARELLO",
       "ballotName": "DAVID BUSARELLO",
       "ballotNumber": "44044",
@@ -6321,7 +6323,7 @@
       "uf": "SC"
     },
     {
-      "id": "98edaf92-c606-453a-a1be-e13273536b9a",
+      "id": "f9c68dd0-b8a2-4dd5-8b08-f7490ff71a91",
       "fullName": "MARILISE SCHMIDT MARTINEZ",
       "ballotName": "MARILISE MARTINEZ",
       "ballotNumber": "11122",
@@ -6331,7 +6333,7 @@
       "uf": "SC"
     },
     {
-      "id": "2f9018c7-4118-40e3-8cfd-8d738771e999",
+      "id": "714bf8c8-23e2-48f5-a296-3f8a4c413fff",
       "fullName": "MARGARETH HACH PRATTS",
       "ballotName": "A A MARGARETH PRATTS DA MISSÃO",
       "ballotNumber": "14000",
@@ -6341,7 +6343,7 @@
       "uf": "SC"
     },
     {
-      "id": "a6b5cf28-9471-4196-87f2-0b7e5cd9edab",
+      "id": "4304851b-963a-4962-92c3-eaf089c4723d",
       "fullName": "MARCO ANTÔNIO BENEDET PÉRICO",
       "ballotName": "MARCO A BENEDET PÉRICO",
       "ballotNumber": "14144",
@@ -6351,7 +6353,7 @@
       "uf": "SC"
     },
     {
-      "id": "07c4f0bb-fcad-4a3b-a837-b7f125595a50",
+      "id": "8ecb2245-96f2-44d9-9be5-54ab7e666c28",
       "fullName": "JULIANA MACIEL HOPPE",
       "ballotName": "JULIANA MACIEL",
       "ballotNumber": "22200",
@@ -6361,7 +6363,7 @@
       "uf": "SC"
     },
     {
-      "id": "f9fe5092-5675-4262-a9c3-9831d4a856ef",
+      "id": "9a60590d-e584-48bb-98bd-425a437be430",
       "fullName": "LEANDRO SORGATO",
       "ballotName": "SORGATTO",
       "ballotNumber": "22234",
@@ -6371,7 +6373,7 @@
       "uf": "SC"
     },
     {
-      "id": "54638ec8-cadb-4fc0-865f-681c8b2d9a2a",
+      "id": "98b6e618-2591-4d28-9e56-23696522f029",
       "fullName": "MARCIUS DA SILVA MACHADO",
       "ballotName": "MARCIUS MACHADO",
       "ballotNumber": "22123",
@@ -6381,7 +6383,7 @@
       "uf": "SC"
     },
     {
-      "id": "9b354870-b858-4bd4-adc1-9772bdf1be56",
+      "id": "18a0b6d8-5d94-4c26-bac1-ab716c5da0ac",
       "fullName": "JEAN CARLO RIBEIRO",
       "ballotName": "JEAN ANTIGRANIZO",
       "ballotNumber": "20789",
@@ -6391,7 +6393,7 @@
       "uf": "SC"
     },
     {
-      "id": "01a80a03-445d-4356-8638-fa98f1bc57dc",
+      "id": "70b36355-2768-4818-b28c-3165ebb1d283",
       "fullName": "CRISTIANE CLAUDINO QUADROS",
       "ballotName": "CRIS QUADROS",
       "ballotNumber": "20026",
@@ -6401,7 +6403,7 @@
       "uf": "SC"
     },
     {
-      "id": "c0dfc09b-de5b-4f4f-85e2-52c727a61a67",
+      "id": "0644a082-2f38-4508-8296-f1b0198ed5ac",
       "fullName": "JORGE AUGUSTO KRUGER",
       "ballotName": "JORGE KRUGER",
       "ballotNumber": "20123",
@@ -6411,7 +6413,7 @@
       "uf": "SC"
     },
     {
-      "id": "d4704b9f-103c-4a0e-8ea7-f24e7e98c9f0",
+      "id": "f8f96ace-3fc3-47db-8ef4-a14a7e7b5855",
       "fullName": "IARA ROSANA HAUSMANN O LOUGHLIN",
       "ballotName": "IARA HAUSMANN",
       "ballotNumber": "20122",
@@ -6421,7 +6423,7 @@
       "uf": "SC"
     },
     {
-      "id": "7b9b1d32-9aa0-4b92-83e1-3b4eb202928f",
+      "id": "4fe11fa5-83ce-425b-8d22-b9ad9b7aae5f",
       "fullName": "CARLA ANDRESSA ZAMPERLINI PEREIRA",
       "ballotName": "CARLA Z PEREIRA",
       "ballotNumber": "20055",
@@ -6431,7 +6433,7 @@
       "uf": "SC"
     },
     {
-      "id": "52bce664-1476-492b-9aa3-6ea134db33dc",
+      "id": "cca19fa8-93cb-49cb-88f8-96cffc1edb57",
       "fullName": "BEATRIZ ALVES DE SOUZA",
       "ballotName": "ABIA ALVES",
       "ballotNumber": "20555",
@@ -6441,7 +6443,7 @@
       "uf": "SC"
     },
     {
-      "id": "0cb40d9d-7c96-494d-884c-6f2a31109920",
+      "id": "853f5d96-5c6a-453c-a093-65fa9410611e",
       "fullName": "MARIO JORGE DA COSTA CARVALHO",
       "ballotName": "DR MARIO CARVALHO",
       "ballotNumber": "20034",
@@ -6451,7 +6453,7 @@
       "uf": "SC"
     },
     {
-      "id": "df2c591d-db46-4a4b-b80e-8ee28a82fc72",
+      "id": "40be99f4-a500-430b-9658-4e8fb7832f63",
       "fullName": "CLESIO SALVARO",
       "ballotName": "CLESIO SALVARO",
       "ballotNumber": "55111",
@@ -6461,7 +6463,7 @@
       "uf": "SC"
     },
     {
-      "id": "b23c7518-55f6-4de4-b8ec-0a3574f9cfeb",
+      "id": "fea0f696-eae8-4054-9859-34fdc8c090da",
       "fullName": "JOSE EDUARDO ROTHBARTH THOME",
       "ballotName": "JOSÉ THOMÉ",
       "ballotNumber": "55888",
@@ -6471,7 +6473,7 @@
       "uf": "SC"
     },
     {
-      "id": "2ba1bb8b-e6d8-4be2-b4c3-1162abb1c01e",
+      "id": "f7687d22-2a77-4143-8d9a-23e1bc195eb1",
       "fullName": "CARLOS ALEXANDRE NAU",
       "ballotName": "ALEXANDRE NAU",
       "ballotNumber": "50000",
@@ -6481,7 +6483,7 @@
       "uf": "SC"
     },
     {
-      "id": "86ebe502-91f7-40cd-bb0b-103403078f88",
+      "id": "6487724b-50f6-4a27-85b0-0098e9d1daba",
       "fullName": "GERSON ANTONIO RIBEIRO",
       "ballotName": "GERSON POPAYE",
       "ballotNumber": "50111",
@@ -6491,7 +6493,7 @@
       "uf": "SC"
     },
     {
-      "id": "0de95022-308e-453b-bc92-cb7f3c8d14f2",
+      "id": "dec7af3a-de3d-40c3-8374-43e084feed17",
       "fullName": "ÁGATHA ÍSIS BRUM DA SILVA",
       "ballotName": "ÁGATHA BRUM",
       "ballotNumber": "50044",
@@ -6501,7 +6503,7 @@
       "uf": "SC"
     },
     {
-      "id": "2426fdee-f3a5-42ac-8cc2-c799a7a0bc92",
+      "id": "c5a23d42-291c-4fac-8681-6b0ea965a83b",
       "fullName": "FABIO HENSCHEL SABEL",
       "ballotName": "FABINHO HENSCHEL",
       "ballotNumber": "50007",
@@ -6511,7 +6513,7 @@
       "uf": "SC"
     },
     {
-      "id": "6d6eec69-582f-427c-b872-52fe94ff1ecc",
+      "id": "d676af49-b316-4312-b6f8-ff4866e72c61",
       "fullName": "LEANDRO DA SILVA",
       "ballotName": "LEANDRO DA SILVA",
       "ballotNumber": "18000",
@@ -6521,7 +6523,7 @@
       "uf": "SC"
     },
     {
-      "id": "73e2e261-49e2-4310-888b-a67a2199860e",
+      "id": "3b3c6bd4-0eb9-4a86-be8b-9cbdb12da1f1",
       "fullName": "CARLOS EDUARDO OTTO",
       "ballotName": "CARLOS OTTO",
       "ballotNumber": "30111",
@@ -6531,7 +6533,7 @@
       "uf": "SC"
     },
     {
-      "id": "7c8ba65f-5ea6-4045-83f7-fd85a8cdb05a",
+      "id": "9c37a2e4-39fa-4170-83fc-cf0dd3d6d9df",
       "fullName": "MATHEUS LUIZ CERIOLI TESTA",
       "ballotName": "MATHEUS TESTA",
       "ballotNumber": "30221",
@@ -6541,7 +6543,7 @@
       "uf": "SC"
     },
     {
-      "id": "fea56562-e614-441a-8297-6c8bf9c1c02a",
+      "id": "f7a3369a-c34f-4355-80b0-7c8529d03971",
       "fullName": "JOÃO BATISTA SOMMER",
       "ballotName": "SOMMER",
       "ballotNumber": "77770",
@@ -6551,7 +6553,7 @@
       "uf": "SC"
     },
     {
-      "id": "33ad25ae-12b1-480a-80ba-4a7220116be1",
+      "id": "4e6c21a7-9934-4820-b464-30669944e311",
       "fullName": "CASSIANA BUENO DA SILVA",
       "ballotName": "CASSI BUENO",
       "ballotNumber": "25312",
@@ -6561,7 +6563,7 @@
       "uf": "SC"
     },
     {
-      "id": "b2d3852d-3c4f-48f6-838b-3524041e7f10",
+      "id": "bb9b80af-0396-4655-8ee0-b2e6fe974c82",
       "fullName": "IRINEU DE SOUZA FILHO",
       "ballotName": "IRINEU FILHO",
       "ballotNumber": "25190",
@@ -6571,7 +6573,7 @@
       "uf": "SC"
     },
     {
-      "id": "2200b5c5-9065-4cab-9a9c-50829ab244e4",
+      "id": "ccfc9c7c-8221-4767-961b-8d5d264ae58c",
       "fullName": "JOSIANE DOS SANTOS",
       "ballotName": "JOSI CARVALHO",
       "ballotNumber": "25333",
@@ -6581,7 +6583,7 @@
       "uf": "SC"
     },
     {
-      "id": "408d58ed-b387-45db-b022-d736e0c6fa64",
+      "id": "68e5a167-de46-4278-9098-d12c02e4d164",
       "fullName": "TCHARLES PURIM",
       "ballotName": "TCHARLES PURIM",
       "ballotNumber": "45045",
@@ -6591,7 +6593,7 @@
       "uf": "SC"
     },
     {
-      "id": "833aea9e-6e76-45cd-8cfa-b45d0d4aae0f",
+      "id": "eedb6438-f10d-4ebb-98cb-65cbcffd04fe",
       "fullName": "MARCELO WERNER",
       "ballotName": "MARCELO WERNER",
       "ballotNumber": "10777",
@@ -6601,7 +6603,7 @@
       "uf": "SC"
     },
     {
-      "id": "1314b77c-998f-420f-b77f-2ced905ac598",
+      "id": "b72ef4d0-7f56-4c12-b35a-18ce33290b3d",
       "fullName": "SABRINA SIEBERS MAIA GIRARDI",
       "ballotName": "SABRINA MAIA",
       "ballotNumber": "10026",
@@ -6611,7 +6613,7 @@
       "uf": "SC"
     },
     {
-      "id": "4ebcdba6-5c97-4147-9d1d-7d4df7c8ae6b",
+      "id": "32b9eacb-ce7c-4f12-9bc7-b7e1d5acab77",
       "fullName": "IOLANDA PEREIRA ALVES FRANCO RAVAZZI VIANA",
       "ballotName": "YOLI RAVAZZI",
       "ballotNumber": "10028",
@@ -6621,7 +6623,7 @@
       "uf": "SC"
     },
     {
-      "id": "d1507b29-655f-424d-beb7-dec2b8d4f599",
+      "id": "4b5669bc-7d0a-447d-8a1e-ae2b1bcc15fd",
       "fullName": "MARCUS FOPPA",
       "ballotName": "PASTOR FOPPA",
       "ballotNumber": "10722",
@@ -6631,7 +6633,7 @@
       "uf": "SC"
     },
     {
-      "id": "8505af28-88dd-45d9-936b-629275a30cad",
+      "id": "3527a875-462c-413f-b1e2-bbd859f7d7a8",
       "fullName": "PATRICIA ODWAZNY FLEXA",
       "ballotName": "PATRICIA ODWAZNY FLEXA",
       "ballotNumber": "10157",
@@ -6641,7 +6643,7 @@
       "uf": "SC"
     },
     {
-      "id": "2094f617-4d83-4cc9-aa65-962573f4fb79",
+      "id": "a7785847-5f3e-48fe-a9df-13bd67f18c81",
       "fullName": "VICTOR HUGO SILVA FORTE",
       "ballotName": "VICTOR FORTE",
       "ballotNumber": "10888",
@@ -6651,7 +6653,7 @@
       "uf": "SC"
     },
     {
-      "id": "e37a5c78-3b6c-457a-bc0d-6817b8f28696",
+      "id": "1e152a6e-abd8-40c7-9359-1e41f5d58bea",
       "fullName": "ANDRE LUIZ MOSER",
       "ballotName": "ANDRÉ MOSER",
       "ballotNumber": "10222",
@@ -6661,7 +6663,7 @@
       "uf": "SC"
     },
     {
-      "id": "51ff384e-72f0-4e87-bc6c-d66606d73de4",
+      "id": "a06ab875-55a7-4ace-9c95-b04c053c6dd8",
       "fullName": "VOLMAR JOSÉ BOSQUETTI",
       "ballotName": "VOLMAR BOSQUETTI",
       "ballotNumber": "2004",
@@ -6671,7 +6673,7 @@
       "uf": "SC"
     },
     {
-      "id": "f088801d-6920-4669-989d-a8c01122e40d",
+      "id": "2e3437ce-d339-4968-a4c9-418a5f7d164c",
       "fullName": "LUIZ FERNANDO FERREIRA",
       "ballotName": "FERNANDO FERREIRA (GÊMEOS)",
       "ballotNumber": "2080",
@@ -6681,7 +6683,7 @@
       "uf": "SC"
     },
     {
-      "id": "fa9270d9-eac7-4eb1-9640-24aff5e3ac45",
+      "id": "8ee9ad58-6e26-40e6-a73c-4d27f216adb8",
       "fullName": "ALEXSANDRO BURNIER",
       "ballotName": "ALEX BURNIER",
       "ballotNumber": "2522",
@@ -6691,7 +6693,7 @@
       "uf": "SC"
     },
     {
-      "id": "e01eab45-7240-4648-ae16-0184ca89f1a8",
+      "id": "c113425b-5764-417f-b83e-98781c5c3e47",
       "fullName": "CLAUDIO ALCIDES JACOSKI",
       "ballotName": "REITOR CLAUDIO JACOSKI",
       "ballotNumber": "3090",
@@ -6701,7 +6703,7 @@
       "uf": "SC"
     },
     {
-      "id": "4e141bcc-c9be-40b4-a276-9eb053f43baa",
+      "id": "4a0723f5-e293-400e-b050-d71f1599a758",
       "fullName": "JUNGLES SILVIO WEGHER",
       "ballotName": "JUNGLES WEGHER",
       "ballotNumber": "3017",
@@ -6711,7 +6713,7 @@
       "uf": "SC"
     },
     {
-      "id": "b55d1ba6-a149-4fb2-8ca9-64e03f42a14f",
+      "id": "2cf45209-0ca6-4596-b930-8a0bbec07b91",
       "fullName": "BEATRIZ IGNÁCIO BORBA",
       "ballotName": "BIA BORBA",
       "ballotNumber": "3022",
@@ -6721,7 +6723,7 @@
       "uf": "SC"
     },
     {
-      "id": "13018cca-45de-4e5f-bbae-60e69c77b49f",
+      "id": "6354cd8d-615b-4119-9844-f9ed6cc6f35c",
       "fullName": "ELSON MANOEL PEREIRA",
       "ballotName": "PROFESSOR ELSON",
       "ballotNumber": "5010",
@@ -6731,7 +6733,7 @@
       "uf": "SC"
     },
     {
-      "id": "a5c9a1bb-ef64-4511-a00d-cefdb38de274",
+      "id": "bbde4cd4-4890-4645-85ba-5d7d1e793ddb",
       "fullName": "JOSÉ INACIO SPERBER",
       "ballotName": "INÁCIO SPERBER",
       "ballotNumber": "5024",
@@ -6741,7 +6743,7 @@
       "uf": "SC"
     },
     {
-      "id": "f53fea32-4d8f-4eb7-a5bd-f677ac8f85f7",
+      "id": "6103df9b-4fc9-48a6-b633-a19b5719fea9",
       "fullName": "CLAIR DA SILVA",
       "ballotName": "CLER DA SILVA",
       "ballotNumber": "2755",
@@ -6751,7 +6753,7 @@
       "uf": "SC"
     },
     {
-      "id": "5ab312ba-db53-4a58-b6cc-e01aefd3c747",
+      "id": "0fe0932a-82b5-4bd4-81c0-b50050a799cb",
       "fullName": "VALDEMIR ANTONIO DOS SANTOS",
       "ballotName": "MIRO DO CANTO GAÚCHO",
       "ballotNumber": "2701",
@@ -6761,7 +6763,7 @@
       "uf": "SC"
     },
     {
-      "id": "40d4c2f5-a740-4454-8138-ab4e6f800487",
+      "id": "6193f343-3219-468a-946c-c4a5e36fdca1",
       "fullName": "FERNANDO CORDEIRO DOS SANTOS",
       "ballotName": "FERNANDO CORDEIRO",
       "ballotNumber": "2221",
@@ -6771,7 +6773,7 @@
       "uf": "SC"
     },
     {
-      "id": "b7e2f14f-3a68-4e56-8e6c-c4916c909bb6",
+      "id": "30772e01-dd7d-4449-9c76-64bf08d0af61",
       "fullName": "ANA PAULA DE SOUZA LIMA",
       "ballotName": "ANA PAULA LIMA",
       "ballotNumber": "1313",
@@ -6781,7 +6783,7 @@
       "uf": "SC"
     },
     {
-      "id": "453a32bb-7b77-456a-8061-f3d2afb9f090",
+      "id": "b0d2da76-0d8c-4478-b3b7-d403971df6b2",
       "fullName": "JOVINO MARQUES GONÇALVES",
       "ballotName": "JOVINO GONÇALVES",
       "ballotNumber": "6500",
@@ -6791,7 +6793,7 @@
       "uf": "SC"
     },
     {
-      "id": "1e5e5671-9fa8-4175-9861-824cfe004cc7",
+      "id": "58a8d86e-ee10-45e7-9b54-c5c53702b62f",
       "fullName": "JUCELIA VARGAS VIEIRA DE JESUS",
       "ballotName": "JÚ",
       "ballotNumber": "1361",
@@ -6801,7 +6803,7 @@
       "uf": "SC"
     },
     {
-      "id": "90b40c77-3bae-4f00-8ff4-524255d47dc6",
+      "id": "b0903b6b-aa93-42c9-8a3d-249110da3ddc",
       "fullName": "CIRO ANDRÉ QUINTINO",
       "ballotName": "CIRO",
       "ballotNumber": "1567",
@@ -6811,7 +6813,7 @@
       "uf": "SC"
     },
     {
-      "id": "2e9dc620-9332-47ae-896d-18bf4dede8c3",
+      "id": "48d2ed72-d0dc-4b3d-a49e-3d8aa8fee313",
       "fullName": "HAMILTON MENDES DE OLIVEIRA",
       "ballotName": "INDIO FOTOGRAFO",
       "ballotNumber": "7090",
@@ -6821,7 +6823,7 @@
       "uf": "SC"
     },
     {
-      "id": "cdacf57a-266a-43b6-9bf0-79e666903a24",
+      "id": "2e83ffd0-3145-4a94-b4c3-170ea51a2c2a",
       "fullName": "SADI MIGUEL RIBEIRO",
       "ballotName": "SADI RIBEIRO",
       "ballotNumber": "7020",
@@ -6831,7 +6833,7 @@
       "uf": "SC"
     },
     {
-      "id": "abc606a0-52ee-4740-ba95-965dc662c3e5",
+      "id": "2571bf3e-1b58-405c-b898-ec3d962296ce",
       "fullName": "LEVI RIOSCHI",
       "ballotName": "LEVI RIOSCHI",
       "ballotNumber": "7022",
@@ -6841,7 +6843,7 @@
       "uf": "SC"
     },
     {
-      "id": "d9286a1e-d31d-4545-9435-bc81222969a6",
+      "id": "8dc78e80-4036-4018-ae28-b4eb34f151bc",
       "fullName": "ANA CECILIA SIRINO",
       "ballotName": "ANA CECILIA",
       "ballotNumber": "4040",
@@ -6851,7 +6853,7 @@
       "uf": "SC"
     },
     {
-      "id": "474d05c8-c129-47f5-85ef-4f05044480eb",
+      "id": "2e6ee044-19b2-4ccc-9ac4-39e2123896f5",
       "fullName": "DEBORA JORDANA FLORES SANZ MIRANDA",
       "ballotName": "JORDANA PROTETORA ANIMAL",
       "ballotNumber": "1231",
@@ -6861,7 +6863,7 @@
       "uf": "SC"
     },
     {
-      "id": "fd4c10c8-99f6-47eb-bd1a-e72a12faac67",
+      "id": "16d93922-06f1-44e8-ac03-07ca2852e502",
       "fullName": "ENIOIVAN MARQUES",
       "ballotName": "IVAN MARQUES",
       "ballotNumber": "1212",
@@ -6871,7 +6873,7 @@
       "uf": "SC"
     },
     {
-      "id": "aa96b23a-7d1a-49ea-b337-6b49d7a7b85a",
+      "id": "9744afef-0442-45fb-8e3d-4f02127e5c44",
       "fullName": "MARCOS BOETTCHER",
       "ballotName": "MARCOS BOETTCHER",
       "ballotNumber": "1411",
@@ -6881,7 +6883,7 @@
       "uf": "SC"
     },
     {
-      "id": "288f247b-b06a-40b6-a395-fd8b77535641",
+      "id": "5866d440-d1b4-4e81-bd93-7dc20feff3ee",
       "fullName": "ANA PAULA REITER",
       "ballotName": "ANA REITER",
       "ballotNumber": "5577",
@@ -6891,7 +6893,7 @@
       "uf": "SC"
     },
     {
-      "id": "799af889-7c75-4858-99a8-0877905b3c01",
+      "id": "0fec8c33-7a6f-4ba1-b555-ac18be0275bc",
       "fullName": "JOÃO RAIMUNDO COLOMBO",
       "ballotName": "RAIMUNDO COLOMBO",
       "ballotNumber": "5588",
@@ -6901,7 +6903,7 @@
       "uf": "SC"
     },
     {
-      "id": "c3b764f8-7576-40bc-99db-aea33be5c536",
+      "id": "aa8bcedb-a181-4ebb-85e3-116c6b15f47c",
       "fullName": "JEAN DANIEL DOS SANTOS PIROLA",
       "ballotName": "JEAN PIROLA",
       "ballotNumber": "1144",
@@ -6911,7 +6913,7 @@
       "uf": "SC"
     },
     {
-      "id": "5e354445-5aa9-41dc-905d-c5059d118920",
+      "id": "e18e0570-f29d-43f6-bde6-498f769f0b3a",
       "fullName": "GELSON LUIZ MERISIO",
       "ballotName": "GELSON MERÍSIO",
       "ballotNumber": "40",
@@ -6921,7 +6923,7 @@
       "uf": "SC"
     },
     {
-      "id": "e439e8ff-f7fa-45c8-9c53-c85940c34857",
+      "id": "735f91c8-c031-46e6-b05a-9cf729784b61",
       "fullName": "JOAO RODRIGUES",
       "ballotName": "JOÃO RODRIGUES",
       "ballotNumber": "55",
@@ -6931,7 +6933,7 @@
       "uf": "SC"
     },
     {
-      "id": "a5327d77-625f-4042-b380-d4291db9b611",
+      "id": "65f7ad69-5e01-4152-8288-005185689004",
       "fullName": "ENI JOSE VOLTOLINI",
       "ballotName": "ENI VOLTOLINI",
       "ballotNumber": "111",
@@ -6941,7 +6943,7 @@
       "uf": "SC"
     },
     {
-      "id": "5dd9d9cd-0761-4b89-81ed-b573b3b721d3",
+      "id": "e802fce3-90b2-4bca-b9b0-bb99f13386d1",
       "fullName": "ANDREY OTAVIO TOMAZI",
       "ballotName": "ANDREY TOMAZI",
       "ballotNumber": "221",
@@ -6951,7 +6953,7 @@
       "uf": "SC"
     },
     {
-      "id": "54f6c0f5-5339-4c34-8a3b-d5b5de03ac0f",
+      "id": "c04301f6-dedd-4668-84fc-e3bee8f8d42a",
       "fullName": "BALDUINO RODRIGUES FERREIRA",
       "ballotName": "BALDUINO RODRIGUES",
       "ballotNumber": "222",

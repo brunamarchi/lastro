@@ -1,0 +1,125 @@
+{
+  "id": "f93f9b4b-676b-47a3-9cb0-c65469173a1d",
+  "fullName": "ODAIR GARBILA",
+  "ballotName": "SARGENTO GARBILA",
+  "ballotNumber": "1090",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "16/10/1978",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "TOLEDO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "POLICIAL MILITAR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO CONSTRUÍNDO",
+      "valueBrl": "500000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO JEEP COMPASS",
+      "valueBrl": "100000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 600000.0,
+  "photoPath": "photos/f93f9b4b-676b-47a3-9cb0-c65469173a1d.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 15750.0,
+    "totalExpenseBrl": 3000.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 15750.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 3000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "fd7c2b880bf36c2aac6a17974a19f6fdd91b85ab7e7b76219deff6de631eee6e",
+        "type": "PF",
+        "name": "GEORGIA ANDREA DOS SANTOS CARVALHO",
+        "isCandidateOrParty": true,
+        "totalBrl": 15000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "4ccca6a8e4a219759981a2d0ab4c04aa59e820f2916f88bc6bcc8fc3d96db47a",
+        "type": "PF",
+        "name": "RAQUEL TERESINHA KRAWULSKI",
+        "isCandidateOrParty": true,
+        "totalBrl": 500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "c925b115c4183d1b9354955c5f049dda9d476992905d0f90f59bb99328df06da",
+        "type": "PF",
+        "name": "CESAR AUGUSTO CORREA",
+        "isCandidateOrParty": true,
+        "totalBrl": 250.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "ef354aa81c8ff3545ec7d709efdd3e03c9a8829ff89960096e9ac28613a644ea",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 4
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

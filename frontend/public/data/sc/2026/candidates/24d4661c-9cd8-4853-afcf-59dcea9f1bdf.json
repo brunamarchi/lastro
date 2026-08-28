@@ -1,0 +1,164 @@
+{
+  "id": "24d4661c-9cd8-4853-afcf-59dcea9f1bdf",
+  "fullName": "JORGE ANTONIO LOPES OLIVEIRA",
+  "ballotName": "DR. JORGE",
+  "ballotNumber": "10210",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "13/04/1957",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "ALEGRETE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "MÉDICO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "TERRENO RURAL COM AREA DE 50 HA EM ALEGRETE RS . AQUISICAO EM 2000 DE MAIS 100 HA.  MELHORIAS EFETUADAS",
+      "valueBrl": "130000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "DIVERSOS EQUIPAMENTOS PARA USO NA PROFISSAO",
+      "valueBrl": "16000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMOVEL VOLKSWAGEN FUSCA 1300 ANO 1977 ADQ. 10/89",
+      "valueBrl": "4163,83"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMOVEL VW/SAVEIRO CL 1.6 MI",
+      "valueBrl": "13000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "QUOTAS CAPITAL SOCIAL NA COOPERATIVA DE CREDITO UNICRED DESBRAVADORA LTDA",
+      "valueBrl": "39627,89"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "VALOR INTEGRALIZADO NA COOPERATIVA DE SERVICO MEDICO DE VIDEIRA (UNIMED)",
+      "valueBrl": "48642,59"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "-ADIANTAMENTO PARA FUTURA AQUISICAO DE IMOVEL RURAL NO RINCAO DE SAO MIGUEL 8  SUBDISTRITO DO ALEGRETE/RS, ADQ. DE RONALDO RUAS MERELLES CPF [CPF removido], SINAL DE  ENTRADA NO VALOR DE 90.000,00 EM",
+      "valueBrl": "590000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "QUOTAS CAPITAL SOCIAL NO SICOOB",
+      "valueBrl": "1545,55"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "QUOTAS CAPITAL SOCIAL BANCO SICREDI-",
+      "valueBrl": "3763,28"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO COM 1.618M2, COM UMA CASA EM ALVENARIA. LOCALIZADO NA RUA WILSON MACEDO  N.120 BAIRRO UNIVERSITARIO",
+      "valueBrl": "500000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1346743.14,
+  "photoPath": "photos/24d4661c-9cd8-4853-afcf-59dcea9f1bdf.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 25000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 25000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "3b5ed11f0a59968ea9b9099469669239edcd282730306ff95b0c71cffb38411c",
+        "type": "PF",
+        "name": "VILCO DE MEDEIROS",
+        "isCandidateOrParty": true,
+        "totalBrl": 25000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL"
+        },
+        "ballotNumber": "22666",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "id": "cf9f5c07-f836-4b8f-952a-fea76671d976",
+  "fullName": "BRUNO HORWATITSCH CUNHA",
+  "ballotName": "BRUNO CUNHA",
+  "ballotNumber": "23123",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "CIDADANIA",
+    "name": "CIDADANIA",
+    "number": "23"
+  },
+  "federation": {
+    "acronym": "PSDB/CIDADANIA",
+    "name": "FEDERAÇÃO PSDB CIDADANIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "30/04/1987",
+  "bornInMunicipality": {
+    "uf": "RJ",
+    "municipality_name": "RIO DE JANEIRO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outros fundos",
+      "description": "RENDA FIXA VIACRED",
+      "valueBrl": "0,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "SOCIEDADE UNIPESSOAL",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "50% APARTAMENTO",
+      "valueBrl": "75000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "NISSAN",
+      "valueBrl": "0,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "JEEP",
+      "valueBrl": "110000,00"
+    },
+    {
+      "type": "Fundo de Investimento Imobiliário",
+      "description": "VIACRED",
+      "valueBrl": "180066,46"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "VIACREDI",
+      "valueBrl": "7825,02"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "ETIOS",
+      "valueBrl": "41500,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "VIACREDI",
+      "valueBrl": "39905,76"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 459297.24,
+  "photoPath": "photos/cf9f5c07-f836-4b8f-952a-fea76671d976.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 40000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 40000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "0d3160f510a0eae2c473c6d669dff49efd029e26c70030aba425ccceda617d91",
+        "type": "PF",
+        "name": "BRUNO HORWATITSCH CUNHA",
+        "isCandidateOrParty": true,
+        "totalBrl": 15000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "d692186a66ea93a48ec3d699e05c0a99cae52bc49b8c0ad9a2da89e60244d7b7",
+        "type": "PF",
+        "name": "LEANDRO DOS REIS XAVIER",
+        "isCandidateOrParty": true,
+        "totalBrl": 15000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "91ab2d4855dff726ff8e93f31728007fff4ddfc05b5807490de2019be69a22aa",
+        "type": "PJ",
+        "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "c9d95a0194945ccd2684a78786ec4cfe3e3f28a68eccee817151ec7cfbfb8f9b",
+        "type": "PF",
+        "name": "MARIA ELISA BARRETO DA SILVA",
+        "amountBrl": 2000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "04a17ebbc684152aeba669e43a30d8611985310f31b12261b109b302ae43730a",
+        "type": "PF",
+        "name": "MATHEUS OLIVEIRA DA SILVA",
+        "amountBrl": 2000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "656cb23023345912b9f88c40d809f0b14e34e74240eee7bcb57960def26af6c6",
+        "type": "PF",
+        "name": "RODRIGO TADEU PIMENTA DE OLIVEIRA",
+        "amountBrl": 1000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "311a4228e6c2ffaa13edc917b7702d70ead7d239825178f2342ca943dcf9f3ef",
+        "type": "PF",
+        "name": "FABIOLA ROSSI MENEGOTTO",
+        "amountBrl": 4000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "90d9b2e9723b50d8a885eabada2633a28d26a68b11890645445d96e444fdd755",
+        "type": "PF",
+        "name": "JOAO JOFFILY COUTINHO",
+        "amountBrl": 1000.0,
+        "date": "24/08/2026"
+      }
+    ],
+    "recordCount": 9
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

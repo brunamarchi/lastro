@@ -1,0 +1,177 @@
+{
+  "id": "48f55798-ba50-4975-b512-e4354d86b2e3",
+  "fullName": "MARCOS RAFAEL PIACENTINI BOTH",
+  "ballotName": "MARCOS BOTH",
+  "ballotNumber": "15115",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "18/03/1990",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "VIDEIRA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "108000,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "VALE",
+      "valueBrl": "1636,50"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COOPERATIVA",
+      "valueBrl": "11600,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "SOCIEDADE ADVOCACIA",
+      "valueBrl": "10000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RF",
+      "valueBrl": "70000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BB",
+      "valueBrl": "19200,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 MOTOCICLETA",
+      "valueBrl": "27500,00"
+    },
+    {
+      "type": "Casa",
+      "description": "EM VIDEIRA",
+      "valueBrl": "250000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "CONSORCIO",
+      "valueBrl": "35742,14"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "CONSROCIO",
+      "valueBrl": "48428,43"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "PETR4",
+      "valueBrl": "2066,68"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SICOOB",
+      "valueBrl": "24712,38"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "CONSORCIO",
+      "valueBrl": "28106,54"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB",
+      "valueBrl": "7321,17"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 644313.84,
+  "photoPath": "photos/48f55798-ba50-4975-b512-e4354d86b2e3.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 14000.0,
+    "totalExpenseBrl": 90.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 14000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Criação e inclusão de páginas na internet",
+        "totalBrl": 90.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "4ade10f63dd3b51482db8611ff638f4db3d97072bff9d4e15317d772101ec32a",
+        "type": "PF",
+        "name": "MARCOS RAFAEL PIACENTINI BOTH",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "d1b98c6dffab093361f0e7e25f5395845fdba38650612e22b605b7cca9ea9fc8",
+        "type": "PF",
+        "name": "JOSIANE UGOLINI",
+        "isCandidateOrParty": true,
+        "totalBrl": 4000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "2f760a0045ec23d484c95e5d8033f2e4e52c6c9a82c689c4465a04f757a08b0c",
+        "type": "PJ",
+        "name": "2BIT SOLUCOES EM TECNOLOGIA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 90.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

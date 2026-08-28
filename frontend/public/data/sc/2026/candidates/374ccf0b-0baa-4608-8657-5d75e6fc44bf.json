@@ -1,0 +1,525 @@
+{
+  "id": "374ccf0b-0baa-4608-8657-5d75e6fc44bf",
+  "fullName": "RAFAEL NOGUEIRA ALVES TAVARES DA SILVA",
+  "ballotName": "RAFAEL NOGUEIRA",
+  "ballotNumber": "3006",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "27/08/1983",
+  "bornInMunicipality": {
+    "uf": "SP",
+    "municipality_name": "SANTOS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO SUPERIOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "DEPÓSITO BANCÁRIO EM CONTA CORRENTE NO PAÍS",
+      "valueBrl": "15000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO AUTOMOTOR TERRESTRE: AUTOMÓVEL HB20 DIAMOND PLUS 2020 AZUL",
+      "valueBrl": "80000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 95000.0,
+  "photoPath": "photos/374ccf0b-0baa-4608-8657-5d75e6fc44bf.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 133800.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 75000.0
+      },
+      {
+        "fonte": "FUNDO PARTIDARIO",
+        "totalBrl": 50000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 8800.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "7057e158875e3eca479f2fad906d5f465f10696c7136d6631f8b209173d73f55",
+        "type": "PJ",
+        "name": "PARTIDO NOVO",
+        "isCandidateOrParty": true,
+        "totalBrl": 125000.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "dddf290232cb83ce9456e8873e99750a8c5b75a7dfca04a780360892dcd5506d",
+        "type": "PJ",
+        "name": "PARTIDO NOVO - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 8800.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "329bfdde9480059155b855ba2a967bc82295249119266cc1d298adf7b1896743",
+        "type": "PF",
+        "name": "ALEXANDRE COLIN CORREA",
+        "amountBrl": 38.43,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "84d68e6de527869518154343b29dd0689c3f11a3027c2d332f3d540ca4ada564",
+        "type": "PF",
+        "name": "ALEXANDRE MENDES PINHEIRO",
+        "amountBrl": 82.37,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "56a8c06d0af0a00d154e73e04acb909759df1cc59fe24783ec16e974944773d7",
+        "type": "PF",
+        "name": "ALEXANDRE SADAO IUTAKA",
+        "amountBrl": 37.84,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "655c53300c2ef2a0f5c3faed658dd793c5ff71b72626aa8fbebaa03c31defe36",
+        "type": "PF",
+        "name": "ALIBERT DE FREITAS CHAVES",
+        "amountBrl": 96.82,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "840ce78e2cfa89af57f6df63f05e75310f7895a8729cd2c79be96c1e466ef63c",
+        "type": "PF",
+        "name": "ALEXANDRE BOLCATO",
+        "amountBrl": 40.44,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "0501bc1296cba740861c8b59355325af656f7dfd802fae96dfacf7ab24493b8a",
+        "type": "PF",
+        "name": "ALEXANDRE BENEDITO TREVIZAM",
+        "amountBrl": 76.86,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "2d36ff6d5e5d322db335f0cd4fb3931831e5fa5edfde267d0b31727d8c81487a",
+        "type": "PF",
+        "name": "ALEXANDRE DELLA GIUSTINA",
+        "amountBrl": 82.79,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "03fe9b5914368bc6b72519cc14c273627a2f2933bf07d0539986ad5476144d9a",
+        "type": "PF",
+        "name": "ALEXANDRE DO NASCIMENTO FONSECA",
+        "amountBrl": 80.88,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "02368e14f44552a16382c34c770fd55096e6f7c85cc95eb5453b3df97ca8d099",
+        "type": "PF",
+        "name": "ALEXANDRE MACHADO RINALDI",
+        "amountBrl": 40.96,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "064244753cbfa746fdec63ad27806748973677bbadf5b8dbd676a2602e47d4ef",
+        "type": "PF",
+        "name": "ALEXANDRE JOSE CASTILHO RAMOS MONTEIRO",
+        "amountBrl": 67.89,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "b444b216c736412c238cb8f7a883445c76c1d2458a9abdc2d97d6ce82fd83bf5",
+        "type": "PF",
+        "name": "ALEXANDRE KITICHI PIERITZ",
+        "amountBrl": 69.31,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "8c99466a788075e9111296e4966a2ab9f932ef8aee4393bc9166cddd25485cfe",
+        "type": "PF",
+        "name": "ALEXSANDER LUIS DA SILVA",
+        "amountBrl": 122.88,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "40c01457b35e2b636be5deba841b0b3687d6a89ed1a296333ed669c2be7da14e",
+        "type": "PF",
+        "name": "ALEXSANDRO RIBEIRO DE CARVALHO",
+        "amountBrl": 83.31,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "dc994aa974c36a72973163f43035643f789769a40d54e006ff6d313202cc423a",
+        "type": "PF",
+        "name": "ALEXSANDRA TORRES VITORINO OLIVEIRA",
+        "amountBrl": 81.92,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "83168d7f3585bbff12e77c60a08f62e3217c59f08f2dc076a77c2d094f222ad5",
+        "type": "PF",
+        "name": "ALFONSO XAVIER SUNG GOAN JEON",
+        "amountBrl": 59.41,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "bcf33f1c36899c7cb61ac09cb74f1a9404dbb196c6f659fc29f0b7eafb2720e6",
+        "type": "PF",
+        "name": "ALIETE QUIRINO DA SILVA",
+        "amountBrl": 244.55,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "62a8e542abdfe60a5778ca1f739f1a5d8d7beb14008b7f4761486574f91b5089",
+        "type": "PF",
+        "name": "ALEXANDRE VINICIUS MARTINS",
+        "amountBrl": 38.43,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "60f26a1db5e10032c650bc7ac30431bd4a5317ea02156532b527013452d94f77",
+        "type": "PF",
+        "name": "ALEX CARVALHO DE ALMEIDA",
+        "amountBrl": 117.82,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "b8da61eb36478ade84d3583699d37494fc7447fbe5d7a0ee9af34c5912007c60",
+        "type": "PF",
+        "name": "ALESSANDRO PEREIRA",
+        "amountBrl": 40.96,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "573e70c2d01b04c2c4a917db3c640808e89273d508ed29390fa208cdea5d0012",
+        "type": "PF",
+        "name": "ALEXANDER SOARES LUVIZETTO",
+        "amountBrl": 280.14,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "8c3fe6284b0fd53738f43656a9943c47537551167bd41b81708f7b976c1e64ba",
+        "type": "PF",
+        "name": "ALEXANDRE MIGUEL DA COSTA FERREIRA DOS SANTOS",
+        "amountBrl": 77.2,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "09a772ae79f2a263bedecc807c00a261637bf3bd18af368bfd29fd164556df14",
+        "type": "PF",
+        "name": "ALEXANDRE GONZAGA DE PAULA",
+        "amountBrl": 285.58,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "d3a00c89bf9e45041f0774dcc6b2e6f7092e1c72cdb9593dd275c1bb72bf876f",
+        "type": "PF",
+        "name": "ALINE DE SOUSA GABOS",
+        "amountBrl": 159.69,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "694e0f5a1eda7ed844835507817d0a7ddef46b8cc34c9977a889872b1908b864",
+        "type": "PF",
+        "name": "ALINE REGINA GODINHO FORMAGI",
+        "amountBrl": 200.75,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "a97882367633ed192d0c12a7a5ae74e52b51ce4d789d0ed00941dac33430a29d",
+        "type": "PF",
+        "name": "ALEX MINHAQUI OECHSLER",
+        "amountBrl": 283.05,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "8060dded7f97caf039b06ddea3c353fca59463556a0730379ea830db1275ef03",
+        "type": "PF",
+        "name": "ALEXANDRE DE CASTRO AVILA",
+        "amountBrl": 164.71,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "e252c3fae08969fdb9610201281675c9984abfdb6998024361d0074b1271bd55",
+        "type": "PF",
+        "name": "ALEXANDRE FIORINI",
+        "amountBrl": 195.59,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "65096280ef71c9934705f823e4335c7c8a3d53e2c076159f88536ea8036a9351",
+        "type": "PF",
+        "name": "ALEXANDRE LEIPNITZ",
+        "amountBrl": 364.97,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "330ca3e8e852f5626ffeea9357341efa481739fb96ec4b35ae26e629650e3ad6",
+        "type": "PF",
+        "name": "ALEX APARECIDO BORGES MENINO",
+        "amountBrl": 79.39,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "6c126f690a29d6bc50d83645a9b38cb4eacb00897e6cac75ffabc71eae848be2",
+        "type": "PF",
+        "name": "ALEX BRUNO CANELA VILELA",
+        "amountBrl": 228.07,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "8bc91d59a9f0b5fddc6777bc7098c4ab86b9ff0a9be90e71d67c96d2d417b424",
+        "type": "PF",
+        "name": "ALEX DE ALMEIDA PINHEIRO",
+        "amountBrl": 116.3,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "b74b52560591494e418bbe0de31a778b9b36c455e2dffb5a138950f7590500c8",
+        "type": "PF",
+        "name": "ALEX NATHAN CIDRAL DA COSTA",
+        "amountBrl": 40.96,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "b89c2dd368f3537659582535421a147079fbe4776fbd89b2c5a96bcddec5ace9",
+        "type": "PF",
+        "name": "ALEX MORAIS DA MATTA",
+        "amountBrl": 280.14,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "aebb720b2dfb5a4e75e87ea1acc89201179af75741bf90b2510a9e75299c4e67",
+        "type": "PF",
+        "name": "ALEX WILLIAN BERNARDES",
+        "amountBrl": 344.27,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "3cc31e17ba5691dbf79f1242e2a2ee6047eb6475127c8fd1e518f6784d1a4fc7",
+        "type": "PF",
+        "name": "ALEXANDER DE MIRANDA MARQUES",
+        "amountBrl": 99.01,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "e4347511b47273f78ba28aafbb8092fdb02a4f3db66c1e699234feaccdbf43b3",
+        "type": "PF",
+        "name": "ALEXANDER FREITAS MAFFIOLETTI",
+        "amountBrl": 288.11,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "6a61ab0fcbb29a0dca39713313bfaa9b566c99161130315ab72f54e4fa44d723",
+        "type": "PF",
+        "name": "ALEXANDRE DELAO DA SILVA",
+        "amountBrl": 67.89,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "ad52ae157765d1db140176a5799f68ba53e78210f1c2764405b299109f0c7d6e",
+        "type": "PF",
+        "name": "ALEXANDRE SILVA VARMAXIDIS",
+        "amountBrl": 9.9,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "6d468e54cfa7d11223cfbab484033f41dfe86608720ec26fb6362ad478b83468",
+        "type": "PF",
+        "name": "ALEXANDRE TEIXEIRA DE FREITAS RODRIGUES",
+        "amountBrl": 163.84,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "0224718fc06cee97ac33338fe9f8cc80194c05f9b010e63dd86c703c25126fd5",
+        "type": "PF",
+        "name": "ALEXANDRE VIANA PREVITALI",
+        "amountBrl": 326.54,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "e0850b7e9fc28eb53bbcae2b67b987d26e3d4831fd24c717b606a4836aeff556",
+        "type": "PF",
+        "name": "ALEXANDRO MAGNUS DA SILVA",
+        "amountBrl": 405.93,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "4f77ec80820fb9b73fa4556bff90f6e1aa050d3f370b45a3d124dbada89ffedc",
+        "type": "PF",
+        "name": "ALEXSANDER BELL NOGUEIRA DA SILVA",
+        "amountBrl": 80.19,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "d3a6783f7a5b3d73869736fe7259db64561359bc082b3d1788d310285b641118",
+        "type": "PF",
+        "name": "ALFREDO BENATTI JUNIOR",
+        "amountBrl": 99.01,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "a6bd95c3871b7d7ed5220dacf6e1af67811fdb2242790160260f6787fe1416ba",
+        "type": "PF",
+        "name": "ALINE COLLES BRIGLIADORI DA SILVA",
+        "amountBrl": 38.43,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "cdf5fed3ceccad7fe2ee837c76be124f7b6725868a95217537c64d813c5f1499",
+        "type": "PF",
+        "name": "ALINE CORDEIRO FRANCO WASICKY",
+        "amountBrl": 67.89,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "0a93d64354684cf9568630f809072f762be139f713030d48fcca08730fa19780",
+        "type": "PF",
+        "name": "ALINE DE CARVALHO ABDELNUR",
+        "amountBrl": 247.15,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "769dd2a010a5d650597f7324e06f72f8bddbe32e93e0c4457f0a85cfc0046004",
+        "type": "PF",
+        "name": "ALINE MARCELE RIBEIRO RAMOS",
+        "amountBrl": 639.8,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "8c3d8da074b085559d33faac79fad114a3dd8fc33204d73076a56125570d1597",
+        "type": "PF",
+        "name": "ALINE LUCINDA DE CARVALHO",
+        "amountBrl": 76.86,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "dce770bd6fcd19bb78438475dbd210cb936a355401ddbf71b56a3186e4a505a2",
+        "type": "PF",
+        "name": "ALEXANDRE STREHLE",
+        "amountBrl": 76.86,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "a483c10b62d4557edae2822425e27b70fac107f90603b2ae93ec40d6a3d94803",
+        "type": "PF",
+        "name": "ALFREDO JOSE DE SOUZA BRITO",
+        "amountBrl": 116.3,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "6dacbcbb63430cbcb5b17304230998cb63d1894d0c5963fd9fe71a0a813504be",
+        "type": "PF",
+        "name": "ALFREDO LUIZ ALVES DE LIMA",
+        "amountBrl": 295.19,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "ac98ff139396c198c689782d76c37fc65d1eff8884a2102e4fdf4cbc815fd07b",
+        "type": "PF",
+        "name": "ALFREDO MENGAI",
+        "amountBrl": 324.01,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "8b4941b5b27723bbc3229ecd7ae61e8c40994179539333547c55e3d02ea30513",
+        "type": "PF",
+        "name": "ALGENIRO DUARTE FILHO",
+        "amountBrl": 326.54,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "b38420cbfb772f72387d4850570552ceda73ee55347616c06877f93896b4bff9",
+        "type": "PF",
+        "name": "ALICE ALMERITA MACHADO BURKOWSKI",
+        "amountBrl": 129.5,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "e2e94bfe27e339188efe36e47a5593c0ba09f9886f173353fbc5d41641bc8fce",
+        "type": "PF",
+        "name": "ALEXANDRE JOSE OLIVEIRA DANIEL SILVA",
+        "amountBrl": 81.92,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "d3d2dd74f861ee17d1da04caa122f09accb0931ef7e924279c069b8846fd1bbb",
+        "type": "PF",
+        "name": "ALEXANDRA BUENO BECK",
+        "amountBrl": 60.0,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "7f52202f73f8b3fa2d6d3b2b8925489bb3c05821d8849527ef6afaaa2d07fe41",
+        "type": "PF",
+        "name": "ALEXANDRE ARANTES MACHADO FILHO",
+        "amountBrl": 174.45,
+        "date": "19/08/2026"
+      }
+    ],
+    "recordCount": 61
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "id": "829d4c95-d603-4f0c-963d-a07aae75e739",
+  "fullName": "FERNANDO KRELLING",
+  "ballotName": "FERNANDO KRELLING",
+  "ballotNumber": "15655",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "27/06/1982",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "JOINVILLE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "OUTROS",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "50% DOAÇÃO LEGITIMA - JOINVILLE",
+      "valueBrl": "123012,89"
+    },
+    {
+      "type": "Casa",
+      "description": "JOINVILLE",
+      "valueBrl": "225000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "101309,25"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "15000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "JOIVILLE",
+      "valueBrl": "387000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "01 TERRENO EM JOINVILLE",
+      "valueBrl": "28000,00"
+    },
+    {
+      "type": "Galpão",
+      "description": "EM JOINVILLE",
+      "valueBrl": "356267,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PARTICIPAÇÃO SOCIETÁRIA",
+      "valueBrl": "2250,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CONTRATO DE MUTUO",
+      "valueBrl": "250000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "01 TERRENO GUARATUBA",
+      "valueBrl": "10000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "JOINVILLE",
+      "valueBrl": "160000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "126480,16"
+    },
+    {
+      "type": "Fundos: Ações, Mútuos de Privatização, Invest. Empresas Emergentes, Invest.Participação e Invest. Índice Mercado",
+      "description": "LETRAS DO T",
+      "valueBrl": "6854,71"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RF",
+      "valueBrl": "578553,25"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "ADIANTAMENTO SOCIETÁRIO",
+      "valueBrl": "28000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "01 TERRENO GUARATUBA",
+      "valueBrl": "10000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "25% TERRENO EM JOINVILLE",
+      "valueBrl": "569278,01"
+    },
+    {
+      "type": "Terreno",
+      "description": "50% TERRENO EM JOINVILLE",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "VGLB",
+      "valueBrl": "420172,88"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO FINANCEIRA",
+      "valueBrl": "10611,29"
+    },
+    {
+      "type": "Terreno",
+      "description": "50% TERRENO",
+      "valueBrl": "650864,10"
+    },
+    {
+      "type": "Apartamento",
+      "description": "EM JOINVILLE",
+      "valueBrl": "164000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB",
+      "valueBrl": "62886,31"
+    },
+    {
+      "type": "Terreno",
+      "description": "25% TERRENO EM JOINVILLE",
+      "valueBrl": "103660,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "50% TERRENO EM JOINVILLE",
+      "valueBrl": "104729,82"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RF",
+      "valueBrl": "1108222,36"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 5607152.03,
+  "photoPath": "photos/829d4c95-d603-4f0c-963d-a07aae75e739.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 29000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 29000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "491af16ef428a444dbcc5f7929e5118b14e8d63ab0d6a6d759aace2d2bf9d408",
+        "type": "PF",
+        "name": "DANIEL BOSO GONCALVES",
+        "isCandidateOrParty": true,
+        "totalBrl": 14000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "49b1daa53c5713d98708de15274cb5b1284e25df3e2cefa0cff6e18789c2394f",
+        "type": "PF",
+        "name": "FERNANDO KRELLING",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "aa8c0721da6b633b9e8179b61e868d9f5671fccfa1d7eeac075f1ba28513eeed",
+        "type": "PF",
+        "name": "DOUGLAS JOSE BERNARDES",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 4
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "MDB",
+          "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO"
+        },
+        "ballotNumber": "15655",
+        "electionResult": {
+          "tse_code": "2",
+          "description": "ELEITO POR QP",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

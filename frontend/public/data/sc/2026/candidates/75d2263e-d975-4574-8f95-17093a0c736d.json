@@ -1,0 +1,156 @@
+{
+  "id": "75d2263e-d975-4574-8f95-17093a0c736d",
+  "fullName": "GUILHERME HORACIO COLOMBO",
+  "ballotName": "GUILHERME COLOMBO",
+  "ballotNumber": "22333",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "02/11/1986",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CRICIÚMA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "KOMBI 1994",
+      "valueBrl": "18000,00"
+    },
+    {
+      "type": "Prédio residencial",
+      "description": "PROPRIETARIO DE 100% DE UM APTO NA AVENIDA VITOR MEIRELES, CENTRO, CRICIUMA/SC",
+      "valueBrl": "800000,00"
+    },
+    {
+      "type": "Outros bens móveis",
+      "description": "REBOQUE (SEM MOTOR) - R/BVISTA ALUMINIUM - ANO 2024",
+      "valueBrl": "7000,00"
+    },
+    {
+      "type": "Prédio residencial",
+      "description": "17% DE UM APTO AVENIDA VITOR MEIRELES, CENTRO, CRICIUMA",
+      "valueBrl": "135000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "MOEDA NACIONAL",
+      "valueBrl": "40000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CONTA CAPITAL SICREDI",
+      "valueBrl": "11195,92"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "JEEP/COMMANDER LIM T 24/25",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "25% DE UMA CASA BALNEARIO RINCAO - RUA PAPA JOAO XIII - MUNICIPIO DE BALNEARIO RINCAO SC",
+      "valueBrl": "125000,00"
+    },
+    {
+      "type": "Embarcação",
+      "description": "MOTO AQUÁTICA - SEADOO GLI ANO 2024",
+      "valueBrl": "70000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1356195.92,
+  "photoPath": "photos/75d2263e-d975-4574-8f95-17093a0c736d.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 155000.0,
+    "totalExpenseBrl": 5000.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 150000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 5000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 5000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "9c3750b8743778d9d582fe71c8baee69016f6432b1bbe7fc14f8aa0d8a948125",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL (PL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 150000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "38d2aec95e314b3f84c108d12a2e571dac55f13e36496b1fe184805e5977a652",
+        "type": "PF",
+        "name": "GUILHERME HORACIO COLOMBO",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "ef354aa81c8ff3545ec7d709efdd3e03c9a8829ff89960096e9ac28613a644ea",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

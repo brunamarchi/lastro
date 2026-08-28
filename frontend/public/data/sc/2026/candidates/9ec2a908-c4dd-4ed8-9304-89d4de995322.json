@@ -1,0 +1,2248 @@
+{
+  "id": "9ec2a908-c4dd-4ed8-9304-89d4de995322",
+  "fullName": "CARLA SIMARA LUCIANA DA SILVA AYRES",
+  "ballotName": "CARLA AYRES",
+  "ballotNumber": "1344",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "15/03/1988",
+  "bornInMunicipality": {
+    "uf": "SP",
+    "municipality_name": "JALES"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Caderneta de poupança",
+      "description": "SALDO EM CONTA POUPANÇA",
+      "valueBrl": "647,82"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "107808,08"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO",
+      "valueBrl": "376,50"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 108832.4,
+  "photoPath": "photos/9ec2a908-c4dd-4ed8-9304-89d4de995322.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 1053348.0,
+    "totalExpenseBrl": 233687.26,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 1027000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 26348.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Serviços prestados por terceiros",
+        "totalBrl": 212600.0
+      },
+      {
+        "origem": "Locação/cessão de bens imóveis",
+        "totalBrl": 11500.0
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 5000.0
+      },
+      {
+        "origem": "Locação/cessão de bens móveis (exceto veículos)",
+        "totalBrl": 2000.0
+      },
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 1230.0
+      },
+      {
+        "origem": "Combustíveis e lubrificantes",
+        "totalBrl": 1000.0
+      },
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 357.26
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "de4a394cb8681e7935753e1d9946e122420c0b80ec7f633333aee814f2ac0cca",
+        "type": "PJ",
+        "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 1027000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "084b5b3bdd37c662e45fa25bcdb19c10039d91787de0b3fe5b8a5ec894c1a834",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 16348.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "4b148ea51706c896f805d6735512e6a5a48cfe2cbe7824c186de62e68b15a6cc",
+        "type": "PF",
+        "name": "HELOISA MACIEL DAURA",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "f922387e9601e59d69e4740c5b644fa1848ed638f4fabcbc2580780b2a4d33db",
+        "type": "PF",
+        "name": "CARLA SIMARA LUCIANA DA SILVA AYRES",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 2
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "e4c08631bbf204b76b7fdf8043762c5305eb7f7e07ab3c27133a94c8130f7ce6",
+        "type": "PJ",
+        "name": "ED PRODUCOES ARTISTICAS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 201600.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "4925d6954288689d214408d90067214d532346a8e2b7f3b1056a32ca8868bdb6",
+        "type": "PJ",
+        "name": "JUNKES   CORREA PARTICIPACOES LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 11500.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "3ad081b542bf20752f3da26fb7476dc530a17d028ca6df914837a4efbb92b246",
+        "type": "PF",
+        "name": "CRISTIANO VALDEMIRO CARLOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 11000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "ef354aa81c8ff3545ec7d709efdd3e03c9a8829ff89960096e9ac28613a644ea",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "f6ec2a8fbc59defad107d2724d81c93161e6f5cc7b0594622a3ee3dc9a1a1777",
+        "type": "PJ",
+        "name": "EZEQUIEL GONSALVES DE ALCANTARA",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "0d1501058251b254b17b3902a2524e7737318b6ab9bf3d9276185699292f69e8",
+        "type": "PJ",
+        "name": "EDITOGRAF INDUSTRIA GRAFICA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1230.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "00c9bf384169b41f8598f65bb4feeb5c389f90ad6d64f487d5722123d2831f38",
+        "type": "PJ",
+        "name": "POSTO ILHA DA MAGIA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "084b5b3bdd37c662e45fa25bcdb19c10039d91787de0b3fe5b8a5ec894c1a834",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 357.26,
+        "transactionCount": 2
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "6531f50d2252528c7b89bf1e7f7e33a0145834e555bdde8353fab4b78f53b506",
+        "type": "PF",
+        "name": "LYARA DA SILVA MOSCHEN",
+        "amountBrl": 65.0,
+        "date": "11/08/2026"
+      },
+      {
+        "donorId": "0cc52b9bdd3fddea0861147fd643005d8617655d5730b15db6dae4f4e0283aa4",
+        "type": "PF",
+        "name": "MARIANA DUTRA SCHMITZ",
+        "amountBrl": 30.0,
+        "date": "13/08/2026"
+      },
+      {
+        "donorId": "b63748715b74b55a2a9f8085280bcc143749aaa71650576408ef65be0d43ec47",
+        "type": "PF",
+        "name": "LUIZ AUDI BERTO",
+        "amountBrl": 13.0,
+        "date": "10/08/2026"
+      },
+      {
+        "donorId": "9bce301231cd3f0a672e7057c60e24647962e305afc1a177d6a7678f56b452f5",
+        "type": "PF",
+        "name": "ANTONIO PICHETTI JUNIOR",
+        "amountBrl": 13.0,
+        "date": "11/08/2026"
+      },
+      {
+        "donorId": "a3d258f7681deb3e8ed1629c512991f5d241101a5e765e8fd060811dd2d323b2",
+        "type": "PF",
+        "name": "REGINA KOTKIEVICZ COIMBRA",
+        "amountBrl": 13.0,
+        "date": "11/08/2026"
+      },
+      {
+        "donorId": "295de151c793913df1eef93a8d691a73bc2c62bb3801d2f31c7e8f769604a845",
+        "type": "PF",
+        "name": "MERYL ADELMAN",
+        "amountBrl": 30.0,
+        "date": "12/08/2026"
+      },
+      {
+        "donorId": "34491e63553656ea86cf95cc9cdeb49266ef442b508e0f6a7fc4893f73a34684",
+        "type": "PF",
+        "name": "VANESSA EIFLER DE PINHO",
+        "amountBrl": 30.0,
+        "date": "11/08/2026"
+      },
+      {
+        "donorId": "d5188e161fc5a664e35dbb473b10f701ce6b7a5ae163387b8ff51ca5d44e6bf8",
+        "type": "PF",
+        "name": "LEILA DUARTE LACERDA",
+        "amountBrl": 130.0,
+        "date": "11/08/2026"
+      },
+      {
+        "donorId": "214bc3704792aeeacc625710ce6d41b21dd8437673d7bbeb7600fe312d16aa29",
+        "type": "PF",
+        "name": "ADOLFO PEREIRA CARPES NETO",
+        "amountBrl": 200.0,
+        "date": "11/08/2026"
+      },
+      {
+        "donorId": "5a94907e20c9e44307c358891d343c6c14ad4a22d6d7930ab1a0be775d9f223d",
+        "type": "PF",
+        "name": "CARLA ANDREA SILVA REIS",
+        "amountBrl": 13.0,
+        "date": "13/08/2026"
+      },
+      {
+        "donorId": "168eda3c6b9a2b20af9c11e96e64216e6600ea78b0dd0e322836a9e25e8990bb",
+        "type": "PF",
+        "name": "CAMILA ARGENTA",
+        "amountBrl": 13.0,
+        "date": "13/08/2026"
+      },
+      {
+        "donorId": "975ce8b7e5978bb7a9a0e51f8dec93dc911a2ce7565c6434804346d1cc6467b4",
+        "type": "PF",
+        "name": "CELIA ZULMIRA KLEINE",
+        "amountBrl": 130.0,
+        "date": "13/08/2026"
+      },
+      {
+        "donorId": "1d56322ac1a543f7439e2d194117022d9f9c634e594e018560e7e89f06786166",
+        "type": "PF",
+        "name": "ROBERTO WOHLKE",
+        "amountBrl": 130.0,
+        "date": "13/08/2026"
+      },
+      {
+        "donorId": "7245ba494765e77cb007a58536afbf41b6d87a299b0cb9108fb8d48b011b383c",
+        "type": "PF",
+        "name": "TEREZA CRISTINA PEREIRA BARBOSA",
+        "amountBrl": 13.0,
+        "date": "13/08/2026"
+      },
+      {
+        "donorId": "da15ceb062f8bc2626f95780c67cd7ab466f6b9636002b30446bf8f4f21b8e78",
+        "type": "PF",
+        "name": "MARIA ESMENIA RIBEIRO GONCALVES",
+        "amountBrl": 30.0,
+        "date": "13/08/2026"
+      },
+      {
+        "donorId": "3936bccdee42c6e5dd5a8b7458ba0c5c638b8b340d2cf2d078348053dcb38c7f",
+        "type": "PF",
+        "name": "VERONICA DE ALMEIDA SIQUEIRA",
+        "amountBrl": 200.0,
+        "date": "14/08/2026"
+      },
+      {
+        "donorId": "22610b4301f44c3385d6705e01464808fc04de610aabec82fbacc8555c18a07e",
+        "type": "PF",
+        "name": "LEONOR DE QUEIROZ LIMA",
+        "amountBrl": 130.0,
+        "date": "14/08/2026"
+      },
+      {
+        "donorId": "eb805e3700bc6ee1c0806af1a8757ed1834caddc2d4c5c6b1dccd3ad6c84a69e",
+        "type": "PF",
+        "name": "ARIHE REDIVO RAMOS",
+        "amountBrl": 30.0,
+        "date": "14/08/2026"
+      },
+      {
+        "donorId": "97370f2d34413b0fa7f44f0e857c2e0170a1ba90304ccad12d716cf7ae2dc82a",
+        "type": "PF",
+        "name": "CAROLINE CRISTINA COSTA GARCIA",
+        "amountBrl": 13.0,
+        "date": "15/08/2026"
+      },
+      {
+        "donorId": "1e16a0c2cf518eaad2a424b3679c09d4ced1f1cb98ccc151c9d27786e5b3f20f",
+        "type": "PF",
+        "name": "JOAO FRANCISCO DA CUNHA",
+        "amountBrl": 100.0,
+        "date": "15/08/2026"
+      },
+      {
+        "donorId": "1691eb013b1ce94c78322d5da2c71ad8126e53f6530fba558841c55d0b7eb930",
+        "type": "PF",
+        "name": "FRANCIS JOSE RUI NOBRE DE FRANCA",
+        "amountBrl": 13.0,
+        "date": "15/08/2026"
+      },
+      {
+        "donorId": "d7d4e33665b0151b30c526d6e0881de8e2d5c3b70682914b4d494993b884e78e",
+        "type": "PF",
+        "name": "SUSAN MARA ZILLI",
+        "amountBrl": 500.0,
+        "date": "15/08/2026"
+      },
+      {
+        "donorId": "ced5aefa342ca9dd6195cc586475a589da2e166bf8196018076d1a71b37ff77f",
+        "type": "PF",
+        "name": "LUANA RENOSTRO HEINEN",
+        "amountBrl": 65.0,
+        "date": "17/08/2026"
+      },
+      {
+        "donorId": "54a1788c565e15e2d27c61941f0dc894da38133639ae94262b7f1c18dad0e317",
+        "type": "PF",
+        "name": "EMANUELE WEBER MATTIELLO",
+        "amountBrl": 200.0,
+        "date": "17/08/2026"
+      },
+      {
+        "donorId": "53d37e44246c7803ecf6bf4195dcf160786ed90b0cf6349d3b3be8ed9ca55bf7",
+        "type": "PF",
+        "name": "ROSANA MIYASHIRO",
+        "amountBrl": 30.0,
+        "date": "16/06/2026"
+      },
+      {
+        "donorId": "e2b0854d95a02f8035d64334e367f076df77c8265217b53558f4c4683a65093f",
+        "type": "PF",
+        "name": "EDUARDO DOS SANTOS CLARINO",
+        "amountBrl": 13.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "21e1c7d118143893d3aa3144b07991dccb7b0b8eda6b00e1b1cfd8b93275978a",
+        "type": "PF",
+        "name": "LUIZ ANTONIO MACHADO MACIEL DANTAS",
+        "amountBrl": 130.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "3c4983469b148c7b115972938c3bbf56324027b314273e4aba2f1fe9edc1340d",
+        "type": "PF",
+        "name": "BARBARA FERREIRA DE SOUZA VILELA",
+        "amountBrl": 100.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "e51f2bbd3aac2bfc03b3adb248f25894be09d7b9def4f7bbd0ca4d1164744bf0",
+        "type": "PF",
+        "name": "LUCIANA FAGUNDES",
+        "amountBrl": 13.0,
+        "date": "16/06/2026"
+      },
+      {
+        "donorId": "41924e93dcbae266c9450b70fa149a3bf75664e6a552fb81201e161ce6e2b922",
+        "type": "PF",
+        "name": "CAROLINA FERREIRA FERREIRA",
+        "amountBrl": 30.0,
+        "date": "21/06/2026"
+      },
+      {
+        "donorId": "136e387327de2d35c81c50a5fe93eeb213b208a8aed53a06b08982022ca649fc",
+        "type": "PF",
+        "name": "DIRCIANE SCHIMITH DALAGNOL",
+        "amountBrl": 13.0,
+        "date": "21/06/2026"
+      },
+      {
+        "donorId": "ed760a7a9f59e52a1cd3eef93332ba04d82e05e298daede728ccb588a5832173",
+        "type": "PF",
+        "name": "DALVA FIGUEIREDO DO NASCIMENTO",
+        "amountBrl": 30.0,
+        "date": "21/06/2026"
+      },
+      {
+        "donorId": "b5ae0ce5795139e5b2ed9ba59f8854ebc76ce4fbb48fed53706bba58d7e21176",
+        "type": "PF",
+        "name": "ANELISE MACIEL LINCK DE OLIVEIRA",
+        "amountBrl": 30.0,
+        "date": "21/06/2026"
+      },
+      {
+        "donorId": "11f377f9613ee503e3fb115b803fbd02a0e1427554acf2297e5f36bf78bb9d4c",
+        "type": "PF",
+        "name": "MAURICIO MENDES DE ALBUQUERQUE",
+        "amountBrl": 65.0,
+        "date": "22/06/2026"
+      },
+      {
+        "donorId": "77564b10a7267cca80944d7140979296f7fb31af4a02b93ae69d2a2bdec68b2e",
+        "type": "PF",
+        "name": "GRACIANE OLTRAMARI",
+        "amountBrl": 13.0,
+        "date": "23/06/2026"
+      },
+      {
+        "donorId": "a62a8e53c74e55a550f5a03aa66573104defba47d4e8d0f5d33ace4cfadca202",
+        "type": "PF",
+        "name": "JOANA MARIA PEDRO",
+        "amountBrl": 65.0,
+        "date": "25/07/2026"
+      },
+      {
+        "donorId": "d765c57f17f35a5131787540f17877d1626ea8249899a558dd7ef1664067c8ee",
+        "type": "PF",
+        "name": "JOSE DE SOUZA PENNAFORT NETO",
+        "amountBrl": 130.0,
+        "date": "25/07/2026"
+      },
+      {
+        "donorId": "1a488ed4cd18845e2d16e5c0d16baeb7b73ad857950d5e32b2e78e8ca977f33e",
+        "type": "PF",
+        "name": "IVETE APARECIDA DA SILVA",
+        "amountBrl": 13.0,
+        "date": "07/08/2026"
+      },
+      {
+        "donorId": "9a81cd27edd827f8e395604b301eb28cb67309b745b6bf45fbdae7f3594d788b",
+        "type": "PF",
+        "name": "FLAVIA VECHI DE SOUZA",
+        "amountBrl": 65.0,
+        "date": "07/08/2026"
+      },
+      {
+        "donorId": "1905a615ef303f853047ef8d27b5d718e492e2114b0c82e79a5509a3ac87cfad",
+        "type": "PF",
+        "name": "JUSTINA INES SPONCHIADO",
+        "amountBrl": 30.0,
+        "date": "09/08/2026"
+      },
+      {
+        "donorId": "2b6e33b242290207fa7798a1ce7164aa9825b28d24f420eed3fcc69ea6b70814",
+        "type": "PF",
+        "name": "GISELDA SALETE RIGO",
+        "amountBrl": 13.0,
+        "date": "10/08/2026"
+      },
+      {
+        "donorId": "1f4bd99072e0ce699871821694053e2596663d26da23f79abc031ec938750d75",
+        "type": "PF",
+        "name": "BETINA MIKAELA DA SILVA CARDOSO FORMIGA",
+        "amountBrl": 13.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "5756bdf031f9ceb751bed1e64d029a21d64f59d2076605216d6fe347c19fd8e5",
+        "type": "PF",
+        "name": "VINICIUS ALVES DA SILVA",
+        "amountBrl": 50.0,
+        "date": "28/05/2026"
+      },
+      {
+        "donorId": "296956643da45ec7e1ad296d3e5592e15d602cfc93c5b7e132dd51d1033374c7",
+        "type": "PF",
+        "name": "MARCIA MARIA BERNAL",
+        "amountBrl": 30.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "10fc066de79718c3f30533c251b2cc71e6494163d53bcb04fdc29a785726a4d6",
+        "type": "PF",
+        "name": "MARILUCI PAIVA",
+        "amountBrl": 200.0,
+        "date": "03/06/2026"
+      },
+      {
+        "donorId": "c94c2db113445a5977c1b87b5d6bd03292320dabbc325dcbb0d751ac54872504",
+        "type": "PF",
+        "name": "LUIZ FERNANDO SCHEIBE",
+        "amountBrl": 130.0,
+        "date": "08/06/2026"
+      },
+      {
+        "donorId": "894dfdcf7cc16acc3ca2c9d3944a6350716f15500800c1fddd122f55d2974c12",
+        "type": "PF",
+        "name": "FABIO AZEVEDO MONT ALEGRE",
+        "amountBrl": 300.0,
+        "date": "08/06/2026"
+      },
+      {
+        "donorId": "eb6e5a930a4dad989dd4e4f54bbabd3ee73c6c7bf176dd9d83ab8cddeca76e35",
+        "type": "PF",
+        "name": "SHEILA VIEIRA",
+        "amountBrl": 65.0,
+        "date": "15/06/2026"
+      },
+      {
+        "donorId": "8f5524b0b14ccda4619ed35dbc41bd1327f9e6ae3b6d7fbe640407a27f0781ed",
+        "type": "PF",
+        "name": "IARA MARIA ROCHA DA ROSA",
+        "amountBrl": 30.0,
+        "date": "15/06/2026"
+      },
+      {
+        "donorId": "97b94fee6feeab7bf84902e651965375d20c2a4725446cef120a103de9dfc019",
+        "type": "PF",
+        "name": "LEANDRO DE SOUZA",
+        "amountBrl": 100.0,
+        "date": "16/06/2026"
+      },
+      {
+        "donorId": "c9f9503e408f7792003dd39aa33cbbf63aeaeff8e1f4b82cdaa019fbdd7d9273",
+        "type": "PF",
+        "name": "LEANDRO RODRIGUES FREDA",
+        "amountBrl": 13.0,
+        "date": "16/06/2026"
+      },
+      {
+        "donorId": "a5695861704d1b6ad99fbd56e16bf2c0fbe03e459b0645b1aeedcb1166b2ba6e",
+        "type": "PF",
+        "name": "MARIA LUISA CAMISON AVELLO",
+        "amountBrl": 130.0,
+        "date": "18/06/2026"
+      },
+      {
+        "donorId": "853b607d2244e34e3609382493ec074e0a92874522efc5d434c2370eafead2ad",
+        "type": "PF",
+        "name": "LUCIANA TEIXEIRA RAMOS",
+        "amountBrl": 13.0,
+        "date": "18/06/2026"
+      },
+      {
+        "donorId": "2be4866b560eadbd17a77e036a7ae4d767ab20939bf33240a406f27506dfca4a",
+        "type": "PF",
+        "name": "FELIPE PETIK PASQUALOTTO",
+        "amountBrl": 65.0,
+        "date": "18/06/2026"
+      },
+      {
+        "donorId": "e60294c23c54e2dc608eaf4b053fdde64e7c8fc56058e19ac897599225dc9dd9",
+        "type": "PF",
+        "name": "ANA CLAUDIA ROCHA ARAUJO",
+        "amountBrl": 65.0,
+        "date": "18/06/2026"
+      },
+      {
+        "donorId": "2ee26c5418fb758840516eb0ef0eefd59fe0c448acbc4baa8e1aeb3892446a62",
+        "type": "PF",
+        "name": "CRISTINA DOMINGHINI POSSAMAI",
+        "amountBrl": 100.0,
+        "date": "18/06/2026"
+      },
+      {
+        "donorId": "8e7a9cebee1a5098342678e0208869f5feb6fc97cd62b64f5c87d3c5c3fb40a0",
+        "type": "PF",
+        "name": "MAGALI DIAS CIPRIANO",
+        "amountBrl": 13.0,
+        "date": "19/06/2026"
+      },
+      {
+        "donorId": "27b3fe68ff74743c71f6074e54a0e8c4eccad9bbb7468db85ac4e57e109cfa51",
+        "type": "PF",
+        "name": "PEDRO LUIZ SCHMIDT",
+        "amountBrl": 65.0,
+        "date": "19/06/2026"
+      },
+      {
+        "donorId": "dd92016c20f6cedccc5d26fcc10e4acf192ede3bd11950e6993e2a5b473ff079",
+        "type": "PF",
+        "name": "ANDRE LUIZ VIEIRA",
+        "amountBrl": 13.0,
+        "date": "24/06/2026"
+      },
+      {
+        "donorId": "8f497a57fb05fc5288ae737d725b9a23bd03d0be19005cee393f8ac6dc89c43a",
+        "type": "PF",
+        "name": "CASSIANO GARCIA FERREIRA",
+        "amountBrl": 30.0,
+        "date": "24/06/2026"
+      },
+      {
+        "donorId": "95ea8cba6c73b45fe646340ad782f4c9f2fc131b85ef3f6dae2b2b1a965176b9",
+        "type": "PF",
+        "name": "EDSON ARAUJO",
+        "amountBrl": 213.0,
+        "date": "25/06/2026"
+      },
+      {
+        "donorId": "361a0f4782941946ec75a110f0ada05f3c55d272016abf6ef864fb91234000bb",
+        "type": "PF",
+        "name": "ELOIZA ASAKO ARABORI ARAUJO",
+        "amountBrl": 213.0,
+        "date": "25/06/2026"
+      },
+      {
+        "donorId": "21b481a0a6b5cd7e5b6b413e39bd6dc67959d222deb360032794246ccee8b0ed",
+        "type": "PF",
+        "name": "CID CORREA",
+        "amountBrl": 13.0,
+        "date": "26/06/2026"
+      },
+      {
+        "donorId": "35ade0565be5040bf354598bbf5f36863cea0e0aa1e840f75cff234083a9da3b",
+        "type": "PF",
+        "name": "CARMEN BEATRIZ HEISECKE DE ALMEIDA",
+        "amountBrl": 13.0,
+        "date": "30/06/2026"
+      },
+      {
+        "donorId": "65130099baa722ad93024c99b0d2bc1e23a0eb74a98ebb3588cf7c6a5049ce76",
+        "type": "PF",
+        "name": "GIL VIEIRA",
+        "amountBrl": 30.0,
+        "date": "03/07/2026"
+      },
+      {
+        "donorId": "7298993efb021ac80f0e7000f22bd86698ab6a34ce254e70563552205b739b92",
+        "type": "PF",
+        "name": "MARCIO VIEIRA DE SOUZA",
+        "amountBrl": 200.0,
+        "date": "04/07/2026"
+      },
+      {
+        "donorId": "334035b359f5486c45d526a70499d2b13c735f7386bdc817c3a7d17a91529e0c",
+        "type": "PF",
+        "name": "DEBORAH ALESSANDRA DE MELO REBELLO",
+        "amountBrl": 13.0,
+        "date": "05/07/2026"
+      },
+      {
+        "donorId": "67a44e2376a5fca6ea599117547d4df5198b4a157d4ab99b8cf3c7e4d6d7e261",
+        "type": "PF",
+        "name": "BRUNA GABRIELA OLIOSI SILVA",
+        "amountBrl": 50.0,
+        "date": "05/07/2026"
+      },
+      {
+        "donorId": "de480b5bb088b3dba6661c663269e54d5a6167153dd16b59ec1fc10145cf7459",
+        "type": "PF",
+        "name": "RAFAEL DE MATTOS MIRANDA",
+        "amountBrl": 13.0,
+        "date": "07/07/2026"
+      },
+      {
+        "donorId": "c8088166a01054cd06c728a9d0aa4c104c44cd513fc02d169aa7003fa323cbad",
+        "type": "PF",
+        "name": "LEONARDO TRENTIN SILVA",
+        "amountBrl": 100.0,
+        "date": "07/07/2026"
+      },
+      {
+        "donorId": "0cc52b9bdd3fddea0861147fd643005d8617655d5730b15db6dae4f4e0283aa4",
+        "type": "PF",
+        "name": "MARIANA DUTRA SCHMITZ",
+        "amountBrl": 30.0,
+        "date": "11/07/2026"
+      },
+      {
+        "donorId": "4524d81140ca7869e250642b2a204632aeeb668e2f54a98893d3c037cadf8f81",
+        "type": "PF",
+        "name": "CRISTINA SCHEIBE WOLFF",
+        "amountBrl": 200.0,
+        "date": "11/07/2026"
+      },
+      {
+        "donorId": "38c9ca9a17d6056e18b82db81a643ca8adf020bc69118ea2d792a2c85a0a08b5",
+        "type": "PF",
+        "name": "IVAN BROGNOLI",
+        "amountBrl": 130.0,
+        "date": "12/07/2026"
+      },
+      {
+        "donorId": "295de151c793913df1eef93a8d691a73bc2c62bb3801d2f31c7e8f769604a845",
+        "type": "PF",
+        "name": "MERYL ADELMAN",
+        "amountBrl": 30.0,
+        "date": "12/07/2026"
+      },
+      {
+        "donorId": "386bf0f2cb19a17aad0dcd562526ee8e451b47bc71a8001f6dc47b74698c038a",
+        "type": "PF",
+        "name": "CARLOS GERALDO FREITAS FILHO",
+        "amountBrl": 30.0,
+        "date": "12/07/2026"
+      },
+      {
+        "donorId": "d0bf6df4593ac7f7bbcff9e20af4142bf42e6aee7ef9fd51d5f35f4f34eb476b",
+        "type": "PF",
+        "name": "BARBARA AZEVEDO HARRIS",
+        "amountBrl": 13.0,
+        "date": "22/07/2026"
+      },
+      {
+        "donorId": "5f444185ba012f72ef2afe2cb542d79b70196c94bfcd2f3f8f6866591a8c5969",
+        "type": "PF",
+        "name": "CLAUDIA MARIA DE QUADROS",
+        "amountBrl": 13.0,
+        "date": "13/07/2026"
+      },
+      {
+        "donorId": "6e1f24745471101b3b03dbb447bdadf36b6272e06f0279dd10b535ceee9ba5a7",
+        "type": "PF",
+        "name": "MARIA BETANIA SILVEIRA",
+        "amountBrl": 30.0,
+        "date": "14/07/2026"
+      },
+      {
+        "donorId": "a8426a386fb7544c319494d74540372889a7a15af4a8843abdbf6e0d0929fce9",
+        "type": "PF",
+        "name": "REBECA DE PAULA PIRES",
+        "amountBrl": 13.0,
+        "date": "16/07/2026"
+      },
+      {
+        "donorId": "cae01626db1a908b5cf034705c1e565b5ce0300fa516f1624ccf60910621ece5",
+        "type": "PF",
+        "name": "OLAVO JOSE PACHECO",
+        "amountBrl": 30.0,
+        "date": "16/07/2026"
+      },
+      {
+        "donorId": "770ae6262c334496fbec375ca4996c2a0177449abfe136af940df493944721f5",
+        "type": "PF",
+        "name": "ADRIANA SILVEIRA RUIZ DIAZ",
+        "amountBrl": 13.0,
+        "date": "24/07/2026"
+      },
+      {
+        "donorId": "4d560ee6c6844c300fc68dc68440226075159f04e25efaac657ffa2346a4efc0",
+        "type": "PF",
+        "name": "GALHEIGO JAQUES FERREIRA",
+        "amountBrl": 30.0,
+        "date": "19/07/2026"
+      },
+      {
+        "donorId": "322b5d1afd108eb737836cf70e009a170d64083c18952e4661ffa3a648de9e04",
+        "type": "PF",
+        "name": "CLAUDIANA FERREIRA",
+        "amountBrl": 13.0,
+        "date": "20/07/2026"
+      },
+      {
+        "donorId": "080898ab157c2059de75e3f2e822660a98f7e7fe3cede81596582607fd3974ba",
+        "type": "PF",
+        "name": "MARIA JULIA TERRA TEIXEIRA BARON",
+        "amountBrl": 200.0,
+        "date": "24/07/2026"
+      },
+      {
+        "donorId": "9c9947f275e5069acefc3592b321071791166e855eb9484b16ed5879df2ed891",
+        "type": "PF",
+        "name": "MARTA VANELLI",
+        "amountBrl": 200.0,
+        "date": "25/07/2026"
+      },
+      {
+        "donorId": "ccfba3ef257a7189a2969c61fcdb05089883f423cfb8d83f3fc68d4eeb2db31c",
+        "type": "PF",
+        "name": "MARCO AURELIO DE BEM",
+        "amountBrl": 30.0,
+        "date": "25/07/2026"
+      },
+      {
+        "donorId": "23020aa85c778acebf74cfeb73d461f935dcace54364cab909da36c8e0e4c39d",
+        "type": "PF",
+        "name": "MARIA IGNEZ SILVEIRA PAULILO",
+        "amountBrl": 130.0,
+        "date": "25/07/2026"
+      },
+      {
+        "donorId": "ac5eedb73e7a27a25dbf5783af73f9232ac3f3f39d61b04eed5320b3ae31106e",
+        "type": "PF",
+        "name": "RICARDO FAGUNDES DA SILVEIRA",
+        "amountBrl": 500.0,
+        "date": "25/07/2026"
+      },
+      {
+        "donorId": "beb0d81ff4039cc5cfbaf8bc77f58338c3f7901e9feae0436b0c851b1936a11e",
+        "type": "PF",
+        "name": "DENISE ELVIRA PIRES DE PIRES",
+        "amountBrl": 200.0,
+        "date": "25/07/2026"
+      },
+      {
+        "donorId": "b50794519ee0f03618a9b3fbf07fef3314db1b10db567c61503736edae66d955",
+        "type": "PF",
+        "name": "CARLOS ANTONIO LAGUNA BRUM",
+        "amountBrl": 30.0,
+        "date": "26/07/2026"
+      },
+      {
+        "donorId": "7f27ce8ffc1ad6c711605266295c7b59a1d080cfb33c1053966a04bda8a7f014",
+        "type": "PF",
+        "name": "IVAN JOSE CANCI",
+        "amountBrl": 65.0,
+        "date": "27/07/2026"
+      },
+      {
+        "donorId": "8e596811cecb1788aefab6aa928abfb350900c592715a7c5374a025f7d1284ec",
+        "type": "PF",
+        "name": "KARINA OLIVO CIZESKI",
+        "amountBrl": 30.0,
+        "date": "27/07/2026"
+      },
+      {
+        "donorId": "ba79b542b7fbbd96db5016c941d4602ef4b7bc55c6464beaf083d0d46b998bc5",
+        "type": "PF",
+        "name": "WLAMIR DE CARVALHO NAPOLI",
+        "amountBrl": 13.0,
+        "date": "08/08/2026"
+      },
+      {
+        "donorId": "ab850019d64eca3a79490c4ba17df2401c26150e981da27ddce99d5e866f69ab",
+        "type": "PF",
+        "name": "GABRIELA SOLANGE SAGAZ",
+        "amountBrl": 13.0,
+        "date": "22/05/2026"
+      },
+      {
+        "donorId": "00ded310c0948f4b6caf58a143782545863c7c48a5cb46080044c4298cbdf17e",
+        "type": "PF",
+        "name": "FELIPE AUGUSTO DA SILVA STAHNKE",
+        "amountBrl": 50.0,
+        "date": "25/05/2026"
+      },
+      {
+        "donorId": "c0c51a64a93057653806e9d994e7be568ad3d2614f4ab9d909096b0bd22bbdca",
+        "type": "PF",
+        "name": "THIAGO DE OLIVEIRA AGUIAR",
+        "amountBrl": 13.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "bd44b45bef7504f3ee8ac03501084ee896e0e53ee2d68a7a8ab63732a70edde3",
+        "type": "PF",
+        "name": "SERGIO CARDOSO FERREIRA DE ALMEIDA",
+        "amountBrl": 13.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "52b19429d3dea0bbcb933fff9ebd6a1af6267b17cee794c966480818c3bd6eed",
+        "type": "PF",
+        "name": "JOAQUIM NESTOR BRAGA DE MORAES",
+        "amountBrl": 150.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "2d50252a3aeb2a91e939e78cd8fcc6e5defc65fed9101d8bf037ced8f3f35f0b",
+        "type": "PF",
+        "name": "FERNANDA PESSOA DE CARVALHO",
+        "amountBrl": 13.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "c3049feb517cb4ae9a2cb08ee9449ab65d8f271fa4682e15d800a3497e056c39",
+        "type": "PF",
+        "name": "CARLA CECILIA RODRIGUES ALMEIDA",
+        "amountBrl": 500.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "125eb66b8464b7da50ba62b16944b502ca6217373b1f163d160ba698fa3438aa",
+        "type": "PF",
+        "name": "MARISA GULARTE",
+        "amountBrl": 30.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "febb38a007f7d1a795574fadb9bf389ad12934f0440b4b63e1d76b5375cf36e3",
+        "type": "PF",
+        "name": "MAGDA LUCIA DA CRUZ",
+        "amountBrl": 65.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "a682ac5cae8d329b0ec13b562b418bbea0c805d4bdc9ac3bff9230dce0a796d5",
+        "type": "PF",
+        "name": "SONIA MARIA COELHO GOMES ORELLANA",
+        "amountBrl": 50.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "24073ac4159b3133a71bf12cf7383148a04abf83e1c3613bc2a866fcd422fa80",
+        "type": "PF",
+        "name": "JURANDI TEODORO GUGEL",
+        "amountBrl": 30.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "e76d9b3c6a0f8afbdb74da55729a1310f951f3d4d9b918f83e0f0251e02deb3a",
+        "type": "PF",
+        "name": "NELSON BRUM MOTTA",
+        "amountBrl": 65.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "d2e170590fcf217f4ad23ff7d36c007f7e1cf845a0d7029a8d09cfac85e56225",
+        "type": "PF",
+        "name": "BETANIA DE NAZARE ALVES ZAHLOUTH PEDROSO",
+        "amountBrl": 150.0,
+        "date": "28/05/2026"
+      },
+      {
+        "donorId": "bb383a3207e558ab9bf7281e706d054f525b9e8c7d97481dca7d263b2ce8bfa8",
+        "type": "PF",
+        "name": "PEDRO IVO PINHEIRO FUCHS",
+        "amountBrl": 13.0,
+        "date": "28/05/2026"
+      },
+      {
+        "donorId": "d31f902c8565d0a9b8447d7ae3f0e3fb60dd27afc84edc5185e55624b664fdab",
+        "type": "PF",
+        "name": "THAYNA LUCIANA DA SILVA AYRES",
+        "amountBrl": 13.0,
+        "date": "28/05/2026"
+      },
+      {
+        "donorId": "06a34a409fee3db1734f8e028c390e7134e2349497d488a7995ea29d911ae02c",
+        "type": "PF",
+        "name": "CARLA MARIA AZAMBUJA GASTAL",
+        "amountBrl": 500.0,
+        "date": "29/05/2026"
+      },
+      {
+        "donorId": "4e26122eaa19a4f778d7ee3cf69664d9125d447b0839a4765bb26de32ef4bf02",
+        "type": "PF",
+        "name": "PATRICIA MARIA LIMA",
+        "amountBrl": 30.0,
+        "date": "04/06/2026"
+      },
+      {
+        "donorId": "fb943a54fad0a60b3b23fe4e14e11c2adec4b3c656b59da98926f889cffdd4dc",
+        "type": "PF",
+        "name": "GABRIEL LIMA MOTA",
+        "amountBrl": 15.0,
+        "date": "11/06/2026"
+      },
+      {
+        "donorId": "75e2a57072a5032a158e6ebe0b4d571c3c9297d5a6b1fe2394c14090a2697f84",
+        "type": "PF",
+        "name": "JULIA GERHARDT",
+        "amountBrl": 13.0,
+        "date": "12/06/2026"
+      },
+      {
+        "donorId": "69d2f30bd49d9b259fad4e92ad8046c872e002d952210eb242ba845a58886c42",
+        "type": "PF",
+        "name": "GUILHERME SCHMITT COSTA",
+        "amountBrl": 5.0,
+        "date": "12/06/2026"
+      },
+      {
+        "donorId": "9d6733ee2a3b9e7396907a0b90d4a8cb7d43fe4df4a5b5f7e815f18e3ded9328",
+        "type": "PF",
+        "name": "MARIA JOSE OLEGARIO",
+        "amountBrl": 130.0,
+        "date": "12/06/2026"
+      },
+      {
+        "donorId": "60ce5e56891d64670ecf44bd7a9c6ce0e0ea3df5512455b0ce744eb01ac9f9b3",
+        "type": "PF",
+        "name": "CELENE GONCALVES FIORAVANTE",
+        "amountBrl": 30.0,
+        "date": "13/06/2026"
+      },
+      {
+        "donorId": "ecf2aaa265ef1a427f4089774f5e432b1ef97b8a9837ce1a8084ba63e7d5f80e",
+        "type": "PF",
+        "name": "CARLOS MALHEIROS DIAS FELIX",
+        "amountBrl": 30.0,
+        "date": "13/06/2026"
+      },
+      {
+        "donorId": "22610b4301f44c3385d6705e01464808fc04de610aabec82fbacc8555c18a07e",
+        "type": "PF",
+        "name": "LEONOR DE QUEIROZ LIMA",
+        "amountBrl": 65.0,
+        "date": "13/06/2026"
+      },
+      {
+        "donorId": "782fa5f886cafb9cd7bee87b8b372359c3ba179dc95555fb577a365ccd5d667e",
+        "type": "PF",
+        "name": "ANA LUCIA DE OLIVEIRA",
+        "amountBrl": 13.0,
+        "date": "14/06/2026"
+      },
+      {
+        "donorId": "28d8d3e205f0de6d8b8411751fef51e9e53a485654ea07cfabc7af06109eddc7",
+        "type": "PF",
+        "name": "MARCOS THEODORO DOS REIS",
+        "amountBrl": 30.0,
+        "date": "14/06/2026"
+      },
+      {
+        "donorId": "b2d44cc9d6e144c9e0ca29f7dfff6f676da59960462995bc7c3c219dee9d3dbd",
+        "type": "PF",
+        "name": "CLAUDEMIR PETRANGELI",
+        "amountBrl": 200.0,
+        "date": "14/06/2026"
+      },
+      {
+        "donorId": "e87c5a637fe24620300384c822e73ef8518ea9e3ee06df221044b068cf6aff3b",
+        "type": "PF",
+        "name": "YALIS BARRETT DRUMMOND",
+        "amountBrl": 13.0,
+        "date": "15/06/2026"
+      },
+      {
+        "donorId": "ef5f484a2ef5bb056869ed169880b1b7a4d3318ae4cd04c478db6f18c077c6ca",
+        "type": "PF",
+        "name": "BEATRIZ CARLOS ARTERO",
+        "amountBrl": 30.0,
+        "date": "15/06/2026"
+      },
+      {
+        "donorId": "90ca3799a7074395bba51d0db84c95ad877a7c4bca41abaa949107b9d2d3b56d",
+        "type": "PF",
+        "name": "ESTER MARIA MARTINS ROSA",
+        "amountBrl": 13.0,
+        "date": "15/06/2026"
+      },
+      {
+        "donorId": "ff4031c0e1f78c5cf8e927413902ead47309b187ffc5bee549031afc7895d0d6",
+        "type": "PF",
+        "name": "JORGE LORENZETTI",
+        "amountBrl": 200.0,
+        "date": "15/06/2026"
+      },
+      {
+        "donorId": "550f6d8dd1a4e94b21e24310394e7ecf02b8c250cbd825173dcfe1cddaf3955c",
+        "type": "PF",
+        "name": "MARIA DE FATIMA MACHADO CLASEN",
+        "amountBrl": 13.0,
+        "date": "15/06/2026"
+      },
+      {
+        "donorId": "6c5bb6645ada9f7e598ec3db9f68a4020fbf99dccc67f6f521f0a1e976e03e74",
+        "type": "PF",
+        "name": "MARLI MENDES GOMES SOARES",
+        "amountBrl": 13.0,
+        "date": "15/06/2026"
+      },
+      {
+        "donorId": "1b6448f3ee1cfe75e5d1802f441bd0d79ef4978c559c98c8104be820d2935a6c",
+        "type": "PF",
+        "name": "FERNANDO HELLMANN",
+        "amountBrl": 113.0,
+        "date": "20/06/2026"
+      },
+      {
+        "donorId": "e5be3dae7343f3ec3886081fbd723cf81205aa4c72d5167583268bcc8c24458b",
+        "type": "PF",
+        "name": "MARIA DO CARMO OLIVEIRA SARAIVA",
+        "amountBrl": 30.0,
+        "date": "21/06/2026"
+      },
+      {
+        "donorId": "1e16ed8bf9ca6050ccf6e312ce204db3b31e2cd588b1908faf7cde76603dbcfe",
+        "type": "PF",
+        "name": "PAULO ROBERTO DE ABREU NUNES",
+        "amountBrl": 130.0,
+        "date": "21/06/2026"
+      },
+      {
+        "donorId": "2823974d480f68874ccbf9f7ee3fc09674a5a0b726316c9db28acd38056b0d5d",
+        "type": "PF",
+        "name": "RICARDO ALEXANDRE MELO DA SILVA",
+        "amountBrl": 13.0,
+        "date": "21/06/2026"
+      },
+      {
+        "donorId": "d16234ed393eb60dd1964a0e6a786f8838529b4b3bfd215bd0f545a2936944c4",
+        "type": "PF",
+        "name": "MARIALICE DE MORAES",
+        "amountBrl": 30.0,
+        "date": "21/06/2026"
+      },
+      {
+        "donorId": "f3bc3aa0035cb0237acde432e3717bc2355b16734e6cc110e2862980d78311be",
+        "type": "PF",
+        "name": "TANIA MARIA FAE",
+        "amountBrl": 13.0,
+        "date": "21/06/2026"
+      },
+      {
+        "donorId": "054fda0edabd5c8af0e98f5782e8208d92e711f5fe298bdade2579220a693489",
+        "type": "PF",
+        "name": "LUIZ ANTONIO GIACOMINI",
+        "amountBrl": 30.0,
+        "date": "22/06/2026"
+      },
+      {
+        "donorId": "889875c508866742b39b2db22e76e5f02ca3fcedf80f9a60c4a277a0ccebf0e1",
+        "type": "PF",
+        "name": "MYRIAM LIEGE GUARALDI BOHRER",
+        "amountBrl": 13.0,
+        "date": "22/06/2026"
+      },
+      {
+        "donorId": "ed63f20e4e8f6ccab88b3189c1b18f62df905e8ae6ea31c88050d484888929dc",
+        "type": "PF",
+        "name": "MICHELLE DAS NEVES LOPES",
+        "amountBrl": 30.0,
+        "date": "22/06/2026"
+      },
+      {
+        "donorId": "ebdb323f619122bfa726a94a2e24d821df8492c00aba3ef28e0e082f23d8e3f4",
+        "type": "PF",
+        "name": "ZILA MARIA MUNIZ",
+        "amountBrl": 30.0,
+        "date": "06/07/2026"
+      },
+      {
+        "donorId": "e0708448906190d2da00123f5e0b9bdcf52538e3b1a74376fb7640c6c706ee4e",
+        "type": "PF",
+        "name": "DENISE SANTOS SOARES",
+        "amountBrl": 13.0,
+        "date": "07/07/2026"
+      },
+      {
+        "donorId": "82e664ba45364022718a027c038e14137eb166c35099ab115aa9f3749e4449a4",
+        "type": "PF",
+        "name": "NARA LUCIA LARROYD BITENCOURT",
+        "amountBrl": 13.0,
+        "date": "20/07/2026"
+      },
+      {
+        "donorId": "99009ac1859adb8281de91c73afa03d354059ebb7b777695f386eb9950e32b78",
+        "type": "PF",
+        "name": "THIAGO HERMANIS MEDEIROS CARDOSO",
+        "amountBrl": 30.0,
+        "date": "27/07/2026"
+      },
+      {
+        "donorId": "396a89ab1c88ff529f51aa1a231604fbe6f3bf46d28ddc59dc00b1772d76e8d2",
+        "type": "PF",
+        "name": "JOAO AUERBACH NETO",
+        "amountBrl": 30.0,
+        "date": "28/07/2026"
+      },
+      {
+        "donorId": "ed2c51535e3ab4e1ffe307d070dce7c72c485db90f5ec0874a733dd415c607b8",
+        "type": "PF",
+        "name": "CARLA REGINA MARTINS PAZA",
+        "amountBrl": 65.0,
+        "date": "28/07/2026"
+      },
+      {
+        "donorId": "70b10db10f3df4057d657df22352f1c2daea972088def46fc3e789cc31b8b5a8",
+        "type": "PF",
+        "name": "TEREZINHA MARIA MAFIOLETTI",
+        "amountBrl": 65.0,
+        "date": "28/07/2026"
+      },
+      {
+        "donorId": "0d47025247e8359287b6db560b2ebebad183dbcb3ab60ee1fee7572bad81c222",
+        "type": "PF",
+        "name": "JOUBERT ALEXANDRO VIEIRA DE VASCONCELOS",
+        "amountBrl": 200.0,
+        "date": "28/07/2026"
+      },
+      {
+        "donorId": "7e5dd3418df2301d5615a22912bc7e631146514b415836e2af583f91c55865cf",
+        "type": "PF",
+        "name": "ALTAMIRO MARLON RIBEIRO",
+        "amountBrl": 13.0,
+        "date": "28/07/2026"
+      },
+      {
+        "donorId": "5092991a11f07a3190e05139fadceedb88e7b6cd328c2f7edaabffb61c236731",
+        "type": "PF",
+        "name": "FABIANO BITTENCOURT",
+        "amountBrl": 57.0,
+        "date": "28/07/2026"
+      },
+      {
+        "donorId": "d09a85cf0bcb3418378a651a704dc57af4456fd1fa41a7fad77efb4d3f061876",
+        "type": "PF",
+        "name": "SILVIA OLIVEIRA MEDEIROS",
+        "amountBrl": 30.0,
+        "date": "28/07/2026"
+      },
+      {
+        "donorId": "85475f214823ff71b6ca58fe321e40e59388eda370602320317d69507763ecc3",
+        "type": "PF",
+        "name": "LUCIA GRISEL BARRETO DOS SANTOS",
+        "amountBrl": 30.0,
+        "date": "28/07/2026"
+      },
+      {
+        "donorId": "ce7d9e542354d0c9ae92b79e03bc92cbc726ae98f07ff92ee0f806c4b4b63ee0",
+        "type": "PF",
+        "name": "ALEXANDRE FERREIRA BERNART",
+        "amountBrl": 30.0,
+        "date": "29/07/2026"
+      },
+      {
+        "donorId": "36369752dd8359df53757f174c79f9039607945a1fdcfa4907e4166c59b423eb",
+        "type": "PF",
+        "name": "LOURDES MARTINS WEBER",
+        "amountBrl": 13.0,
+        "date": "02/08/2026"
+      },
+      {
+        "donorId": "e77e2bd1019be0a2eb3a6ef9964f8b8432ac918d3d3d803ad89c9f73980bbc16",
+        "type": "PF",
+        "name": "BIANCA LUZZIA ZANATTA",
+        "amountBrl": 13.0,
+        "date": "03/08/2026"
+      },
+      {
+        "donorId": "7f21ee5a108292dfd6bc9d8e50dd5707185f036d3501ee72950b54908f9bb7d9",
+        "type": "PF",
+        "name": "ANA LUISA KAMINSKI KOHN",
+        "amountBrl": 13.0,
+        "date": "04/08/2026"
+      },
+      {
+        "donorId": "8d0cc290d09c70a9c9f6d3e2cc3caa9773fa2cc0262c38e69a50995304730c98",
+        "type": "PF",
+        "name": "JOSEFA CRISTINA LEITAO DE ASSUNCAO",
+        "amountBrl": 65.0,
+        "date": "06/08/2026"
+      },
+      {
+        "donorId": "12d95f568e6cfa86b1578843ff4c07e97a917eb3aa64464a3b0a3d06e7be4709",
+        "type": "PF",
+        "name": "TANIA DENISE DA SILVA MEYER",
+        "amountBrl": 65.0,
+        "date": "06/08/2026"
+      },
+      {
+        "donorId": "653c842f5ac5db7197e23cc34c153f80335ed514788439215790050cd1ab4e1e",
+        "type": "PF",
+        "name": "PAULO SERGIO SCHLOGL",
+        "amountBrl": 30.0,
+        "date": "07/08/2026"
+      },
+      {
+        "donorId": "3c481035bf0f23c3838967e9247c36084152af96b75210870fabdf88adc60059",
+        "type": "PF",
+        "name": "MARA REJANE FREIRE DA SILVA",
+        "amountBrl": 130.0,
+        "date": "07/08/2026"
+      },
+      {
+        "donorId": "35e6da130abcae4365d76284bd8ba6fd1dfac174bbc93d7045715e642ffd510d",
+        "type": "PF",
+        "name": "ROSANO RAMOS",
+        "amountBrl": 13.0,
+        "date": "07/08/2026"
+      },
+      {
+        "donorId": "f532069bdccd6031896cbe686da5a3914dc97416b9a898143b77413028681ee5",
+        "type": "PF",
+        "name": "ALEXANDRE BRAZ PIRES",
+        "amountBrl": 85.0,
+        "date": "07/08/2026"
+      },
+      {
+        "donorId": "eb0c44ed6bbc29c1f8a6aafd05e5696e7af546dbac4bc0dd3ad1f36ddf6a87f9",
+        "type": "PF",
+        "name": "MARILEI TERESINHA SCHREINER",
+        "amountBrl": 200.0,
+        "date": "07/08/2026"
+      },
+      {
+        "donorId": "12e620ff057c303479a6c4a87a136129cc2dad2900a3efff96cc2f7a24e513c9",
+        "type": "PF",
+        "name": "DOMINIQUE HOTZEL RUTHER",
+        "amountBrl": 13.0,
+        "date": "18/06/2026"
+      },
+      {
+        "donorId": "8970c5df738ba6f7bed0c045d91c58e443c233ce6aba08b8614db7d8c2ff07ed",
+        "type": "PF",
+        "name": "SUELI WENDHAUSEN RAMOS",
+        "amountBrl": 65.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "8c5592b58ef1a6142f248d67f2cf693f9db9a5801c56822834224754bfcd9895",
+        "type": "PF",
+        "name": "ELIANA FERREIRA DA SILVA NEVES",
+        "amountBrl": 130.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "6bb60aa8080580aba1cc94a5d82c38fc845abd270098509c624f2797f8e7a42e",
+        "type": "PF",
+        "name": "JUNELIA CANTO LUIZ",
+        "amountBrl": 13.0,
+        "date": "18/06/2026"
+      },
+      {
+        "donorId": "9e2b52a17253a8b54425afd35995e9e3e655273cd5bd2c68830ad03fcac175ed",
+        "type": "PF",
+        "name": "THIAGO FRANCISCO LEWIS",
+        "amountBrl": 13.0,
+        "date": "18/06/2026"
+      },
+      {
+        "donorId": "2737ee8cdfa1634667a3af0131614a06f195ce04cead9f9bcf8a0bacd5fa5fd4",
+        "type": "PF",
+        "name": "ANA MARIA SCHAEFER FERREIRA DE MELLO",
+        "amountBrl": 1000.0,
+        "date": "19/06/2026"
+      },
+      {
+        "donorId": "f69e679989f24f4039a2892c3fcc28a0d578f07dd37884ba507da8e3bf572423",
+        "type": "PF",
+        "name": "CHRISTIANO ANDRADA DE SOUSA",
+        "amountBrl": 13.0,
+        "date": "20/06/2026"
+      },
+      {
+        "donorId": "5d25bb8063d9750459df6e44e1a7bc523d3215868c1a0a71ffee16dc0bb83429",
+        "type": "PF",
+        "name": "GABRIELE NIGRA SALGADO",
+        "amountBrl": 30.0,
+        "date": "20/06/2026"
+      },
+      {
+        "donorId": "2f5c4f8318a7c3b86da97e448090b16988e6aed06af74c607c5813a49f8d1954",
+        "type": "PF",
+        "name": "KIM CONCEICAO",
+        "amountBrl": 30.0,
+        "date": "10/06/2026"
+      },
+      {
+        "donorId": "6b8379bdb550529d49f3aa794442cb87618c27868a9410a2a3d6055199568b08",
+        "type": "PF",
+        "name": "ROSA MARIA FERREIRA MARINELLI",
+        "amountBrl": 30.0,
+        "date": "08/06/2026"
+      },
+      {
+        "donorId": "291bcf34a8586fd387c58c58f9950c36178eeb77baf7477209fc50a60d503225",
+        "type": "PF",
+        "name": "JUSSARA NEVES MACHADO",
+        "amountBrl": 30.0,
+        "date": "11/06/2026"
+      },
+      {
+        "donorId": "3440903cc6dff14537e77e42a8a3735952f57bdffb5a32266a2c16716fe5b0eb",
+        "type": "PF",
+        "name": "NORMA MONICO",
+        "amountBrl": 50.0,
+        "date": "11/06/2026"
+      },
+      {
+        "donorId": "31cccb720411dc13bd94c91421a0fd1647f9c633cad39ccc76bfdd116447ed79",
+        "type": "PF",
+        "name": "CARLOS HENRIQUE PIAZZA",
+        "amountBrl": 30.0,
+        "date": "15/06/2026"
+      },
+      {
+        "donorId": "bece77bad0565ddb5bbc1534fddc9fc254b05b9147317b787f493ba1c834163f",
+        "type": "PF",
+        "name": "MARIA BERNADETE SILVEIRA DA LUZ",
+        "amountBrl": 30.0,
+        "date": "15/06/2026"
+      },
+      {
+        "donorId": "9bb6c5a1b5a0f3b77d91fb765efa3a24ef72b551c69a4c89e2f0619fc4172480",
+        "type": "PF",
+        "name": "MARIA DO ROSARIO RIBEIRO DOS SANTOS",
+        "amountBrl": 30.0,
+        "date": "23/06/2026"
+      },
+      {
+        "donorId": "a79a173b44a356cfd69eaebdf852ac57e5997e4e9b0ec3f7bb4417a390ad5ba3",
+        "type": "PF",
+        "name": "EVA APARECIDA FERNANDES",
+        "amountBrl": 130.0,
+        "date": "26/06/2026"
+      },
+      {
+        "donorId": "9cbd2eb0c082223d6a0c4143d495062277b7ef550cbd68d10f39a7a42d389044",
+        "type": "PF",
+        "name": "GILMAR MIGUEL NAVARRO",
+        "amountBrl": 30.0,
+        "date": "27/06/2026"
+      },
+      {
+        "donorId": "ac9e8e6c8945672788590d7eea648c39d7bbf6ddeb06187c8fa48a9891d75522",
+        "type": "PF",
+        "name": "ESTER FRANCIELE DA SILVA",
+        "amountBrl": 200.0,
+        "date": "29/06/2026"
+      },
+      {
+        "donorId": "8faf7efaff8b924c587c03edcbf98477af54631b030db6c4e6874cebc7dccb4e",
+        "type": "PF",
+        "name": "PETULA DEYSE RODRIGUES",
+        "amountBrl": 200.0,
+        "date": "01/07/2026"
+      },
+      {
+        "donorId": "3b3576159a7b08f4dd34d3a5d1ad505dbec664c93ecf87f3b370cfe96ef53022",
+        "type": "PF",
+        "name": "REGINA RODRIGUES RINALDI",
+        "amountBrl": 13.0,
+        "date": "02/07/2026"
+      },
+      {
+        "donorId": "c9609429ec3d3fc31ba5cb672e2cd640332174de29b45020c10e2d577016f12c",
+        "type": "PF",
+        "name": "LUCAS DE SOUZA D AVILA",
+        "amountBrl": 30.0,
+        "date": "10/07/2026"
+      },
+      {
+        "donorId": "e1369fcb008bda13fca01147188d2e085ddb852d08ee351453e79e4cc85adde9",
+        "type": "PF",
+        "name": "JOICE ELAINE TAU",
+        "amountBrl": 13.0,
+        "date": "28/07/2026"
+      },
+      {
+        "donorId": "5d0d3769f87f5d160ce295380558d201de83a27637ecf98c94f799df5aa60c1e",
+        "type": "PF",
+        "name": "ANDRE LAURINDO COSTA",
+        "amountBrl": 49.0,
+        "date": "29/07/2026"
+      }
+    ],
+    "recordCount": 196
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PT",
+          "name": "PARTIDO DOS TRABALHADORES"
+        },
+        "ballotNumber": "1344",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462948",
+        "type": "PL",
+        "year": 2024,
+        "number": 3984,
+        "summary": "Dispõe sobre a criação do Programa de Atenção Integral à Doença de Parkinson no Sistema Único de Saúde (SUS) e dá outras providências.",
+        "presentedAt": "2024-10-16T19:35",
+        "propositionId": "2462948"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462935",
+        "type": "PL",
+        "year": 2024,
+        "number": 3983,
+        "summary": "Altera o art. 121 e o art. 226 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal, para prever o lesbocídio como circunstância qualificadora do crime de homicídio e o estupro corretivo lesbofóbico como majorante do crime de estupro.",
+        "presentedAt": "2024-10-16T18:51",
+        "propositionId": "2462935"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462918",
+        "type": "PLP",
+        "year": 2024,
+        "number": 160,
+        "summary": "Estabelece a vinculação dos pesquisadores ao Regime Geral de Previdência Social e altera as Leis nº 8.212 e nº 8.213, ambas de 24 de julho de 1991, para dispor sobre os direitos previdenciários dos pesquisadores, e dá outras providências.",
+        "presentedAt": "2024-10-16T18:07",
+        "propositionId": "2462918"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462875",
+        "type": "PL",
+        "year": 2024,
+        "number": 3977,
+        "summary": "Cria o Conselho Nacional dos Direitos das Pessoas Lésbicas, Gays, Bissexuais, Travestis, Transexuais, Queers, Intersexos, Assexuais e outras identidades ou orientações mais - LGBTQIA+ e dá outras providências.",
+        "presentedAt": "2024-10-16T17:23",
+        "propositionId": "2462875"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462870",
+        "type": "PL",
+        "year": 2024,
+        "number": 3974,
+        "summary": "Institui o Programa de Atenção Humanizada ao Aborto Legal e Juridicamente Autorizado e dá outras providências.",
+        "presentedAt": "2024-10-16T17:13",
+        "propositionId": "2462870"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462860",
+        "type": "REQ",
+        "year": 2024,
+        "number": 207,
+        "summary": "Requer a realização de Seminário Nacional, em novembro deste ano, com o tema: Orfandade e Direitos “do invibilizado para a proteção integral das Crianças e Adolescentes e suas Famílias”.",
+        "presentedAt": "2024-10-16T16:12",
+        "propositionId": "2462860"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462765",
+        "type": "PL",
+        "year": 2024,
+        "number": 3968,
+        "summary": "Cria o Marco Legal do Futebol Feminino no Brasil e dá outras providências.",
+        "presentedAt": "2024-10-16T14:23",
+        "propositionId": "2462765"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462541",
+        "type": "PL",
+        "year": 2024,
+        "number": 3957,
+        "summary": "Dispõe sobre a criação do Estatuto da Proteção ao Servidor Público em processos administrativos disciplinares, sindicâncias e investigações correlatas, altera a lei 8.112/1990 e dá outras providências (Lei Cancellier).",
+        "presentedAt": "2024-10-15T16:08",
+        "propositionId": "2462541"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462529",
+        "type": "PL",
+        "year": 2024,
+        "number": 3955,
+        "summary": "Dispõe sobre o Programa Nacional do Livro e do Material Didático (PNLD).",
+        "presentedAt": "2024-10-15T15:31",
+        "propositionId": "2462529"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462499",
+        "type": "PLP",
+        "year": 2024,
+        "number": 157,
+        "summary": "Regulamenta o § 3º do artigo 37 da Constituição Federal, cria o Estatuto da Participação Social e dá outras providências.",
+        "presentedAt": "2024-10-15T13:51",
+        "propositionId": "2462499"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "available",
+    "items": [
+      {
+        "date": "2024-07-03",
+        "approved": 1,
+        "votacaoId": "2422095-37",
+        "description": "Aprovada a Medida Provisória nº 1.210, de 2024. Sim: 336; total: 336.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-03T21:02:30"
+      },
+      {
+        "date": "2024-07-09",
+        "approved": 0,
+        "votacaoId": "2399598-108",
+        "description": "Rejeitado o Recurso nº 18/2024, contra apreciação terminativa do inciso I do caput do art. 35-D, da Lei nº 9394/96, contida no art. 1º do Substitutivo do Senado Federal, apresentado ao PL nº 5230/23. Sim: 126; não: 302; total: 428.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-09T19:21:18"
+      },
+      {
+        "date": "2024-07-09",
+        "approved": 0,
+        "votacaoId": "2447901-6",
+        "description": "Rejeitado o Recurso 18/2024. Sim: 126. não: 302: total: 428.",
+        "officialVote": "Sim",
+        "propositionId": "2447901",
+        "voteRegisteredAt": "2024-07-09T19:21:18"
+      },
+      {
+        "date": "2024-07-09",
+        "approved": 1,
+        "votacaoId": "2399598-112",
+        "description": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 5.230, de 2023,com parecer pela aprovação, ressalvados os dispositivos com parecer pela rejeição. Sim: 437; não: 1; total: 438.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-09T19:43:49"
+      },
+      {
+        "date": "2024-07-09",
+        "approved": 1,
+        "votacaoId": "2447439-8",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 322; não: 137; abstenção: 3; total: 462.",
+        "officialVote": "Sim",
+        "propositionId": "2447439",
+        "voteRegisteredAt": "2024-07-09T20:10:36"
+      },
+      {
+        "date": "2024-07-10",
+        "approved": 0,
+        "votacaoId": "2430143-45",
+        "description": "Rejeitado o Requerimento. Sim: 115; não: 239; abstenção: 3; total: 357.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-10T11:56:05"
+      },
+      {
+        "date": "2024-07-10",
+        "approved": 0,
+        "votacaoId": "2430143-57",
+        "description": "Rejeitado o Requerimento. Sim: 134; não: 309; abstenção: 4; total: 447.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-10T13:29:17"
+      },
+      {
+        "date": "2024-07-10",
+        "approved": 1,
+        "votacaoId": "2430143-72",
+        "description": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 68, de 2024, adotada pelo relator da Comissão Especial, ressalvados os destaques. Sim: 336; não: 142; abstenção: 2; total: 480.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-10T19:40:56"
+      },
+      {
+        "date": "2024-07-10",
+        "approved": 0,
+        "votacaoId": "2430143-76",
+        "description": "Rejeitada a Emenda de Plenário nº 747. Sim: 229; não: 233; abstenção: 1; total: 463.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-10T20:08:01"
+      },
+      {
+        "date": "2024-07-10",
+        "approved": 0,
+        "votacaoId": "2430143-95",
+        "description": "Rejeitada a Emenda de Plenário nº 104. Sim: 155; não: 316; abstenção: 2; total: 473.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-10T20:35:33"
+      },
+      {
+        "date": "2024-07-10",
+        "approved": 1,
+        "votacaoId": "2430143-98",
+        "description": "Aprovada a Emenda de Plenário nº 766. Sim: 477; não: 3; abstenção: 2; total: 482.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-10T20:56:20"
+      },
+      {
+        "date": "2024-07-11",
+        "approved": 1,
+        "votacaoId": "2388029-86",
+        "description": "Aprovado, em primeiro turno, o Substitutivo da Comissão Especial à Proposta de Emenda à Constituição nº 44, de 2023. Sim: 392; não: 22; total: 414.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-11T12:02:52"
+      },
+      {
+        "date": "2024-07-11",
+        "approved": 1,
+        "votacaoId": "2388029-88",
+        "description": "Aprovada a Emenda de Redação nº 1 à Proposta de Emenda à Constituição nº 44, de 2023. Sim: 361; não: 3; total: 364.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-11T12:35:20"
+      },
+      {
+        "date": "2024-07-11",
+        "approved": 1,
+        "votacaoId": "2388029-94",
+        "description": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 44, de 2023. Sim: 378; não: 7; total: 385.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-11T12:44:25"
+      },
+      {
+        "date": "2024-07-11",
+        "approved": 1,
+        "votacaoId": "2447273-8",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 291; não:110 ; abstenção:1 ; total: 402.",
+        "officialVote": "Sim",
+        "propositionId": "2447273",
+        "voteRegisteredAt": "2024-07-11T12:59:00"
+      },
+      {
+        "date": "2024-07-11",
+        "approved": 0,
+        "votacaoId": "2447183-40",
+        "description": "Rejeitado o Requerimento. Sim: 119; não: 254; total: 373.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-11T13:42:18"
+      },
+      {
+        "date": "2024-07-11",
+        "approved": null,
+        "votacaoId": "2447183-64",
+        "description": "Mantido o texto. Sim: 258; não: 102; total: 360.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-11T14:26:18"
+      },
+      {
+        "date": "2024-07-11",
+        "approved": 0,
+        "votacaoId": "2352476-136",
+        "description": "Rejeitado o Requerimento. Sim: 58; não: 302; abstenção: 2; total: 362.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-11T14:34:16"
+      },
+      {
+        "date": "2024-07-11",
+        "approved": 0,
+        "votacaoId": "2352476-141",
+        "description": "Rejeitado o Requerimento. Sim: 72; não: 336; abstenção: 2; total: 410.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-11T14:54:00"
+      },
+      {
+        "date": "2024-07-11",
+        "approved": 0,
+        "votacaoId": "2352476-146",
+        "description": "Rejeitado o Requerimento. Sim: 83; não: 323; abstenção: 1; total: 407.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-11T16:21:28"
+      },
+      {
+        "date": "2024-07-11",
+        "approved": 1,
+        "votacaoId": "2352476-149",
+        "description": "Aprovado, em primeiro turno, o Substitutivo adotado pelo Relator da Comissão Especial à Proposta de Emenda à Constituição nº 9, de 2023, ressalvado o destaque. Sim: 344; não: 89; abstenção: 4; total: 437.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-11T16:44:54"
+      },
+      {
+        "date": "2024-07-11",
+        "approved": null,
+        "votacaoId": "2352476-155",
+        "description": "Mantido o texto. Sim: 404; não: 23; abstenção: 1; total: 428.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-11T17:35:41"
+      },
+      {
+        "date": "2024-07-11",
+        "approved": 1,
+        "votacaoId": "2448947-5",
+        "description": "Aprovado o Requerimento nº 2.581/2024, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC nº 9, de 2023. Sim: 300; não: 50; abstenção: 1; total: 351.",
+        "officialVote": "Sim",
+        "propositionId": "2448947",
+        "voteRegisteredAt": "2024-07-11T17:52:34"
+      },
+      {
+        "date": "2024-07-11",
+        "approved": 0,
+        "votacaoId": "2352476-165",
+        "description": "Rejeitado o Requerimento. Sim: 49; não: 318; abstenção: 1; total: 368.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-11T18:32:15"
+      },
+      {
+        "date": "2024-07-11",
+        "approved": 1,
+        "votacaoId": "2352476-168",
+        "description": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 9, de 2023, ressalvado o destaque. Sim: 338; não: 83; abstenção: 4; Total: 425.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-11T18:46:20"
+      },
+      {
+        "date": "2024-07-11",
+        "approved": null,
+        "votacaoId": "2352476-171",
+        "description": "Mantido o texto. Sim: 379; não: 23; abstenção: 1; total: 403.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-07-11T19:00:09"
+      },
+      {
+        "date": "2024-08-12",
+        "approved": 1,
+        "votacaoId": "2450745-8",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 308; não: 142; total: 450.",
+        "officialVote": "Sim",
+        "propositionId": "2450745",
+        "voteRegisteredAt": "2024-08-12T19:45:58"
+      },
+      {
+        "date": "2024-08-13",
+        "approved": 0,
+        "votacaoId": "2438459-31",
+        "description": "Rejeitado o Requerimento. Sim: 108; não: 241; total: 349.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-08-13T18:18:02"
+      },
+      {
+        "date": "2024-08-13",
+        "approved": 1,
+        "votacaoId": "2438459-55",
+        "description": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 108, de 2024, adotada pelo relator da Comissão de Finanças e Tributação, ressalvados os destaques. Sim: 303; não: 142; total: 445.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-08-13T19:34:45"
+      },
+      {
+        "date": "2024-08-14",
+        "approved": 1,
+        "votacaoId": "2320081-66",
+        "description": "Aprovado o Projeto de Lei Complementar nº 57, de 2022. Sim: 423; não: 21; abstenção: 1; total: 445.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-08-14T19:16:19"
+      },
+      {
+        "date": "2024-08-14",
+        "approved": 0,
+        "votacaoId": "2448974-35",
+        "description": "Rejeitado o Requerimento. Sim: 97; não: 328; total: 425.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-08-14T20:54:10"
+      },
+      {
+        "date": "2024-08-14",
+        "approved": 0,
+        "votacaoId": "2448974-40",
+        "description": "Rejeitado o Requerimento. Sim: 81; não: 296; abstenção: 1; total: 378.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-08-14T21:38:46"
+      },
+      {
+        "date": "2024-08-14",
+        "approved": 1,
+        "votacaoId": "2448974-43",
+        "description": "Aprovado o Projeto de Lei nº 397, de 2024, ressalvados os destaques. Sim: 318; não: 76; total: 394.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-08-14T21:58:05"
+      },
+      {
+        "date": "2024-08-14",
+        "approved": null,
+        "votacaoId": "2448974-50",
+        "description": "Mantido o texto. Sim: 283; não: 64; abstenção: 2; total: 349.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-08-14T22:18:14"
+      },
+      {
+        "date": "2024-08-15",
+        "approved": 1,
+        "votacaoId": "2444417-7",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 339; não: 82; abstenção: 5; total: 426.",
+        "officialVote": "Sim",
+        "propositionId": "2444417",
+        "voteRegisteredAt": "2024-08-15T12:56:30"
+      },
+      {
+        "date": "2024-08-26",
+        "approved": null,
+        "votacaoId": "2432975-44",
+        "description": "Mantido o texto. Sim: 257; não: 150; abstenção: 1; total: 408.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-08-26T19:54:32"
+      },
+      {
+        "date": "2024-08-28",
+        "approved": 1,
+        "votacaoId": "2452211-7",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 350; não: 60; total: 410.",
+        "officialVote": "Sim",
+        "propositionId": "2452211",
+        "voteRegisteredAt": "2024-08-28T18:14:50"
+      },
+      {
+        "date": "2024-08-28",
+        "approved": 1,
+        "votacaoId": "2454155-9",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 338; não: 105; total: 443.",
+        "officialVote": "Sim",
+        "propositionId": "2454155",
+        "voteRegisteredAt": "2024-08-28T18:27:08"
+      },
+      {
+        "date": "2024-08-28",
+        "approved": 0,
+        "votacaoId": "1672576-221",
+        "description": "Rejeitado o Requerimento. Sim: 27; não: 394; total: 421.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-08-28T18:45:54"
+      },
+      {
+        "date": "2024-08-28",
+        "approved": 0,
+        "votacaoId": "2178408-157",
+        "description": "Rejeitado o Requerimento. Sim: 114; não: 301; total: 415.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-08-28T19:33:05"
+      },
+      {
+        "date": "2024-08-28",
+        "approved": 1,
+        "votacaoId": "2178408-165",
+        "description": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 519, de 2018, adotada pelo relator da Comissão Especial, ressalvado o destaque. Sim: 439; não: 3; abstenção: 3; total: 445.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-08-28T20:20:28"
+      },
+      {
+        "date": "2024-08-28",
+        "approved": null,
+        "votacaoId": "2178408-173",
+        "description": "Mantido o texto. Sim: 305; não: 132; abstenção: 1; total: 438.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-08-28T20:40:21"
+      },
+      {
+        "date": "2024-08-28",
+        "approved": 1,
+        "votacaoId": "541855-97",
+        "description": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 164, de 2012, adotado pela relatora da Comissão de Finanças e Tributação, ressalvados os destaques. Sim: 370; não: 15; abstenção: 2; total: 387.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-08-28T21:18:04"
+      },
+      {
+        "date": "2024-09-09",
+        "approved": 1,
+        "votacaoId": "2455033-10",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 293; Não: 118; Abstenção: 4; Total: 415.",
+        "officialVote": "Sim",
+        "propositionId": "2455033",
+        "voteRegisteredAt": "2024-09-09T20:07:40"
+      },
+      {
+        "date": "2024-09-09",
+        "approved": 1,
+        "votacaoId": "2457208-7",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 316; Não: 19; Abstenção: 4; Total: 339.",
+        "officialVote": "Sim",
+        "propositionId": "2457208",
+        "voteRegisteredAt": "2024-09-09T20:14:05"
+      },
+      {
+        "date": "2024-09-09",
+        "approved": 0,
+        "votacaoId": "2204088-80",
+        "description": "Rejeitado o Requerimento. Sim: 14; Não: 348; Abstenção: 1; Total: 363.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-09T20:31:42"
+      },
+      {
+        "date": "2024-09-09",
+        "approved": 0,
+        "votacaoId": "2204088-85",
+        "description": "Rejeitado o Requerimento. Sim: 5; Não: 366; Abstenção: 3; Total: 374.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-09T20:55:37"
+      },
+      {
+        "date": "2024-09-09",
+        "approved": 1,
+        "votacaoId": "2204088-88",
+        "description": "Aprovado o Substitutivo ao Projeto de Lei nº 3.010, de 2019, adotado pelo Relator da Comissão de Saúde. Sim: 450; Não: 1; Abstenção: 2; Total: 453.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-09T21:14:19"
+      },
+      {
+        "date": "2024-09-10",
+        "approved": 1,
+        "votacaoId": "2325845-23",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 386; Não: 9; Abstenção: 4; Total: 399.",
+        "officialVote": "Sim",
+        "propositionId": "2325845",
+        "voteRegisteredAt": "2024-09-10T17:39:57"
+      },
+      {
+        "date": "2024-09-10",
+        "approved": 1,
+        "votacaoId": "2457424-6",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 339; Não: 39; Abstenção: 2; Total: 380.",
+        "officialVote": "Sim",
+        "propositionId": "2457424",
+        "voteRegisteredAt": "2024-09-10T18:06:29"
+      },
+      {
+        "date": "2024-09-10",
+        "approved": 0,
+        "votacaoId": "2447191-32",
+        "description": "Rejeitado o Requerimento. Sim: 20; Não: 350; Abstenção: 2; Total: 372.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-10T18:34:30"
+      },
+      {
+        "date": "2024-09-10",
+        "approved": 1,
+        "votacaoId": "2447191-41",
+        "description": "Aprovado o Projeto de Lei Complementar nº 72, de 2024.  Sim: 432; Não: 2; Abstenção: 1; Total: 435.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-10T20:06:32"
+      },
+      {
+        "date": "2024-09-11",
+        "approved": 1,
+        "votacaoId": "2457520-7",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 296; Não: 104; Abstenção: 2; Total: 402.",
+        "officialVote": "Sim",
+        "propositionId": "2457520",
+        "voteRegisteredAt": "2024-09-11T17:55:29"
+      },
+      {
+        "date": "2024-09-11",
+        "approved": 0,
+        "votacaoId": "2238434-146",
+        "description": "Rejeitado o Requerimento. Sim: 14; Não: 280; Abstenção: 2; Total: 296.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-11T18:23:00"
+      },
+      {
+        "date": "2024-09-11",
+        "approved": 0,
+        "votacaoId": "2238434-150",
+        "description": "Rejeitado o Requerimento. Sim: 22; Não: 309; Abstenção: 2; Total: 333.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-11T18:36:34"
+      },
+      {
+        "date": "2024-09-11",
+        "approved": 0,
+        "votacaoId": "2408709-73",
+        "description": "Rejeitado o Requerimento. Sim: 9; Não: 352; Abstenção: 1; Total: 362.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-11T19:25:44"
+      },
+      {
+        "date": "2024-09-11",
+        "approved": 0,
+        "votacaoId": "2408709-77",
+        "description": "Rejeitado o Requerimento. Sim: 4; Não: 329; Total: 333.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-11T19:43:35"
+      },
+      {
+        "date": "2024-09-11",
+        "approved": 0,
+        "votacaoId": "2410466-47",
+        "description": "Rejeitado o Requerimento. Sim: 1; Não: 347; Total: 348.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-11T20:02:23"
+      },
+      {
+        "date": "2024-09-11",
+        "approved": 0,
+        "votacaoId": "2410466-50",
+        "description": "Rejeitado o Requerimento. Sim: 2; Não: 377; Abstenção: 4; Total: 383.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-11T20:24:29"
+      },
+      {
+        "date": "2024-09-11",
+        "approved": 1,
+        "votacaoId": "2418020-7",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 353; Não: 7; Abstenção: 1; Total: 361.",
+        "officialVote": "Sim",
+        "propositionId": "2418020",
+        "voteRegisteredAt": "2024-09-11T21:13:20"
+      },
+      {
+        "date": "2024-09-11",
+        "approved": 0,
+        "votacaoId": "2454704-36",
+        "description": "Rejeitado o Requerimento. Sim: 43; Não: 243; Total: 286.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-11T21:57:13"
+      },
+      {
+        "date": "2024-09-11",
+        "approved": 0,
+        "votacaoId": "2454704-40",
+        "description": "Rejeitado o Requerimento. Sim: 57; Não: 269; Abstenção: 4; Total: 330.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-11T22:12:35"
+      },
+      {
+        "date": "2024-09-11",
+        "approved": 0,
+        "votacaoId": "2454704-50",
+        "description": "Rejeitado o Requerimento. Sim: 53; Não: 240; Abstenção: 2; Total: 295.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-11T23:23:26"
+      },
+      {
+        "date": "2024-09-11",
+        "approved": 1,
+        "votacaoId": "2454704-53",
+        "description": "Aprovado o Projeto de Lei nº 1.847, de 2024, ressalvados os destaques.  Sim: 253; Não: 67; Abstenção: 4; Total: 324.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-11T23:45:52"
+      },
+      {
+        "date": "2024-09-11",
+        "approved": 0,
+        "votacaoId": "2454704-55",
+        "description": "Rejeitadas as Emendas de Plenário. Sim: 57; Não: 228; Abstenção: 3; Total: 288.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-12T00:02:10"
+      },
+      {
+        "date": "2024-09-11",
+        "approved": 0,
+        "votacaoId": "2454704-58",
+        "description": "Rejeitada a Emenda de Plenário nº 18. Sim: 133; Não: 204; Total: 337.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-12T00:14:05"
+      },
+      {
+        "date": "2024-09-11",
+        "approved": null,
+        "votacaoId": "2454704-64",
+        "description": "Mantido o texto. Sim: 206; Não: 70; Total: 276.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-12T00:26:55"
+      },
+      {
+        "date": "2024-09-11",
+        "approved": null,
+        "votacaoId": "2454704-67",
+        "description": "Mantido o texto. Sim: 200; Não: 80; Abstenção: 1; Total: 281.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-12T00:36:43"
+      },
+      {
+        "date": "2024-09-11",
+        "approved": null,
+        "votacaoId": "2454704-70",
+        "description": "Mantido o texto. Sim: 189; Não: 140; Total: 329.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-12T00:56:03"
+      },
+      {
+        "date": "2024-09-18",
+        "approved": 0,
+        "votacaoId": "2452037-70",
+        "description": "Rejeitado o Requerimento. Sim: 22; Não: 342; Abstenção: 2; Total: 366.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-09-18T15:35:51"
+      },
+      {
+        "date": "2024-10-16",
+        "approved": 0,
+        "votacaoId": "565397-185",
+        "description": "Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-10-16T20:01:04"
+      },
+      {
+        "date": "2024-10-16",
+        "approved": 0,
+        "votacaoId": "2244008-82",
+        "description": "Rejeitado o Requerimento. Sim: 105; Não: 292; Total: 397.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2024-10-16T20:33:47"
+      }
+    ]
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

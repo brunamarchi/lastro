@@ -1,0 +1,213 @@
+{
+  "id": "c3c3a9cb-49c3-47ed-91c1-75ca7193fa8e",
+  "fullName": "GLENDA SILVA DOS SANTOS GERBER",
+  "ballotName": "GLENDA GERBER",
+  "ballotNumber": "3007",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "09/04/1988",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "TUBARÃO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO FUNDAMENTAL",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "700000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "DEPÓSITO BANCÁRIO EM CONTA CORRENTE NO PAÍS",
+      "valueBrl": "2200,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO AUTOMOTOR TERRESTRE: CAMINHÃO, AUTOMÓVEL, MOTO, ETC.",
+      "valueBrl": "60000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 762200.0,
+  "photoPath": "photos/c3c3a9cb-49c3-47ed-91c1-75ca7193fa8e.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 75250.0,
+    "totalExpenseBrl": 3952.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 35000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 20250.0
+      },
+      {
+        "fonte": "FUNDO PARTIDARIO",
+        "totalBrl": 20000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Serviços prestados por terceiros",
+        "totalBrl": 1500.0
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 1450.0
+      },
+      {
+        "origem": "Eventos de promoção da candidatura",
+        "totalBrl": 1000.0
+      },
+      {
+        "origem": "Encargos financeiros, taxas bancárias e/ou op. cartão de crédito",
+        "totalBrl": 2.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "7057e158875e3eca479f2fad906d5f465f10696c7136d6631f8b209173d73f55",
+        "type": "PJ",
+        "name": "PARTIDO NOVO",
+        "isCandidateOrParty": true,
+        "totalBrl": 55000.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "bc8cb1a801bcc894603f5a8a98f6a9619c584d44ce5cad9e37f83005bd6fbb3c",
+        "type": "PF",
+        "name": "RENATO CURCIO MOURA",
+        "isCandidateOrParty": true,
+        "totalBrl": 15000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "dddf290232cb83ce9456e8873e99750a8c5b75a7dfca04a780360892dcd5506d",
+        "type": "PJ",
+        "name": "PARTIDO NOVO - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 4250.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "44362108bdaa229aebbc0f3004ebba653c509ddc7675ef9ed516f6ab002a148f",
+        "type": "PF",
+        "name": "FABIO ALEXANDRE LENZI",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "0a1b5467f23a1c8b79e4cc64accc916949219f7a75b3f995063dc7cff55b4108",
+        "type": "PJ",
+        "name": "MR7 COMPANY LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1500.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "980b847b331a258060337fec9ccd4e0ce09345fff698d5511f869bd850ce62b7",
+        "type": "PJ",
+        "name": "58.495.844 MICHAEL RENAN DALLPOSSO DA SILVA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "ef354aa81c8ff3545ec7d709efdd3e03c9a8829ff89960096e9ac28613a644ea",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 2
+      },
+      {
+        "supplierId": "37ed4b1fcc5cfaca110c162ad5d0043f210b7c60651b6acb26af35fca3312ac6",
+        "type": "PJ",
+        "name": "63.011.954 LUANA RAMOS DA SILVA MARTINS",
+        "isCandidateOrParty": true,
+        "totalBrl": 450.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": null,
+        "type": "PF",
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 2.0,
+        "transactionCount": 2
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "66b5b6bba5a342a36a24e0172170382480a7efa682800d3c45111eb928efb606",
+        "type": "PF",
+        "name": "LUCAS HAETINGER",
+        "amountBrl": 4250.0,
+        "date": "11/08/2026"
+      }
+    ],
+    "recordCount": 13
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "NOVO",
+          "name": "PARTIDO NOVO"
+        },
+        "ballotNumber": "3007",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

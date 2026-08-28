@@ -1,0 +1,139 @@
+{
+  "id": "e18e0570-f29d-43f6-bde6-498f769f0b3a",
+  "fullName": "GELSON LUIZ MERISIO",
+  "ballotName": "GELSON MERÍSIO",
+  "ballotNumber": "40",
+  "office": {
+    "name": "GOVERNADOR",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSB",
+    "name": "PARTIDO SOCIALISTA BRASILEIRO",
+    "number": "40"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "CORAGEM PARA MUDAR"
+  },
+  "uf": "SC",
+  "birthDate": "31/01/1966",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "XAXIM"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADMINISTRADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Linha telefônica",
+      "description": "LINHA TELEFÔNICA",
+      "valueBrl": "2147,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA ¿ IMÓVEL RESIDENCIAL SITUADO NO MUNICÍPIO DE SÃO PAULO/SP, ADQUIRIDO EM 24/10/2024",
+      "valueBrl": "430000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DE CAPITAL ¿ SICOOB/CREDIMOC COOPERATIVA DE CRÉDITO (CONTA CAPITAL)",
+      "valueBrl": "75546,75"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "CONTA CORRENTE E PLANO VGBL ¿ BANCO DO BRASIL S.A.",
+      "valueBrl": "0,01"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO FINANCEIRA ¿ BANCO DO BRASIL S.A. (CDB)",
+      "valueBrl": "734,39"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PARTICIPAÇÃO SOCIETÁRIA NA EMPRESA MERISIO COMÉRCIO DE MATERIAIS DE CONSTRUÇÃO LTDA.",
+      "valueBrl": "95000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "DEPÓSITO EM CONTA CORRENTE ¿ SICOOB/CREDIMOC COOPERATIVA DE CRÉDITO",
+      "valueBrl": "48359,22"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA DE PAGAMENTO ¿ PICPAY BANK BANCO MÚLTIPLO S.A.",
+      "valueBrl": "1166,41"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 652953.78,
+  "photoPath": "photos/e18e0570-f29d-43f6-bde6-498f769f0b3a.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 1000000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 1000000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "ed5ec01b432ed7968ed7f8de9b0222fb2b1af785267d36c0bcf8f23600fba0e2",
+        "type": "PF",
+        "name": "GELSON LUIZ MERISIO",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

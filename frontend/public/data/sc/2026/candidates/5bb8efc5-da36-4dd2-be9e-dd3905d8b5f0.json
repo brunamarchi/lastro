@@ -1,0 +1,229 @@
+{
+  "id": "5bb8efc5-da36-4dd2-be9e-dd3905d8b5f0",
+  "fullName": "MARCOS LUIZ VIEIRA",
+  "ballotName": "DEPUTADO MARCOS VIEIRA",
+  "ballotNumber": "45699",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSDB",
+    "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
+    "number": "45"
+  },
+  "federation": {
+    "acronym": "PSDB/CIDADANIA",
+    "name": "FEDERAÇÃO PSDB CIDADANIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "19/08/1953",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "FLORIANOPOLIS",
+      "valueBrl": "800000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "JEEP",
+      "valueBrl": "300000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VERSA",
+      "valueBrl": "65000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "FLORIANOPOLIS",
+      "valueBrl": "700000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO",
+      "valueBrl": "300000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "50% FLORIANOPOLIS",
+      "valueBrl": "460000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "26% EXPLORAÇÃO ENERGÉTICA",
+      "valueBrl": "500000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "1/8 FLORIANOPOLIS",
+      "valueBrl": "83175,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 3208175.0,
+  "photoPath": "photos/5bb8efc5-da36-4dd2-be9e-dd3905d8b5f0.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 68500.01,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 68500.01
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "e8a3b4e20882cf98652fe4b65ffe2cb71687ea49d26cd1a3a140a40b51f05d9c",
+        "type": "PF",
+        "name": "GIANCARLO BRISTOT BARAUNA",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.01,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "eaf768e751e64a359f14a3fd21174e111880b1cfe74b98188c06af4e063f152c",
+        "type": "PF",
+        "name": "GUILHERME ARNIZAUT",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "6950ae1fd4219e5fa5eab344cbb11c1b98c861f820885db99f8e96228a0ad6e8",
+        "type": "PF",
+        "name": "DIEGO MACHADO VIEIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "0db6ed6a952dd155024f33bf4a61ef50e52757c82bfc910f51c83e4be070bb37",
+        "type": "PF",
+        "name": "PAULO SOTO DE MIRANDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "d6defa952a2503006da7cb94dbf2446b7d46f6a7da40b1c437a1269aa71ee9d0",
+        "type": "PF",
+        "name": "DANIEL SOUZA COTRIM",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "235da949e97feff165c72318d6784ece488dd3b59db380c7ce7672b7d6502142",
+        "type": "PF",
+        "name": "TIAGO LUIS BONACINA",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "d0f057b290b3ede02e6abf7e53d9070435042f903eeabfcd7864166bfa0da83d",
+        "type": "PF",
+        "name": "JULIO PAVEI FURLANETTO",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "9b9b7cdc9250ef6b22a431cd9420c77ef29ba2ab0ff8dfa252afea7658056109",
+        "type": "PF",
+        "name": "FELIPE DOS PASSOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "ec9086962343eca155d15706bbe6b163ab24d3dc618100d7caab9a1ed4aa6a0b",
+        "type": "PF",
+        "name": "MARCOS GESSER",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "aa9cf977486f0c6277a9abc5f4ec28c971762f32a23ded2579cf0d934aedd9bb",
+        "type": "PF",
+        "name": "VINICIUS FALSARELLA",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 12
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PSDB",
+          "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA"
+        },
+        "ballotNumber": "45699",
+        "electionResult": {
+          "tse_code": "2",
+          "description": "ELEITO POR QP",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

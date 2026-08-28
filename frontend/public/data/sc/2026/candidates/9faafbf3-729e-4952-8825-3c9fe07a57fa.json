@@ -1,0 +1,124 @@
+{
+  "id": "9faafbf3-729e-4952-8825-3c9fe07a57fa",
+  "fullName": "JOAO LUIZ AUGUSTO COBALCHINI",
+  "ballotName": "JOÃO COBALCHINI",
+  "ballotNumber": "15600",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "06/06/1985",
+  "bornInMunicipality": {
+    "uf": "DF",
+    "municipality_name": "BRASÍLIA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APTO EM FLORIANÓPOLIS/SC",
+      "valueBrl": "172000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 172000.0,
+  "photoPath": "photos/9faafbf3-729e-4952-8825-3c9fe07a57fa.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 137650.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 121150.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 16500.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "9deb8a6af554d3de75fdc186d0e9063f6ced78dad9a2f156a1aae46628b7e9e7",
+        "type": "PJ",
+        "name": "ELEICAO 2026 VALDIR VITAL COBALCHINI DEPUTADO FEDERAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 121150.0,
+        "transactionCount": 4
+      },
+      {
+        "donorId": "51f928566bc18d0afbddadbcd1bd86252a8c99e41f2af396cdc4c59a5ac61216",
+        "type": "PF",
+        "name": "STEPHANIE AUGUSTA COBALCHINI",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "049d58c8d59b6aa832de1c45516f586d7dbda12eb39fa4fbc7f2ef149e45b003",
+        "type": "PF",
+        "name": "AMANDA DUARTE VIEIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 7
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

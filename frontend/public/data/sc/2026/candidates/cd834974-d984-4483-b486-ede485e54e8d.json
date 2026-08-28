@@ -1,0 +1,159 @@
+{
+  "id": "cd834974-d984-4483-b486-ede485e54e8d",
+  "fullName": "FABIO MURILO BOTELHO",
+  "ballotName": "FABIO BOTELHO",
+  "ballotNumber": "20020",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "05/10/1970",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADMINISTRADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "PARTICIPAÇÃO SOCIETÁRIA EMPRESA",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CAPITAL COOPERATIVA CREDELES",
+      "valueBrl": "7549,88"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "SALDO EM INVESTIMENTOS",
+      "valueBrl": "31000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "VALOR EM ESPÉCIE",
+      "valueBrl": "85000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA E TERRENO NA LAGOA DA CONCEIÇÃO - FLORIANÓPOLIS",
+      "valueBrl": "202500,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CHERY TIGGO PRÓ 2025",
+      "valueBrl": "78551,90"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM FLORIANÓPOLIS - CACHOEIRA DO BOM JESUS",
+      "valueBrl": "239144,81"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "Quota de capital",
+      "valueBrl": "40000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 688746.59,
+  "photoPath": "photos/cd834974-d984-4483-b486-ede485e54e8d.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 90010.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 50000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 40010.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "f13e7bf33dca3ff18a06a8eaad4016c2f6d1dd8bfe69e7637b1b3cf4442c99c9",
+        "type": "PJ",
+        "name": "PODEMOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 50000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "865f39a412b994fd23392e7f80c888b2c69418c2e031bc1f65335e9f5aa2b758",
+        "type": "PF",
+        "name": "FABIO MURILO BOTELHO",
+        "isCandidateOrParty": true,
+        "totalBrl": 40000.0,
+        "transactionCount": 3
+      },
+      {
+        "donorId": "9e7dc3bed6aa0d9a50b30695ee6be3fb688d8a32bd2172df722a0150a753feef",
+        "type": "PF",
+        "name": "JOAO GAUDENCIO NETO",
+        "isCandidateOrParty": true,
+        "totalBrl": 10.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 6
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

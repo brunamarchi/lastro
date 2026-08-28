@@ -1,0 +1,142 @@
+{
+  "id": "485a20eb-50ce-49a4-b20d-6c060220e4ed",
+  "fullName": "ELIZETE ANTUNES",
+  "ballotName": "CACICA ELIARA",
+  "ballotNumber": "13524",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "18/06/1983",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CHAPECÓ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO MÉDIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [],
+  "totalDeclaredAssetsBrl": 0.0,
+  "photoPath": "photos/485a20eb-50ce-49a4-b20d-6c060220e4ed.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 10220.0,
+    "totalExpenseBrl": 4.36,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 10000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 220.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 4.36
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "de4a394cb8681e7935753e1d9946e122420c0b80ec7f633333aee814f2ac0cca",
+        "type": "PJ",
+        "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "084b5b3bdd37c662e45fa25bcdb19c10039d91787de0b3fe5b8a5ec894c1a834",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 220.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "084b5b3bdd37c662e45fa25bcdb19c10039d91787de0b3fe5b8a5ec894c1a834",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 4.36,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "9629a361417752f8381353aa4f315187ca55e02d839910ed0b5ae1f04530dffd",
+        "type": "PF",
+        "name": "ANTONIO FIX ARANTES",
+        "amountBrl": 20.0,
+        "date": "01/08/2026"
+      },
+      {
+        "donorId": "6da6dedb5f2f05a91ab2225b7e5f87ff98261018c1d3e6c0a806b59f903133fe",
+        "type": "PF",
+        "name": "MARISTELA GIASSI",
+        "amountBrl": 100.0,
+        "date": "31/07/2026"
+      },
+      {
+        "donorId": "f898c7be556f0e5bea617f405743fa073dcaaad2841a154e4119962aaf9a624a",
+        "type": "PF",
+        "name": "MANOEL SANTOS",
+        "amountBrl": 50.0,
+        "date": "03/07/2026"
+      },
+      {
+        "donorId": "9f186fcad1adce246ed8e6a1c6ccce7c2eddcd8a3fc99c409abb0781e6eb1621",
+        "type": "PF",
+        "name": "MARTA RAMOS COLLARES",
+        "amountBrl": 50.0,
+        "date": "01/08/2026"
+      }
+    ],
+    "recordCount": 7
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

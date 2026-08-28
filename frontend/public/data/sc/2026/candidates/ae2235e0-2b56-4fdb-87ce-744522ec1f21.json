@@ -1,0 +1,108 @@
+{
+  "id": "ae2235e0-2b56-4fdb-87ce-744522ec1f21",
+  "fullName": "JOAO MARCELO FRETTA ZAPPELINI",
+  "ballotName": "JOMA FRETTA",
+  "ballotNumber": "1515",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "22/04/1977",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "TUBARÃO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "6,66% DE UM TERRENO - GRAVATAL",
+      "valueBrl": "40000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "LEGADO - TUBARAO",
+      "valueBrl": "26780,99"
+    },
+    {
+      "type": "Terreno",
+      "description": "6,66% DE UM TERRENO - GRAVATAL",
+      "valueBrl": "4659,20"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "20% COTAS EM HOTEL",
+      "valueBrl": "5000090,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "6,6% DE UM TERRENO - GRAVATAL/SC",
+      "valueBrl": "16502,27"
+    },
+    {
+      "type": "Terreno",
+      "description": "6,66% DE UM TERRENO - GRAVTAL/SC",
+      "valueBrl": "17572,73"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": ",01 VEICULO",
+      "valueBrl": "30842,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "LEGADO - TUBARÃO",
+      "valueBrl": "23066,12"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 5209513.31,
+  "photoPath": "photos/ae2235e0-2b56-4fdb-87ce-744522ec1f21.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

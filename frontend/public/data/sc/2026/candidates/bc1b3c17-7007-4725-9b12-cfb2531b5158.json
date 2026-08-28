@@ -1,0 +1,174 @@
+{
+  "id": "bc1b3c17-7007-4725-9b12-cfb2531b5158",
+  "fullName": "ANGELA ALBINO",
+  "ballotName": "ANGELA ALBINO",
+  "ballotNumber": "40",
+  "office": {
+    "name": "VICE-GOVERNADOR",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PDT",
+    "name": "PARTIDO DEMOCRÁTICO TRABALHISTA",
+    "number": "12"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "CORAGEM PARA MUDAR"
+  },
+  "uf": "SC",
+  "birthDate": "28/08/1969",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "SERVIDOR PÚBLICO FEDERAL",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONSÓRCIO DE AUTOMÓVEL NÃO CONTEMPLADO",
+      "valueBrl": "30000,00"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "POUPANÇA OURO",
+      "valueBrl": "87,77"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE BANESE",
+      "valueBrl": "13329,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "IMOVEL LOCALIZADO NA RUA JOAO JOSE MARTINS, NO 234, FINAL DA SERVIDAO JOSE BORGES DE MEDEIROS, EM POTECAS, MUNICIPIO DE SAO JOSE, SANTA CATARINA, ADQUIRIDO EM 2015 DE NELI ANGELINA MEDEIROS, CPF 636.2",
+      "valueBrl": "300000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 343416.77,
+  "photoPath": "photos/bc1b3c17-7007-4725-9b12-cfb2531b5158.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2121950",
+        "type": "SBT",
+        "year": 0,
+        "number": 4,
+        "summary": "Parecer proferido pela aprovação do Projeto de Lei nº 5.170, de 2013, e das proposições apensadas - os Projetos de Lei nº 5.274, de 2013; nº 5.316, de 2013; nº 5.636, de 2013; nº 6.804, de 2013; nº 7.649, de 2014; nº 742, de 2015; nº 3.787, de 2015; nº 4.676, de 2016; nº 5.418, de 2016; nº 5610, de 2016; nº 5.611, de 2016; nº 5642, de 2016; nº 5884, de 2016; nº 6059, de 2016 e nº 6386, de 2016, na forma do Substitutivo em anexo.",
+        "presentedAt": "2016-12-20T17:50",
+        "propositionId": "2121950"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2121854",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer da Relatora, Dep. Angela Albino (PCdoB-SC), pela aprovação deste, na forma do Substitutivo da CTASP, com subemendas.",
+        "presentedAt": "2016-12-20T12:19",
+        "propositionId": "2121854"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2121853",
+        "type": "PRL",
+        "year": 0,
+        "number": 4,
+        "summary": "Parecer da Relatora, Dep. Angela Albino (PCdoB-SC), pela aprovação deste, do PL 5274/2013, do PL 5636/2013, do PL 6804/2013, do PL 7649/2014, do PL 4676/2016, do PL 5642/2016, do PL 5884/2016, do PL 6059/2016, do PL 6386/2016, do PL 5316/2013, do PL 5610/2016, do PL 3787/2015, do PL 742/2015, do PL 5418/2016, e do PL 5611/2016, apensados, com substitutivo.",
+        "presentedAt": "2016-12-20T12:19",
+        "propositionId": "2121853"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2121731",
+        "type": "SBT",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer pela aprovação do Projeto de Lei nº 2.551, de 2015, na forma do Substitutivo anexo.",
+        "presentedAt": "2016-12-16T15:02",
+        "propositionId": "2121731"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2121563",
+        "type": "RDF",
+        "year": 0,
+        "number": 1,
+        "summary": "Redacao Final",
+        "presentedAt": "2016-12-14T20:59",
+        "propositionId": "2121563"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2121441",
+        "type": "PL",
+        "year": 2016,
+        "number": 6725,
+        "summary": "Altera a Lei nº 8.899, de 29 de junho de 1994, para dispor sobre o usufruto do benefício de gratuidade nela previsto.",
+        "presentedAt": "2016-12-14T22:15",
+        "propositionId": "2121441"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2121343",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer da Relatora, Dep. Angela Albino (PCdoB-SC), pela aprovação, com substitutivo.",
+        "presentedAt": "2016-12-14T17:27",
+        "propositionId": "2121343"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2119665",
+        "type": "SBT",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer da deputada Angela Albino pela aprovação do Projeto de Lei nº 3.012, de 2015, na forma do Substitutivo em anexo.",
+        "presentedAt": "2016-12-01T12:09",
+        "propositionId": "2119665"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2119024",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer da Relatora, Dep. Angela Albino (PCdoB-SC), pela aprovação deste, com substitutivo.",
+        "presentedAt": "2016-11-30T18:02",
+        "propositionId": "2119024"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2117289",
+        "type": "PL",
+        "year": 2016,
+        "number": 6490,
+        "summary": "Altera a Lei nº 5.662, de 21 de junho de 1971, a Lei nº 9.491, de 9 de setembro de 1997, o Decreto-Lei nº 200, de 25 de fevereiro de 1967, e a Lei 8.666, de 21 de junho de 1993.",
+        "presentedAt": "2016-11-16T19:18",
+        "propositionId": "2117289"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "not_found",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "id": "363e1915-a391-4397-a330-de469bc54fe2",
+  "fullName": "ANDIARA RAFAELA FERREIRA NOGUEIRA",
+  "ballotName": "ANDIARA FERREIRA",
+  "ballotNumber": "1400",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MISSÃO",
+    "name": "PARTIDO MISSÃO",
+    "number": "14"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "13/09/1992",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "FOZ DO IGUAÇU"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "25% DO APARTAMENTO 107, DA TORRE A DO CONDOMÍNIO RESIDENCIAL PEDRAS BRANCAS, CAMBORIÚ/SC. ADQUIRIDO ATRAVÉS DE ESCRITURA PÚBLICA DE INVENTÁRIO DE AGUIDA MARIA FERREIRA (PROTOCOLO 85833 EM 26/12/2019). ÁREA 89,4 M². MATRÍCULA 11708.",
+      "valueBrl": "45000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "SALDO EM CDB LIQUIDEZ DIÁRIA 103% - PAGBANK (CNPJ [CNPJ removido])",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO EM CONTA CORRENTE NO BANCO SANTANDER (BANCO 033, AG. 3872, CONTA [documento removido]-5).",
+      "valueBrl": "0,01"
+    },
+    {
+      "type": "Terreno",
+      "description": "50% DO TERRENO SITUADO NO LUGAR PONTA DO JACQUES, ZONA URBANA DE BALNEÁRIO PIÇARRAS/SC, ÁREA TOTAL DE 337,50 M², REPRESENTADO PELO LOTE 09, QUADRA 16, LOTEAMENTO JARDIM SANTA LUZIA III. ADQUIRIDO PELO VALOR DE R$ 50.000,00 EM 27/11/2020. BAIRRO BELA VISTA. MATRÍCULA 36.896.",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "50% DO TERRENO REPRESENTADO PELO LOTE N. 06, QUADRA AI, SITUADO NO LOTEAMENTO PEDRAS BRANCAS, BARRA VELHA/SC. ADQUIRIDO PELO VALOR DE R$ 35.000,00 EM 06/10/2021. BAIRRO PEDRAS BRANCAS, CEP 88390-000.",
+      "valueBrl": "35000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO DE RENDA FIXA NO BANCO SANTANDER, AG. 1242, C/C 1038803-8.",
+      "valueBrl": "149341,29"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "SALDO EM CONTA RDB PAGBANK (CNPJ [CNPJ removido]).",
+      "valueBrl": "5404,95"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PARTICIPAÇÃO DE 33,33% DO CAPITAL SOCIAL DA EMPRESA TESTONI, SILVA   NOGUEIRA ADVOGADOS ASSOCIADOS - FILIAL (CNPJ [CNPJ removido]).",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO EM CONTA CORRENTE NA CAIXA ECONÔMICA FEDERAL (BANCO 104, AG. 0547, CONTA 000581877797-5).",
+      "valueBrl": "1547,64"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO EM CONTA - XP INVESTIMENTOS CCTVM S/A (CNPJ [CNPJ removido])",
+      "valueBrl": "5621,39"
+    },
+    {
+      "type": "Terreno",
+      "description": "100% DO LOTE N. 117 DA QUADRA N. 10, QUADRÍCULA 02, SETOR 33 DO LOTEAMENTO JARDIM SÃO PAULO II, FOZ DO IGUAÇU/PR. AQUISIÇÃO DE 25% ATRAVÉS DE ESCRITURA PÚBLICA DE INVENTÁRIO (26/12/2019) DE AGUIDA MARIA FERREIRA E 75% POR DOAÇÃO. ÁREA 225,0 M². MATRÍCULA 21488.",
+      "valueBrl": "165000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PARTICIPAÇÃO DE 33,33% DO CAPITAL SOCIAL DA EMPRESA TESTONI, SILVA   NOGUEIRA ADVOGADOS ASSOCIADOS (CNPJ [CNPJ removido]).",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "25% DA VAGA DE GARAGEM N. 28, DA TORRE A DO CONDOMÍNIO RESIDENCIAL PEDRAS BRANCAS, CAMBORIÚ/SC. ADQUIRIDA ATRAVÉS DE ESCRITURA PÚBLICA DE INVENTÁRIO DE AGUIDA MARIA FERREIRA (PROTOCOLO 85833 EM 26/12/2019). ÁREA 12,5 M². MATRÍCULA 12470.",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO I/OMODA 5 HEV PRESTIGE, ANO 2025/2026, COR PRATA, PLACA TPS5J20, ADQUIRIDO DE BARIGUI MOVE LTDA (CNPJ [CNPJ removido]) EM 26/12/2025, NF-E 506. RENAVAM [documento removido].",
+      "valueBrl": "179700,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "SALDO EM CONTA POUPANÇA NA CAIXA ECONÔMICA FEDERAL (BANCO 104, AG. 0547, CONTA 000581877797-5).",
+      "valueBrl": "15,49"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO EM CONTA - XP INVESTIMENTOS CCTVM S/A (CNPJ [CNPJ removido]). INFORMADO POR CNPJ, BANCO 102, AG. 0001, CONTA 605678-7.",
+      "valueBrl": "5622,19"
+    },
+    {
+      "type": "Terreno",
+      "description": "50% DO TERRENO SEM BENFEITORIAS SITUADO NO BAIRRO NOSSA SENHORA DA CONCEIÇÃO, ZONA URBANA DE BALNEÁRIO PIÇARRAS, REPRESENTADO PELO LOTE N. 02, QUADRA 29, LOTEAMENTO PIÇARRAS PARK, ÁREA 300 M². VALOR DE AQUISIÇÃO R$ 51.250,00, DATA AQUISIÇÃO: 21/10/2021.",
+      "valueBrl": "51250,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "SALDO PAGBANK 105% (CNPJ [CNPJ removido]).",
+      "valueBrl": "20000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 878502.96,
+  "photoPath": "photos/363e1915-a391-4397-a330-de469bc54fe2.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 2290.0,
+    "totalExpenseBrl": 35.61,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 2290.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 35.61
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "084b5b3bdd37c662e45fa25bcdb19c10039d91787de0b3fe5b8a5ec894c1a834",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 2290.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "084b5b3bdd37c662e45fa25bcdb19c10039d91787de0b3fe5b8a5ec894c1a834",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 35.61,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "c6ab93af4321a0499dc2bc49dc7e38d3a4081e160a4874693fa261a685525809",
+        "type": "PF",
+        "name": "BRUNO BORBA DE CASTRO",
+        "amountBrl": 1000.0,
+        "date": "26/05/2026"
+      },
+      {
+        "donorId": "ccad79ffc7c12cc47681b196c7c556dfb642524d6aa7e16d1853ef0fecca8151",
+        "type": "PF",
+        "name": "PAULO HENRIQUE ALVES KAMMRADT",
+        "amountBrl": 50.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "1cc514557c52ad48f88a6e12a395765214b56e8edc771cf98e55dabc3635dbea",
+        "type": "PF",
+        "name": "CLEDSON TESTONI",
+        "amountBrl": 100.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "698437d8677962dee2aaf0aead75f37cb102dcf6d01c66b3a0ef3345719f9eb6",
+        "type": "PF",
+        "name": "ENDREW GATTIS",
+        "amountBrl": 20.0,
+        "date": "26/05/2026"
+      },
+      {
+        "donorId": "351e587af5b53c698cca0ef660802e76d037040fe890e43c78a058a68ab12b22",
+        "type": "PF",
+        "name": "FELIPE DE NEGREDO",
+        "amountBrl": 100.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "4c95777de9b6de09c0ebca3b404f8ec9d07740025ed8ca5b92057fdfcc93a83d",
+        "type": "PF",
+        "name": "MARCIA RIGHETTO CESAR",
+        "amountBrl": 500.0,
+        "date": "06/07/2026"
+      },
+      {
+        "donorId": "d094079765098a9984027eb3088a64072043f1a05baaab30fdeac3acc68e92f7",
+        "type": "PF",
+        "name": "MATHEUS RODRIGUES STAUFFERT",
+        "amountBrl": 10.0,
+        "date": "24/07/2026"
+      },
+      {
+        "donorId": "7c1a7ef65657562de7981e725c2517fe9b99ad3b0fd0b2023c8854381f807ca3",
+        "type": "PF",
+        "name": "RANIERI LEAL OLIVEIRA",
+        "amountBrl": 10.0,
+        "date": "08/08/2026"
+      },
+      {
+        "donorId": "276a56229b2907e1633d8ec10d11c27c86fefdbaf4ebcd4b382c88cafde2544d",
+        "type": "PF",
+        "name": "ROSIMAR ROSA DA SILVA",
+        "amountBrl": 100.0,
+        "date": "28/05/2026"
+      },
+      {
+        "donorId": "d0c365f0083fd866852d14186c50d6898a0769e03afd801bad0e6b3a91a12c3b",
+        "type": "PF",
+        "name": "DOUGLAS ROGERIO WINCH",
+        "amountBrl": 10.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "c937241ef9a31a56151b1d65265dbb0d6e61a0e40e260eeaf0b99085b0267799",
+        "type": "PF",
+        "name": "JULIAN ELIAS BUDAG",
+        "amountBrl": 50.0,
+        "date": "28/05/2026"
+      },
+      {
+        "donorId": "87f617a1bba985cdc2f878e86976ba7d6900452ff815a5ffc1f13733c8704065",
+        "type": "PF",
+        "name": "RAPHAEL LUIS RONQUE MORENO",
+        "amountBrl": 10.0,
+        "date": "28/05/2026"
+      },
+      {
+        "donorId": "5124949b6b7706dce88d58204c29b11e0fb21dea55c16dc803c303b75726a56f",
+        "type": "PF",
+        "name": "ROMEU ELIAS ZUMACH",
+        "amountBrl": 10.0,
+        "date": "29/05/2026"
+      },
+      {
+        "donorId": "6935181566e9256d23529c9fe9914ea34c3b6814e40ea7f280e5d1c5f2e6da48",
+        "type": "PF",
+        "name": "EDUARDO GUILHERME BRANDT",
+        "amountBrl": 20.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "6e990b27c2bff9f330bd681d61c7e42010b86945fd827f233fda90fc15f9566f",
+        "type": "PF",
+        "name": "FREDERICO ALEXANDRE GREENBERG",
+        "amountBrl": 250.0,
+        "date": "06/07/2026"
+      }
+    ],
+    "recordCount": 17
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

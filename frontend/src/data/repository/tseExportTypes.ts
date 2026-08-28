@@ -180,3 +180,39 @@ export interface TsePresidentialTicketsFile {
   meta: TseMeta;
   tickets: TsePresidentialTicket[];
 }
+
+/**
+ * `connections.json` (Fase 1D — Bloco F). Ver docs/frontend-data-contract.md
+ * — cada conexão é derivada de dado já ingerido, sempre com ao menos uma
+ * evidência real. `subject_type`/`object_type` variam por `connection_type`
+ * (ver tabela no contrato); este arquivo só espelha a forma, não reinterpreta.
+ */
+export type TseConnectionType =
+  | "party_membership"
+  | "running_mate"
+  | "senate_alternate"
+  | "campaign_donor"
+  | "campaign_supplier"
+  | "authored_proposition";
+
+export type TseConnectionEntityType = "candidacy" | "person" | "party" | "donor" | "supplier" | "proposition";
+
+export interface TseConnectionEvidence {
+  source_url: string;
+  source_identifier: string;
+}
+
+export interface TseConnection {
+  connection_type: TseConnectionType;
+  subject_type: TseConnectionEntityType;
+  subject_id: string;
+  object_type: TseConnectionEntityType;
+  object_id: string;
+  object_label: string;
+  evidence: TseConnectionEvidence[];
+}
+
+export interface TseConnectionsFile {
+  connections: TseConnection[];
+  countsByType: Record<string, number>;
+}

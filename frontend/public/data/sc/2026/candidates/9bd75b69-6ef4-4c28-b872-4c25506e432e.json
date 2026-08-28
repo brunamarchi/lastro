@@ -1,0 +1,317 @@
+{
+  "id": "9bd75b69-6ef4-4c28-b872-4c25506e432e",
+  "fullName": "MARIANA FURLAN SARTOR",
+  "ballotName": "MARIANA SARTOR",
+  "ballotNumber": "50100",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSOL",
+    "name": "PARTIDO SOCIALISMO E LIBERDADE",
+    "number": "50"
+  },
+  "federation": {
+    "acronym": "PSOL/REDE",
+    "name": "FEDERAÇÃO PSOL REDE"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "23/01/1996",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CRICIÚMA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "BIÓLOGO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO DE 80,92M²",
+      "valueBrl": "350000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMÓVEL",
+      "valueBrl": "33000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA CORRENTE",
+      "valueBrl": "2745,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO URBANO",
+      "valueBrl": "80000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 465745.0,
+  "photoPath": "photos/9bd75b69-6ef4-4c28-b872-4c25506e432e.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 66325.0,
+    "totalExpenseBrl": 30.57,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 64760.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 1565.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 30.57
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "022e4cb66f2c80a3df8673cab4eaa00eaa9ef415cf354bf64017545833a04b79",
+        "type": "PJ",
+        "name": "PARTIDO SOCIALISMO E LIBERDADE (P-SOL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 64760.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "b089b1270836f95801884419a99ee7e4bc0b9c3939cb2dd13775a10d76f505b7",
+        "type": "PJ",
+        "name": "ELEGIS GESTAO ESTRATEGICA, CONSULTORIA E TECNOLOGIA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1565.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "b089b1270836f95801884419a99ee7e4bc0b9c3939cb2dd13775a10d76f505b7",
+        "type": "PJ",
+        "name": "ELEGIS GESTAO ESTRATEGICA, CONSULTORIA E TECNOLOGIA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 30.57,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "bac3803139dc59b43f89c3de317de2547343740328960309e06f0afcfef48b89",
+        "type": "PF",
+        "name": "MATHEUS FELDSTEIN HADDAD",
+        "amountBrl": 200.0,
+        "date": "15/05/2026"
+      },
+      {
+        "donorId": "5211cf9aff28f7eb6d6b821386948dc9ee91c5ec23869907acb7f8461d371f82",
+        "type": "PF",
+        "name": "MARIA NAZARE ANGELO MAFIOLETTI",
+        "amountBrl": 50.0,
+        "date": "17/05/2026"
+      },
+      {
+        "donorId": "a173ca9275db5813a6d99f31ae2145e47d274aa47068a07088fc89fe4d27ce4b",
+        "type": "PF",
+        "name": "HELOISA RICKEN ANGELO",
+        "amountBrl": 50.0,
+        "date": "20/05/2026"
+      },
+      {
+        "donorId": "6a363072335ac501149a84ddd009b9dfb59bb88a1a8c4c87b75f03138f3a65a3",
+        "type": "PF",
+        "name": "STEPHANO DINIZ RIDOLFI",
+        "amountBrl": 100.0,
+        "date": "29/06/2026"
+      },
+      {
+        "donorId": "a6fd564d9b7b44b42659f7ae316c2391db8167479c75025e624761d2eb83e4de",
+        "type": "PF",
+        "name": "GABRIEL WALTER FUCHSBERGER",
+        "amountBrl": 25.0,
+        "date": "26/05/2026"
+      },
+      {
+        "donorId": "4f4cc3c6b788a1a11596d4eff57d954e3f85c0cef735ca9448d308a51b674477",
+        "type": "PF",
+        "name": "SERGIO MASCARENHAS DE MOURA",
+        "amountBrl": 50.0,
+        "date": "06/06/2026"
+      },
+      {
+        "donorId": "da3f3db69995e7122809cab8265a8e9a44dc06cb328f647bf48926bfeb870898",
+        "type": "PF",
+        "name": "EMILIO MORI",
+        "amountBrl": 100.0,
+        "date": "10/06/2026"
+      },
+      {
+        "donorId": "7a96d6aa512ffb789ea8b774b8ef1df342dd91592858b39fac6360666de76e8d",
+        "type": "PF",
+        "name": "KLAIVERT JUNIOR PISTOR",
+        "amountBrl": 10.0,
+        "date": "23/06/2026"
+      },
+      {
+        "donorId": "df80056110409cfe1dec4855a8f59fb340cbf7b6c82495dea07e7ab2784e98f9",
+        "type": "PF",
+        "name": "GIOVANA CADORIN VOTRE",
+        "amountBrl": 200.0,
+        "date": "03/07/2026"
+      },
+      {
+        "donorId": "fcfaa22a9d4c96fe3305fe6bf734fcd9e60a3669039a3c8ce04d2e10b2f90d7c",
+        "type": "PF",
+        "name": "MAYARA KRASINSKI CADDAH",
+        "amountBrl": 100.0,
+        "date": "04/07/2026"
+      },
+      {
+        "donorId": "c1de3894233ab18851e58dab46957c6fa7ea14d3caecc7d60450549ac701ff1d",
+        "type": "PF",
+        "name": "MARCO ANTONIO REMOR",
+        "amountBrl": 10.0,
+        "date": "06/08/2026"
+      },
+      {
+        "donorId": "251bb01f5bbbce1f063004850ebd3d5d468d6c3caae2d3167caec893005fccce",
+        "type": "PF",
+        "name": "ROSALBA VALENTIM CUNHA",
+        "amountBrl": 100.0,
+        "date": "06/07/2026"
+      },
+      {
+        "donorId": "3db2d79fbbc3e3c83fd4d774763baef0aea04d7174f6642a192c2b7e8d66c70c",
+        "type": "PF",
+        "name": "ANDREI DIAS PIZZETTI",
+        "amountBrl": 10.0,
+        "date": "06/07/2026"
+      },
+      {
+        "donorId": "a09f4d24788b2aacb0d6c354389f26a4ba85e8c87ce168a4a15ac8421c12951c",
+        "type": "PF",
+        "name": "PAMELA MARIA WENDLER GIUFFRE",
+        "amountBrl": 10.0,
+        "date": "06/07/2026"
+      },
+      {
+        "donorId": "279b46ae0d2fd2c021dc16a2386a576b82351ccfc5e807e32118545511cb4603",
+        "type": "PF",
+        "name": "PAULO ANTUNES HORTA JUNIOR",
+        "amountBrl": 100.0,
+        "date": "06/07/2026"
+      },
+      {
+        "donorId": "a3d08fae2b5657bf97c11a4faff5ddf9ae31b14395a02a249be3444baa9e6283",
+        "type": "PF",
+        "name": "MICHELLE BONETTI",
+        "amountBrl": 100.0,
+        "date": "11/08/2026"
+      },
+      {
+        "donorId": "2c6582f52ec1acdc0e9adb55b2b28a4ffbcbddca003f15bcb508228463684703",
+        "type": "PF",
+        "name": "FERNANDO MONTEIRO RAMOS",
+        "amountBrl": 25.0,
+        "date": "25/07/2026"
+      },
+      {
+        "donorId": "27dca4e2ea20ca2defe326246404c09bc0a146d2668cf9b11b4bfacccbf46c20",
+        "type": "PF",
+        "name": "ANNIE DEMETRIO ELISEU",
+        "amountBrl": 25.0,
+        "date": "19/07/2026"
+      },
+      {
+        "donorId": "f1bca56d9119043ff23ab32066cad74e50611a84116db0d56a634ea4b66e8773",
+        "type": "PF",
+        "name": "ANA CAROLINA BOSIO",
+        "amountBrl": 25.0,
+        "date": "27/07/2026"
+      },
+      {
+        "donorId": "8bdcb9683a1f052aa03e03f46f9d2c0538c59c7cadc88c17eff11e37ddf9854a",
+        "type": "PF",
+        "name": "EDUARDO CAMPOS FERREIRA",
+        "amountBrl": 25.0,
+        "date": "28/07/2026"
+      },
+      {
+        "donorId": "4818ea7c196969355987f405ca1a27890d6050541f5da172cfa6db6eddc1a1ee",
+        "type": "PF",
+        "name": "MARIANA PEDROSO",
+        "amountBrl": 10.0,
+        "date": "28/07/2026"
+      },
+      {
+        "donorId": "4df57e34c01db08fe69b5ee52c4c4e9832ffbe9cb8ea2bf80b37ab909eebe0cb",
+        "type": "PF",
+        "name": "MARIA SALETE FURLAN SARTOR",
+        "amountBrl": 50.0,
+        "date": "29/07/2026"
+      },
+      {
+        "donorId": "8465fa8ed03811523493cff236dc58c3c286f89f7763bf37dee05eacffe97575",
+        "type": "PF",
+        "name": "CLARICE MINATTO ALEXANDRE",
+        "amountBrl": 10.0,
+        "date": "30/07/2026"
+      },
+      {
+        "donorId": "797d4c8c263c4bd2d3ec016679fc48cfd29169bc26cfb74da546368d15d7c670",
+        "type": "PF",
+        "name": "ANTONIO XAVIER SPENGLER FILHO",
+        "amountBrl": 25.0,
+        "date": "03/08/2026"
+      },
+      {
+        "donorId": "fc2eb01e2f9ca5be1da09c126aa63af577adf2b949e234c01c5fbfc94c1b76fd",
+        "type": "PF",
+        "name": "LUCAS ROQUE CLEMES",
+        "amountBrl": 10.0,
+        "date": "09/08/2026"
+      },
+      {
+        "donorId": "ae11f76da481712ea19a66458a5972eaba5a91b3e3ea1a6349aa7caa06e51a84",
+        "type": "PF",
+        "name": "GABRIEL DA SILVEIRA ANGELO",
+        "amountBrl": 10.0,
+        "date": "13/08/2026"
+      }
+    ],
+    "recordCount": 29
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

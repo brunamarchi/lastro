@@ -1,0 +1,141 @@
+{
+  "id": "ef2f1b3f-31da-4457-81bc-e9faaee4eccd",
+  "fullName": "ROSINEI DE SOUZA HORACIO",
+  "ballotName": "ROSINEY HORACIO",
+  "ballotNumber": "2022",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "21/05/1974",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "IMBITUBA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "OUTROS",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "SALDO NA XP INVESTIMENTOS",
+      "valueBrl": "745,74"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SOCIAL",
+      "valueBrl": "10000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "SALDO EM ESPÉCIE",
+      "valueBrl": "528432,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 539177.74,
+  "photoPath": "photos/ef2f1b3f-31da-4457-81bc-e9faaee4eccd.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 510000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 500000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "f13e7bf33dca3ff18a06a8eaad4016c2f6d1dd8bfe69e7637b1b3cf4442c99c9",
+        "type": "PJ",
+        "name": "PODEMOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 500000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "0b0fd481b6858c400d861adb2cfa7d62bac4116b534441a1193d2236756427ff",
+        "type": "PF",
+        "name": "KLEITON ROSA BORGES",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PODE",
+          "name": "PODEMOS"
+        },
+        "ballotNumber": "1969",
+        "electionResult": {
+          "tse_code": "4",
+          "description": "NÃO ELEITO",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

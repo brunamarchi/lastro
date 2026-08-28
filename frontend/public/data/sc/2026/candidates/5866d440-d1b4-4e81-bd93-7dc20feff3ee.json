@@ -1,0 +1,117 @@
+{
+  "id": "5866d440-d1b4-4e81-bd93-7dc20feff3ee",
+  "fullName": "ANA PAULA REITER",
+  "ballotName": "ANA REITER",
+  "ballotNumber": "5577",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSD",
+    "name": "PARTIDO SOCIAL DEMOCRÁTICO",
+    "number": "55"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "24/06/1991",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "INDAIAL"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "NUBANK",
+      "valueBrl": "33000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CITROEN C3 LIVE PK1.0",
+      "valueBrl": "60600,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 93600.0,
+  "photoPath": "photos/5866d440-d1b4-4e81-bd93-7dc20feff3ee.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 4001.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 4001.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "6817d53b46968b90b2ecf461166cfb4b157224cc3f41cdf15e3ec0ea5c3dfe6e",
+        "type": "PF",
+        "name": "ANA PAULA REITER",
+        "isCandidateOrParty": true,
+        "totalBrl": 4000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "51f9666acd60434dc2833301dc1d1d6eabe6534aef9b70d583e561b945f2bad8",
+        "type": "PF",
+        "name": "LUIZ FELIPE WEBER REBELLATO",
+        "isCandidateOrParty": true,
+        "totalBrl": 1.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

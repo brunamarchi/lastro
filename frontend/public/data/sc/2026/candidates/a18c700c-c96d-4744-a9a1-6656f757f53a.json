@@ -1,0 +1,193 @@
+{
+  "id": "a18c700c-c96d-4744-a9a1-6656f757f53a",
+  "fullName": "JACIARA MACHUGA",
+  "ballotName": "JACIARA MACHUGA",
+  "ballotNumber": "13040",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "26/09/1987",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "PALMITAL"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "OUTROS",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "76000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "1910,89"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "527,03"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 78437.92,
+  "photoPath": "photos/a18c700c-c96d-4744-a9a1-6656f757f53a.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 1009.3,
+    "totalExpenseBrl": 800.5,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 1009.3
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 800.0
+      },
+      {
+        "origem": "Encargos financeiros, taxas bancárias e/ou op. cartão de crédito",
+        "totalBrl": 0.5
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "df6fc247f601da5f415b9b93109a7c3779c3892df23a4903f4bbfa7988a45548",
+        "type": "PF",
+        "name": "LUIZ CARLOS PEDROZO",
+        "isCandidateOrParty": true,
+        "totalBrl": 250.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "f0ea6a20bd125c4d845688c6ef3a09296ce22c509c0c009a5d1a062aaba31276",
+        "type": "PF",
+        "name": "MAGDA ELIZABETH NUNES RODRIGUES",
+        "isCandidateOrParty": true,
+        "totalBrl": 250.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "3e020db029095060a9e9e53473a1c6f1df20132691ca9d36c71006e72bc6f5e3",
+        "type": "PF",
+        "name": "SERGIO LUIZ HOMRICH DOS SANTOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 200.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "a9c426344c4510984d80968b078199fad723433b29fadeef1c4a0e5e85133efa",
+        "type": "PF",
+        "name": "ELCIO OSIRIS NARLOCH",
+        "isCandidateOrParty": true,
+        "totalBrl": 131.3,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "827c791cb715e64a43fd845134026c2e5b251e799871f8034ca9f34437b8f288",
+        "type": "PF",
+        "name": "ANDRE BAMPI",
+        "isCandidateOrParty": true,
+        "totalBrl": 100.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "7340cbd79bee235d9ff244b0872ecd6f9e550a1f9c87a3617cbe2fc6c4ad9798",
+        "type": "PF",
+        "name": "GRACIANO JANKOVSKI",
+        "isCandidateOrParty": true,
+        "totalBrl": 50.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "08e00c4b1656d564d1eece8238657746876a9cbc208c85e98e0498e132ac4491",
+        "type": "PF",
+        "name": "ROSANGELA CORDEIRO",
+        "isCandidateOrParty": true,
+        "totalBrl": 13.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "00a8ec5080c305e1cd52c51412eb3f6a5d7d56dfda6398f47f4c400e04ca9e4c",
+        "type": "PF",
+        "name": "BENEDITO CELESTINO DOS SANTOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 10.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "608344ba07adc047fea467d4f36226a8d4f195781d8a2e77d04116b2b483105a",
+        "type": "PF",
+        "name": "CRISTIANO RUCHINSKI",
+        "isCandidateOrParty": true,
+        "totalBrl": 5.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "037bc8eeaf1857b936d150cba31551da1978b5cd8fa10c5e839df58f82b5fcec",
+        "type": "PJ",
+        "name": "SILKOLLOR COMUNICACAO VISUAL LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 800.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": null,
+        "type": "PF",
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.5,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 11
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

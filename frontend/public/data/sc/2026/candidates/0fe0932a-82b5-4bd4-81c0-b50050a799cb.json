@@ -1,0 +1,104 @@
+{
+  "id": "0fe0932a-82b5-4bd4-81c0-b50050a799cb",
+  "fullName": "VALDEMIR ANTONIO DOS SANTOS",
+  "ballotName": "MIRO DO CANTO GAÚCHO",
+  "ballotNumber": "2701",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "DC",
+    "name": "DEMOCRACIA CRISTÃ",
+    "number": "27"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "03/07/1958",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "FRANCISCO BELTRÃO"
+  },
+  "educationLevel": "ENSINO FUNDAMENTAL COMPLETO",
+  "occupation": "COMERCIANTE",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outros bens imóveis",
+      "description": "CHÁCARA",
+      "valueBrl": "500000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 500000.0,
+  "photoPath": "photos/0fe0932a-82b5-4bd4-81c0-b50050a799cb.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 0.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": null,
+        "type": "PF",
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

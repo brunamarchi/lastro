@@ -1,0 +1,139 @@
+{
+  "id": "b3a0727c-b915-450a-9f12-cf4bdfd2a734",
+  "fullName": "JULIO STRATE BOLFE",
+  "ballotName": "JULIO BOLFE",
+  "ballotNumber": "30021",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "11/06/1988",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "SÃO MIGUEL DO OESTE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADMINISTRADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO DE RENDA FIXA (CDB, RDB E OUTROS)",
+      "valueBrl": "31803,35"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS OU QUINHÕES DE CAPITAL",
+      "valueBrl": "2500,00"
+    },
+    {
+      "type": "Fundo de Curto Prazo",
+      "description": "FUNDO DE CURTO PRAZO",
+      "valueBrl": "155718,90"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "OUTRAS APLICAÇÕES E INVESTIMENTOS",
+      "valueBrl": "21552,28"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS OU QUINHÕES DE CAPITAL",
+      "valueBrl": "845996,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "DEPÓSITO BANCÁRIO EM CONTA CORRENTE NO PAÍS",
+      "valueBrl": "0,00"
+    },
+    {
+      "type": "Fundo de Investimento Imobiliário",
+      "description": "FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+      "valueBrl": "19993,82"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS OU QUINHÕES DE CAPITAL",
+      "valueBrl": "10000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1087564.35,
+  "photoPath": "photos/b3a0727c-b915-450a-9f12-cf4bdfd2a734.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 2500.0,
+    "totalExpenseBrl": 2000.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 2500.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Diversas a especificar",
+        "totalBrl": 2000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "9a78c9348ffc3c6277798ee74db08f3d4f7d99db979bdeafca699a9258903e09",
+        "type": "PF",
+        "name": "JULIO STRATE BOLFE",
+        "isCandidateOrParty": true,
+        "totalBrl": 2500.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "d79e814b988648f50817e7826c570b601d665bd5adf8a5554b8f38833e4327c0",
+        "type": "PJ",
+        "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

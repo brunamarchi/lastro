@@ -1,0 +1,1588 @@
+{
+  "id": "3d1bae83-78a3-4d44-9e4a-9601692238a4",
+  "fullName": "LUIZ ARMANDO SCHROEDER REIS",
+  "ballotName": "CORONEL ARMANDO",
+  "ballotNumber": "1122",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PP",
+    "name": "PROGRESSISTAS",
+    "number": "11"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "23/06/1957",
+  "bornInMunicipality": {
+    "uf": "RJ",
+    "municipality_name": "RESENDE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "MEMBRO DAS FORÇAS ARMADAS",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "10% APTO ED. STELA MARIS",
+      "valueBrl": "6291,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA ALVENARIA EM BALNEÁRIO PIÇARRAS/SC",
+      "valueBrl": "27583,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "10% APTO ED. FONTANA DEI DRAGHI",
+      "valueBrl": "12583,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA DE ALVENARIA EM JOINVILLE/SC",
+      "valueBrl": "435000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 481457.0,
+  "photoPath": "photos/3d1bae83-78a3-4d44-9e4a-9601692238a4.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL"
+        },
+        "ballotNumber": "2262",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2558136",
+        "type": "EMC",
+        "year": 2025,
+        "number": 256,
+        "summary": "Dá nova redação à MPV 1300/2025",
+        "presentedAt": "2025-05-27T00:00",
+        "propositionId": "2558136"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2551011",
+        "type": "PEC",
+        "year": 2025,
+        "number": 32,
+        "summary": "Esta Lei altera o artigo 5º, inciso XLIII, da Constituição Federal, o qual prevê que nos casos de crimes previstos neste inciso, a pena deverá ser cumprida integralmente em regime fechado, por eles respondendo os mandantes, os executores e os que, podendo evitá-los, se omitirem, e dá outras providências.",
+        "presentedAt": "2025-08-20T20:33",
+        "propositionId": "2551011"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2545887",
+        "type": "REQ",
+        "year": 2025,
+        "number": 3314,
+        "summary": "Requer a instalação da Frente parlamentar em defesa dos Controladores de tráfego aéreo, Operadores de Estação Aeronáutica, Meteorologistas e Profissionais da Navegação Aérea.",
+        "presentedAt": "2025-08-14T16:48",
+        "propositionId": "2545887"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2545799",
+        "type": "PL",
+        "year": 2025,
+        "number": 4000,
+        "summary": "Altera a Lei nº 13.675, de 11 de junho de 2018, para instituir, no âmbito do Sistema Único de Segurança Pública (SUSP), o Programa Nacional de Capacitação em Comunicação Operativa (PRONCOMOP).",
+        "presentedAt": "2025-08-14T14:37",
+        "propositionId": "2545799"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2545769",
+        "type": "REQ",
+        "year": 2025,
+        "number": 3286,
+        "summary": "Requer a criação da “Frente Parlamentar em Defesa do Desenvolvimento da Inteligência Artificial no Brasil e de seus Usuários.”",
+        "presentedAt": "2025-08-14T12:25",
+        "propositionId": "2545769"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2543402",
+        "type": "SBT",
+        "year": 0,
+        "number": 1,
+        "summary": "Acrescenta dispositivo ao rol de crimes da Lei nº 8.069, de 13 de julho de 1990, que dispõe sobre o Estatuto da Criança e do Adolescente.",
+        "presentedAt": "2025-08-12T18:38",
+        "propositionId": "2543402"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2543379",
+        "type": "PRL",
+        "year": 0,
+        "number": 2,
+        "summary": "Parecer do Relator, Dep. Coronel Armando (PP-SC), pela aprovação deste, com substitutivo.",
+        "presentedAt": "2025-08-12T18:38",
+        "propositionId": "2543379"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2543189",
+        "type": "REQ",
+        "year": 2025,
+        "number": 3218,
+        "summary": "Requer a criação da FRENTE PARLAMENTAR MISTA EM DEFESA DA OFTALMOLOGIA – FPOF que tem por objetivo Acompanhar e fiscalizar os programas e a Política Nacional de Saúde Oftalmológica no Brasil.",
+        "presentedAt": "2025-08-12T20:45",
+        "propositionId": "2543189"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2538982",
+        "type": "REQ",
+        "year": 2025,
+        "number": 3031,
+        "summary": "Requer a criação da Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais.",
+        "presentedAt": "2025-07-25T11:13",
+        "propositionId": "2538982"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2536850",
+        "type": "PROC",
+        "year": 2025,
+        "number": 91,
+        "summary": "Denúncia por Crime de Responsabilidade do Presidente da República por Atos Lesivos à Dignidade Nacional nas Relações Diplomáticas.\nO presente documento apresenta denúncia por crime de responsabilidade contra o Presidente Luiz Inácio Lula da Silva, com fundamento no art. 85 da Constituição Federal e na Lei nº 1.079/1950. A peça sustenta que o Presidente violou a dignidade da Nação e comprometeu a honra do cargo ao adotar sucessivas condutas diplomáticas hostis aos Estados Unidos da América, fragilizando alianças estratégicas, expondo o Brasil a sanções internacionais e promovendo aproximação ideológica com regimes autoritários, notadamente o Irã, além de incentivar a desdolarização no comércio global, afetando diretamente os interesses nacionais.",
+        "presentedAt": "2025-07-15T20:03",
+        "propositionId": "2536850"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "available",
+    "items": [
+      {
+        "date": "2025-04-28",
+        "approved": 0,
+        "votacaoId": "2483495-38",
+        "description": "Rejeitado o Requerimento. Sim: 116; Não: 269; Total: 385.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-04-28T20:46:32"
+      },
+      {
+        "date": "2025-04-28",
+        "approved": 1,
+        "votacaoId": "2483495-47",
+        "description": "Aprovado o Requerimento. Sim: 274; Não: 122; Total: 396.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-04-28T21:42:53"
+      },
+      {
+        "date": "2025-04-28",
+        "approved": 1,
+        "votacaoId": "2483495-52",
+        "description": "Aprovado o Substitutivo ao Projeto de Lei nº 363, de 2025, adotado pela relatora da Comissão de Cultura, ressalvados os destaques. Sim: 278; Não: 111; Total: 389.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-04-28T22:11:08"
+      },
+      {
+        "date": "2025-04-28",
+        "approved": null,
+        "votacaoId": "2483495-56",
+        "description": "Mantido o texto. Sim: 266; Não: 113; Total: 379.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-04-28T22:37:56"
+      },
+      {
+        "date": "2025-04-28",
+        "approved": null,
+        "votacaoId": "2483495-59",
+        "description": "Mantido o texto. Sim: 251; Não: 117; Total: 368.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-04-28T22:56:08"
+      },
+      {
+        "date": "2025-04-28",
+        "approved": null,
+        "votacaoId": "2483495-62",
+        "description": "Mantido o texto. Sim: 256; Não: 123; Abstenção: 1; Total: 380.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-04-28T23:14:42"
+      },
+      {
+        "date": "2025-04-28",
+        "approved": 1,
+        "votacaoId": "2483495-64",
+        "description": "Aprovada a Redação Final assinada pela relatora, Dep. Jandira Feghali (PCdoB-RJ).\r\n Sim: 225; Não: 100; Total: 325.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-04-28T23:32:14"
+      },
+      {
+        "date": "2025-04-29",
+        "approved": 0,
+        "votacaoId": "2456731-67",
+        "description": "Rejeitado o Requerimento. Sim: 102; Não: 244; Total: 346.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-04-29T18:56:33"
+      },
+      {
+        "date": "2025-04-29",
+        "approved": null,
+        "votacaoId": "2456731-75",
+        "description": "Mantido o texto. Sim: 275; Não: 121; Total: 396.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-04-29T20:21:44"
+      },
+      {
+        "date": "2025-04-29",
+        "approved": 1,
+        "votacaoId": "2456731-71",
+        "description": "Aprovado o Substitutivo ao Projeto de Lei nº 3.469, de 2024, adotado pelo relator da Comissão de Meio Ambiente e Desenvolvimento Sustentável, ressalvados os destaques. Sim: 261; Não: 108; Total: 369.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-04-29T19:24:07"
+      },
+      {
+        "date": "2025-04-29",
+        "approved": null,
+        "votacaoId": "2456731-79",
+        "description": "Mantido o texto. Sim: 269; Não: 124; Total: 393.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-04-29T20:39:08"
+      },
+      {
+        "date": "2025-04-29",
+        "approved": null,
+        "votacaoId": "2456731-84",
+        "description": "Mantido o texto. Sim: 266; Não: 118; Total: 384.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-04-29T21:12:04"
+      },
+      {
+        "date": "2025-05-05",
+        "approved": 0,
+        "votacaoId": "2233324-71",
+        "description": "Rejeitado o Requerimento. Sim: 111; Não: 261; Total: 372.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-05T21:05:54"
+      },
+      {
+        "date": "2025-05-05",
+        "approved": 0,
+        "votacaoId": "2233324-75",
+        "description": "Rejeitado o Requerimento. Sim: 108; Não: 261; Total: 369.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-05T21:36:57"
+      },
+      {
+        "date": "2025-05-05",
+        "approved": 0,
+        "votacaoId": "2233324-83",
+        "description": "Rejeitado o Requerimento. Sim: 113; Não: 248; Total: 361.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-05T22:30:56"
+      },
+      {
+        "date": "2025-05-05",
+        "approved": 1,
+        "votacaoId": "2233324-86",
+        "description": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 6.366, de 2019, adotada pela relatora da Comissão de Cultura, ressalvados os destaques. Sim: 233; Não: 125; Total: 358.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-05T23:10:11"
+      },
+      {
+        "date": "2025-05-06",
+        "approved": 1,
+        "votacaoId": "2503292-9",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 268; Não: 199; Total: 467.",
+        "officialVote": "Não",
+        "propositionId": "2503292",
+        "voteRegisteredAt": "2025-05-06T19:15:55"
+      },
+      {
+        "date": "2025-05-06",
+        "approved": 0,
+        "votacaoId": "2383019-46",
+        "description": "Rejeitado o Requerimento. Sim: 156; Não: 288; Abstenção: 2; Total: 446.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-06T20:52:20"
+      },
+      {
+        "date": "2025-05-06",
+        "approved": 1,
+        "votacaoId": "2383019-50",
+        "description": "Aprovado o Requerimento. Sim: 298; Não: 154; Total: 452.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-06T22:15:15"
+      },
+      {
+        "date": "2025-05-06",
+        "approved": 1,
+        "votacaoId": "2383019-54",
+        "description": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 177, de 2023, adotado pelo relator da Comissão de Finanças e Tributação. Sim: 270; Não: 207; Abstenção: 1; Total: 478.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-06T22:25:41"
+      },
+      {
+        "date": "2025-05-07",
+        "approved": 1,
+        "votacaoId": "2494565-52",
+        "description": "Aprovado o parecer da Comissão de Constituição e Justiça e de Cidadania à Sustação de Andamento de Ação Penal nº 1, de 2025, pela sustação do andamento da Ação Penal. . Sim: 315; Não: 143; Abstenção: 4; Total: 462.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-07T20:55:19"
+      },
+      {
+        "date": "2025-05-21",
+        "approved": 0,
+        "votacaoId": "2494408-21",
+        "description": "Rejeitado o Requerimento. Sim: 93; Não: 242; Total: 335.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-21T17:08:16"
+      },
+      {
+        "date": "2025-05-21",
+        "approved": 1,
+        "votacaoId": "2494408-30",
+        "description": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 1.466, de 2025, adotada pelo relator da Comissão de Administração e Serviço Público, ressalvado o destaque. Sim: 388; Não: 43; Total: 431.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-21T19:11:45"
+      },
+      {
+        "date": "2025-05-21",
+        "approved": null,
+        "votacaoId": "2494408-43",
+        "description": "Mantido o texto. Sim: 290; Não: 134; Total: 424.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-21T19:30:54"
+      },
+      {
+        "date": "2025-05-22",
+        "approved": 0,
+        "votacaoId": "2442331-41",
+        "description": "Rejeitado o Requerimento. Sim: 95; Não: 247; Total: 342.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-22T11:45:30"
+      },
+      {
+        "date": "2025-05-22",
+        "approved": 0,
+        "votacaoId": "2442331-44",
+        "description": "Rejeitado o Requerimento. Sim: 77; Não: 206; Total: 283.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-22T11:53:17"
+      },
+      {
+        "date": "2025-05-22",
+        "approved": 1,
+        "votacaoId": "2442331-46",
+        "description": "Aprovado o Projeto de Decreto Legislativo nº 308, de 2024. Sim: 363; Não: 11; Abstenção: 1; Total: 375.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-22T11:59:37"
+      },
+      {
+        "date": "2025-05-22",
+        "approved": 0,
+        "votacaoId": "2456110-43",
+        "description": "Rejeitado o Requerimento. Sim: 92; Não: 268; Total: 360.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-22T12:13:26"
+      },
+      {
+        "date": "2025-05-22",
+        "approved": 0,
+        "votacaoId": "2456110-48",
+        "description": "Rejeitado o Requerimento. Sim: 103; Não: 300; Total: 403.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-22T12:37:08"
+      },
+      {
+        "date": "2025-05-22",
+        "approved": 1,
+        "votacaoId": "2456110-50",
+        "description": "Aprovado o Projeto de Decreto Legislativo nº 344, de 2024. Sim: 280; Não: 5; Total: 285.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-22T13:01:37"
+      },
+      {
+        "date": "2025-05-22",
+        "approved": 0,
+        "votacaoId": "2481257-34",
+        "description": "Rejeitado o Requerimento. Sim: 94; Não: 278; Total: 372.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-22T13:26:42"
+      },
+      {
+        "date": "2025-05-22",
+        "approved": 1,
+        "votacaoId": "2481257-37",
+        "description": "Aprovado o Projeto de Decreto Legislativo nº 725 de 2024. Sim: 397; Não: 5; Total: 402.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-22T13:41:21"
+      },
+      {
+        "date": "2025-05-26",
+        "approved": 1,
+        "votacaoId": "2512384-8",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 294; Não: 107; Total: 401.",
+        "officialVote": "Sim",
+        "propositionId": "2512384",
+        "voteRegisteredAt": "2025-05-26T19:55:25"
+      },
+      {
+        "date": "2025-05-26",
+        "approved": 1,
+        "votacaoId": "2515229-8",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 286; Não: 144; Abstenção: 2; Total: 432.",
+        "officialVote": "Não",
+        "propositionId": "2515229",
+        "voteRegisteredAt": "2025-05-26T20:24:48"
+      },
+      {
+        "date": "2025-05-26",
+        "approved": 0,
+        "votacaoId": "2233324-97",
+        "description": "Rejeitado o Requerimento. Sim: 139; Não: 302; Abstenção: 1; Total: 442.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-26T20:39:32"
+      },
+      {
+        "date": "2025-05-26",
+        "approved": null,
+        "votacaoId": "2233324-100",
+        "description": "Mantido o texto. Sim: 231; Não: 202; Abstenção: 8; Total: 441.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-26T20:58:54"
+      },
+      {
+        "date": "2025-05-26",
+        "approved": null,
+        "votacaoId": "2233324-103",
+        "description": "Mantido o texto. Sim: 284; Não: 147; Abstenção: 2; Total: 433.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-26T21:27:43"
+      },
+      {
+        "date": "2025-05-26",
+        "approved": null,
+        "votacaoId": "2233324-106",
+        "description": "Mantido o texto. Sim: 233; Não: 174; Abstenção: 3; Total: 410.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-26T21:40:20"
+      },
+      {
+        "date": "2025-05-26",
+        "approved": 0,
+        "votacaoId": "2497993-21",
+        "description": "Rejeitado o Requerimento. Sim: 132; Não: 301; Total: 433.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-26T22:04:37"
+      },
+      {
+        "date": "2025-05-27",
+        "approved": 0,
+        "votacaoId": "2453219-36",
+        "description": "Rejeitado o Requerimento. Sim: 77; Não: 285; Total: 362.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-27T17:24:20"
+      },
+      {
+        "date": "2025-05-27",
+        "approved": 0,
+        "votacaoId": "2121642-88",
+        "description": "Rejeitado o Requerimento. Sim: 82; Não: 311; Abstenção: 1; Total: 394.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-27T17:50:41"
+      },
+      {
+        "date": "2025-05-27",
+        "approved": 0,
+        "votacaoId": "2121642-95",
+        "description": "Rejeitado o Requerimento. Sim: 84; Não: 315; Abstenção: 1; Total: 400.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-27T18:29:38"
+      },
+      {
+        "date": "2025-05-27",
+        "approved": null,
+        "votacaoId": "2121642-102",
+        "description": "Mantido o texto. Sim: 319; Não: 93; Total: 412.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-27T19:03:26"
+      },
+      {
+        "date": "2025-05-27",
+        "approved": null,
+        "votacaoId": "2121642-105",
+        "description": "Mantido o texto. Sim: 310; Não: 105; Abstenção: 1; Total: 416.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-27T19:17:42"
+      },
+      {
+        "date": "2025-05-27",
+        "approved": 1,
+        "votacaoId": "604557-191",
+        "description": "Aprovado o Substitutivo ao Projeto de Lei nº 6.969, de 2013, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania, ressalvado o destaque. Sim: 378; Não: 66; Abstenção: 1; Total: 445.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-27T20:28:41"
+      },
+      {
+        "date": "2025-05-27",
+        "approved": null,
+        "votacaoId": "604557-205",
+        "description": "Mantido o texto. Sim: 351; Não: 68; Abstenção: 1; Total: 420.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-27T20:47:29"
+      },
+      {
+        "date": "2025-05-27",
+        "approved": 0,
+        "votacaoId": "2355104-96",
+        "description": "Rejeitado o Requerimento.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-27T22:09:45"
+      },
+      {
+        "date": "2025-05-28",
+        "approved": 0,
+        "votacaoId": "2453934-47",
+        "description": "Rejeitado o Requerimento. Sim: 64; Não: 197; Abstenção: 1; Total: 262.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-28T16:57:44"
+      },
+      {
+        "date": "2025-05-28",
+        "approved": 1,
+        "votacaoId": "2453934-59",
+        "description": "Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, ressalvados os destaques.\r\n Sim: 277; Não: 123; Total: 400.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-28T18:11:09"
+      },
+      {
+        "date": "2025-05-28",
+        "approved": null,
+        "votacaoId": "2453934-65",
+        "description": "Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-28T18:41:12"
+      },
+      {
+        "date": "2025-05-28",
+        "approved": null,
+        "votacaoId": "2453934-72",
+        "description": "Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-28T19:00:29"
+      },
+      {
+        "date": "2025-05-28",
+        "approved": 0,
+        "votacaoId": "2341047-55",
+        "description": "Rejeitado o Requerimento. Sim: 76; Não: 303; Total: 379.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-28T20:14:29"
+      },
+      {
+        "date": "2025-05-28",
+        "approved": 0,
+        "votacaoId": "2341047-60",
+        "description": "Rejeitado o Requerimento. Sim: 105; Não: 289; Total: 394.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-28T20:30:33"
+      },
+      {
+        "date": "2025-05-29",
+        "approved": 0,
+        "votacaoId": "2297512-65",
+        "description": "Rejeitado o Requerimento. Sim: 102; Não: 258; Total: 360.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-29T11:37:20"
+      },
+      {
+        "date": "2025-05-29",
+        "approved": 1,
+        "votacaoId": "2297512-70",
+        "description": "Aprovado o Projeto de Decreto Legislativo nº 609, de 2021.\r\n. Sim: 392; Não: 7; Total: 399.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-29T11:58:25"
+      },
+      {
+        "date": "2025-05-29",
+        "approved": 0,
+        "votacaoId": "2324988-18",
+        "description": "Rejeitado o Requerimento. Sim: 121; Não: 270; Total: 391.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-29T12:16:03"
+      },
+      {
+        "date": "2025-05-29",
+        "approved": 1,
+        "votacaoId": "2324988-23",
+        "description": "Aprovado o Projeto de Decreto Legislativo nº 167, de 2022. Sim: 295; Não: 9; Total: 304.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-29T13:09:15"
+      },
+      {
+        "date": "2025-05-29",
+        "approved": 0,
+        "votacaoId": "2306513-111",
+        "description": "Rejeitado o Requerimento. Sim: 48; Não: 322; Abstenção: 1; Total: 371.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-29T13:22:48"
+      },
+      {
+        "date": "2025-05-29",
+        "approved": 1,
+        "votacaoId": "2306513-113",
+        "description": "Aprovada a Emenda n° 2. Sim: 214; Não: 204; Abstenção: 1; Total: 419.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-29T13:34:18"
+      },
+      {
+        "date": "2025-05-29",
+        "approved": 1,
+        "votacaoId": "2306513-116",
+        "description": "Aprovada a parte da Emenda nº 3. Sim: 285; Não: 116; Abstenção: 3; Total: 404.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-05-29T14:06:31"
+      },
+      {
+        "date": "2025-06-02",
+        "approved": 0,
+        "votacaoId": "2497990-28",
+        "description": "Rejeitado o Requerimento. Sim: 89; Não: 206; Total: 295.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-02T15:08:41"
+      },
+      {
+        "date": "2025-06-10",
+        "approved": 1,
+        "votacaoId": "2355104-126",
+        "description": "Aprovada a Emenda de Plenário n° 1. Sim: 318; Não: 116; Total: 434.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-10T18:57:57"
+      },
+      {
+        "date": "2025-06-10",
+        "approved": 0,
+        "votacaoId": "2471177-41",
+        "description": "Rejeitado o Requerimento. Sim: 104; Não: 307; Total: 411.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-10T19:31:11"
+      },
+      {
+        "date": "2025-06-10",
+        "approved": 0,
+        "votacaoId": "2471177-46",
+        "description": "Rejeitado o Requerimento. Sim: 102; Não: 316; Total: 418.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-10T20:07:00"
+      },
+      {
+        "date": "2025-06-10",
+        "approved": 0,
+        "votacaoId": "2471177-53",
+        "description": "Rejeitado o Requerimento. Sim: 101; Não: 307; Total: 408.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-10T20:48:24"
+      },
+      {
+        "date": "2025-06-10",
+        "approved": 1,
+        "votacaoId": "2471177-56",
+        "description": "Aprovado o Substitutivo ao Projeto de Lei nº 4.497, de 2024, adotado pela relatora da Comissão de Relações Exteriores e de Defesa Nacional, ressalvados os destaques. Sim: 328; Não: 100; Abstenção: 1; Total: 429.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-10T21:03:42"
+      },
+      {
+        "date": "2025-06-10",
+        "approved": null,
+        "votacaoId": "2471177-64",
+        "description": "Mantido o texto. Sim: 257; Não: 88; Total: 345.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-10T21:19:20"
+      },
+      {
+        "date": "2025-06-11",
+        "approved": 0,
+        "votacaoId": "264726-131",
+        "description": "Rejeitado o Requerimento. Sim: 132; Não: 223; Total: 355.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-11T17:29:00"
+      },
+      {
+        "date": "2025-06-11",
+        "approved": 1,
+        "votacaoId": "264726-144",
+        "description": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 4.149, de 2004, adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania, ressalvados os destaques. \r\n Sim: 273; Não: 153; Abstenção: 1; Total: 427.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-11T20:08:50"
+      },
+      {
+        "date": "2025-06-11",
+        "approved": null,
+        "votacaoId": "264726-148",
+        "description": "Mantido o texto. Sim: 256; Não: 153; Abstenção: 2; Total: 411.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-11T20:28:10"
+      },
+      {
+        "date": "2025-06-11",
+        "approved": null,
+        "votacaoId": "264726-157",
+        "description": "Mantido o texto. Sim: 249; Não: 154; Abstenção: 2; Total: 405.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-11T20:45:06"
+      },
+      {
+        "date": "2025-06-11",
+        "approved": 0,
+        "votacaoId": "2497816-35",
+        "description": "Rejeitado o Requerimento. Sim: 141; Não: 240; Total: 381.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-11T21:04:59"
+      },
+      {
+        "date": "2025-06-11",
+        "approved": 1,
+        "votacaoId": "2497816-44",
+        "description": "Aprovado o Projeto de Lei nº 1.694, de 2025, ressalvados os destaques. Sim: 256; Não: 136; Abstenção: 2; Total: 394.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-11T22:00:45"
+      },
+      {
+        "date": "2025-06-11",
+        "approved": null,
+        "votacaoId": "2497816-47",
+        "description": "Mantido o texto. Sim: 214; Não: 146; Total: 360.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-11T22:28:05"
+      },
+      {
+        "date": "2025-06-11",
+        "approved": null,
+        "votacaoId": "2497816-50",
+        "description": "Mantido o texto. Sim: 226; Não: 130; Total: 356.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-11T22:54:06"
+      },
+      {
+        "date": "2025-06-11",
+        "approved": 0,
+        "votacaoId": "622019-63",
+        "description": "Rejeitado o Requerimento. Sim: 119; Não: 230; Total: 349.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-11T23:16:40"
+      },
+      {
+        "date": "2025-06-11",
+        "approved": 1,
+        "votacaoId": "622019-72",
+        "description": "Aprovada a Emenda. Sim: 214; Não: 107; Total: 321.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-12T00:02:17"
+      },
+      {
+        "date": "2025-06-11",
+        "approved": 1,
+        "votacaoId": "622019-73",
+        "description": "Aprovado o Projeto de Lei nº 7.906, de 2014, ressalvados os destaques. Sim: 204; Não: 128; Total: 332.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-12T00:09:46"
+      },
+      {
+        "date": "2025-06-11",
+        "approved": null,
+        "votacaoId": "622019-76",
+        "description": "Mantido o texto. Sim: 225; Não: 117; Total: 342.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-12T00:26:24"
+      },
+      {
+        "date": "2025-06-11",
+        "approved": null,
+        "votacaoId": "622019-81",
+        "description": "Mantido o texto. Sim: 197; Não: 106; Abstenção: 1; Total: 304.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-12T00:43:28"
+      },
+      {
+        "date": "2025-06-11",
+        "approved": 1,
+        "votacaoId": "622019-83",
+        "description": "Aprovada a Redação Final assinada pelo relator, Luiz Fernando Faria (PSD-MG). Sim: 204; Não: 108; Total: 312.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-12T00:48:28"
+      },
+      {
+        "date": "2025-06-11",
+        "approved": 0,
+        "votacaoId": "2413257-85",
+        "description": "Rejeitado o Requerimento. Sim: 77; Não: 209; Total: 286.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-12T01:08:04"
+      },
+      {
+        "date": "2025-06-11",
+        "approved": 0,
+        "votacaoId": "2413257-89",
+        "description": "Rejeitado o Requerimento. Sim: 81; Não: 209; Total: 290.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-12T01:41:13"
+      },
+      {
+        "date": "2025-06-11",
+        "approved": 0,
+        "votacaoId": "2413257-96",
+        "description": "Rejeitado o Requerimento. Sim: 75; Não: 189; Abstenção: 2; Total: 266.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-12T02:35:39"
+      },
+      {
+        "date": "2025-06-16",
+        "approved": 1,
+        "votacaoId": "2525870-8",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 346; Não: 97; Total: 443.",
+        "officialVote": "Sim",
+        "propositionId": "2525870",
+        "voteRegisteredAt": "2025-06-16T20:47:56"
+      },
+      {
+        "date": "2025-06-25",
+        "approved": 0,
+        "votacaoId": "2515648-29",
+        "description": "Rejeitado o Requerimento. Sim: 104; Não: 349; Total: 453.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-25T16:16:53"
+      },
+      {
+        "date": "2025-06-25",
+        "approved": 0,
+        "votacaoId": "2515648-36",
+        "description": "Rejeitado o Requerimento. Sim: 99; Não: 354; Total: 453.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-25T17:26:30"
+      },
+      {
+        "date": "2025-06-25",
+        "approved": 1,
+        "votacaoId": "2515648-41",
+        "description": "Aprovado o Requerimento. Sim: 353; Não: 102; Total: 455.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-25T18:43:23"
+      },
+      {
+        "date": "2025-06-25",
+        "approved": 1,
+        "votacaoId": "2515648-44",
+        "description": "Aprovado o Substitutivo ao Projeto de Decreto Legislativo nº 214, de 2025, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania. Sim: 383; Não: 98; Total: 481.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-25T18:59:28"
+      },
+      {
+        "date": "2025-06-25",
+        "approved": 0,
+        "votacaoId": "2383019-86",
+        "description": "Rejeitado o Requerimento. Sim: 200; Não: 254; Abstenção: 1; Total: 455.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-25T21:41:39"
+      },
+      {
+        "date": "2025-06-25",
+        "approved": 1,
+        "votacaoId": "2383019-91",
+        "description": "Aprovadas as Emendas do Senado Federal ao Projeto de Lei Complementar nº 177, de 2023. Sim: 361; Não: 36; Abstenção: 30; Total: 427.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-25T22:17:35"
+      },
+      {
+        "date": "2025-06-25",
+        "approved": 0,
+        "votacaoId": "2487358-40",
+        "description": "Rejeitado o Requerimento. Sim: 125; Não: 243; Total: 368.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-25T23:03:19"
+      },
+      {
+        "date": "2025-06-25",
+        "approved": 0,
+        "votacaoId": "2487358-45",
+        "description": "Rejeitado o Requerimento. Sim: 123; Não: 261; Total: 384.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-25T23:25:14"
+      },
+      {
+        "date": "2025-06-26",
+        "approved": 0,
+        "votacaoId": "2381043-85",
+        "description": "Rejeitado o Requerimento. Sim: 79; Não: 225; Total: 304.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-26T11:51:46"
+      },
+      {
+        "date": "2025-06-26",
+        "approved": null,
+        "votacaoId": "2381043-91",
+        "description": "Mantido o texto. Sim: 226; Não: 109; Total: 335.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-06-26T11:57:42"
+      },
+      {
+        "date": "2025-07-01",
+        "approved": 0,
+        "votacaoId": "2507258-33",
+        "description": "Rejeitado o Requerimento. Sim: 69; Não: 221; Total: 290.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-01T16:10:12"
+      },
+      {
+        "date": "2025-07-01",
+        "approved": null,
+        "votacaoId": "2191678-93",
+        "description": "Mantido o texto. Sim: 274; Não: 73; Abstenção: 1; Total: 348.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-01T18:47:28"
+      },
+      {
+        "date": "2025-07-02",
+        "approved": 1,
+        "votacaoId": "2351284-38",
+        "description": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 1.112, de 2023, adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania. Sim: 334; Não: 65; Total: 399.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-02T19:09:28"
+      },
+      {
+        "date": "2025-07-08",
+        "approved": 0,
+        "votacaoId": "2413257-114",
+        "description": "Rejeitado o Requerimento. Sim: 90; Não: 288; Abstenção: 1; Total: 379.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-08T17:18:40"
+      },
+      {
+        "date": "2025-07-08",
+        "approved": 0,
+        "votacaoId": "2413257-115",
+        "description": "Rejeitada a Preferência. Sim: 103; Não: 281; Total: 384.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-08T17:29:50"
+      },
+      {
+        "date": "2025-07-08",
+        "approved": 1,
+        "votacaoId": "2413257-116",
+        "description": "Aprovado o Substitutivo ao Projeto de Lei nº 6.020, de 2023, adotado pela relatora da Comissão de Constituição e Justiça e de Cidadania, ressalvados os destaques. Sim: 302; Não: 99; Total: 401.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-08T17:41:19"
+      },
+      {
+        "date": "2025-07-08",
+        "approved": 0,
+        "votacaoId": "2413257-125",
+        "description": "Rejeitado o Destaque. Sim: 159; Não: 243; Total: 402.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-08T18:11:31"
+      },
+      {
+        "date": "2025-07-08",
+        "approved": 0,
+        "votacaoId": "2252295-110",
+        "description": "Rejeitado o Requerimento. Sim: 55; Não: 212; Total: 267.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-08T18:37:02"
+      },
+      {
+        "date": "2025-07-08",
+        "approved": 1,
+        "votacaoId": "2252295-120",
+        "description": "Aprovado o Substitutivo ao Projeto de Lei nº 2.583, de 2020, adotado pelo relator da Comissão de Saúde, ressalvados os destaques. Sim: 352; Não: 63; Total: 415.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-08T20:14:04"
+      },
+      {
+        "date": "2025-07-08",
+        "approved": null,
+        "votacaoId": "2252295-130",
+        "description": "Mantido o texto. Sim: 316; Não: 110; Total: 426.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-08T20:29:45"
+      },
+      {
+        "date": "2025-07-08",
+        "approved": 0,
+        "votacaoId": "2421211-73",
+        "description": "Rejeitado o Requerimento. Sim: 174; Não: 237; Abstenção: 1; Total: 412.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-08T21:23:58"
+      },
+      {
+        "date": "2025-07-08",
+        "approved": 0,
+        "votacaoId": "2421211-77",
+        "description": "Rejeitado o Requerimento. Sim: 158; Não: 239; Abstenção: 3; Total: 400.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-08T22:08:36"
+      },
+      {
+        "date": "2025-07-08",
+        "approved": 0,
+        "votacaoId": "2421211-85",
+        "description": "Rejeitado o Requerimento. Sim: 158; Não: 211; Abstenção: 3; Total: 372.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-08T23:26:47"
+      },
+      {
+        "date": "2025-07-08",
+        "approved": 1,
+        "votacaoId": "2421211-88",
+        "description": "Aprovado o Substitutivo ao Projeto de Lei nº 769, de 2024, adotado pelo relator da Comissão de Finanças e Tributação, ressalvados os destaques. Sim: 209; Não: 165; Abstenção: 4; Total: 378.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-08T23:49:41"
+      },
+      {
+        "date": "2025-07-14",
+        "approved": 0,
+        "votacaoId": "2480979-91",
+        "description": "Rejeitada a Emenda de Plenário ao Substitutivo. Sim: 7; Não: 407; Total: 414.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-14T21:14:15"
+      },
+      {
+        "date": "2025-07-14",
+        "approved": 1,
+        "votacaoId": "2480979-96",
+        "description": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 234, de 2024, da Comissão Especial. Sim: 471; Total: 471.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-14T20:50:50"
+      },
+      {
+        "date": "2025-07-15",
+        "approved": 1,
+        "votacaoId": "2454495-142",
+        "description": "Aprovado o Requerimento. Sim: 338; Não: 28; Total: 366.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-15T20:27:08"
+      },
+      {
+        "date": "2025-07-15",
+        "approved": 1,
+        "votacaoId": "2454495-144",
+        "description": "Aprovado, em primeiro turno, o Substitutivo da Comissão Especial à Proposta de Emenda Constitucional nº 66, de 2023, ressalvados os destaques. Sim: 404; Não: 67; Abstenção: 3; Total: 474.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-15T20:50:23"
+      },
+      {
+        "date": "2025-07-15",
+        "approved": 0,
+        "votacaoId": "2454495-151",
+        "description": "Rejeitada a Emenda nº 5. Sim: 117; Não: 335; Abstenção: 3; Total: 455.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-15T21:27:46"
+      },
+      {
+        "date": "2025-07-15",
+        "approved": null,
+        "votacaoId": "2454495-154",
+        "description": "Mantido o texto. Sim: 318; Não: 144; Abstenção: 2; Total: 464.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-15T21:56:53"
+      },
+      {
+        "date": "2025-07-15",
+        "approved": 1,
+        "votacaoId": "2536848-6",
+        "description": "Aprovado o Requerimento nº 2.779/2025, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 66, de 2023. Sim: 319; Não: 70; Total: 389.",
+        "officialVote": "Sim",
+        "propositionId": "2536848",
+        "voteRegisteredAt": "2025-07-15T22:26:46"
+      },
+      {
+        "date": "2025-07-15",
+        "approved": 1,
+        "votacaoId": "2454495-166",
+        "description": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 66, de 2023, ressalvado o destaque. Sim: 367; Não: 97; Abstenção: 2; Total: 466.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-15T23:00:22"
+      },
+      {
+        "date": "2025-07-15",
+        "approved": null,
+        "votacaoId": "2454495-171",
+        "description": "Mantido o texto. Sim: 342; Não: 126; Abstenção: 1; Total: 469.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-15T23:36:16"
+      },
+      {
+        "date": "2025-07-15",
+        "approved": 1,
+        "votacaoId": "2454495-174",
+        "description": "Aprovada a Redação Final assinada pelo Relator, Dep. Baleia Rossi (MDB/SP). Sim: 353; Não: 76; Abstenção: 3; Total: 432.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-15T23:56:40"
+      },
+      {
+        "date": "2025-07-15",
+        "approved": 1,
+        "votacaoId": "2533420-8",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 323; Não: 55; Abstenção: 2; Total: 380.",
+        "officialVote": "Sim",
+        "propositionId": "2533420",
+        "voteRegisteredAt": "2025-07-16T00:12:25"
+      },
+      {
+        "date": "2025-07-16",
+        "approved": 1,
+        "votacaoId": "2489217-10",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 376; Não: 42; Total: 418.",
+        "officialVote": "Sim",
+        "propositionId": "2489217",
+        "voteRegisteredAt": "2025-07-16T17:35:07"
+      },
+      {
+        "date": "2025-07-16",
+        "approved": 1,
+        "votacaoId": "2411961-13",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 347; Não: 107; Total: 454.",
+        "officialVote": "Sim",
+        "propositionId": "2411961",
+        "voteRegisteredAt": "2025-07-16T18:12:05"
+      },
+      {
+        "date": "2025-07-16",
+        "approved": 1,
+        "votacaoId": "2408145-17",
+        "description": "Aprovado o Recurso nº 38/2023 (art. 58, § 1º c/c art. 132, § 2º, RICD). Sim: 291; Não: 173; Total: 464.",
+        "officialVote": "Sim",
+        "propositionId": "2408145",
+        "voteRegisteredAt": "2025-07-16T18:32:03"
+      },
+      {
+        "date": "2025-07-16",
+        "approved": 0,
+        "votacaoId": "2500330-36",
+        "description": "Rejeitado o Requerimento. Sim: 174; Não: 268; Abstenção: 1; Total: 443.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-16T19:32:57"
+      },
+      {
+        "date": "2025-07-16",
+        "approved": 1,
+        "votacaoId": "2500330-43",
+        "description": "Aprovado o Substitutivo ao Projeto de Lei nº 1.872, de 2025, adotado pela relatora da Comissão de Finanças e Tributação, ressalvado o destaque.\r\n. Sim: 264; Não: 169; Abstenção: 4; Total: 437.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-16T20:25:37"
+      },
+      {
+        "date": "2025-07-16",
+        "approved": 0,
+        "votacaoId": "2398530-57",
+        "description": "Rejeitado o Requerimento. Sim: 100; Não: 350; Total: 450.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-16T20:57:20"
+      },
+      {
+        "date": "2025-07-16",
+        "approved": 0,
+        "votacaoId": "2398530-60",
+        "description": "Rejeitado o Requerimento. Sim: 104; Não: 350; Abstenção: 2; Total: 456.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-16T21:19:38"
+      },
+      {
+        "date": "2025-07-16",
+        "approved": 1,
+        "votacaoId": "257161-454",
+        "description": "Aprovadas.\r\n Sim: 267; Não: 116; Total: 383.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-17T01:45:07"
+      },
+      {
+        "date": "2025-07-16",
+        "approved": 1,
+        "votacaoId": "257161-467",
+        "description": "Aprovada a Emenda do Senado Federal nº 4.\r\n Sim: 234; Não: 101; Total: 335.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-17T02:46:27"
+      },
+      {
+        "date": "2025-07-16",
+        "approved": 1,
+        "votacaoId": "257161-479",
+        "description": "Aprovada a Emenda do Senado nº 28. Sim: 229; Não: 82; Abstenção: 1; Total: 312.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-17T03:18:29"
+      },
+      {
+        "date": "2025-07-16",
+        "approved": 1,
+        "votacaoId": "257161-483",
+        "description": "Aprovada a Redação Final assinada pelo Relator, Dep. Zé Vitor (PL-MG). Sim: 231; Não: 87; Total: 318.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-07-17T03:28:31"
+      },
+      {
+        "date": "2025-08-07",
+        "approved": 0,
+        "votacaoId": "2498090-44",
+        "description": "Rejeitada a Emenda n° 29. Sim: 30; Não: 394; Abstenção: 2; Total: 426.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-08-07T12:55:25"
+      },
+      {
+        "date": "2025-08-07",
+        "approved": 0,
+        "votacaoId": "2498090-47",
+        "description": "Rejeitada a Emenda nº 5.\r\n Sim: 16; Não: 399; Abstenção: 1; Total: 416.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-08-07T13:23:32"
+      },
+      {
+        "date": "2025-08-12",
+        "approved": 1,
+        "votacaoId": "146708-38",
+        "description": "Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; Abstenção: 1; Total: 407.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-08-12T18:26:47"
+      },
+      {
+        "date": "2025-08-12",
+        "approved": 1,
+        "votacaoId": "2536992-8",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 384; Não: 13; Total: 397.",
+        "officialVote": "Sim",
+        "propositionId": "2536992",
+        "voteRegisteredAt": "2025-08-12T18:43:40"
+      },
+      {
+        "date": "2025-08-12",
+        "approved": 1,
+        "votacaoId": "2472106-8",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 371; Não: 49; Abstenção: 1; Total: 421.",
+        "officialVote": "Sim",
+        "propositionId": "2472106",
+        "voteRegisteredAt": "2025-08-12T19:05:14"
+      },
+      {
+        "date": "2025-08-12",
+        "approved": 1,
+        "votacaoId": "2502719-8",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 426; Não: 4; Total: 430.",
+        "officialVote": "Sim",
+        "propositionId": "2502719",
+        "voteRegisteredAt": "2025-08-12T19:23:52"
+      },
+      {
+        "date": "2025-08-12",
+        "approved": 1,
+        "votacaoId": "2536814-8",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 431; Total: 431.",
+        "officialVote": "Sim",
+        "propositionId": "2536814",
+        "voteRegisteredAt": "2025-08-12T19:52:28"
+      },
+      {
+        "date": "2025-08-12",
+        "approved": 1,
+        "votacaoId": "2543003-8",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 323; Não: 123; Total: 446.",
+        "officialVote": "Sim",
+        "propositionId": "2543003",
+        "voteRegisteredAt": "2025-08-12T20:15:20"
+      },
+      {
+        "date": "2025-08-12",
+        "approved": 0,
+        "votacaoId": "2500260-26",
+        "description": "Rejeitado o Requerimento. Sim: 61; Não: 385; Abstenção: 1; Total: 447.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-08-12T20:51:19"
+      },
+      {
+        "date": "2025-08-12",
+        "approved": 0,
+        "votacaoId": "2500260-31",
+        "description": "Rejeitado o Requerimento. Sim: 48; Não: 352; Total: 400.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-08-12T22:28:56"
+      },
+      {
+        "date": "2025-08-12",
+        "approved": 1,
+        "votacaoId": "2500260-34",
+        "description": "Aprovado o Projeto de Lei nº 1.856, de 2025. Sim: 424; Não: 4; Abstenção: 2; Total: 430.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-08-12T22:43:14"
+      },
+      {
+        "date": "2025-08-13",
+        "approved": 0,
+        "votacaoId": "2370495-47",
+        "description": "Rejeitado o Requerimento. Sim: 119; Não: 295; Total: 414.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-08-13T20:24:44"
+      },
+      {
+        "date": "2025-08-13",
+        "approved": 0,
+        "votacaoId": "2370495-50",
+        "description": "Rejeitado o Requerimento. Sim: 110; Não: 294; Total: 404.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-08-13T20:40:42"
+      },
+      {
+        "date": "2025-08-19",
+        "approved": 1,
+        "votacaoId": "2549432-7",
+        "description": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 266; Não: 114; Abstenção: 1; Total: 381.",
+        "officialVote": "Não",
+        "propositionId": "2549432",
+        "voteRegisteredAt": "2025-08-19T17:43:08"
+      },
+      {
+        "date": "2025-08-19",
+        "approved": 0,
+        "votacaoId": "2530336-32",
+        "description": "Rejeitado o Requerimento. Sim: 131; Não: 228; Total: 359.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-08-19T18:04:38"
+      },
+      {
+        "date": "2025-08-19",
+        "approved": 0,
+        "votacaoId": "2530336-35",
+        "description": "Rejeitado o Requerimento. Sim: 116; Não: 220; Total: 336.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-08-19T18:20:33"
+      },
+      {
+        "date": "2025-08-19",
+        "approved": 0,
+        "votacaoId": "2530336-40",
+        "description": "Rejeitado o Requerimento. Sim: 125; Não: 233; Total: 358.",
+        "officialVote": "Sim",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-08-19T18:56:24"
+      },
+      {
+        "date": "2025-08-19",
+        "approved": 1,
+        "votacaoId": "2530336-43",
+        "description": "Aprovado o Projeto de Lei nº 3.181, de 2025, ressalvados os destaques\r\n. Sim: 210; Não: 166; Total: 376.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-08-19T19:12:09"
+      },
+      {
+        "date": "2025-08-19",
+        "approved": null,
+        "votacaoId": "2530336-46",
+        "description": "Mantido o texto. Sim: 230; Não: 143; Total: 373.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-08-19T19:50:04"
+      },
+      {
+        "date": "2025-08-19",
+        "approved": null,
+        "votacaoId": "2530336-50",
+        "description": "Mantido o texto. Sim: 228; Não: 143; Abstenção: 1; Total: 372.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-08-19T20:19:01"
+      },
+      {
+        "date": "2025-08-19",
+        "approved": null,
+        "votacaoId": "2530336-53",
+        "description": "Mantido o texto. Sim: 246; Não: 146; Abstenção: 1; Total: 393.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-08-19T20:33:47"
+      },
+      {
+        "date": "2025-08-19",
+        "approved": 1,
+        "votacaoId": "2530336-58",
+        "description": "Aprovada a Redação Final assinada pelo relator, Dep. Gabriel Nunes (PSD-BA). Sim: 217; Não: 152; Total: 369.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-08-19T20:43:00"
+      },
+      {
+        "date": "2025-08-19",
+        "approved": 0,
+        "votacaoId": "2535455-16",
+        "description": "Rejeitado o Requerimento. Sim: 117; Não: 277; Total: 394.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-08-19T20:59:09"
+      },
+      {
+        "date": "2025-08-19",
+        "approved": 0,
+        "votacaoId": "2503832-40",
+        "description": "Rejeitado o Requerimento. Sim: 23; Não: 380; Total: 403.",
+        "officialVote": "Não",
+        "propositionId": null,
+        "voteRegisteredAt": "2025-08-19T22:35:11"
+      }
+    ]
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

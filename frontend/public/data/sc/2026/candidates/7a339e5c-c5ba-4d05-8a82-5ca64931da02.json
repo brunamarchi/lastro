@@ -1,0 +1,160 @@
+{
+  "id": "7a339e5c-c5ba-4d05-8a82-5ca64931da02",
+  "fullName": "MIRNA RUBIA DA SILVA COMMANDULLI",
+  "ballotName": "MIRNA RUBIA",
+  "ballotNumber": "23000",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "CIDADANIA",
+    "name": "CIDADANIA",
+    "number": "23"
+  },
+  "federation": {
+    "acronym": "PSDB/CIDADANIA",
+    "name": "FEDERAÇÃO PSDB CIDADANIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "08/10/1970",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CHAPECÓ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "CORRETOR DE IMÓVEIS, SEGUROS, TÍTULOS E VALORES",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outros bens imóveis",
+      "description": "SOBRADO GEMINADO",
+      "valueBrl": "450000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "SAO FRANCISCO DO SUL",
+      "valueBrl": "320000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "BARRA VELHA",
+      "valueBrl": "410000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1180000.0,
+  "photoPath": "photos/7a339e5c-c5ba-4d05-8a82-5ca64931da02.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 10000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "91ab2d4855dff726ff8e93f31728007fff4ddfc05b5807490de2019be69a22aa",
+        "type": "PJ",
+        "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "bc9ef8bcf182e55dafe418fea410f4a023a128e98419d0e25e3df7df5180a036",
+        "type": "PF",
+        "name": "JOSEFINA RUTH SCHMIDT",
+        "amountBrl": 1000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "6ad58627dbfdc463a4630f79a32edf8038e270276e75328c633b1009ed782e4f",
+        "type": "PF",
+        "name": "FELIPE SCHMITZ DA SILVA",
+        "amountBrl": 1000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "86daeef102fcf1b4d837646c6ee796bd2a0c4142b7b010abc3649510317469c4",
+        "type": "PF",
+        "name": "EDU OSCAR SANTOS FILHO",
+        "amountBrl": 1000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "2a9013d6d4e9b4fbeb2e9d8cecadeb5f812f8bea357b21662129921ba1319509",
+        "type": "PF",
+        "name": "MAX MAGNO VIEIRA",
+        "amountBrl": 4000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "7e4c2e4033e5b57bba866dd432249e1096fffb421251d7c9ff729d40a8e0297f",
+        "type": "PF",
+        "name": "PEDRO HENRIQUE VAMBOMMEL",
+        "amountBrl": 2000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "e530b01fdb480fd2efb075cfc742204c098f66118991b29d1cbe9b529e80bc24",
+        "type": "PF",
+        "name": "ENIO GENTIL VIEIRA JUNIOR",
+        "amountBrl": 1000.0,
+        "date": "24/08/2026"
+      }
+    ],
+    "recordCount": 8
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

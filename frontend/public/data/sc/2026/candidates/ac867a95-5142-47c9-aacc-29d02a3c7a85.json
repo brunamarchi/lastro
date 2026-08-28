@@ -1,0 +1,191 @@
+{
+  "id": "ac867a95-5142-47c9-aacc-29d02a3c7a85",
+  "fullName": "JOAO BAPTISTA MARTINS NETO",
+  "ballotName": "JOÃO MARTINS",
+  "ballotNumber": "5522",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSD",
+    "name": "PARTIDO SOCIAL DEMOCRÁTICO",
+    "number": "55"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "29/06/1990",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BRUSQUE"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DE SOCIEDADE LIMITADA",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM C/C BANCO/COOPERATIVA",
+      "valueBrl": "40000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA RESIDENCIAL EM BRUSQUE/SC",
+      "valueBrl": "928400,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO URBANO EM GUABIRUBA/SC",
+      "valueBrl": "475000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1463400.0,
+  "photoPath": "photos/ac867a95-5142-47c9-aacc-29d02a3c7a85.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 108800.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 108800.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "8ae60946061ba048d9a3dd9c50b2127cbb8edae65182af66fe1775685bda8e77",
+        "type": "PF",
+        "name": "MATHEUS ZEN FANTINI",
+        "isCandidateOrParty": true,
+        "totalBrl": 44000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "dbbda4b1ea3e0f9ea0261488dad7388aaadba3bed8aadf003997a70b013868f0",
+        "type": "PF",
+        "name": "JOAO BAPTISTA MARTINS NETO",
+        "isCandidateOrParty": true,
+        "totalBrl": 40000.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "24dd205489056c11525acbc565ac9e099ee8c6ea71a473dfab11be4176e5274f",
+        "type": "PF",
+        "name": "JESSICA GALLASSINI",
+        "isCandidateOrParty": true,
+        "totalBrl": 4000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "471da797afc0f3760f54b59f328facc65efa7a408d03aca7b105b12bfe0e368b",
+        "type": "PF",
+        "name": "SEBASTIAO JOSE HANG",
+        "isCandidateOrParty": true,
+        "totalBrl": 3400.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "ef8e208d14f431bb856bf8b05211210ee2b64d552c8a81f3435d3c851d1034df",
+        "type": "PF",
+        "name": "LUCIANO RIBEIRO NEVES",
+        "isCandidateOrParty": true,
+        "totalBrl": 3300.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "87603778662f55209bbe3ddd4cacc0cc72b4c68d2011798ca4ec042c82ba788b",
+        "type": "PF",
+        "name": "KLEBERTON FERREIRA DE JESUS",
+        "isCandidateOrParty": true,
+        "totalBrl": 3200.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "47e79997e5904862aa2a56077eb445f5829aba630623d3ebca9646cdd400bd52",
+        "type": "PF",
+        "name": "MONIQUE SILVA NASCIMENTO",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "bbd5789023cff6da6a43eccf0e225239648c9d70d06eaccae60f6367ba098724",
+        "type": "PF",
+        "name": "EMANUELE ZAMBONETI DE OLIVEIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "0f28813219ac9c63db8a7c4debfaafbde74674cdc77b2e6b23322fa018f9b2da",
+        "type": "PF",
+        "name": "CELSO TRINDADE",
+        "isCandidateOrParty": true,
+        "totalBrl": 2500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "8c9081bfb977de21531c36604c8d07372d65b57c26fe59a7823ff275de73c0ea",
+        "type": "PF",
+        "name": "JONES ALENCAR CARVALHO SOPRAN",
+        "isCandidateOrParty": true,
+        "totalBrl": 2400.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 12
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

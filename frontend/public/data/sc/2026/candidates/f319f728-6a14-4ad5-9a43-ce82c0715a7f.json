@@ -1,0 +1,160 @@
+{
+  "id": "f319f728-6a14-4ad5-9a43-ce82c0715a7f",
+  "fullName": "PRISCILA FERNANDES FARIAS",
+  "ballotName": "PRI FERNANDES ADOTE",
+  "ballotNumber": "55444",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSD",
+    "name": "PARTIDO SOCIAL DEMOCRÁTICO",
+    "number": "55"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "10/10/1974",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "CANOAS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO BB",
+      "valueBrl": "270,98"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO CEF",
+      "valueBrl": "17817,47"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO BB",
+      "valueBrl": "13220,89"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA DE ALVENARIA - CARIANOS",
+      "valueBrl": "900000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BB RENDA FIXA REFERENCIADO DI PLUS",
+      "valueBrl": "36148,39"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 967457.73,
+  "photoPath": "photos/f319f728-6a14-4ad5-9a43-ce82c0715a7f.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 35000.0,
+    "totalExpenseBrl": 11360.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO PARTIDARIO",
+        "totalBrl": 20000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 15000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 10000.0
+      },
+      {
+        "origem": "Produção de jingles, vinhetas e slogans",
+        "totalBrl": 1200.0
+      },
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 160.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "5621c368c508303437525014a3a641faa2f5314dbc9b3ad91c6be42226a18297",
+        "type": "PJ",
+        "name": "PARTIDO SOCIAL DEMOCRATICO - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 20000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "812fe8f8ce1709dcbb9c9edd15cdfc2308bdcaf3bb1540ad22ea13c91f6f519a",
+        "type": "PF",
+        "name": "PRISCILA FERNANDES FARIAS",
+        "isCandidateOrParty": true,
+        "totalBrl": 15000.0,
+        "transactionCount": 3
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "ef354aa81c8ff3545ec7d709efdd3e03c9a8829ff89960096e9ac28613a644ea",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "c3159ff9b3fd8560dc5c6da0390598b90db8b83b344a1d112b834bad397a2c03",
+        "type": "PJ",
+        "name": "LUTHI PRODUCOES LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1200.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "fd3f868d19817c7d2197362767f17d19eda7d95faa6e13d2c38c85d2cd9232ca",
+        "type": "PJ",
+        "name": "SERIAL IMPRESSOES E INFORMATICA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 160.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 7
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

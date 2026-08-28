@@ -1,0 +1,353 @@
+{
+  "id": "a88f27db-85b0-463c-8244-b535c56ac28f",
+  "fullName": "ANGELA REGINA HEINZEN AMIN HELOU",
+  "ballotName": "ANGELA AMIN",
+  "ballotNumber": "1133",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PP",
+    "name": "PROGRESSISTAS",
+    "number": "11"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "20/12/1953",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "INDAIAL"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "APOSENTADO (EXCETO SERVIDOR PÚBLICO)",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA OURO BANCO DO BRASIL",
+      "valueBrl": "9038,00"
+    },
+    {
+      "type": "Casa",
+      "description": "RESIDENCIAL EM PONTA DAS CANAS, FLORIANÓPOLIS/SC",
+      "valueBrl": "248376,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "8.243 AÇÕES DA TEKA - TECELAGEM KUEHNRICH S/A",
+      "valueBrl": "181,00"
+    },
+    {
+      "type": "Casa",
+      "description": "TERRENO COM CASA DE ALVENARIA EM FLORIANÓPOLIS/SC",
+      "valueBrl": "575645,00"
+    },
+    {
+      "type": "Casa",
+      "description": "1/9 DE UM IMÓVEL EM INDAIAL/SC",
+      "valueBrl": "55555,00"
+    },
+    {
+      "type": "Jóia, quadro, objeto de arte, de coleção, antiguidade, etc.",
+      "description": "OBRAS DE ARTE",
+      "valueBrl": "30000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "UM AUTOMÓVEL VOLVO XC60 2.0 75, MOD. 2018/2019",
+      "valueBrl": "234554,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "2.640 AÇÕES DO BANCO DO BRASIL",
+      "valueBrl": "69,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "2.045 AÇÕES DA CIA. HEMMER",
+      "valueBrl": "69,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "UM VEÍCULO VOLKSWAGEN GOLF HIGHLINE 1.4 TSI 2018/2018",
+      "valueBrl": "111000,00"
+    },
+    {
+      "type": "Sala ou conjunto",
+      "description": "DUAS SALAS COMERCIAL EM FLORIANÓPOLIS/SC",
+      "valueBrl": "59987,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "10.404 AÇÕES ORDINÁRIAS DA INCOCESA INDÚSTRIA E COMÉRCIO CERÂMICA S/A",
+      "valueBrl": "3121,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMÓVEL JEEP BUGGY",
+      "valueBrl": "1943,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO OUROCAP",
+      "valueBrl": "4595,00"
+    },
+    {
+      "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+      "description": "BB/DI VIP",
+      "valueBrl": "60604,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BANCO DO BRASIL",
+      "valueBrl": "1710,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "37% DE UM APARTAMENTO RESIDENCIAL COM 2 GARAGENS EM FLORIANÓPOLIS/SC",
+      "valueBrl": "384750,00"
+    },
+    {
+      "type": "Outros bens móveis",
+      "description": "DISPOSITIVOS INFORMÁTICOS",
+      "valueBrl": "37412,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM IMÓVEL DE 1.066M² EM FLORIANÓPOLIS",
+      "valueBrl": "37106,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM IMÓVEL COM 8,3HA, EM RANCHO QUEIMADO/SC",
+      "valueBrl": "16655,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "DOIS IMÓVEIS NO BAIRRO ITACURUBI EM FLORIANÓPOLIS/SC",
+      "valueBrl": "20819,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "UM AUTOMÓVEL VOLVO XC60 2.0 T5, MOD. 2018/2019",
+      "valueBrl": "234554,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "50,9% DE APARTAMENTO NO BAIRRO TRINDADE EM FLORIANÓPOLIS/SC",
+      "valueBrl": "280000,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA BANCO DA BRASIL",
+      "valueBrl": "447,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM IMÓVEL NO BAIRRO BOM ABRIGO EM FLORIANÓPOLIS/SC",
+      "valueBrl": "69397,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "142 AÇÕES PN DA KARSTEN S/A",
+      "valueBrl": "34,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no exterior",
+      "description": "BANCO DO BRASIL",
+      "valueBrl": "14567,00"
+    },
+    {
+      "type": "Sala ou conjunto",
+      "description": "1/4 DE SALA COMERCIAL NO CENTRO DE FLORIANÓPOLIS/SC",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "200.000 AÇÕES DO BADESC",
+      "valueBrl": "613,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2542801.0,
+  "photoPath": "photos/a88f27db-85b0-463c-8244-b535c56ac28f.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 5150.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO PARTIDARIO",
+        "totalBrl": 5150.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "f71c4daf010b628eec415e617541e83ec9c5b30b99efd1647d4f9693885ca181",
+        "type": "PJ",
+        "name": "PROGRESSISTAS - FLORIANOPOLIS - SC - MUNICIPAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 5150.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PP",
+          "name": "PROGRESSISTAS"
+        },
+        "ballotNumber": "1133",
+        "electionResult": {
+          "tse_code": "4",
+          "description": "NÃO ELEITO",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2340431",
+        "type": "ESB",
+        "year": 2022,
+        "number": 60,
+        "summary": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "presentedAt": "2022-11-30T14:38",
+        "propositionId": "2340431"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2343347",
+        "type": "REQ",
+        "year": 2022,
+        "number": 1646,
+        "summary": "Requeremos, nos termos do parágrafo único do art. 150 do Regimento Interno da Câmara dos Deputados, a dispensa de interstício entre o 1º e o 2º turno para deliberação da Proposta de Emenda à Constituição nº 142 de 2015.",
+        "presentedAt": "2022-12-15T12:39",
+        "propositionId": "2343347"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2341006",
+        "type": "REQ",
+        "year": 2022,
+        "number": 1578,
+        "summary": "Requer regime de urgência para apreciação do PRC nº 31, de 2022.",
+        "presentedAt": "2022-12-06T13:57",
+        "propositionId": "2341006"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2340881",
+        "type": "PEC",
+        "year": 2022,
+        "number": 36,
+        "summary": "Altera o art. 103-B da Constituição, para modificar a composição do Conselho Nacional de Justiça.",
+        "presentedAt": "2022-12-06T11:21",
+        "propositionId": "2340881"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2340694",
+        "type": "ESB",
+        "year": 2022,
+        "number": 110,
+        "summary": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "presentedAt": "2022-12-01T11:58",
+        "propositionId": "2340694"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2340441",
+        "type": "ESB",
+        "year": 2022,
+        "number": 69,
+        "summary": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "presentedAt": "2022-11-30T14:51",
+        "propositionId": "2340441"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2340440",
+        "type": "ESB",
+        "year": 2022,
+        "number": 68,
+        "summary": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "presentedAt": "2022-11-30T14:49",
+        "propositionId": "2340440"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2340436",
+        "type": "ESB",
+        "year": 2022,
+        "number": 65,
+        "summary": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "presentedAt": "2022-11-30T14:47",
+        "propositionId": "2340436"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2340433",
+        "type": "ESB",
+        "year": 2022,
+        "number": 62,
+        "summary": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "presentedAt": "2022-11-30T14:44",
+        "propositionId": "2340433"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2340432",
+        "type": "ESB",
+        "year": 2022,
+        "number": 61,
+        "summary": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "presentedAt": "2022-11-30T14:41",
+        "propositionId": "2340432"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "not_found",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

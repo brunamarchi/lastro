@@ -1,0 +1,149 @@
+{
+  "id": "5ec31c9d-9563-4cfe-bf2b-ebd8a308721d",
+  "fullName": "ANNA CAROLINA CRISTOFOLINI MARTINS",
+  "ballotName": "ANNA CAROLINA",
+  "ballotNumber": "10200",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "09/06/1981",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "ITAJAÍ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "300000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "CAPITAL SOCIAL COOPERATIVA DE CRÉDITO MÚTUO DOS ADVOGADOS DE SC OABCRED",
+      "valueBrl": "5152,92"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BRADESCO APLICAÇÃO RENDA FIXA",
+      "valueBrl": "8542,90"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "2% DE COTAS DA EMPRESA AURORA ASSESSORIA, SERVIÇOS E CONSTRUÇÕES LTDA",
+      "valueBrl": "12750,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "12,5% DE  PARTICIPAÇÃO NAS COTAS DA EMPRESA JOÃO JOSÉ MARTINS ADVOGADOS ASSOCIADOS",
+      "valueBrl": "12750,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "DEPÓSITO DE CADERNETA DE POUPANÇA NA CAIXA ECONÔMICA FEDERAL",
+      "valueBrl": "138,31"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEICULO NIVUS 2021",
+      "valueBrl": "104950,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 444284.13,
+  "photoPath": "photos/5ec31c9d-9563-4cfe-bf2b-ebd8a308721d.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 8000.0,
+    "totalExpenseBrl": 1800.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 8000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 1800.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "aed0ec5dad20141d3505d84f7bb7263ae8cd0e0206aca2ef575301731f81e989",
+        "type": "PF",
+        "name": "JOAO JOSE MARTINS",
+        "isCandidateOrParty": true,
+        "totalBrl": 8000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "e4cfaac6e153af070f7d1afea7dba0415a50aae0861d82109018d2e10aa9acf3",
+        "type": "PJ",
+        "name": "FLEX MALHAS E BANDEIRAS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1800.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PSDB",
+          "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA"
+        },
+        "ballotNumber": "45456",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

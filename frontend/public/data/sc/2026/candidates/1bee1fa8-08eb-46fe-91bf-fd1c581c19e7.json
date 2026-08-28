@@ -1,0 +1,219 @@
+{
+  "id": "1bee1fa8-08eb-46fe-91bf-fd1c581c19e7",
+  "fullName": "MICHELE MARQUES SILVA SCOTTI",
+  "ballotName": "MICHELE MARQUES",
+  "ballotNumber": "30600",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "09/12/1989",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "SÃO LUIZ GONZAGA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "BYD DOLPHIN MINI",
+      "valueBrl": "119900,00"
+    },
+    {
+      "type": "Construção",
+      "description": "DIREITOS DE 50% SOBRE CONSTRUÇÃO EM FRAÇÃO DO TERRENO DA MATRICULA N. 137 DO RI IÇARA/",
+      "valueBrl": "500000,00"
+    },
+    {
+      "type": "Bem relacionado com o exercício da atividade autônoma",
+      "description": "50% DE COTA SOCIAL DA VIANA E MARQUES ADVOCACIA",
+      "valueBrl": "500,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "DIREITO DE 50% SOBRE IMÓVEL MATRICULADO SOB O N. 3420 RI CRICIÚMA",
+      "valueBrl": "110000,00"
+    },
+    {
+      "type": "Bem relacionado com o exercício da atividade autônoma",
+      "description": "50% DE COTA SOCIAL DA VM SERVIÇOS DE COBRANÇA",
+      "valueBrl": "2500,00"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "OUTROS CRÉDITOS E POUPANÇA VINCULADOS",
+      "valueBrl": "7575,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 740475.0,
+  "photoPath": "photos/1bee1fa8-08eb-46fe-91bf-fd1c581c19e7.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 30544.0,
+    "totalExpenseBrl": 60.85,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 13500.0
+      },
+      {
+        "fonte": "FUNDO PARTIDARIO",
+        "totalBrl": 10000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 7044.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 60.85
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "6815c9d23f5cef6def454bacad964c8d1b495346bb2c6499fea10ab4f4f29d59",
+        "type": "PJ",
+        "name": "ELEICAO 2026 ANDRE DE OLIVEIRA DEPUTADO FEDERAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 20000.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "7057e158875e3eca479f2fad906d5f465f10696c7136d6631f8b209173d73f55",
+        "type": "PJ",
+        "name": "PARTIDO NOVO",
+        "isCandidateOrParty": true,
+        "totalBrl": 3500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "084b5b3bdd37c662e45fa25bcdb19c10039d91787de0b3fe5b8a5ec894c1a834",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3044.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "7acc41a1f0ce82b34a55f05bb9f0ce2c6e481ce0f862a227ffe7af2e5c96edd7",
+        "type": "PF",
+        "name": "GUILHERME LONGO TRICHES",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "49411d72f023afc4eef7a8549c5dca5c471f2183715cca0405f043d8b27d109a",
+        "type": "PF",
+        "name": "LOURIVAL MANOEL MACHADO",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "084b5b3bdd37c662e45fa25bcdb19c10039d91787de0b3fe5b8a5ec894c1a834",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 60.85,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "dcff457ab9df0a397f36e94114c0ba2b1ff0c030d4f2fcbb61723e36aade6639",
+        "type": "PF",
+        "name": "CHRISTIAN DOS SANTOS JANUARIO",
+        "amountBrl": 30.0,
+        "date": "30/05/2026"
+      },
+      {
+        "donorId": "7acc41a1f0ce82b34a55f05bb9f0ce2c6e481ce0f862a227ffe7af2e5c96edd7",
+        "type": "PF",
+        "name": "GUILHERME LONGO TRICHES",
+        "amountBrl": 1000.0,
+        "date": "31/05/2026"
+      },
+      {
+        "donorId": "931f61c96e4df42ee8abcb87b0ccde449954951693197ff900554f44a810da0f",
+        "type": "PF",
+        "name": "LINDOMAR PINTO",
+        "amountBrl": 500.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "1d9255a49c68ca25f98c651995a45e82180a0218d9e5e0768d7206e7369ea728",
+        "type": "PF",
+        "name": "GISELE MANGILI RONSONI LENHANI",
+        "amountBrl": 50.0,
+        "date": "02/06/2026"
+      },
+      {
+        "donorId": "3466657e31dc8f8e339661afd7841457e55dc64f47be886e981d624c41cf364a",
+        "type": "PF",
+        "name": "RENAN FAVARO ROCHA",
+        "amountBrl": 100.0,
+        "date": "03/06/2026"
+      },
+      {
+        "donorId": "531e63debaeb7acde1adca9c2dabc113fbdca42936f671655b675e9fee271bff",
+        "type": "PF",
+        "name": "JOSE LUIZ DE AVILA SILVA",
+        "amountBrl": 1064.0,
+        "date": "07/06/2026"
+      },
+      {
+        "donorId": "44df3b80e430eebae709760c8fa03c400350521993e103906e11dddbec1b5d5e",
+        "type": "PF",
+        "name": "MARCUS WERNER SALVALAGGIO",
+        "amountBrl": 150.0,
+        "date": "07/06/2026"
+      }
+    ],
+    "recordCount": 14
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "id": "f1da1e8e-ccef-419e-99d3-86629c7351e7",
+  "fullName": "INGRID SILVA DE ASSIS",
+  "ballotName": "INGRID SATERÉ MAWÉ",
+  "ballotNumber": "50180",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSOL",
+    "name": "PARTIDO SOCIALISMO E LIBERDADE",
+    "number": "50"
+  },
+  "federation": {
+    "acronym": "PSOL/REDE",
+    "name": "FEDERAÇÃO PSOL REDE"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "29/10/1987",
+  "bornInMunicipality": {
+    "uf": "AM",
+    "municipality_name": "MANAUS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [],
+  "totalDeclaredAssetsBrl": 0.0,
+  "photoPath": "photos/f1da1e8e-ccef-419e-99d3-86629c7351e7.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 649670.0,
+    "totalExpenseBrl": 38.56,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 647780.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 1890.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 38.56
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "022e4cb66f2c80a3df8673cab4eaa00eaa9ef415cf354bf64017545833a04b79",
+        "type": "PJ",
+        "name": "PARTIDO SOCIALISMO E LIBERDADE (P-SOL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 647780.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "084b5b3bdd37c662e45fa25bcdb19c10039d91787de0b3fe5b8a5ec894c1a834",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1890.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "084b5b3bdd37c662e45fa25bcdb19c10039d91787de0b3fe5b8a5ec894c1a834",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 38.56,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "9dc9708a0c4dfd7b278688315df75225ced5200760c6f59122c4fd1efed3813a",
+        "type": "PF",
+        "name": "LUCAS ALVES DA SILVA",
+        "amountBrl": 200.0,
+        "date": "22/05/2026"
+      },
+      {
+        "donorId": "a0cbb3e02af61203691c4eb31d463545967168b00ae4c1b2a2db8ad527b57783",
+        "type": "PF",
+        "name": "ANA PAULA KANZAKI",
+        "amountBrl": 100.0,
+        "date": "22/05/2026"
+      },
+      {
+        "donorId": "00ef7934b3bd1a238588507be85ac2681a76422fc642aeaf3041bd4d62d0ca4d",
+        "type": "PF",
+        "name": "MARILIA BUENO DE OLIVEIRA",
+        "amountBrl": 50.0,
+        "date": "23/05/2026"
+      },
+      {
+        "donorId": "f157b59bb6399df3e86cb15964b769966d02cf42ae28bd79f36ca354094e2a64",
+        "type": "PF",
+        "name": "ITALO COELHO ZACCARON",
+        "amountBrl": 100.0,
+        "date": "23/05/2026"
+      },
+      {
+        "donorId": "96824f0560804dc9f295e2eeff99638d27ddbb61fc20006ae7a11ae49cbc70aa",
+        "type": "PF",
+        "name": "JOAO FELIPE ALVES DE MORAIS",
+        "amountBrl": 100.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "26cf571148cac728f251e3bb98c76e4c8884aebd296c0186822cc7bf9f9f4197",
+        "type": "PF",
+        "name": "GIOVANI MACHADO",
+        "amountBrl": 100.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "080898ab157c2059de75e3f2e822660a98f7e7fe3cede81596582607fd3974ba",
+        "type": "PF",
+        "name": "MARIA JULIA TERRA TEIXEIRA BARON",
+        "amountBrl": 500.0,
+        "date": "27/05/2026"
+      },
+      {
+        "donorId": "c9fb27c13bebf468f2b1aa3290e3713f40031293b1a5bc1eacf684f1bc5cb17b",
+        "type": "PF",
+        "name": "IRINEU JOAO LUIZ E SILVEIRA JUNIOR",
+        "amountBrl": 50.0,
+        "date": "28/05/2026"
+      },
+      {
+        "donorId": "7f21ee5a108292dfd6bc9d8e50dd5707185f036d3501ee72950b54908f9bb7d9",
+        "type": "PF",
+        "name": "ANA LUISA KAMINSKI KOHN",
+        "amountBrl": 10.0,
+        "date": "28/05/2026"
+      },
+      {
+        "donorId": "853f9059f9ae1620a5c499c88ae2413ccb628b5980437cf3497281b1ec29a9fa",
+        "type": "PF",
+        "name": "SILVIA VENTURI",
+        "amountBrl": 50.0,
+        "date": "02/06/2026"
+      },
+      {
+        "donorId": "87b28c41c97380c6196e5a8251533418e928b54496269350a611e25969d111ce",
+        "type": "PF",
+        "name": "MICHELE DE SA DECHOUM",
+        "amountBrl": 50.0,
+        "date": "03/06/2026"
+      },
+      {
+        "donorId": "f4d1e59bf4b29f08b9f5c6cc2061f6eb0debf054829151f34564e65f8a7fdaec",
+        "type": "PF",
+        "name": "LAYZA RAVENA MEDEIROS E MEDEIROS",
+        "amountBrl": 50.0,
+        "date": "04/06/2026"
+      },
+      {
+        "donorId": "5abf81ed3549f35ed760452d0876224792629dfd3f5eb57c54649cbd868fb099",
+        "type": "PF",
+        "name": "DOROTY ROSA DE MATOS",
+        "amountBrl": 100.0,
+        "date": "05/06/2026"
+      },
+      {
+        "donorId": "6af7d4fb6ecdb74ea521505bf031c38e5bf145f1998fecba94355c6959e40a69",
+        "type": "PF",
+        "name": "GHABRIEL DE OLIVEIRA TEIXEIRA",
+        "amountBrl": 100.0,
+        "date": "07/06/2026"
+      },
+      {
+        "donorId": "18cdf43ed852d74fdc58596b8aadec05860a961c530f3de950e642b6cc3eced5",
+        "type": "PF",
+        "name": "JOSE LUIZ DA SILVA",
+        "amountBrl": 30.0,
+        "date": "09/06/2026"
+      },
+      {
+        "donorId": "43fd67dbc841214cd8853c22aedc24d962f72a2172c5dcce22c065396e6f3444",
+        "type": "PF",
+        "name": "CLAUDIA CRISTINA FRANCISCO",
+        "amountBrl": 10.0,
+        "date": "09/06/2026"
+      },
+      {
+        "donorId": "42be57cf6663d91f6b40f39d2296559317374dcc363db9140cfa47ec6bec918e",
+        "type": "PF",
+        "name": "MARIANGELA LEITES ALBUQUERQUE",
+        "amountBrl": 30.0,
+        "date": "12/06/2026"
+      },
+      {
+        "donorId": "2ee26c5418fb758840516eb0ef0eefd59fe0c448acbc4baa8e1aeb3892446a62",
+        "type": "PF",
+        "name": "CRISTINA DOMINGHINI POSSAMAI",
+        "amountBrl": 100.0,
+        "date": "18/06/2026"
+      },
+      {
+        "donorId": "21d4325bc6f592d0f8eb60a5ee24dfa2eeeb02de95dd9108f190110a10501dab",
+        "type": "PF",
+        "name": "JULIA DELLA GUSTINA FERRAREIS",
+        "amountBrl": 10.0,
+        "date": "21/06/2026"
+      },
+      {
+        "donorId": "6e1f24745471101b3b03dbb447bdadf36b6272e06f0279dd10b535ceee9ba5a7",
+        "type": "PF",
+        "name": "MARIA BETANIA SILVEIRA",
+        "amountBrl": 60.0,
+        "date": "24/06/2026"
+      },
+      {
+        "donorId": "11b32848d9877cd1a6661f341ba082eec0c72a62736f8c77125a0539d7652a00",
+        "type": "PF",
+        "name": "ANDRE FILIPE DE MOURA FERRO",
+        "amountBrl": 50.0,
+        "date": "10/07/2026"
+      },
+      {
+        "donorId": "e35d08f5be8a57c1163207c366bd84710e7f27f9e0c7bf9edc60f8650e0b35f1",
+        "type": "PF",
+        "name": "JULIANA PINHEIRO",
+        "amountBrl": 10.0,
+        "date": "21/07/2026"
+      },
+      {
+        "donorId": "f954bd7daa5356b8383e116004031a5f12c2fab6ea85a8688fb449f82aae8635",
+        "type": "PF",
+        "name": "LEONARDO FABIO CONTIN DA COSTA",
+        "amountBrl": 30.0,
+        "date": "22/07/2026"
+      }
+    ],
+    "recordCount": 26
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

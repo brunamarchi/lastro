@@ -7,6 +7,7 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { StaticTseRepository } from "@/data/repository/staticTseRepository";
 import type {
   TseCandidateProfile,
+  TseConnectionsFile,
   TseIndex,
   TsePresidentialTicketsFile,
 } from "@/data/repository/tseExportTypes";
@@ -350,6 +351,191 @@ describe("StaticTseRepository", () => {
       const all = await repo.listAllCandidates();
       expect(all.filter((c) => c.id === "pres-1")).toHaveLength(1);
       expect(all.find((c) => c.id === "vice-1")).toBeUndefined();
+    });
+  });
+
+  describe("getConnectionGraph — connections.json (Fase 1D, Bloco F)", () => {
+    let connDataDir: string;
+
+    const connectionsFixture: TseConnectionsFile = {
+      connections: [
+        {
+          connection_type: "party_membership",
+          subject_type: "candidacy",
+          subject_id: "cand-1",
+          object_type: "party",
+          object_id: "PL",
+          object_label: "PARTIDO LIBERAL",
+          evidence: [
+            {
+              source_url: "https://cdn.tse.jus.br/.../consulta_cand_2026.zip",
+              source_identifier: "consulta_cand_2026_SC:SQ_CANDIDATO=1",
+            },
+          ],
+        },
+        {
+          connection_type: "campaign_donor",
+          subject_type: "candidacy",
+          subject_id: "cand-1",
+          object_type: "donor",
+          object_id: "hash-donor-1",
+          object_label: "DOADOR EXEMPLO",
+          evidence: [
+            {
+              source_url: "https://cdn.tse.jus.br/.../prestacao_de_contas_eleitorais_candidatos_2026.zip",
+              source_identifier: "receitas_candidatos_2026_SC:SQ_RECEITA=1",
+            },
+          ],
+        },
+        {
+          connection_type: "running_mate",
+          subject_type: "candidacy",
+          subject_id: "pres-1",
+          object_type: "candidacy",
+          object_id: "vice-1",
+          object_label: "VICE-PRESIDENTE",
+          evidence: [
+            {
+              source_url: "https://cdn.tse.jus.br/.../consulta_cand_2026.zip",
+              source_identifier: "consulta_cand_2026_BR:SQ_CANDIDATO=2",
+            },
+          ],
+        },
+        {
+          connection_type: "authored_proposition",
+          subject_type: "person",
+          subject_id: "person-of-cand-2",
+          object_type: "proposition",
+          object_id: "111",
+          object_label: "Ementa de exemplo do projeto",
+          evidence: [
+            {
+              source_url: "https://dadosabertos.camara.leg.br/api/v2/proposicoes/111",
+              source_identifier: "proposicao:111",
+            },
+          ],
+        },
+        {
+          // Não deve aparecer no grafo de cand-1: nem subject nem object é cand-1.
+          connection_type: "party_membership",
+          subject_type: "candidacy",
+          subject_id: "cand-2",
+          object_type: "party",
+          object_id: "PT",
+          object_label: "PARTIDO DOS TRABALHADORES",
+          evidence: [
+            { source_url: "https://cdn.tse.jus.br/x.zip", source_identifier: "x" },
+          ],
+        },
+      ],
+      countsByType: {
+        party_membership: 2,
+        campaign_donor: 1,
+        running_mate: 1,
+        authored_proposition: 1,
+      },
+    };
+
+    beforeEach(async () => {
+      connDataDir = await mkdtemp(path.join(tmpdir(), "lastro-static-tse-conn-"));
+      const yearDir = path.join(connDataDir, "sc", "2026");
+      await mkdir(path.join(yearDir, "candidates"), { recursive: true });
+      await writeFile(path.join(yearDir, "index.json"), JSON.stringify(indexFixture()));
+      await writeFile(
+        path.join(yearDir, "candidates", "cand-1.json"),
+        JSON.stringify(profileFixture("cand-1")),
+      );
+      // cand-2 ganha propositions.items pra exercitar a ponte
+      // propositionId -> subject_id (person) do bloco authored_proposition.
+      const cand2 = profileFixture("cand-2");
+      cand2.propositions = {
+        status: "available",
+        items: [
+          {
+            propositionId: "111",
+            type: "PL",
+            number: 5,
+            year: 2023,
+            summary: "Ementa de exemplo do projeto",
+            presentedAt: "2023-01-01T00:00",
+            url: "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=111",
+          },
+        ],
+      };
+      await writeFile(path.join(yearDir, "candidates", "cand-2.json"), JSON.stringify(cand2));
+
+      const brYearDir = path.join(connDataDir, "br", "2026");
+      await mkdir(brYearDir, { recursive: true });
+      await writeFile(
+        path.join(brYearDir, "presidential-tickets.json"),
+        JSON.stringify(ticketsFixture()),
+      );
+
+      await writeFile(path.join(yearDir, "connections.json"), JSON.stringify(connectionsFixture));
+    });
+
+    afterEach(async () => {
+      await rm(connDataDir, { recursive: true, force: true });
+    });
+
+    it("filtra só as conexões que tocam o candidato pedido", async () => {
+      const repo = new StaticTseRepository(connDataDir);
+      const graph = await repo.getConnectionGraph("cand-1");
+      expect(graph?.edges.map((e) => e.type).sort()).toEqual(["campaign_donor", "party_membership"]);
+      expect(graph?.edges.every((e) => e.source === "cand-1" || e.target === "cand-1")).toBe(true);
+    });
+
+    it("resolve o nome real do outro lado de uma conexão candidato-candidato (running_mate), não o rótulo de papel", async () => {
+      const repo = new StaticTseRepository(connDataDir);
+      const graph = await repo.getConnectionGraph("pres-1");
+      const viceNode = graph?.nodes.find((n) => n.id === "vice-1");
+      expect(viceNode?.label).toBe("VICE EXEMPLO");
+      expect(viceNode?.type).toBe("vice");
+    });
+
+    it("categoriza corretamente (política/campanha/projetos) e nunca mostra o hash de doador como texto visível", async () => {
+      const repo = new StaticTseRepository(connDataDir);
+      const graph = await repo.getConnectionGraph("cand-1");
+      const donorEdge = graph?.edges.find((e) => e.type === "campaign_donor");
+      expect(donorEdge?.category).toBe("campanha");
+      const donorNode = graph?.nodes.find((n) => n.type === "doador");
+      // "hash-donor-1" só existe como chave interna do node (obrigatória pro
+      // Cytoscape) — nunca em label/sublabel, os únicos campos renderizados
+      // como texto na UI (ver ConnectionNodeList/ConnectionDetails).
+      expect(donorNode?.label).toBe("DOADOR EXEMPLO");
+      expect(donorNode?.sublabel).toBeUndefined();
+      for (const node of graph?.nodes ?? []) {
+        expect(node.label).not.toBe("hash-donor-1");
+        expect(node.sublabel).not.toBe("hash-donor-1");
+      }
+    });
+
+    it("resolve authored_proposition via propositionId em comum, mesmo com subject_type='person'", async () => {
+      const repo = new StaticTseRepository(connDataDir);
+      const graph = await repo.getConnectionGraph("cand-2");
+      const edge = graph?.edges.find((e) => e.type === "authored_proposition");
+      expect(edge).toBeDefined();
+      expect(edge?.source).toBe("cand-2");
+      expect(edge?.target).toBe("111");
+      const projectNode = graph?.nodes.find((n) => n.id === "111");
+      expect(projectNode?.label).toBe("PL 5/2023");
+    });
+
+    it("cada evidência aponta pra uma URL oficial real, nunca um placeholder", async () => {
+      const repo = new StaticTseRepository(connDataDir);
+      const graph = await repo.getConnectionGraph("cand-1");
+      for (const edge of graph?.edges ?? []) {
+        for (const evidence of edge.evidence) {
+          expect(evidence.sourceUrl).toMatch(/^https:\/\//);
+          expect(evidence.isDemo).toBeUndefined();
+        }
+      }
+    });
+
+    it("retorna undefined pra um id de candidato que não existe, mesmo com connections.json presente", async () => {
+      const repo = new StaticTseRepository(connDataDir);
+      const graph = await repo.getConnectionGraph("nao-existe-nas-conexoes");
+      expect(graph).toBeUndefined();
     });
   });
 });

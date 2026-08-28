@@ -1,0 +1,146 @@
+{
+  "id": "1e152a6e-abd8-40c7-9359-1e41f5d58bea",
+  "fullName": "ANDRE LUIZ MOSER",
+  "ballotName": "ANDRÉ MOSER",
+  "ballotNumber": "10222",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "20/02/1986",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "INDAIAL"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO TRACKER",
+      "valueBrl": "100000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "ESPÉCIE",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "OPALA 1974",
+      "valueBrl": "10000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 130000.0,
+  "photoPath": "photos/1e152a6e-abd8-40c7-9359-1e41f5d58bea.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 20000.0,
+    "totalExpenseBrl": 10000.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 20000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 10000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "a8db8874111e3f6e99fa215db1678cff0e47b8647dade9e619762fcae2b5d516",
+        "type": "PF",
+        "name": "RUBENS STUDNICHA",
+        "isCandidateOrParty": true,
+        "totalBrl": 7000.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "8f6d6bacfea683eda310309178d7689e5c1703168e66997b11e17bed86250f08",
+        "type": "PF",
+        "name": "PAULO ROBERTO LEDRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "97af4f36cb1db711176e97be511d1b339db699cda1507a2b45adc0918d013fe8",
+        "type": "PF",
+        "name": "DANIEL RODRIGUES",
+        "isCandidateOrParty": true,
+        "totalBrl": 4000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "402b73e02991907c944d1d65e202ee3e1d43373d29703498644703a574083744",
+        "type": "PF",
+        "name": "ANDERSON TOMIO",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "5c2ca27b6c62b7b7fd5c67448aaa41ca0f82cbabca72ab78665803c5c71aeaea",
+        "type": "PF",
+        "name": "MATUSALEM BARCELOS MACHADO",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 2
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "d79e814b988648f50817e7826c570b601d665bd5adf8a5554b8f38833e4327c0",
+        "type": "PJ",
+        "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 10
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

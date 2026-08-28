@@ -1,0 +1,361 @@
+{
+  "id": "c5a4bf1a-f7b2-439b-bd3c-628d2c0c2b6f",
+  "fullName": "ESPERIDIAO AMIN HELOU FILHO",
+  "ballotName": "ESPERIDIÃO AMIN",
+  "ballotNumber": "111",
+  "office": {
+    "name": "SENADOR",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PP",
+    "name": "PROGRESSISTAS",
+    "number": "11"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "SANTA CATARINA ACIMA DE TUDO"
+  },
+  "uf": "SC",
+  "birthDate": "21/12/1947",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO SUPERIOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANCA OURO BANCO DO BRASIL",
+      "valueBrl": "9038,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "8.243 ACOES DA TEKA - TECELAGEM KUENRICH S/A",
+      "valueBrl": "181,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BB",
+      "valueBrl": "14567,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMOVEL JEPY BUGGY",
+      "valueBrl": "1943,00"
+    },
+    {
+      "type": "Casa",
+      "description": "RESIDENCIAL EM PONTA DA CANAS FLORIANÓPOLIS",
+      "valueBrl": "248376,00"
+    },
+    {
+      "type": "Casa",
+      "description": "1/9 DE UM IMÓVEL EM INDAIAL/SC",
+      "valueBrl": "55555,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "2.045 ACOES DA CIA. HEMMER",
+      "valueBrl": "69,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "10.404 ACOES ORDINARIAS DA INCOCESA INDUSTRIA E COMERCIO CERAMICA S/A",
+      "valueBrl": "3121,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICACAO OUROCAP",
+      "valueBrl": "4595,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "UM VEICULO VOLKSWAGEM GOLF HIGHLINE 1,4 TSI 2018/2018,",
+      "valueBrl": "111000,00"
+    },
+    {
+      "type": "Outros bens móveis",
+      "description": "DISPOSITIVOS INFORMÁTICOS",
+      "valueBrl": "37412,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM IMÓVEL DE 1.066 M2 EM FLORIANÓPOLIS",
+      "valueBrl": "37106,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM IMÓVEL COM 8,3 HA, EM RANCHO QUEIMADO/SC",
+      "valueBrl": "16655,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "37% DE UM APTO RESIDENCIAL COM 2 GARAGENS EM FLORIANÓPOLIS",
+      "valueBrl": "384750,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BB",
+      "valueBrl": "1710,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "UM AUTOMOVEL VOLVO XC60 2.0 T5 MOM 2018/2019",
+      "valueBrl": "234554,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPBB",
+      "valueBrl": "447,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "DOIS IMÓVEIS NO BAIRRO ITACORUBI EM FLORIANÓPOLIS/SC",
+      "valueBrl": "20819,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "UM AUTOMOVEL VOLVO XC60 2.0 T5 MOM 2018/2019",
+      "valueBrl": "234554,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "142 ACOES PN DA KARSTEN S/A",
+      "valueBrl": "34,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "200.000 ACOES DO BADESC",
+      "valueBrl": "613,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "UM IMOVEL NO BAIRRO BOM ABRIGO EM FLORIANÓPOLIS",
+      "valueBrl": "69397,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "50,9% DE APTO NO BAIRRO TRINDADE EM FLORIANÓPOLIS",
+      "valueBrl": "280000,00"
+    },
+    {
+      "type": "Sala ou conjunto",
+      "description": "1/4 DE SALA COMERCIAL NO CENTRO DE FLORIANÓPOLIS",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "Sala ou conjunto",
+      "description": "DUAS SALAS COMERCIAIS EM FLORIANÓPOLIS/SC",
+      "valueBrl": "59987,00"
+    },
+    {
+      "type": "Casa",
+      "description": "TERRENO COM CASA DE ALVENÁRIA EM FLORIANÓPOLIS",
+      "valueBrl": "575645,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "2.640 ACOES DO BANCO DO BRASIL",
+      "valueBrl": "69,00"
+    },
+    {
+      "type": "Jóia, quadro, objeto de arte, de coleção, antiguidade, etc.",
+      "description": "OBRAS DE ARTES",
+      "valueBrl": "30000,00"
+    },
+    {
+      "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+      "description": "BB/DI VIP",
+      "valueBrl": "60604,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2542801.0,
+  "photoPath": "photos/c5a4bf1a-f7b2-439b-bd3c-628d2c0c2b6f.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 100000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 100000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "da095c33492a7ccda34e0d505419187f0e492c95baad59e7024dbf0fdf10cfce",
+        "type": "PJ",
+        "name": "PROGRESSISTAS - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 100000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "e4e20b1d8debb4bf0a65a3842ea7c76dcc8c7f5c814334d81e54adbcdce9eb36",
+        "type": "PF",
+        "name": "JORGE NEMR",
+        "amountBrl": 100000.0,
+        "date": "21/08/2026"
+      }
+    ],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "GOVERNADOR",
+        "party": {
+          "acronym": "PP",
+          "name": "PROGRESSISTAS"
+        },
+        "ballotNumber": "11",
+        "electionResult": {
+          "tse_code": "4",
+          "description": "NÃO ELEITO",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2635841",
+        "type": "EMC",
+        "year": 2026,
+        "number": 74,
+        "summary": "Dá nova redação à MPV 1345/2026",
+        "presentedAt": "2026-03-31T00:00",
+        "propositionId": "2635841"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2635840",
+        "type": "EMC",
+        "year": 2026,
+        "number": 73,
+        "summary": "Dá nova redação à MPV 1345/2026",
+        "presentedAt": "2026-03-31T00:00",
+        "propositionId": "2635840"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579276",
+        "type": "EMC",
+        "year": 2025,
+        "number": 37,
+        "summary": "Dá nova redação à MPV 1304/2025",
+        "presentedAt": "2025-07-15T00:00",
+        "propositionId": "2579276"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2558432",
+        "type": "EMC",
+        "year": 2025,
+        "number": 515,
+        "summary": "Dá nova redação à MPV 1300/2025",
+        "presentedAt": "2025-05-27T00:00",
+        "propositionId": "2558432"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2557981",
+        "type": "EMC",
+        "year": 2025,
+        "number": 101,
+        "summary": "Dá nova redação à MPV 1300/2025",
+        "presentedAt": "2025-05-27T00:00",
+        "propositionId": "2557981"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2557880",
+        "type": "EMC",
+        "year": 2025,
+        "number": 1,
+        "summary": "Dá nova redação à MPV 1300/2025",
+        "presentedAt": "2025-05-22T00:00",
+        "propositionId": "2557880"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2202934",
+        "type": "EMC",
+        "year": 2019,
+        "number": 558,
+        "summary": "Dá nova redação à MPV 871/2019",
+        "presentedAt": "2019-02-12T00:00",
+        "propositionId": "2202934"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2201621",
+        "type": "EMC",
+        "year": 2019,
+        "number": 56,
+        "summary": "Dá nova redação à MPV 869/2018",
+        "presentedAt": "2019-02-07T00:00",
+        "propositionId": "2201621"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2201620",
+        "type": "EMC",
+        "year": 2019,
+        "number": 55,
+        "summary": "Dá nova redação à MPV 869/2018",
+        "presentedAt": "2019-02-07T00:00",
+        "propositionId": "2201620"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2189309",
+        "type": "INC",
+        "year": 2018,
+        "number": 5660,
+        "summary": "Sugere a suspensão das notificações dos interessados certos e incertos alcançados pelo traçado da linha demarcatória dos atuais processos de demarcação de terrenos de marinha enquanto viger a intervenção federal que impede a plena atividade legislativa federal.",
+        "presentedAt": "2018-12-12T16:11",
+        "propositionId": "2189309"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "not_found",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

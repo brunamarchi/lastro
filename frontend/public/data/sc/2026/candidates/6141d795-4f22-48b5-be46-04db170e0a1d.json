@@ -1,0 +1,119 @@
+{
+  "id": "6141d795-4f22-48b5-be46-04db170e0a1d",
+  "fullName": "LUCIANO PEREIRA",
+  "ballotName": "LUCIANO PEREIRA",
+  "ballotNumber": "30030",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "12/10/1970",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "PALHOÇA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "AGENTE DE SAÚDE E SANITARISTA",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "380000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 380000.0,
+  "photoPath": "photos/6141d795-4f22-48b5-be46-04db170e0a1d.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 2200.27,
+    "totalExpenseBrl": 2000.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 2200.27
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Locação/cessão de bens móveis (exceto veículos)",
+        "totalBrl": 2000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "60c0280f80f328f17984ed71ef14ae37d18f373aba4a9bc154927d1f3d9744f4",
+        "type": "PF",
+        "name": "ABELARDO CERQUEIRA NETO",
+        "isCandidateOrParty": true,
+        "totalBrl": 2200.27,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "ccded50512f58848d4809c23f824ac09e63bd1554e21fbfedb2992a8bfdd2587",
+        "type": "PJ",
+        "name": "CLUBE RECREATIVO 7 DE SETEMBRO",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "UNIÃO",
+          "name": "UNIÃO BRASIL"
+        },
+        "ballotNumber": "4470",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

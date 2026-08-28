@@ -1,0 +1,160 @@
+{
+  "id": "b41a7991-0c90-457f-94bd-e55f5ab3e6b6",
+  "fullName": "LEONARDO GARCIA HEINZEN",
+  "ballotName": "LEONARDO HEINZEN",
+  "ballotNumber": "45455",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSDB",
+    "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
+    "number": "45"
+  },
+  "federation": {
+    "acronym": "PSDB/CIDADANIA",
+    "name": "FEDERAÇÃO PSDB CIDADANIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "07/02/1987",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "LAGES"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "OUTROS",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "33,15% DE UM LOTE + CASA",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "40% DE LOTE",
+      "valueBrl": "80000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO RURAL",
+      "valueBrl": "111273,36"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 211273.36,
+  "photoPath": "photos/b41a7991-0c90-457f-94bd-e55f5ab3e6b6.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 10000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "91ab2d4855dff726ff8e93f31728007fff4ddfc05b5807490de2019be69a22aa",
+        "type": "PJ",
+        "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "4851bd587c6aa255fe5899bbe01d3184bb9474d3fe80bb8c80473bd35918f435",
+        "type": "PF",
+        "name": "SABRINA KRESSIN GUIMARAES",
+        "amountBrl": 2000.0,
+        "date": "25/08/2026"
+      },
+      {
+        "donorId": "738f6ba4a62e31253ae920e86a5d8dbae64d9947b80223c397ce05822fa309f8",
+        "type": "PF",
+        "name": "JUSSARA VIEIRA DA COSTA",
+        "amountBrl": 1000.0,
+        "date": "25/08/2026"
+      },
+      {
+        "donorId": "2a03f3b923f2fbe1b4be32ed8f766159422679d6b16a49dadac30c754981990e",
+        "type": "PF",
+        "name": "JOAO PAULO RODRIGUES JUNIOR",
+        "amountBrl": 5000.0,
+        "date": "25/08/2026"
+      },
+      {
+        "donorId": "b9d80f69ce96966e6178761b05bc0fba1547401a457b45dc73465352d53b2f9a",
+        "type": "PF",
+        "name": "ADAUTO DELLA GIUSTINA",
+        "amountBrl": 500.0,
+        "date": "25/08/2026"
+      },
+      {
+        "donorId": "e61981e8ca0ac1649f3c50243bb055803cc9695f925fdc9dc7a44082ea67f0c7",
+        "type": "PF",
+        "name": "JOSE CARLOS ARBUGERI",
+        "amountBrl": 1000.0,
+        "date": "25/08/2026"
+      },
+      {
+        "donorId": "b402b94592389a9bf8dadc7ba92a5a9d7181eb65c8385e8b0021ec31e78e5f11",
+        "type": "PF",
+        "name": "JOAO CARLOS DA SILVA",
+        "amountBrl": 500.0,
+        "date": "25/08/2026"
+      }
+    ],
+    "recordCount": 8
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

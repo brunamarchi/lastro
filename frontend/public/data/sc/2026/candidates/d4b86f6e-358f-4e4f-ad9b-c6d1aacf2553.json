@@ -1,0 +1,294 @@
+{
+  "id": "d4b86f6e-358f-4e4f-ad9b-c6d1aacf2553",
+  "fullName": "DECIO NERY DE LIMA",
+  "ballotName": "DÉCIO LIMA",
+  "ballotNumber": "133",
+  "office": {
+    "name": "SENADOR",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "CORAGEM PARA MUDAR"
+  },
+  "uf": "SC",
+  "birthDate": "01/10/1960",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "ITAJAÍ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÕES",
+      "valueBrl": "98152,73"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "50% DE COTAS DE CAPITAL SOCIAL",
+      "valueBrl": "725000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "98% DE COTAS DE CAPITAL SOCIAL",
+      "valueBrl": "14850,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "TÍTULO DE CAPITALIZAÇÃO",
+      "valueBrl": "3611,59"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA CORRENTE",
+      "valueBrl": "1,00"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "CRÉDITOS DE CONTRATOS IMOBILIÁRIOS",
+      "valueBrl": "1550000,00"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "FUNDO DE INVESTIMENTO",
+      "valueBrl": "178437,52"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES",
+      "valueBrl": "443,01"
+    },
+    {
+      "type": "Terreno",
+      "description": "50% DE TERRENO",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "50% DE APARTAMENTO",
+      "valueBrl": "350000,00"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "FUNDO DE INVESTIMENTO",
+      "valueBrl": "67,70"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "CRÉDITOS DE INVESTIMENTOS IMOBILIÁRIOS",
+      "valueBrl": "102954,63"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 3173518.18,
+  "photoPath": "photos/d4b86f6e-358f-4e4f-ad9b-c6d1aacf2553.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 2242600.77,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 2223600.77
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 19000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "de4a394cb8681e7935753e1d9946e122420c0b80ec7f633333aee814f2ac0cca",
+        "type": "PJ",
+        "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 2223600.77,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "e2606fa75be496d80d5c56f2bd54236fe9d420c53d8c0224e932d02af5366a7e",
+        "type": "PF",
+        "name": "DARIO ELIAS BERGER",
+        "isCandidateOrParty": true,
+        "totalBrl": 19000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "GOVERNADOR",
+        "party": {
+          "acronym": "PT",
+          "name": "PARTIDO DOS TRABALHADORES"
+        },
+        "ballotNumber": "13",
+        "electionResult": {
+          "tse_code": "6",
+          "description": "2º TURNO",
+          "pending_determination": false
+        }
+      },
+      {
+        "year": 2022,
+        "office": "GOVERNADOR",
+        "party": {
+          "acronym": "PT",
+          "name": "PARTIDO DOS TRABALHADORES"
+        },
+        "ballotNumber": "13",
+        "electionResult": {
+          "tse_code": "4",
+          "description": "NÃO ELEITO",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2184086",
+        "type": "R.C",
+        "year": 2018,
+        "number": 17,
+        "summary": "Recorre nos termos do § 1° do art. 132 do Regimento Comum, contra decisão desta Presidência da 10ª Sessão Conjunta do Congresso Nacional, iniciada em 26 de junho de 2018, em questão de ordem suscitada.",
+        "presentedAt": "2018-10-10T11:22",
+        "propositionId": "2184086"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2182561",
+        "type": "EMC",
+        "year": 2018,
+        "number": 6,
+        "summary": "Altera o Sistema Tributário Nacional e dá outras providências.",
+        "presentedAt": "2018-08-08T13:13",
+        "propositionId": "2182561"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2181838",
+        "type": "EMC",
+        "year": 2018,
+        "number": 5,
+        "summary": "Altera o Sistema Tributário Nacional - PEC 293 Reforma Tributária",
+        "presentedAt": "2018-07-12T09:05",
+        "propositionId": "2181838"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2181836",
+        "type": "EMC",
+        "year": 2018,
+        "number": 3,
+        "summary": "Comissão Especial destinada a proferir parecer à Proposta de Emenda à Constituição nº 293-A, de 2004, do Poder Executivo, que \"altera o Sistema Tributário Nacional e dá outras providências\" (desmembramento da PEC 255/04) ( PEC29304 ) Altera o Sistema Tributário Nacional e dá outras providências. (Desmembramento da PEC nº 255/04, devendo os arts. 3º, 8º e 9º, serem renumerados para 3º, 4º e 5º; e os arts. 146, IV, 150, VI e, 153, § 4º, IV, 158, parágrafo único, I, II, 171-A e parágrafo único, 203, parágrafo único e 216, § 3º, constantes do art. 1º, e os arts., 4º, 5º, 7º, renumerados para 2º, 3º e 4º).",
+        "presentedAt": "2018-07-12T09:05",
+        "propositionId": "2181836"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2181653",
+        "type": "EMC",
+        "year": 2018,
+        "number": 2,
+        "summary": "Altera o Sistema Tributário Nacional e dá outras providências",
+        "presentedAt": "2018-07-11T15:26",
+        "propositionId": "2181653"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2176632",
+        "type": "RDF",
+        "year": 0,
+        "number": 1,
+        "summary": "Redacao Final",
+        "presentedAt": "2018-05-23T13:30",
+        "propositionId": "2176632"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2172661",
+        "type": "PL",
+        "year": 2018,
+        "number": 10082,
+        "summary": "Redefine o traçado do Parque de São Joaquim e altera seu nome para \"Parque Nacional da Serra Catarinense\".",
+        "presentedAt": "2018-04-18T19:41",
+        "propositionId": "2172661"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2168023",
+        "type": "R.C",
+        "year": 2018,
+        "number": 7,
+        "summary": "Recorre, nos termos do § 1º do art. 132 do Regimento Comum, contra decisão desta Presidência em questão de ordem suscitada na 13ª Sessão Conjunta do Congresso Nacional, realizada em 5 de setembro de 2017.",
+        "presentedAt": "2018-02-19T16:19",
+        "propositionId": "2168023"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166445",
+        "type": "PL",
+        "year": 2017,
+        "number": 9368,
+        "summary": "Altera o art. 473 da Consolidação das Leis do Trabalho - CLT, para dispor sobre a licença aos pais ou responsáveis legais para o acompanhamento de filhos em tratamentos oncológicos ou internados.",
+        "presentedAt": "2017-12-14T15:51",
+        "propositionId": "2166445"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166444",
+        "type": "PL",
+        "year": 2017,
+        "number": 9367,
+        "summary": "Institui o Dia Nacional de Combate à Sonegação Fiscal.",
+        "presentedAt": "2017-12-14T15:50",
+        "propositionId": "2166444"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "not_found",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

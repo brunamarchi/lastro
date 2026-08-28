@@ -1,0 +1,121 @@
+{
+  "id": "360ce3fd-ea42-47cb-92ea-628311f5fdd8",
+  "fullName": "NANDJA SCHIRLEI DA ROCHA",
+  "ballotName": "NANDJA XOKLENG",
+  "ballotNumber": "5040",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSOL",
+    "name": "PARTIDO SOCIALISMO E LIBERDADE",
+    "number": "50"
+  },
+  "federation": {
+    "acronym": "PSOL/REDE",
+    "name": "FEDERAÇÃO PSOL REDE"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "07/03/1986",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BENEDITO NOVO"
+  },
+  "educationLevel": "SUPERIOR INCOMPLETO",
+  "occupation": "ESTUDANTE, BOLSISTA, ESTAGIÁRIO E ASSEMELHADOS",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [],
+  "totalDeclaredAssetsBrl": 0.0,
+  "photoPath": "photos/360ce3fd-ea42-47cb-92ea-628311f5fdd8.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 74465.01,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 74265.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 200.01
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "022e4cb66f2c80a3df8673cab4eaa00eaa9ef415cf354bf64017545833a04b79",
+        "type": "PJ",
+        "name": "PARTIDO SOCIALISMO E LIBERDADE (P-SOL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 74265.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "636645c5e0ecf1715531e6bac99da9a18d27056717f626c761e1daa7dfb73c25",
+        "type": "PF",
+        "name": "CARLOS EDUARDO DO NASCIMENTO",
+        "isCandidateOrParty": true,
+        "totalBrl": 200.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "cc0752c645b69305ac45bff94a18da29e7bd75bf3fea40827da000d837546d6d",
+        "type": "PF",
+        "name": "LUIS NAMBLA PRIPRA DA ROCHA",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.01,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 4
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

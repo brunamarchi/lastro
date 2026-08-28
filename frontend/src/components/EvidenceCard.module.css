@@ -25,3 +25,18 @@
   margin-top: var(--space-1);
   font-weight: 600;
 }
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: var(--space-1);
+  color: var(--color-primary);
+  font-size: 0.78rem;
+  font-weight: 600;
+  min-height: 32px;
+}
+
+.link:hover {
+  text-decoration: underline;
+}

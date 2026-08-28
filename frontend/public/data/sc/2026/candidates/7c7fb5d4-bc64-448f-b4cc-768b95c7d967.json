@@ -1,0 +1,156 @@
+{
+  "id": "7c7fb5d4-bc64-448f-b4cc-768b95c7d967",
+  "fullName": "FRANCISCO ASSIS ROCHA",
+  "ballotName": "PROFESSOR CHICO",
+  "ballotNumber": "13690",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "21/09/1966",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "TOLEDO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO MÉDIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE",
+      "valueBrl": "330,71"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA",
+      "valueBrl": "382,10"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE",
+      "valueBrl": "0,85"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 713.66,
+  "photoPath": "photos/7c7fb5d4-bc64-448f-b4cc-768b95c7d967.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 976.26,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 976.26
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "361a0f4782941946ec75a110f0ada05f3c55d272016abf6ef864fb91234000bb",
+        "type": "PF",
+        "name": "ELOIZA ASAKO ARABORI ARAUJO",
+        "isCandidateOrParty": true,
+        "totalBrl": 313.13,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "95ea8cba6c73b45fe646340ad782f4c9f2fc131b85ef3f6dae2b2b1a965176b9",
+        "type": "PF",
+        "name": "EDSON ARAUJO",
+        "isCandidateOrParty": true,
+        "totalBrl": 313.13,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "74a60cd8c7079ca9714ed8530a694c9f1753f14e23ee5af70ba3704776abbea7",
+        "type": "PF",
+        "name": "MARCONDES FRONTORIO",
+        "isCandidateOrParty": true,
+        "totalBrl": 200.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "7dc547f1f37996e29c6eff25149cf67fcbc003bb9cb72b5ce99b6856947d817c",
+        "type": "PF",
+        "name": "DEVETE DOMINGOS DOS SANTOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 150.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 5
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PT",
+          "name": "PARTIDO DOS TRABALHADORES"
+        },
+        "ballotNumber": "13690",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

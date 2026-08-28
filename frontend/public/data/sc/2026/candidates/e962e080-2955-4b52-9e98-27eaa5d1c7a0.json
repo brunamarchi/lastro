@@ -1,0 +1,185 @@
+{
+  "id": "e962e080-2955-4b52-9e98-27eaa5d1c7a0",
+  "fullName": "MATHEUS ANDREIS CADORIN",
+  "ballotName": "MATHEUS CADORIN",
+  "ballotNumber": "30000",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "16/04/1981",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "JOINVILLE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DEPUTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO JOINVILLE/SC",
+      "valueBrl": "650000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO ECLIPSE CROSS 2025",
+      "valueBrl": "200000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEICULO JEEP RENEGADE 2016",
+      "valueBrl": "50000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 900000.0,
+  "photoPath": "photos/e962e080-2955-4b52-9e98-27eaa5d1c7a0.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 147000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 75000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 62000.0
+      },
+      {
+        "fonte": "FUNDO PARTIDARIO",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "7057e158875e3eca479f2fad906d5f465f10696c7136d6631f8b209173d73f55",
+        "type": "PJ",
+        "name": "PARTIDO NOVO",
+        "isCandidateOrParty": true,
+        "totalBrl": 75000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "ac0cb90d9fcb228bcf6f8c48d7fe9f4c26e2712bf105a50f3ec9c0b89abce430",
+        "type": "PF",
+        "name": "VANDERLEI PALHANO DA CRUZ",
+        "isCandidateOrParty": true,
+        "totalBrl": 25000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "9560f414f54f0d3a3f3dcbdbc52d8587bb602f8ff56ab6a73d1ac8fd10daa3f1",
+        "type": "PF",
+        "name": "VOLNEI EYNG",
+        "isCandidateOrParty": true,
+        "totalBrl": 20000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "aa02e0d1b91e6b881219c87f66f222954f45c961f24608d84e1b06190d0128f7",
+        "type": "PJ",
+        "name": "ELEICAO 2026 ERICO VINICIUS PEREIRA DEPUTADO FEDERAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "7c12c26380d32a2f7691d0e2b083650e64f574626bb85fff8dd83ea1e7d7728b",
+        "type": "PF",
+        "name": "MIGUEL ABUHAB",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "c89783d05edb1f94377ad5e0174b54aa54477bb640bc2384561c0fbffc9afe18",
+        "type": "PF",
+        "name": "WOLFGANG RUDOLPH",
+        "isCandidateOrParty": true,
+        "totalBrl": 4000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "33480ed06d6e2e19b5cf04c27d7f433d1c89ae01e292e33b3c328cfbb322b04a",
+        "type": "PF",
+        "name": "MARIA ANDREIS CADORIN",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 8
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "NOVO",
+          "name": "PARTIDO NOVO"
+        },
+        "ballotNumber": "30001",
+        "electionResult": {
+          "tse_code": "2",
+          "description": "ELEITO POR QP",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "id": "a50b998a-df4b-42db-bde9-73c9f2cee8ee",
+  "fullName": "ARLINDO ROCHA",
+  "ballotName": "ARLINDO ROCHA",
+  "ballotNumber": "13013",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "28/04/1968",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CRICIÚMA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "TERRENO",
+      "valueBrl": "138500,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "183,99"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "DISPONIBILIDADE FINANCEIRA",
+      "valueBrl": "450000,00"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONSÓRCIO DE AUTOMÓVEIS",
+      "valueBrl": "185465,14"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "371280,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "100000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO",
+      "valueBrl": "8422,02"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "0,04"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "PLANO DE PREVIDENCIA INDIVIDUAL",
+      "valueBrl": "10544,81"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1264396.0,
+  "photoPath": "photos/a50b998a-df4b-42db-bde9-73c9f2cee8ee.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 119700.0,
+    "totalExpenseBrl": 12290.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 106700.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 13000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 9800.0
+      },
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 2490.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "de4a394cb8681e7935753e1d9946e122420c0b80ec7f633333aee814f2ac0cca",
+        "type": "PJ",
+        "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 106700.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "8c5ed873a871df4e7d5e6fa97ca91055ed18534727dcc0a920ea082aadf4ba6d",
+        "type": "PF",
+        "name": "ARLINDO ROCHA",
+        "isCandidateOrParty": true,
+        "totalBrl": 13000.0,
+        "transactionCount": 2
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "ef354aa81c8ff3545ec7d709efdd3e03c9a8829ff89960096e9ac28613a644ea",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 9800.0,
+        "transactionCount": 2
+      },
+      {
+        "supplierId": "47167524401d963d1a1a712012e3a6bf521068d509102b4298b58dd11c74990b",
+        "type": "PJ",
+        "name": "PEDRO ERNESTO VOGEL NUNES",
+        "isCandidateOrParty": true,
+        "totalBrl": 2490.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 6
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

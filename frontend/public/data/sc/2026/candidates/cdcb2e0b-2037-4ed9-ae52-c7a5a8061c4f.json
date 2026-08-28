@@ -1,0 +1,156 @@
+{
+  "id": "cdcb2e0b-2037-4ed9-ae52-c7a5a8061c4f",
+  "fullName": "CLENILTON CARLOS PEREIRA",
+  "ballotName": "CLENILTON",
+  "ballotNumber": "155",
+  "office": {
+    "name": "1º SUPLENTE",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "UNIÃO",
+    "name": "UNIÃO BRASIL",
+    "number": "44"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "SANTA CATARINA ACIMA DE TUDO"
+  },
+  "uf": "SC",
+  "birthDate": "06/09/1977",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "ARAQUARI"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTA DE CAPITAL JUNTO AO BANCO SICREDI",
+      "valueBrl": "1330,44"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAGAO EM CDB/RDB CAIXA ECONBIICA FEDERAL",
+      "valueBrl": "40000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS JUNTO AO BANCO SICOOB",
+      "valueBrl": "3834,66"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DE CAPITAL JUNTO AO COOPERATIVA DE CREDITO  NORTE CATARINENSE - AILOS",
+      "valueBrl": "12681,54"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CAIXA ECONÔMICA FEDERAL",
+      "valueBrl": "1920,61"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SICREDI",
+      "valueBrl": "1606,40"
+    },
+    {
+      "type": "Terreno",
+      "description": "1/6 DO TERRENO CONSTITUIDO PELA AREA A SITUADO NA  CORVETA AREA RURAL DE ARAQUARI/SC",
+      "valueBrl": "523118,69"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEICULO GWM HAVAL HE HEV2",
+      "valueBrl": "69689,56"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DA EMPRESA IMOBILIARIA SANTA CATARINA SOLUÇÕES IMOBILIÁRIAS",
+      "valueBrl": "2500,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BRADESCO",
+      "valueBrl": "3900,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOTEAMENTO RESIDENCIAL ROTA DO SOL, ARAQUARI, SC",
+      "valueBrl": "40000,00"
+    },
+    {
+      "type": "Crédito decorrente de empréstimo",
+      "description": "CREDITO DECORRENTE EMPRESTIMO PARA EMPRESA 3 PINTURAS LTDA",
+      "valueBrl": "39000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SICOB",
+      "valueBrl": "3019,61"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "CREDITOS DECORRENTE A DISTRIBUIGAO DE LUCROS JUNTO  A EMPRESA IMOBILIARIA SANTA CATARINA SOLUÇOES E",
+      "valueBrl": "28059,93"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DA EMPRESA TJP SOLUCOES EM EMBALAGENS LTDA.",
+      "valueBrl": "340000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BANCO 085 - AILOS",
+      "valueBrl": "1447,44"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOTEAMENTO RESIDENCIAL ROTA DO SOL, ARAQUARI, SC",
+      "valueBrl": "40000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "15% DE UM TERRENO SITUADO NA ZONA URBANA DA CIDADE 150.000,00 150.000,00 DE BARRA VELHA/SC",
+      "valueBrl": "150000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1302108.88,
+  "photoPath": "photos/cdcb2e0b-2037-4ed9-ae52-c7a5a8061c4f.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

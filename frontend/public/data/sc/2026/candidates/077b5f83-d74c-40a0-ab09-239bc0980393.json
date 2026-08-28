@@ -1,0 +1,182 @@
+{
+  "id": "077b5f83-d74c-40a0-ab09-239bc0980393",
+  "fullName": "MICHEL DA SILVA SCHLEMPER",
+  "ballotName": "MICHEL",
+  "ballotNumber": "22456",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "27/11/1979",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "PELOTAS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "REBOQUE CAPOTA ABERTA, ANO 2018",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APTO COM 90,4M² EM SÃO JOSÉ - SC",
+      "valueBrl": "219520,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "VAGA DE GARAGEM COM 16M² EM SÃO JOSÉ ¿ SC",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO JEEP COMMANDER ANO 2023",
+      "valueBrl": "200000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "COTAS CONSÓRCIO ADEMICON",
+      "valueBrl": "6097,04"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "CRIPTOATIVOS NO BANCO INTER",
+      "valueBrl": "3467,81"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO JUNTO BANCO INTER",
+      "valueBrl": "5901,90"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DINHEIRO EM ESPÉCIE",
+      "valueBrl": "30000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO CONTA CORRENTE CAIXA ECONÔMICA E BANCO INTER",
+      "valueBrl": "5176,40"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO COM 384,4M² NA PRAIA DA PINHEIRA EM PALHOÇA - SC",
+      "valueBrl": "370000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "ADIANTAMENTO PARA FUTURO INVESTIMENTO À MAC CONSTRUTORA, INCORPORADORA E  IMOBILIÁRIA",
+      "valueBrl": "45000,00"
+    },
+    {
+      "type": "Embarcação",
+      "description": "MOTO AQUÁTICA ANO 2021",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "CONTA DE INVESTIMENTO NO EXTERIOR",
+      "valueBrl": "27309,32"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "RENDA FIXA E VARIÁVEL JUNTO BANCO INTER",
+      "valueBrl": "239000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "27.000 QUOTAS DE CAPITAL SOCIAL DA EMPRESA MAC - CONSTRUTORA, INCORPORADORA E  IMOBILIÁRIA",
+      "valueBrl": "60000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1386472.47,
+  "photoPath": "photos/077b5f83-d74c-40a0-ab09-239bc0980393.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 10300.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 10300.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "d6db08048f0987d47326539965dc9e8f442cb575c6fe4a25ef1d1e1d4659d992",
+        "type": "PF",
+        "name": "MICHEL DA SILVA SCHLEMPER",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "1fe3667e715316857d969352c488a0fb0a9e694a1427aaa4a5a9af0fd290d463",
+        "type": "PF",
+        "name": "JOAO JOSE DOS SANTOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 300.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T10:56:51-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

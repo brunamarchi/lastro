@@ -1,0 +1,63 @@
+{
+  "id": "053ab963-5cd7-4c0f-b13d-5869b1c845eb",
+  "fullName": "MARIA LUIZA FERREIRA DE OLIVEIRA",
+  "ballotName": "MALU",
+  "ballotNumber": "77002",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "SOLIDARIEDADE",
+    "name": "SOLIDARIEDADE",
+    "number": "77"
+  },
+  "federation": {
+    "acronym": "PRD/SOLIDARIEDADE",
+    "name": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "02/10/1999",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "JOINVILLE"
+  },
+  "educationLevel": "SUPERIOR INCOMPLETO",
+  "occupation": "RECEPCIONISTA",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [],
+  "totalDeclaredAssetsBrl": 0.0,
+  "photoPath": "photos/053ab963-5cd7-4c0f-b13d-5869b1c845eb.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

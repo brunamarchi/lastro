@@ -4,67 +4,17 @@
   "uf": "SC",
   "candidates": [
     {
-      "id": "c996462b-4354-495c-aada-6d7f4bf88c9a",
-      "fullName": "TÚLIO DE AMORIM PFUETZENREITER",
-      "ballotName": "TÚLIO DE AMORIM PFUETZENREITER",
-      "ballotNumber": "144",
+      "id": "351e6780-6c74-4d3e-babf-1073392cb286",
+      "fullName": "JEFERSON DA ROCHA",
+      "ballotName": "JEFERSON ROCHA",
+      "ballotNumber": "250",
       "officeSlug": "senador",
       "officeName": "SENADOR",
-      "partyAcronym": "MISSÃO",
+      "partyAcronym": "PRD",
       "uf": "SC"
     },
     {
-      "id": "9a4b3db6-5414-40b6-bc42-a7ffd33a024d",
-      "fullName": "JOANINHA DE OLIVEIRA",
-      "ballotName": "JOANINHA DE OLIVEIRA",
-      "ballotNumber": "160",
-      "officeSlug": "senador",
-      "officeName": "SENADOR",
-      "partyAcronym": "PSTU",
-      "uf": "SC"
-    },
-    {
-      "id": "ddfd5d03-1d16-4bff-b76c-a3366d618113",
-      "fullName": "MARCOS DORVAL SCHMITZ",
-      "ballotName": "MARCOS DORVAL",
-      "ballotNumber": "161",
-      "officeSlug": "senador",
-      "officeName": "SENADOR",
-      "partyAcronym": "PSTU",
-      "uf": "SC"
-    },
-    {
-      "id": "4ad096d6-3988-4110-890d-68e75c0b37b7",
-      "fullName": "CAROLINE SANT ANNA",
-      "ballotName": "CAROL",
-      "ballotNumber": "290",
-      "officeSlug": "senador",
-      "officeName": "SENADOR",
-      "partyAcronym": "PCO",
-      "uf": "SC"
-    },
-    {
-      "id": "2aae2c1b-adb7-4103-bf85-e07e4b215885",
-      "fullName": "AFRANIO TADEU BOPPRE",
-      "ballotName": "AFRÂNIO BOPPRÉ",
-      "ballotNumber": "500",
-      "officeSlug": "senador",
-      "officeName": "SENADOR",
-      "partyAcronym": "PSOL",
-      "uf": "SC"
-    },
-    {
-      "id": "088e8d3e-e90c-423a-9431-db059e80523a",
-      "fullName": "DECIO NERY DE LIMA",
-      "ballotName": "DÉCIO LIMA",
-      "ballotNumber": "133",
-      "officeSlug": "senador",
-      "officeName": "SENADOR",
-      "partyAcronym": "PT",
-      "uf": "SC"
-    },
-    {
-      "id": "05ddbfb9-dd55-4bbc-9dec-551b6ef872d5",
+      "id": "cab9e687-edfc-4f0f-8308-011ee4ca4d29",
       "fullName": "ANA LUCIA DA SILVEIRA MACHADO",
       "ballotName": "ANA LUCIA DA SILVEIRA MACHADO",
       "ballotNumber": "800",
@@ -74,17 +24,7 @@
       "uf": "SC"
     },
     {
-      "id": "f78dbbae-dc7e-48c4-9143-1e6b3524c4e1",
-      "fullName": "MARLENE DE SOUZA SOCCAS",
-      "ballotName": "MARLENE SOCCAS",
-      "ballotNumber": "808",
-      "officeSlug": "senador",
-      "officeName": "SENADOR",
-      "partyAcronym": "UP",
-      "uf": "SC"
-    },
-    {
-      "id": "dc98d116-1a56-42f3-bcae-c674a21b44b6",
+      "id": "37a113a4-3e94-4b5a-b5b2-a218304d4edf",
       "fullName": "CAROLINE RODRIGUES DE TONI",
       "ballotName": "CAROL DE TONI",
       "ballotNumber": "221",
@@ -94,7 +34,7 @@
       "uf": "SC"
     },
     {
-      "id": "bb0f2bab-dc0c-48a0-b6e9-67170db31a66",
+      "id": "0db47d02-39ce-4345-8b4e-852ad124dba2",
       "fullName": "CARLOS NANTES BOLSONARO",
       "ballotName": "CARLOS BOLSONARO",
       "ballotNumber": "222",
@@ -104,17 +44,17 @@
       "uf": "SC"
     },
     {
-      "id": "340e5b29-7154-40d8-855e-26b712dabbbe",
-      "fullName": "ESPERIDIAO AMIN HELOU FILHO",
-      "ballotName": "ESPERIDIÃO AMIN",
-      "ballotNumber": "111",
+      "id": "afe91bf6-d123-4179-b23e-883bad69276f",
+      "fullName": "MARLENE DE SOUZA SOCCAS",
+      "ballotName": "MARLENE SOCCAS",
+      "ballotNumber": "808",
       "officeSlug": "senador",
       "officeName": "SENADOR",
-      "partyAcronym": "PP",
+      "partyAcronym": "UP",
       "uf": "SC"
     },
     {
-      "id": "aab1ef00-f8a1-458d-89ad-c0f6f5ece4e9",
+      "id": "c3ee12e8-4b11-49f8-b638-09e5cbd8aeb2",
       "fullName": "ANTIDIO ALEIXO LUNELLI",
       "ballotName": "LUNELLI",
       "ballotNumber": "155",
@@ -124,13 +64,73 @@
       "uf": "SC"
     },
     {
-      "id": "0e1e11c1-f508-4683-88b8-0af77d9b9437",
-      "fullName": "JEFERSON DA ROCHA",
-      "ballotName": "JEFERSON ROCHA",
-      "ballotNumber": "250",
+      "id": "c77e2c71-a849-4248-99f2-d5df01f86e80",
+      "fullName": "ESPERIDIAO AMIN HELOU FILHO",
+      "ballotName": "ESPERIDIÃO AMIN",
+      "ballotNumber": "111",
       "officeSlug": "senador",
       "officeName": "SENADOR",
-      "partyAcronym": "PRD",
+      "partyAcronym": "PP",
+      "uf": "SC"
+    },
+    {
+      "id": "10ffbe12-c2ec-441c-88ff-aaa1cd5bf32c",
+      "fullName": "TÚLIO DE AMORIM PFUETZENREITER",
+      "ballotName": "TÚLIO DE AMORIM PFUETZENREITER",
+      "ballotNumber": "144",
+      "officeSlug": "senador",
+      "officeName": "SENADOR",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "e7d519f1-ec23-492a-bd7b-bde77b436819",
+      "fullName": "DECIO NERY DE LIMA",
+      "ballotName": "DÉCIO LIMA",
+      "ballotNumber": "133",
+      "officeSlug": "senador",
+      "officeName": "SENADOR",
+      "partyAcronym": "PT",
+      "uf": "SC"
+    },
+    {
+      "id": "7404a13a-6cbd-4133-9ea2-69498ee63cde",
+      "fullName": "CAROLINE SANT ANNA",
+      "ballotName": "CAROL",
+      "ballotNumber": "290",
+      "officeSlug": "senador",
+      "officeName": "SENADOR",
+      "partyAcronym": "PCO",
+      "uf": "SC"
+    },
+    {
+      "id": "2d5a5b92-d1c8-403a-bf1e-a0f1f8e2b8d5",
+      "fullName": "AFRANIO TADEU BOPPRE",
+      "ballotName": "AFRÂNIO BOPPRÉ",
+      "ballotNumber": "500",
+      "officeSlug": "senador",
+      "officeName": "SENADOR",
+      "partyAcronym": "PSOL",
+      "uf": "SC"
+    },
+    {
+      "id": "ade3bdcc-33cc-44f6-a9f1-404597f415d5",
+      "fullName": "JOANINHA DE OLIVEIRA",
+      "ballotName": "JOANINHA DE OLIVEIRA",
+      "ballotNumber": "160",
+      "officeSlug": "senador",
+      "officeName": "SENADOR",
+      "partyAcronym": "PSTU",
+      "uf": "SC"
+    },
+    {
+      "id": "aa9847df-021b-4b68-8936-dbb28a35a473",
+      "fullName": "MARCOS DORVAL SCHMITZ",
+      "ballotName": "MARCOS DORVAL",
+      "ballotNumber": "161",
+      "officeSlug": "senador",
+      "officeName": "SENADOR",
+      "partyAcronym": "PSTU",
       "uf": "SC"
     }
   ]

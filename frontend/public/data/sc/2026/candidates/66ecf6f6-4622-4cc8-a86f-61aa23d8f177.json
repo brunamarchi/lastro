@@ -1,0 +1,218 @@
+{
+  "id": "66ecf6f6-4622-4cc8-a86f-61aa23d8f177",
+  "fullName": "SILVIO DREVECK",
+  "ballotName": "SILVIO DREVECK",
+  "ballotNumber": "11222",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PP",
+    "name": "PROGRESSISTAS",
+    "number": "11"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "21/04/1953",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CAMPO ALEGRE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "APOSENTADO (EXCETO SERVIDOR PÚBLICO)",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA DE ALVENARIA EM SÃO BENTO DO SUL/SC",
+      "valueBrl": "70000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CAIXA ECONOMICA FEDERAL",
+      "valueBrl": "14839,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA CAIXA ECONOMICA FEDERAL",
+      "valueBrl": "9551,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COOP. CRED. DOS EMP DO ALTO VALE RIO NEGRO",
+      "valueBrl": "10338,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO URBANO EM CAMPO ALEGRE/SC",
+      "valueBrl": "3403,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "CAIXA ECONOMICA FEDERAL - FUNDO DE INSVESTIMENTO",
+      "valueBrl": "31258,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO DI PUS AGIL - BANCO DO BRASIL",
+      "valueBrl": "2146,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO RURAL EM CAMPO ALEGRE/SC",
+      "valueBrl": "34200,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VW TAOS ANO/MODELO 2025",
+      "valueBrl": "189750,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO DI PLUS AGIL - BANCO DO BRASIL",
+      "valueBrl": "49244,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "COOPERATIVA DE CREDITO DA REGIÃO DO CONTESTADO",
+      "valueBrl": "82,00"
+    },
+    {
+      "type": "Linha telefônica",
+      "description": "LINHA TELEFONICA RESIDENCIAL",
+      "valueBrl": "2500,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "LETRAS DE RENDA FIXA - BANCO DO BRASIL",
+      "valueBrl": "100000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "EMPRESTIMO A EMPRESA AGIPEL PAPELARIA LTDA",
+      "valueBrl": "238167,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "SALDO EM ESPECIE",
+      "valueBrl": "120000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO - COOP. CRED DOS EMP DO ALTO VALE RIO NEGRO",
+      "valueBrl": "2775,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO RURAL EM CAMPO ALEGRE/SC",
+      "valueBrl": "447562,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "TOYOTA ETIOS ANO/MODELO 2017/2018",
+      "valueBrl": "60900,00"
+    },
+    {
+      "type": "Linha telefônica",
+      "description": "LINHA TELEFONICA MÓVEL",
+      "valueBrl": "800,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1387515.0,
+  "photoPath": "photos/66ecf6f6-4622-4cc8-a86f-61aa23d8f177.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 41000.0,
+    "totalExpenseBrl": 22.4,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 41000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Encargos financeiros, taxas bancárias e/ou op. cartão de crédito",
+        "totalBrl": 22.4
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "abacafd8e1392aac513246b4b620eb44f363a6a1f93fc2db34952b737053ddf1",
+        "type": "PF",
+        "name": "SAMUEL TEIXEIRA MENDES",
+        "isCandidateOrParty": true,
+        "totalBrl": 25000.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "42853647404cc6b13a6b6eafb3b452c652e131464dbea0d815d9ea4ff4cd5515",
+        "type": "PF",
+        "name": "SILVIO DREVECK",
+        "isCandidateOrParty": true,
+        "totalBrl": 16000.0,
+        "transactionCount": 2
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": "PF",
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 22.4,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 5
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PP",
+          "name": "PROGRESSISTAS"
+        },
+        "ballotNumber": "1122",
+        "electionResult": {
+          "tse_code": "4",
+          "description": "NÃO ELEITO",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

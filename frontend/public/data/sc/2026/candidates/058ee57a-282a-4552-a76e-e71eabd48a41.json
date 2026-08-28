@@ -1,0 +1,177 @@
+{
+  "id": "058ee57a-282a-4552-a76e-e71eabd48a41",
+  "fullName": "FABIOLA MARILENE DE SOUZA SESTREN VENERA",
+  "ballotName": "A FABI VENERA",
+  "ballotNumber": "22357",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "31/07/1979",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "TERRENO NA CIDADE DE JOINVILLE",
+      "valueBrl": "326000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "COTA DE PARTICIPAÇÃO DE PARTAMENTO EM GRAMADO",
+      "valueBrl": "30650,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "IMÓVEL NA CIDADE DE JOINVILLE",
+      "valueBrl": "434840,26"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO COM CONSTRUÇÃO DE RESIDÊNCIA",
+      "valueBrl": "526367,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO COM CONSTRUÇÃO DE RESIDÊNCIA",
+      "valueBrl": "1030173,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO",
+      "valueBrl": "141650,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO NA PLANTA",
+      "valueBrl": "233357,20"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES",
+      "valueBrl": "35620,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2758657.46,
+  "photoPath": "photos/058ee57a-282a-4552-a76e-e71eabd48a41.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 16150.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 16150.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "626f8d6f52d37620621c3f7cae55d5177951fc49f0b4ac79810dee04e27ea747",
+        "type": "PF",
+        "name": "MARIA SESTREN VENERA",
+        "isCandidateOrParty": true,
+        "totalBrl": 4000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "3b6a1d9b6f5bfb2c3eb5f57b086a768c997f02aa8ff05d3a5d1ebc6a4c0fbce2",
+        "type": "PF",
+        "name": "ERICA DUTRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 4000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "5f9dfaea5598bc36796abf5dfa61cdbe7e87edfcb518f9bbe1e992331dd6a0a6",
+        "type": "PF",
+        "name": "MARCELO SESTREN VENERA",
+        "isCandidateOrParty": true,
+        "totalBrl": 4000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "bb2866e49f167e9f160a075f125402871d9867260c1c7144ff78eeafc3b9315c",
+        "type": "PF",
+        "name": "GUSTAVO FONTENELLE MATIAS",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "156a4526b902372652231ab2d803c70f227c1de5bb7871702b25c387790bb9f8",
+        "type": "PF",
+        "name": "LUIZ FELIPE DE OLIVEIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "0bfac8e7c5b004a8962d5bba53a34deda4b26dc33e2f5b445854eebc7bfe133a",
+        "type": "PF",
+        "name": "BRUNO DANTAS DE LIMA",
+        "isCandidateOrParty": true,
+        "totalBrl": 150.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 7
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "5a87826f-1a70-41d2-951e-93c9c9f725f8",
+  "fullName": "JULIO CESAR GARCIA",
+  "ballotName": "JULIO GARCIA",
+  "ballotNumber": "5511",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSD",
+    "name": "PARTIDO SOCIAL DEMOCRÁTICO",
+    "number": "55"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "28/03/1950",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "SERVIDOR PÚBLICO ESTADUAL",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM FLORIANÓPOLIS",
+      "valueBrl": "670000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO + GARAGEM EM CRICIÚMA",
+      "valueBrl": "580000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "JEEP COMPASS",
+      "valueBrl": "221000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BANCO DO BRASIL",
+      "valueBrl": "75146,26"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BANCO DO BRASIL",
+      "valueBrl": "718043,77"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2264190.03,
+  "photoPath": "photos/5a87826f-1a70-41d2-951e-93c9c9f725f8.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PSD",
+          "name": "PARTIDO SOCIAL DEMOCRÁTICO"
+        },
+        "ballotNumber": "55111",
+        "electionResult": {
+          "tse_code": "2",
+          "description": "ELEITO POR QP",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "id": "330fb03b-21c0-493a-bf49-cd77ca26cebc",
+  "fullName": "JAIRO FORTUNATO",
+  "ballotName": "JAIRO",
+  "ballotNumber": "14999",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MISSÃO",
+    "name": "PARTIDO MISSÃO",
+    "number": "14"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "03/05/1999",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CRICIÚMA"
+  },
+  "educationLevel": "SUPERIOR INCOMPLETO",
+  "occupation": "ADMINISTRADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "HYUNDAI CRETA 2.0 PRESTIGE, ANO FABRICAÇÃO/MODELO 2018/2018",
+      "valueBrl": "105260,32"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "PARTICIPAÇÃO SOCIETÁRIA (QUOTAS DE EMPRESA)",
+      "valueBrl": "50000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 155260.32,
+  "photoPath": "photos/330fb03b-21c0-493a-bf49-cd77ca26cebc.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 2040.84,
+    "totalExpenseBrl": 22.94,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 2040.84
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 22.94
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1540.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "dd65cfafc3493d87e6b468cbf56d92713d6a95f9ba47d04af8d8d73fb2f9246e",
+        "type": "PF",
+        "name": "GILBERTO MOREIRA NETO",
+        "isCandidateOrParty": true,
+        "totalBrl": 500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "052a579cc9a776e9a7b13d10777a6f2afdd4c703623e58d4ce7526a7ff5e566b",
+        "type": "PF",
+        "name": "JAIRO FORTUNATO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.84,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 22.94,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "aa99d91dd3ffa95ca5449a575f53f35725daeb8b3badc7fea699e2a64b54ec36",
+        "type": "PF",
+        "name": "ISRAEL VIEIRA VITORINO",
+        "amountBrl": 40.0,
+        "date": "10/06/2026"
+      },
+      {
+        "donorId": "5ee55ff14e8a723bb65a040c168ac1c33a7e9d61b5241cdba3aa9fa1e9597680",
+        "type": "PF",
+        "name": "NELSON LUIZ JOPPI FILHO",
+        "amountBrl": 100.0,
+        "date": "18/05/2026"
+      },
+      {
+        "donorId": "7740fc3bba4d8a6e1ed56b8a9987d18588764f55a0e07110b9aabe1ba3670a73",
+        "type": "PF",
+        "name": "JOAO PEDRO COLLE CECHINEL",
+        "amountBrl": 1400.0,
+        "date": "06/08/2026"
+      }
+    ],
+    "recordCount": 7
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

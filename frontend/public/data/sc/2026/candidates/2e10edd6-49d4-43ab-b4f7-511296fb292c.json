@@ -1,0 +1,212 @@
+{
+  "id": "2e10edd6-49d4-43ab-b4f7-511296fb292c",
+  "fullName": "WILIAN MARTINI TONEZI",
+  "ballotName": "WILIAN TONEZI",
+  "ballotNumber": "22001",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "23/09/1983",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "APUCARANA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BANCO DO BRASIL",
+      "valueBrl": "14356,31"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO N. 301, RESIDENCIAL DI PIETRELCINA",
+      "valueBrl": "218409,03"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "ASSO ENGENHARIA LTDA",
+      "valueBrl": "568181,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "TAPIOCAS DO CHEFF LTDA",
+      "valueBrl": "9900,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SOCIAL SICOOB",
+      "valueBrl": "2163,17"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "PREVIDÊNCIA PRIVADA ¿ BRASILPREV VGBL",
+      "valueBrl": "2804,65"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "MÚTUO CONCEDIDO À TAPIOCAS DO CHEFF LTDA",
+      "valueBrl": "106500,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "WILIAN MARTINI TONEZI",
+      "valueBrl": "10000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÕES DE RENDA FIXA ¿ SICOOB",
+      "valueBrl": "11900,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SICOOB (BANCO 756)",
+      "valueBrl": "32,99"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONTRIBUIÇÕES TOTAIS EM CARTA DE CRÉDITO DE CONSÓRCIO",
+      "valueBrl": "22992,51"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 967239.66,
+  "photoPath": "photos/2e10edd6-49d4-43ab-b4f7-511296fb292c.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 186800.0,
+    "totalExpenseBrl": 27400.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 150000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 36800.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 16000.0
+      },
+      {
+        "origem": "Cessão ou locação de veículos",
+        "totalBrl": 9800.0
+      },
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 1600.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL (PL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 150000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "1d4d355595e992dc6fbf687baab3a49b881ef7a21d0a8ce09956be7782aa1557",
+        "type": "PF",
+        "name": "WILIAN MARTINI TONEZI",
+        "isCandidateOrParty": true,
+        "totalBrl": 21500.0,
+        "transactionCount": 3
+      },
+      {
+        "donorId": "b467a92f85a239b64e22d7a9f3677b747ab795507da689754c2410340b5f655e",
+        "type": "PF",
+        "name": "CASSIANO GONCALVES UCKER",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "70fbb101daf780330da21ae4bb3c9630be3959582f64a5d3bf3f21a2c7202dcc",
+        "type": "PF",
+        "name": "ADILSON MARTINS",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "7062275ac91cba09a5af3d93abac2eba6478441f7aa4ec2b0345e8d947113716",
+        "type": "PF",
+        "name": "FABIO HUDLER",
+        "isCandidateOrParty": true,
+        "totalBrl": 300.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 16000.0,
+        "transactionCount": 4
+      },
+      {
+        "supplierId": "c5c4693668baaeb08c557a8a296c1dfa8eff7d77127686f2050cc66e66ac03c5",
+        "type": "PJ",
+        "name": "CHARLES ROTHERMEL   CIA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 9800.0,
+        "transactionCount": 2
+      },
+      {
+        "supplierId": "d575a1163dd1a13705a84ce7a901c40884b0a50a8e2d5ef14b05d2f7483f3b31",
+        "type": "PJ",
+        "name": "BANDEIRAS E BANNERS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1600.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 14
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

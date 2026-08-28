@@ -1,0 +1,127 @@
+{
+  "id": "c0dfc09b-de5b-4f4f-85e2-52c727a61a67",
+  "fullName": "JORGE AUGUSTO KRUGER",
+  "ballotName": "JORGE KRUGER",
+  "ballotNumber": "20123",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "08/08/1983",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "TIMBÓ"
+  },
+  "educationLevel": "ENSINO MÉDIO INCOMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outros bens imóveis",
+      "description": "VAGA DE GARAGEM",
+      "valueBrl": "12500,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM BOMBINHAS",
+      "valueBrl": "225000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "VALOR EM ESPÉCIE",
+      "valueBrl": "53505,28"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VOLVO XC60 2020",
+      "valueBrl": "170000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "Apartamento",
+      "valueBrl": "210000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "VALOR EM INVESTIMENTOS",
+      "valueBrl": "205349,88"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 876355.16,
+  "photoPath": "photos/c0dfc09b-de5b-4f4f-85e2-52c727a61a67.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 10000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "b4ad3d9cc5c9aa0e6311297f9759c6946460957513fe5a892d173a768e0f7e3f",
+        "type": "PF",
+        "name": "ADALBERTO ROEDER",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

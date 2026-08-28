@@ -1,0 +1,145 @@
+{
+  "id": "ba77cfbb-fe0c-4ca2-a83d-9c8d33fc10ed",
+  "fullName": "WILSON TREVISAN",
+  "ballotName": "TREVISAN",
+  "ballotNumber": "5580",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSD",
+    "name": "PARTIDO SOCIAL DEMOCRÁTICO",
+    "number": "55"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "01/09/1957",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "GUARACIABA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CEF",
+      "valueBrl": "904,97"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA OURO",
+      "valueBrl": "296,03"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "CEF, FUNDO DE INVESTIMENTO EM ACOES CAIXA CONSTRUCAO CIVIL",
+      "valueBrl": "25000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BANCO DO BRASIL",
+      "valueBrl": "1005,28"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "CAIXA ECONOMICA FEDERAL",
+      "valueBrl": "17332,10"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "ACOES ORDINARIAS NOMINATIVAS NA EMPRESA TREVISO PARTICIPACOES E INVESTIMENTOS S.A",
+      "valueBrl": "1349887,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "ACOES ORDINARIAS NOMINATIVAS NA EMPRESA TREVISO SUPERMERCADO S.A",
+      "valueBrl": "356575,00"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "PREMIOS ACUMULADOS EM VGBL - BRASILPREV",
+      "valueBrl": "3193,42"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1754193.8,
+  "photoPath": "photos/ba77cfbb-fe0c-4ca2-a83d-9c8d33fc10ed.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 11000.0,
+    "totalExpenseBrl": 190.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 11000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Diversas a especificar",
+        "totalBrl": 190.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "ae5b9c18dfa8b2c92d7a5145d99ebd4db753086e81e783839ecd1688e3865375",
+        "type": "PF",
+        "name": "MIGUEL ANGELO SCARTAZZINI BOCALON",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "eba3e8a27f3a34caf49c84479dd9a1b147cca4a180911b4b7a2e8c8e1b2d0fa5",
+        "type": "PF",
+        "name": "WILSON TREVISAN",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "638b342d2caf1e8f3a3724dbfc900f37a8d9f06e52725ad6cd74cc21ebabb83d",
+        "type": "PJ",
+        "name": "CAMARA DE DIRIGENTES LOJISTAS DE SAO MIGUEL DO OESTE/SC",
+        "isCandidateOrParty": true,
+        "totalBrl": 190.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

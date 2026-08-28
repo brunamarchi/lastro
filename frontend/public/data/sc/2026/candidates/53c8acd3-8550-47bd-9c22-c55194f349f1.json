@@ -1,0 +1,343 @@
+{
+  "id": "53c8acd3-8550-47bd-9c22-c55194f349f1",
+  "fullName": "PEDRO BALDISSERA",
+  "ballotName": "PADRE PEDRO",
+  "ballotNumber": "13987",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "29/05/1957",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CHAPECÓ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "SACERDOTE OU MEMBRO DE ORDEM OU SEITA RELIGIOSA",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outros bens imóveis",
+      "description": "IMÓVEL RURAL",
+      "valueBrl": "168000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "IMÓVEL RURAL",
+      "valueBrl": "100000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "IMÓVEL RURAL",
+      "valueBrl": "170000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO",
+      "valueBrl": "115000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "160000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "30000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "124205,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "200000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO EM RENDA FIXA",
+      "valueBrl": "59281,74"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO",
+      "valueBrl": "58000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÕES",
+      "valueBrl": "271757,43"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO",
+      "valueBrl": "210885,13"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "COTAS CAPITAL",
+      "valueBrl": "35046,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "PLANO DE PREVIDÊNCIA",
+      "valueBrl": "371951,43"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÕES",
+      "valueBrl": "24173,24"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2248299.97,
+  "photoPath": "photos/53c8acd3-8550-47bd-9c22-c55194f349f1.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 334800.0,
+    "totalExpenseBrl": 134554.47,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 250000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 84800.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 85231.97
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 16000.0
+      },
+      {
+        "origem": "Serviços prestados por terceiros",
+        "totalBrl": 15000.0
+      },
+      {
+        "origem": "Locação/cessão de bens imóveis",
+        "totalBrl": 11500.0
+      },
+      {
+        "origem": "Cessão ou locação de veículos",
+        "totalBrl": 2420.0
+      },
+      {
+        "origem": "Locação/cessão de bens móveis (exceto veículos)",
+        "totalBrl": 2000.0
+      },
+      {
+        "origem": "Produção de jingles, vinhetas e slogans",
+        "totalBrl": 1500.0
+      },
+      {
+        "origem": "Despesas com transporte ou deslocamento",
+        "totalBrl": 900.0
+      },
+      {
+        "origem": "Encargos financeiros, taxas bancárias e/ou op. cartão de crédito",
+        "totalBrl": 2.5
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "68cd1a536890dbda4d08d4ab73b35792118bf54ac67e750be1e588c17dedb4c8",
+        "type": "PJ",
+        "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 250000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "ffb2e6a7ea3fb3fd086c322e1c7fbcd4e2a5ba72dd472c59db7bb4d7c34db2ae",
+        "type": "PF",
+        "name": "PEDRO BALDISSERA",
+        "isCandidateOrParty": true,
+        "totalBrl": 61000.0,
+        "transactionCount": 3
+      },
+      {
+        "donorId": "5c4c8fc0fafe62f47c2fda683cd25794ed1dd213f8befd873e0143f2a05d551e",
+        "type": "PF",
+        "name": "ANSELMO CAMILO SPIES",
+        "isCandidateOrParty": true,
+        "totalBrl": 15000.0,
+        "transactionCount": 3
+      },
+      {
+        "donorId": "a7502aa27a346e892abef70d0f869c3f539c76d3fb4330af5d6d5dfbe1812d17",
+        "type": "PF",
+        "name": "JUAREZ DA SILVA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3800.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "0ce10d4b9bedfb3f760a19704dbd8ca5fb110167ded8400937e32acf4a7ee5a2",
+        "type": "PF",
+        "name": "ANECI ALFREDO FINGER",
+        "isCandidateOrParty": true,
+        "totalBrl": 2500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "45bc812855ed23b583d903caddc89263d80ed0bda77cd2eeaac9864cd55750eb",
+        "type": "PF",
+        "name": "NEIVA MARIA FINATO FINGER",
+        "isCandidateOrParty": true,
+        "totalBrl": 2500.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "78aca85feb879d9f41c419939509c23b47c26b5e43324363474caa3d94519d21",
+        "type": "PJ",
+        "name": "GL EDITORA GRAFICA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 77431.97,
+        "transactionCount": 12
+      },
+      {
+        "supplierId": "bd68eb3739fdb15a3dc9632323b256c0ce09e0abe31d373694660095ffcc6938",
+        "type": "PJ",
+        "name": "LETSROCKET COMUNICACAO DIGITAL LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 15000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "b1fbcbe32b402f06106b8d2973c0eddc610e6da4de4e30daefaf4c56b2eb0be6",
+        "type": "PJ",
+        "name": "MEGAM NEGOCIOS EMPRESARIAIS E IMOBILIARIOS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 11000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "type": "PJ",
+        "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
+        "isCandidateOrParty": true,
+        "totalBrl": 6000.0,
+        "transactionCount": 2
+      },
+      {
+        "supplierId": "e0f0ca5be4d9eb911bdf9f55ed4f71fa30251943a535fe11d024aa5210190bd4",
+        "type": "PJ",
+        "name": "AR UNIFORMES LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 5800.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "f076497bdc389aa1198655db418359f8c55dd0606c6084916cbbd9938e8cc3ac",
+        "type": "PJ",
+        "name": "LOQ LOCADORA DE VEICULOS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 2420.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "a7ecd53f32c1396efd5a1176c1eca920949a305f58f2bf08efc7a0f723099a73",
+        "type": "PJ",
+        "name": "CHRISTIANO MARQUES 00367421984",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "e5521ed2722a6c36481864b33d886ba5cd9fbfbc6781c7641eb62da0ca05298a",
+        "type": "PJ",
+        "name": "POSTMIX SERVICOS E SOLUCOES GRAFICAS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "310b2372b978b0f9a20997b23b3cb414df8dc9df897a431f929e1c5466a6e969",
+        "type": "PJ",
+        "name": "ID PRODUCAO MUSICAL LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1500.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 37
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PT",
+          "name": "PARTIDO DOS TRABALHADORES"
+        },
+        "ballotNumber": "13987",
+        "electionResult": {
+          "tse_code": "2",
+          "description": "ELEITO POR QP",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

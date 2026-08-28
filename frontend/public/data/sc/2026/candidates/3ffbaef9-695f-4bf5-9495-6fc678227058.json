@@ -1,0 +1,224 @@
+{
+  "id": "3ffbaef9-695f-4bf5-9495-6fc678227058",
+  "fullName": "MARIA BERNADETE DE SOUZA",
+  "ballotName": "BERNADETE SOUZA",
+  "ballotNumber": "30003",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "15/08/1964",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "GASPAR"
+  },
+  "educationLevel": "SUPERIOR INCOMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "650000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "200000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "300000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "150000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1300000.0,
+  "photoPath": "photos/3ffbaef9-695f-4bf5-9495-6fc678227058.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 2640.0,
+    "totalExpenseBrl": 42.55,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 2640.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 42.55
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 2140.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "b58fd50db57b893553d91555311801a716d31f06541efe1195d45fd2767c23ac",
+        "type": "PF",
+        "name": "MARIA BERNADETE DE SOUZA",
+        "isCandidateOrParty": true,
+        "totalBrl": 500.0,
+        "transactionCount": 2
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 42.55,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "b58fd50db57b893553d91555311801a716d31f06541efe1195d45fd2767c23ac",
+        "type": "PF",
+        "name": "MARIA BERNADETE DE SOUZA",
+        "amountBrl": 100.0,
+        "date": "04/06/2026"
+      },
+      {
+        "donorId": "5dc8a0872acac80b0f69364164e839744b5537ea4d9a5e3c508d0a049cd5bab1",
+        "type": "PF",
+        "name": "CHRISTIAN DOS SANTOS JANUARIO",
+        "amountBrl": 30.0,
+        "date": "05/06/2026"
+      },
+      {
+        "donorId": "19667058d80f1d37382d37baa2df64f1010b00ece20568bed6a5a880b2b8a7b3",
+        "type": "PF",
+        "name": "SANTIAGO MARTIN NAVIA",
+        "amountBrl": 30.0,
+        "date": "11/06/2026"
+      },
+      {
+        "donorId": "fb846f50aeebea65f4097ee3bdd8951c8b3137b5509a5ba24514680f3e0fdba1",
+        "type": "PF",
+        "name": "CELIO JOENCK",
+        "amountBrl": 60.0,
+        "date": "05/07/2026"
+      },
+      {
+        "donorId": "5f3ed5c9a125512923d715e0f6cccc97ea7b5413cf50b1ece11c60a0c1e65ff5",
+        "type": "PF",
+        "name": "CLEUSA ELISABETE ZIMMERMANN",
+        "amountBrl": 50.0,
+        "date": "05/07/2026"
+      },
+      {
+        "donorId": "dc004ad3f71ad924818f0d4c00aca6cc76e11b67a3025782358ff34870ac40db",
+        "type": "PF",
+        "name": "HELENA MARIA PEREIRA",
+        "amountBrl": 30.0,
+        "date": "06/07/2026"
+      },
+      {
+        "donorId": "190a2ac3550c34f9a504816bbb529f7be3d08d8af7e2b10c1c072797baeecdd7",
+        "type": "PF",
+        "name": "SILVANA RAQUEL FARIAS",
+        "amountBrl": 100.0,
+        "date": "13/07/2026"
+      },
+      {
+        "donorId": "e0c5c74a3b4940343e355835a6235d6865cde003e46c32c0e4063ae1af3f3de9",
+        "type": "PF",
+        "name": "ANDRESSA CAROLINE HOSTINS",
+        "amountBrl": 200.0,
+        "date": "14/07/2026"
+      },
+      {
+        "donorId": "86169349ebd1e97237935e9bef569760b485ecd7437477f128331f487e17a169",
+        "type": "PF",
+        "name": "MARIA APARECIDA TELLES DE BARROS",
+        "amountBrl": 50.0,
+        "date": "16/07/2026"
+      },
+      {
+        "donorId": "230a2d9b5f29214c0cf68046e891fd346826f327353905073b298ba0426ba44b",
+        "type": "PF",
+        "name": "TALITA SHEILA SALINI GUERREIRO DOS SANTOS",
+        "amountBrl": 100.0,
+        "date": "19/07/2026"
+      },
+      {
+        "donorId": "c9867196e0a7b17e4e72404f58fa02b9244610136bcf6ee51d7d264aee39bcd6",
+        "type": "PF",
+        "name": "MARIA CELINA PAMPLONA FARIA",
+        "amountBrl": 100.0,
+        "date": "25/07/2026"
+      },
+      {
+        "donorId": "2d3a072e5e124396d58e977a4942615aee021d2c860490dfe0cd150c25b660a5",
+        "type": "PF",
+        "name": "ANTONIA SALETE LANA DA COSTA",
+        "amountBrl": 150.0,
+        "date": "26/07/2026"
+      },
+      {
+        "donorId": "0d9cffd7e372eb798693c0b1b92042f4fa6ee60b546af905a66433c7ea18e79b",
+        "type": "PF",
+        "name": "MARLI TEREZINHA SEDREZ DEICHMANN",
+        "amountBrl": 100.0,
+        "date": "08/08/2026"
+      },
+      {
+        "donorId": "35b43e8311f0d499e59e1a92caf43c359a844080374aa57ed05ba98fb7ef1e9f",
+        "type": "PF",
+        "name": "KAUE ALYSON BENKENDORFF ALBERTI",
+        "amountBrl": 100.0,
+        "date": "09/08/2026"
+      }
+    ],
+    "recordCount": 18
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

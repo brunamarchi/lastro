@@ -1,0 +1,152 @@
+{
+  "id": "67e613bc-d693-4cb7-b79c-72c961bd996a",
+  "fullName": "JORGE LUIZ KOCH",
+  "ballotName": "DELEGADO JORGE KOCH",
+  "ballotNumber": "15000",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "10/05/1957",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BRAÇO DO NORTE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "SERVIDOR PÚBLICO CIVIL APOSENTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "TITULO",
+      "valueBrl": "28729,60"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "IMOVEL EM PLANTA",
+      "valueBrl": "184613,08"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "116000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APTO EM ORLEANS",
+      "valueBrl": "127490,34"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "LCI",
+      "valueBrl": "197818,05"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB BB",
+      "valueBrl": "28599,72"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB",
+      "valueBrl": "99500,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DSIPONIVEL",
+      "valueBrl": "230000,00"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "VGBL",
+      "valueBrl": "149587,73"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "SALDO",
+      "valueBrl": "160000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RDB",
+      "valueBrl": "60894,57"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1383233.09,
+  "photoPath": "photos/67e613bc-d693-4cb7-b79c-72c961bd996a.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 30000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 30000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "dd2585f1281c47f4f48ecb16faefc7cde02a93a5b5615876b908ecc3319de130",
+        "type": "PF",
+        "name": "JORGE LUIZ KOCH",
+        "isCandidateOrParty": true,
+        "totalBrl": 30000.0,
+        "transactionCount": 2
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

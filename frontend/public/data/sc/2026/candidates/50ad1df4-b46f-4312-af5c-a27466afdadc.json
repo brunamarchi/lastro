@@ -1,0 +1,81 @@
+{
+  "id": "50ad1df4-b46f-4312-af5c-a27466afdadc",
+  "fullName": "GRAZIELA DOS SANTOS",
+  "ballotName": "NEGA GRAZI",
+  "ballotNumber": "2014",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "22/05/1983",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "OUTROS",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO ONIX LT",
+      "valueBrl": "56861,07"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 56861.07,
+  "photoPath": "photos/50ad1df4-b46f-4312-af5c-a27466afdadc.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "UNIÃO",
+          "name": "UNIÃO BRASIL"
+        },
+        "ballotNumber": "4412",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

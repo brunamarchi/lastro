@@ -1,0 +1,135 @@
+{
+  "id": "36ed3023-2c8e-432e-b569-14f8e001e7e0",
+  "fullName": "CARLA DANIELLE CORRÊA",
+  "ballotName": "CARLA CORRÊA",
+  "ballotNumber": "30227",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "12/08/1973",
+  "bornInMunicipality": {
+    "uf": "SP",
+    "municipality_name": "SÃO PAULO"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "REPRESENTANTE COMERCIAL",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [],
+  "totalDeclaredAssetsBrl": 0.0,
+  "photoPath": "photos/36ed3023-2c8e-432e-b569-14f8e001e7e0.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 17800.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 10000.0
+      },
+      {
+        "fonte": "FUNDO PARTIDARIO",
+        "totalBrl": 5000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 2800.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "687525ba61f86e4d0dcd782393e0c3e20d26f98644ec74252b92e9e16b670fbb",
+        "type": "PJ",
+        "name": "ELEICAO 2026 ANDRE DE OLIVEIRA DEPUTADO FEDERAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "e4a22553b90e1fe2075bd3c3c71b747ba585e50a87ddfaa02c8a8478ce5cf135",
+        "type": "PJ",
+        "name": "PARTIDO NOVO",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "b2eed58e3d1fa6a6c968e1676a19c360270bbc9adda3d1a02291f722116f15f3",
+        "type": "PJ",
+        "name": "PARTIDO NOVO - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 2800.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "0950e7a3e671c19df566df35b6b59a4f461c89e02878773236217f2be44d5763",
+        "type": "PF",
+        "name": "ALEXANDRE JOSE SA ARAUJO",
+        "amountBrl": 1071.7,
+        "date": "19/08/2026"
+      },
+      {
+        "donorId": "08a5b7d9a38835212601891125b93e397e389808a0b801c1d8315292d5b021ff",
+        "type": "PF",
+        "name": "ALFREDO ADOLFO SCHNABEL FUENTES",
+        "amountBrl": 1728.3,
+        "date": "19/08/2026"
+      }
+    ],
+    "recordCount": 7
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

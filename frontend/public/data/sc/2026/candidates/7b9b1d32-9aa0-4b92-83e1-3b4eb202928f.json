@@ -1,0 +1,130 @@
+{
+  "id": "7b9b1d32-9aa0-4b92-83e1-3b4eb202928f",
+  "fullName": "CARLA ANDRESSA ZAMPERLINI PEREIRA",
+  "ballotName": "CARLA Z PEREIRA",
+  "ballotNumber": "20055",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "21/10/1981",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL NA EMPRESA PEREIRA BEIRAMAR CLINICA DE ESTETICA LTDA",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL NA EMPRESA PERELINI ATIVIDADES FISICAS LTDA",
+      "valueBrl": "12500,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL NA EMPRESA ZAMPER ESTETICA E ATIVIDADES FISICAS LTDA",
+      "valueBrl": "60000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL NA EMPRESA JURERE INTERNACIONAL INSTITUTO DE ESTETICA LTDA",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL NA EMPRESA PERELINI CLINICA DE ESTATICA LTDA",
+      "valueBrl": "25000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 137500.0,
+  "photoPath": "photos/7b9b1d32-9aa0-4b92-83e1-3b4eb202928f.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 2128.09,
+    "totalExpenseBrl": 42.35,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 2128.09
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 42.35
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "35dd69ef0bbc161f90f27bf82c251fc5fed66bd8c9b15c6ec7cc8e2154ed33a2",
+        "type": "PJ",
+        "name": "GMT TECNOLOGIA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 2128.09,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "35dd69ef0bbc161f90f27bf82c251fc5fed66bd8c9b15c6ec7cc8e2154ed33a2",
+        "type": "PJ",
+        "name": "GMT TECNOLOGIA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 42.35,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "01d53733b5866d15bc125a73fcf24bea91732104a88ac6f59c1d24c2b7a4c4d3",
+        "type": "PF",
+        "name": "MATEUS BAIOCCHI CURADO",
+        "amountBrl": 1064.09,
+        "date": "18/08/2026"
+      }
+    ],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

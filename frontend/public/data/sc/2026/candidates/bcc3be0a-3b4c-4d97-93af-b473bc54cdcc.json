@@ -1,0 +1,60 @@
+{
+  "id": "bcc3be0a-3b4c-4d97-93af-b473bc54cdcc",
+  "fullName": "REGINA APARECIDA GUZZI",
+  "ballotName": "REGINA GUZZI",
+  "ballotNumber": "2021",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "28/10/1974",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "APOSENTADO (EXCETO SERVIDOR PÚBLICO)",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [],
+  "totalDeclaredAssetsBrl": 0.0,
+  "photoPath": "photos/bcc3be0a-3b4c-4d97-93af-b473bc54cdcc.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

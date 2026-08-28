@@ -1,0 +1,244 @@
+{
+  "id": "cb143ba1-049d-43e1-b374-f9fb9094114e",
+  "fullName": "DIEGO MACHADO",
+  "ballotName": "DIEGO MACHADO",
+  "ballotNumber": "55100",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSD",
+    "name": "PARTIDO SOCIAL DEMOCRÁTICO",
+    "number": "55"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "15/04/1987",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "SALTO DO LONTRA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADMINISTRADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DINHERO EM ESPÉCIE",
+      "valueBrl": "100000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SOCIAL EMPRESA MACHADO  E RODRIGUES LTDA",
+      "valueBrl": "382000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "RENALT/CAPTUR LIFE 16A",
+      "valueBrl": "85000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 567000.0,
+  "photoPath": "photos/cb143ba1-049d-43e1-b374-f9fb9094114e.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 57000.0,
+    "totalExpenseBrl": 26387.96,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 57000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 20890.0
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 3000.0
+      },
+      {
+        "origem": "Locação/cessão de bens móveis (exceto veículos)",
+        "totalBrl": 2350.0
+      },
+      {
+        "origem": "Serviços prestados por terceiros",
+        "totalBrl": 147.96
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "38cb25f74c37a9d4c25c59c1f3484556e2a4dcf89c67c7d1852cd291209475f8",
+        "type": "PF",
+        "name": "OLANDIO HORNBURG",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "e1388d50d816dca9fe43f1ebf9dda8eeb5408010985fe106d6ce239eab451ab0",
+        "type": "PF",
+        "name": "THIAGO ROCHA CHAVES",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "1b7ada06dc9a975f47bed122d2cf75af66ab67a1fa0f00bd77525ef6c4b389e8",
+        "type": "PF",
+        "name": "CLAUDIO ROBERTO DE FREITAS",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "9c8bced3147653cdb45edbad3fa9763bc813c15f2cacb459de254fcc2fbfffc3",
+        "type": "PF",
+        "name": "JORGE MATHEUS SILVA NUNES PAIS",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "30c9489bb4779d81b3804eac7c238b14d991641ea7f611e398942ac86a620ef6",
+        "type": "PF",
+        "name": "PAULO SERGIO ACQUAVIVA CARRANO",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "99bdd6b17faf747fba70f1d716ccf4dcc6bb830773f88d10163a68b018b42702",
+        "type": "PF",
+        "name": "SERGIO DIAS PINETTI",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "0f44900d7a8ec60d9b40745e6e0a872b4e9230b21e74048c0da186a852865c7b",
+        "type": "PF",
+        "name": "CELSO PAZINATO",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "24487f3ca4fb8de599f936fcc103c9e55e356005682bb5cdf1c7c195a45d6028",
+        "type": "PF",
+        "name": "CRISTINEY DA COSTA CAMPOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "9f69a986f5e22215d63e3f01278842f2ef6c68e1af817deb18b40c56681d7781",
+        "type": "PF",
+        "name": "EDUARDO NUNES DA SILVA",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "308baa41ce804c73c0c19adca84e493c9dc0cfe8f76566029bf96ec45483e957",
+        "type": "PJ",
+        "name": "2T4 COMPANY LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 15000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "ee110649056ef8367d82877f21f3146940dbfc37e8252d2a4c2059b9e9cbf7a9",
+        "type": "PJ",
+        "name": "GRAFICA WILLEJACK LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 4700.0,
+        "transactionCount": 3
+      },
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "6ada5e240f0b300b04de77e7f896de65e65a5ca855ba69b3796cdd4e41d02056",
+        "type": "PJ",
+        "name": "JS LOCACOES LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1800.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "0fca27748315c3d4f8b8e21c7254f0a125f5ae90b4a89fd96f64b90acd8ce0ec",
+        "type": "PJ",
+        "name": "ROSEMEIRE DE J. F. SOUZA - COMERCIO DE BOLAS",
+        "isCandidateOrParty": true,
+        "totalBrl": 1190.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "3167fe8875a87fb8384e93a5e6027c70d42285b3478cc6b564d8ed557d461885",
+        "type": "PJ",
+        "name": "TENDABRAS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 550.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "9e58042f824fa66e7ed4d291d50a36a7ff8847bf42d027f501dd98a9563418fc",
+        "type": "PJ",
+        "name": "AGUTI INDUSTRIA TEXTIL LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 88.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "ce278e524bb4c57686218f81766c47599e84dfd54ffbdd0f052ceaa8ff028ddc",
+        "type": "PJ",
+        "name": "C2 TECNOLOGIAS WEB LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 59.96,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 20
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

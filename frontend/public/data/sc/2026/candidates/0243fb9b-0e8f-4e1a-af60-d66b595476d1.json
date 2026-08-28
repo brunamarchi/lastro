@@ -1,0 +1,170 @@
+{
+  "id": "0243fb9b-0e8f-4e1a-af60-d66b595476d1",
+  "fullName": "PAULO ALCEU DORIA VAN LEEUWEN",
+  "ballotName": "PAULO ALCEU",
+  "ballotNumber": "1011",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "04/10/1952",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "PONTA GROSSA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "JORNALISTA E REDATOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM JURERÊ INTERNACIONAL (FLORIANÓPOLIS/SC)",
+      "valueBrl": "6640,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÕES FINANCEIRAS, FUNDOS DE INVESTIMENTO, PREVIDÊNCIA PRIVADA (VGBL), CONSÓRCIOS E SALDOS BANCÁRIOS",
+      "valueBrl": "1530000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "VAGA DE GARAGEM",
+      "valueBrl": "60000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO MERCEDES-BENZ GLA 250",
+      "valueBrl": "156304,17"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "CARTEIRA DE AÇÕES",
+      "valueBrl": "105590,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PARTICIPAÇÕES SOCIETÁRIAS",
+      "valueBrl": "37891,30"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO MERCEDES-BENZ C 200 AMG LINE",
+      "valueBrl": "364900,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO NO CENTRO DE FLORIANÓPOLIS",
+      "valueBrl": "784164,08"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO NA AGRONÔMICA (FLORIANÓPOLIS/SC)",
+      "valueBrl": "1000000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 4045489.55,
+  "photoPath": "photos/0243fb9b-0e8f-4e1a-af60-d66b595476d1.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 12010.0,
+    "totalExpenseBrl": 62000.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 12010.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Serviços advocatícios",
+        "totalBrl": 60000.0
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 2000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "1d6644930337207fc41c28a63012e0485510fc86af9b1628e932bd415bc4f5d4",
+        "type": "PF",
+        "name": "JONIANDERSON MENEZES",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "ae4907cfe1c81d132e87afaf2b69835772f9701efacb8f9936233db20ca5f31f",
+        "type": "PF",
+        "name": "ANTHONY AMAYA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1010.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "10c811b42c4def28a099007efa6442e9025e1b2d3524ea68d0e6f7eb7589146c",
+        "type": "PF",
+        "name": "LEODORA FERNANDA BLEICHVEL",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "02084efa1a58ca8e5e0817083ef2cffb9bd8d8dec1a5b2be127415f0e16716b6",
+        "type": "PJ",
+        "name": "MENEZES NIEBUHR SOCIEDADE DE ADVOGADOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 60000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 6
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -73,6 +73,8 @@ export default async function ResumoPage({ params }: ResumoPageProps) {
 
       <AssetsSection candidate={candidate} />
 
+      <ElectoralHistorySection candidate={candidate} />
+
       {campaignMetrics.length > 0 && (
         <section className={styles.grid}>
           {campaignMetrics.map((metric) => (
@@ -127,6 +129,40 @@ function AssetsSection({ candidate }: { candidate: CandidateProfile }) {
           </ul>
         </>
       )}
+    </section>
+  );
+}
+
+/**
+ * Candidaturas da mesma pessoa em eleições anteriores (Fase 1C — Bloco C).
+ * `not_found` significa que a fonte foi consultada e não achou nenhuma
+ * candidatura anterior pra essa pessoa — não escondemos a seção nesse caso
+ * silenciosamente, mas também não é um erro; só omitimos quando o campo
+ * nem existe (fixtures sintéticas antigas, `undefined`).
+ */
+function ElectoralHistorySection({ candidate }: { candidate: CandidateProfile }) {
+  if (!candidate.electoralHistory) return null;
+  if (candidate.electoralHistory.status === "not_found") return null;
+  if (candidate.electoralHistory.candidacies.length === 0) return null;
+
+  return (
+    <section>
+      <h2 className={styles.sectionTitle}>Histórico eleitoral</h2>
+      <ul className={styles.assetsList}>
+        {candidate.electoralHistory.candidacies.map((entry, index) => (
+          <li key={index} className={styles.historyItem}>
+            <span className={styles.assetType}>
+              {entry.year} · {entry.office} · {entry.party}
+              {entry.ballotNumber ? ` · nº ${entry.ballotNumber}` : ""}
+            </span>
+            <span className={styles.historyResult}>
+              {entry.resultPending
+                ? "Resultado ainda não determinado pela Justiça Eleitoral"
+                : (entry.resultDescription ?? "Resultado não informado")}
+            </span>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }

@@ -1,0 +1,194 @@
+{
+  "id": "3829cf95-7ed1-4d3a-ae31-9e8a4066dce8",
+  "fullName": "JOSE MILTON SCHEFFER",
+  "ballotName": "ZÉ MILTON",
+  "ballotNumber": "1111",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PP",
+    "name": "PROGRESSISTAS",
+    "number": "11"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "13/09/1960",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "SOMBRIO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "AGRÔNOMO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "TERRENO RURAL RIO NOVO - BALNEÁRIO GAIVOTA/SC",
+      "valueBrl": "22000,00"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "BRASILPREV VGBL",
+      "valueBrl": "13024,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO EM SOMBRIO",
+      "valueBrl": "1714,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO ED. RESIDENCIAL RITZ CLASS - FLORIANÓPOLIS",
+      "valueBrl": "527918,00"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "FUNDO FMAFI - CASACARESC",
+      "valueBrl": "45947,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE SICOOB",
+      "valueBrl": "3345,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "VAGA DE GARAGEM COM HOME BOX, ED. FITALE RESIDENCE - FLORIANÓPOLIS",
+      "valueBrl": "158756,00"
+    },
+    {
+      "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+      "description": "BB HIGH FUNDO DE INVESTIMENTO",
+      "valueBrl": "54067,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO RURAL RIO NOVO - BALNEÁRIO GAIVOTAS/SC",
+      "valueBrl": "60000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO RESIDENCIAL ED. FITALE RESIDENCE - FLORIANÓPOLIS",
+      "valueBrl": "957831,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA COM TERRENO EM SOMBRIO",
+      "valueBrl": "409100,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "COROLLA CROSS XRE 2024/2025",
+      "valueBrl": "177990,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BB RENDA FIXA REFERENCIADO DI PLUS AGIL",
+      "valueBrl": "1333,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BB LCA",
+      "valueBrl": "200000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "DEPOSITO CAIXA ECONOMICA FEDERAL",
+      "valueBrl": "881,00"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "FUNDO INVESTIMENTO CXX, EC. FEDERAL",
+      "valueBrl": "0,90"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SOCIAL - SICOB",
+      "valueBrl": "640,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO EM SOMBRIO",
+      "valueBrl": "2253,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BB DCB RENDE FACIL",
+      "valueBrl": "56383,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BB CDB DI",
+      "valueBrl": "140000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO RURAL RIO NOVO - BALNEÁRIO GAIVOTAS/SC",
+      "valueBrl": "80000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "VAGA GARAGEM ED. FITALE RESIDENCE - FLORIANÓPOLIS",
+      "valueBrl": "137589,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "TOYOTA COROLLA XEI 2025/2025",
+      "valueBrl": "158955,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 3209726.9,
+  "photoPath": "photos/3829cf95-7ed1-4d3a-ae31-9e8a4066dce8.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PP",
+          "name": "PROGRESSISTAS"
+        },
+        "ballotNumber": "11234",
+        "electionResult": {
+          "tse_code": "2",
+          "description": "ELEITO POR QP",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

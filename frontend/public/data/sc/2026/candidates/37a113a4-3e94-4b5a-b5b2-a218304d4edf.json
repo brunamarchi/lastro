@@ -1,0 +1,282 @@
+{
+  "id": "37a113a4-3e94-4b5a-b5b2-a218304d4edf",
+  "fullName": "CAROLINE RODRIGUES DE TONI",
+  "ballotName": "CAROL DE TONI",
+  "ballotNumber": "221",
+  "office": {
+    "name": "SENADOR",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "FÉ NO TRABALHO E PÉ NA TÁBUA"
+  },
+  "uf": "SC",
+  "birthDate": "01/09/1986",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CHAPECÓ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DEPUTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outros bens imóveis",
+      "description": "LOTE URBANO - 26% LOTE URBANO COM 900M2, BAIRRO JARDIM ITALIA, CHAPECO/SC",
+      "valueBrl": "260000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO 183,7 M2 BAIRRO JARDIM ITALIA, CHAPECO/SC",
+      "valueBrl": "172058,98"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO BANCO DO BRASIL CDB DI",
+      "valueBrl": "7500,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA 400M2, BAIRRO SANTO ANTONIO, CHAPEC0/SC",
+      "valueBrl": "38000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS - CAPITAL DA EMPRESA ZANCANARO VIVA PARK",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO BANCO DO BRASIL",
+      "valueBrl": "78000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "ADIANTAMENTO AUMENTO DE CAPITAL NA EMPRESA ZANCANARO VIVA PARK LTDA",
+      "valueBrl": "383459,76"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "POUPANÇA BANCO DO BRASIL",
+      "valueBrl": "3007,37"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "LCA POS CDI BANCO DO BRASIL",
+      "valueBrl": "400000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO BANCO DO BRASIL",
+      "valueBrl": "45035,84"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO BANCO DO BRASIL CDB RENDE FACIL",
+      "valueBrl": "5247,55"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1412309.5,
+  "photoPath": "photos/37a113a4-3e94-4b5a-b5b2-a218304d4edf.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 2550000.0,
+    "totalExpenseBrl": 209000.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 2150000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 400000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Serviços advocatícios",
+        "totalBrl": 110000.0
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 99000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL (PL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 2150000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "57a7c35ac446fc2e81a188c4408a711b22eece633a0a16af0f11022748a24807",
+        "type": "PF",
+        "name": "JULIANO AVILA CUSTODIO",
+        "isCandidateOrParty": true,
+        "totalBrl": 400000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "517523a47b71e6bed4e8ccefb3b8c6b394d0bf63628b68a528ace9b5aada66f9",
+        "type": "PJ",
+        "name": "BERNARDI   WANDERLINDE ADVOGADOS ASSOCIADOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 110000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 99000.0,
+        "transactionCount": 3
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 6
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL"
+        },
+        "ballotNumber": "2200",
+        "electionResult": {
+          "tse_code": "2",
+          "description": "ELEITO POR QP",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644664",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer da Relatora, Dep. Caroline de Toni (PL-SC), pela constitucionalidade, juridicidade e técnica legislativa.",
+        "presentedAt": "2026-08-26T17:16",
+        "propositionId": "2644664"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644538",
+        "type": "PL",
+        "year": 2026,
+        "number": 5168,
+        "summary": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, a Lei nº 8.069, de 13 de julho de 1990, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, e o Decreto-Lei nº 5.452, de 1º de maio de 1943, para disciplinar a educação domiciliar como forma de cumprimento do dever de educação básica, instituir regime declaratório simplificado, assegurar liberdade pedagógica, avaliação objetiva da aprendizagem, proteção integral do educando e segurança jurídica às famílias.",
+        "presentedAt": "2026-08-25T14:58",
+        "propositionId": "2644538"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644371",
+        "type": "PL",
+        "year": 2026,
+        "number": 5153,
+        "summary": "Extingue a modalidade lotérica de apostas de quota fixa, proíbe sua exploração, oferta, promoção e facilitação em território nacional, estabelece medidas para o encerramento das autorizações vigentes, o bloqueio de acesso e a interrupção de fluxos financeiros relacionados à atividade, e dá outras providências.",
+        "presentedAt": "2026-08-24T13:39",
+        "propositionId": "2644371"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644333",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer da Relatora, Dep. Caroline de Toni (PL-SC), pela constitucionalidade, juridicidade e técnica legislativa.",
+        "presentedAt": "2026-08-21T14:32",
+        "propositionId": "2644333"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643744",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer da Relatora, Dep. Caroline de Toni (PL-SC), pela constitucionalidade, juridicidade e técnica legislativa.",
+        "presentedAt": "2026-08-13T15:13",
+        "propositionId": "2643744"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643662",
+        "type": "REC",
+        "year": 2026,
+        "number": 18,
+        "summary": "Recurso contra a apreciação conclusiva do Projeto de Lei nº 5.094, de 2019",
+        "presentedAt": "2026-08-13T12:43",
+        "propositionId": "2643662"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642089",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer da Relatora, Dep. Caroline de Toni (PL-SC), pela constitucionalidade, juridicidade e técnica legislativa.",
+        "presentedAt": "2026-08-05T14:42",
+        "propositionId": "2642089"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642086",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer da Relatora, Dep. Caroline de Toni (PL-SC), pela constitucionalidade, juridicidade e técnica legislativa.",
+        "presentedAt": "2026-08-05T10:48",
+        "propositionId": "2642086"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641857",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer da Relatora, Dep. Caroline de Toni (PL-SC), pela constitucionalidade, juridicidade e técnica legislativa.",
+        "presentedAt": "2026-08-03T10:59",
+        "propositionId": "2641857"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641854",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer da Relatora, Dep. Caroline de Toni (PL-SC), pela constitucionalidade, juridicidade e técnica legislativa.",
+        "presentedAt": "2026-08-03T10:59",
+        "propositionId": "2641854"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "not_found",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

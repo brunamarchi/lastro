@@ -1,0 +1,183 @@
+{
+  "id": "63631bc1-5f99-49d7-be15-dcffe791e3ca",
+  "fullName": "JAIR ANTONIO MIOTTO",
+  "ballotName": "JAIR MIOTTO",
+  "ballotNumber": "22422",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "31/07/1970",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "SÃO LOURENÇO DO OESTE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADMINISTRADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "LOT 07, NOVA GOVERNADOR",
+      "valueBrl": "108000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "TOYOTA COROLLA XEI 2.0 2023",
+      "valueBrl": "126910,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOT 15, VISTA DA PEDRA",
+      "valueBrl": "165000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM FLORIANÓPOLIS",
+      "valueBrl": "497000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "NA PLANTA: EM SÃO JOSÉ/SC",
+      "valueBrl": "142500,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DINHEIRO EM ESPECIE",
+      "valueBrl": "250000,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES/INVEST",
+      "valueBrl": "2287727,19"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 3577137.19,
+  "photoPath": "photos/63631bc1-5f99-49d7-be15-dcffe791e3ca.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 250000.0,
+    "totalExpenseBrl": 28600.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 250000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Locação/cessão de bens imóveis",
+        "totalBrl": 22500.0
+      },
+      {
+        "origem": "Locação/cessão de bens móveis (exceto veículos)",
+        "totalBrl": 6100.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL (PL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 250000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "68052b1b0b6fa7876800cb86d9f253802931407d5349630e4da8454b40bb82f9",
+        "type": "PJ",
+        "name": "DREAM MAKERS EMPREENDIMENTOS ME LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 9500.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "950399c2071ce7a7b48ea0e847db0ac98b2c0abd36062993be0582e4a4a1ea08",
+        "type": "PJ",
+        "name": "GRAN NOBILE ESPACO EVENTOS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "a2736a1f670915b0753de473a2870210554d0339ad4ee08842049db9305d6a83",
+        "type": "PJ",
+        "name": "COMPANY EVENTOS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 6100.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "47ebbe9a0ae2ba7f08d6b8cfa22251f0c2591681ee24ed6751035992ef4b28a1",
+        "type": "PJ",
+        "name": "CLUBE NAUTICO ALMIRANTE BARROSO",
+        "isCandidateOrParty": true,
+        "totalBrl": 4500.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "22abfc4d2f936c899233340407b1abc55249ae80d2e0edba72cb0f5d87117e87",
+        "type": "PJ",
+        "name": "TRUKAM IMPLEMENTOS E VEICULOS RODOVIARIOS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 6
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "UNIÃO",
+          "name": "UNIÃO BRASIL"
+        },
+        "ballotNumber": "44104",
+        "electionResult": {
+          "tse_code": "2",
+          "description": "ELEITO POR QP",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

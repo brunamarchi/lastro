@@ -1,0 +1,122 @@
+{
+  "id": "28c3c2df-e322-4dc1-b916-e2c8536c5bec",
+  "fullName": "JULIANO BATISTA DE LIMA",
+  "ballotName": "JULIANO DA EMUVI",
+  "ballotNumber": "12400",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PDT",
+    "name": "PARTIDO DEMOCRÁTICO TRABALHISTA",
+    "number": "12"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "18/06/1982",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "VIDEIRA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DA EMUVI ESCOLA DE MÚSICA LTDA",
+      "valueBrl": "109481,48"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "SICOOB",
+      "valueBrl": "109481,48"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "IMÓVEIS DA EMPRESA EMUVI LTDA, EMUVI ESCOLA DE MÚSICA DE VIDEIRA LTDA, EMUVI ALIMENTOS LTDA E SARAU PORTAL CHOPERIA LTDA",
+      "valueBrl": "109481,48"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÕES FINANCEIRAS",
+      "valueBrl": "109481,48"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no exterior",
+      "description": "ATIVOS FINANCEIROS NO EXTERIOR",
+      "valueBrl": "109481,48"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 547407.4,
+  "photoPath": "photos/28c3c2df-e322-4dc1-b916-e2c8536c5bec.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 1000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 1000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "b76e833c5fb79b5425a0d5b814319fbe2c8d6d8746984f702823050ba175678e",
+        "type": "PF",
+        "name": "JULIANO BATISTA DE LIMA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

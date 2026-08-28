@@ -1,0 +1,193 @@
+{
+  "id": "6926e22d-078e-4d96-b1c1-90b99143f02e",
+  "fullName": "PATRICIA LISBOA SANTOS BISSONI",
+  "ballotName": "PATRICIA LISBOA",
+  "ballotNumber": "5525",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSD",
+    "name": "PARTIDO SOCIAL DEMOCRÁTICO",
+    "number": "55"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "22/10/1978",
+  "bornInMunicipality": {
+    "uf": "SE",
+    "municipality_name": "ARACAJU"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PUBLICITÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outras participações societárias",
+      "description": "PL PUBLICIDADE",
+      "valueBrl": "2000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2000.0,
+  "photoPath": "photos/6926e22d-078e-4d96-b1c1-90b99143f02e.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 15453.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO PARTIDARIO",
+        "totalBrl": 15000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 453.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "640e43167f1cbe7173962e4317bc3313cb61900829a3a7112e8ff04f355b6729",
+        "type": "PJ",
+        "name": "PARTIDO SOCIAL DEMOCRATICO - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 15000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "bb844ca61a246ffdc543de528ec89e0fe25d84089550ae5321531035f5809832",
+        "type": "PF",
+        "name": "EDISON LINHARES",
+        "isCandidateOrParty": true,
+        "totalBrl": 300.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "440da75d028a966c43ba53497ef090cb1e3b4c718467acd0beaa78648b9de93d",
+        "type": "PF",
+        "name": "PATRICIA LISBOA SANTOS BISSONI",
+        "isCandidateOrParty": true,
+        "totalBrl": 50.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "5d49441da67a302c37768f145f8bd444f462094dce0120a2ed12289ac16bc57e",
+        "type": "PF",
+        "name": "EVANDRO CERQUEIRA ARAUJO",
+        "isCandidateOrParty": true,
+        "totalBrl": 25.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "a268bf8e31f16b0c8316991981413a868896fb742a6ee3dc82c5d061954aff0a",
+        "type": "PF",
+        "name": "JONAS KAMCHEN",
+        "isCandidateOrParty": true,
+        "totalBrl": 20.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "7d0a522b3e095db4f60ae9d0e657f34a3e75a49cf914e68cfc8a2715f74e7095",
+        "type": "PF",
+        "name": "LUZENIR NASCIMENTO DOS SANTOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 20.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "24aebf8606a5a3651dcaf05bbbf0ba89efc48572beadc38eba974980292440e7",
+        "type": "PF",
+        "name": "JOSE AVELINO DE SANTANA NETO",
+        "isCandidateOrParty": true,
+        "totalBrl": 10.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "b719a3082d62f36aa1ca75de9db10bfb2598c3f3eb40ddfdfb6c580b75ddb053",
+        "type": "PF",
+        "name": "PATRICK WANDRE LISBOA SANTOS ARAUJO",
+        "isCandidateOrParty": true,
+        "totalBrl": 10.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "2f211fde214a838061bb7948d86531a546c9455630a01b2073930fa121b6025f",
+        "type": "PF",
+        "name": "VINICIUS LISBOA SANTOS MOURA",
+        "isCandidateOrParty": true,
+        "totalBrl": 10.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "f6d97d375497b3ce7d1545c094ffddef36c24eb71f050fe8ab4b08f54a70b696",
+        "type": "PF",
+        "name": "HILARIO PEREIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 5.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 13
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL"
+        },
+        "ballotNumber": "2225",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

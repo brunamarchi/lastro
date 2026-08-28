@@ -1,0 +1,140 @@
+{
+  "id": "870be407-98e4-49d8-a4fa-bd503edb2407",
+  "fullName": "ALEXANDRE JOSE PIAZ",
+  "ballotName": "ALEXANDRE JOSÉ",
+  "ballotNumber": "20300",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "31/05/1971",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BLUMENAU"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "LOCUTOR E COMENTARISTA DE RÁDIO E TELEVISÃO E RADIALISTA",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "LOFT CENTRO",
+      "valueBrl": "170000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CAPITAL SOCIAL EMPRESA",
+      "valueBrl": "94000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VOLVO XC60",
+      "valueBrl": "211292,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "INVESTIMENTOS\\APLICAÇÕES",
+      "valueBrl": "75000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EDIFICIO FONTANA",
+      "valueBrl": "486079,81"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EDIFICIO SAN MICHEL RESIDENCE",
+      "valueBrl": "722352,14"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CAPITAL SOCIAL EMPRESA",
+      "valueBrl": "5000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1763723.95,
+  "photoPath": "photos/870be407-98e4-49d8-a4fa-bd503edb2407.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 1000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 1000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "1ca1e581dfa157033e74aa4ca0bbcb728a311040f623170cbb1b3f525d85527a",
+        "type": "PF",
+        "name": "SABRINA HOSTERT",
+        "isCandidateOrParty": true,
+        "totalBrl": 600.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "29c3e7e07d5570f7528ef3c20f4bad573ba2c59ff27f04c324f64a8f77d38cc3",
+        "type": "PF",
+        "name": "CAROLINE LUIZA PIAZ",
+        "isCandidateOrParty": true,
+        "totalBrl": 400.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

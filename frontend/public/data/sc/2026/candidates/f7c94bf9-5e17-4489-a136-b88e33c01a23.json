@@ -1,0 +1,272 @@
+{
+  "id": "f7c94bf9-5e17-4489-a136-b88e33c01a23",
+  "fullName": "PABLO HENRIQUE CARVALHO TESSARI",
+  "ballotName": "PABLO TESSARI",
+  "ballotNumber": "1440",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MISSÃO",
+    "name": "PARTIDO MISSÃO",
+    "number": "14"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "11/10/2000",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "LAGES"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "TÉCNICO EM INFORMÁTICA",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RENDA FIXA DE CDB NO BANCO NUBANK.\nCNPJ DA NUBANK:  [CNPJ removido]\nBEM COM USUFRUTO: NÃO\nBEM OU DIREITO PERTENCENTE AO: TITULAR\nCPF: [CPF removido]",
+      "valueBrl": "0,01"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE DO MERCADO PAGO.\nCNPJ: [CNPJ removido]\nBANCO: 323\nAGÊNCIA: 0001\nCONTA: 9694984826-0\nCONTA PAGAMENTO? NÃO\nBEM COM USUFRUTO: NÃO\nBEM OU DIREITO PERTENCENTE AO: TITULAR\nCPF: [CPF removido]",
+      "valueBrl": "239,49"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE NO PICPAY.\nCNPJ:  [CNPJ removido],\nBANCO: 380\nAGÊNCIA: 0001\nCONTA: 13360256-7\nCONTA PAGAMENTO? NÃO\nBEM COM USUFRUTO: NÃO\nBEM OU DIREITO PERTENCENTE AO: TITULAR\nCPF: [CPF removido]",
+      "valueBrl": "0,01"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "MELIDOLÁR DO MERCADO LIVRE\n\nQUANTIDADE DE 0.0015194200 MUSD - MELI DOLAR\n(MERCADO LIVRE) - EM 31/12/2025 - INFORMADO POR CNPJ\n[CNPJ removido]. \nBEM COM USUFRUTO: NÃO\n BEM OU DIREITO PERTENCENTE AO: TITULAR\nCPF: [CPF removido]",
+      "valueBrl": "0,01"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 239.52,
+  "photoPath": "photos/f7c94bf9-5e17-4489-a136-b88e33c01a23.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 937.0,
+    "totalExpenseBrl": 18.54,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 937.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 18.54
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 937.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 18.54,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "e98d5e0336f1f7d871c300a3af2b8562b070ceb2b1e16056deb5465627977a10",
+        "type": "PF",
+        "name": "PIETRO MARINS BERRETTA",
+        "amountBrl": 100.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "02a191edd014699988193c1f1b3f4156dae59b04ee6d8a771a3af5894938c369",
+        "type": "PF",
+        "name": "JULIO VITORIO GABRIEL",
+        "amountBrl": 5.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "2d1ea89695442595cc47da71ba3271071c5f020232ed7a97edb794d9e0de4a33",
+        "type": "PF",
+        "name": "RENATO FARACO DUTRA",
+        "amountBrl": 20.0,
+        "date": "02/06/2026"
+      },
+      {
+        "donorId": "0bdb3f77f5985634adac00c70c127e1c68e0be4ab9552c454d5911c72f3d4b8e",
+        "type": "PF",
+        "name": "PEDRO HENRIQUE RADEL POTRICH",
+        "amountBrl": 20.0,
+        "date": "02/06/2026"
+      },
+      {
+        "donorId": "6623f9362775a5d2f40579636a52c37d73a31f2b4139a288b5fb8c2ebf8d3d05",
+        "type": "PF",
+        "name": "IVAN CARLOS HORBACH",
+        "amountBrl": 14.0,
+        "date": "02/06/2026"
+      },
+      {
+        "donorId": "122f0a172a630eb6685dfd8c00fce80e39da3d5357e1cc74d09be794c4c3365a",
+        "type": "PF",
+        "name": "PEDRO LEONARDO RIBEIRO",
+        "amountBrl": 14.0,
+        "date": "18/05/2026"
+      },
+      {
+        "donorId": "6a5bd19641551f366924e86faec64e63189c2b8f9c54b8e1db56e0f676c9b85c",
+        "type": "PF",
+        "name": "BRUNO MORANDI",
+        "amountBrl": 100.0,
+        "date": "25/05/2026"
+      },
+      {
+        "donorId": "9f04dadc13b21d6583e834eafc2757dc9ba1d2fd5d6d40133a7cab8a4120e999",
+        "type": "PF",
+        "name": "MATHEUS HENRIQUE SCHALY",
+        "amountBrl": 50.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "4d22624af15faea0e0ead8101f689c08f1cc9b6922fa8ba69a5950ea6fb9ceb5",
+        "type": "PF",
+        "name": "GILBERTO COSTA MEURER",
+        "amountBrl": 50.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "652731c25d9cd72bf76e0721b71f867da1c5f73d6cb962ad537614159837836d",
+        "type": "PF",
+        "name": "DANIEL DELORENZI SCHONS",
+        "amountBrl": 200.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "c772a87f2d383f7c88f76a6ce1f994a611edbbb6e44ba3fb2e5605bbe980745a",
+        "type": "PF",
+        "name": "LYRION MATHEUS DA SILVA",
+        "amountBrl": 5.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "b18f12da2d6531f0cf9e8a6bf2aab67a1ee0a10e37509f4dbbd810fae19cdb9a",
+        "type": "PF",
+        "name": "DAVID DA SILVA MELO",
+        "amountBrl": 20.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "3e53b3fa47f780a92a6b2020a3e21a98d2db4dd74ac4de064b4a34f9ab4ed018",
+        "type": "PF",
+        "name": "HUGO COSTA DE ARAUJO",
+        "amountBrl": 20.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "f7613fc917cfd16860f75f9f1828c667fd60f36dc14a10c5823d8214da12bc5c",
+        "type": "PF",
+        "name": "JOSE ANDREWS MARCOS SILVA",
+        "amountBrl": 5.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "7cf8982763b77f6c82c45abb4e970fee90a63c1cb1654b3009d716b926605d6d",
+        "type": "PF",
+        "name": "RICARDO TIETJEN MATSUSHITA",
+        "amountBrl": 20.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "9d53e709f8abfbfa670c3fa96f1eac61fbde560cbf5c5aec91d77c20db03bd19",
+        "type": "PF",
+        "name": "VITORIO GABRIEL DA SILVA PEREIRA",
+        "amountBrl": 5.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "80e87456b123f5ffe2718bb0c877368e54b43f437bedf9bce0485083462f4945",
+        "type": "PF",
+        "name": "NAAMA JOSE DE SOUSA CORREA MEDEIROS",
+        "amountBrl": 10.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "8c0603466a779960d2f7ec2219d6c59922f70f043d7f11a0d8625240bee53806",
+        "type": "PF",
+        "name": "MARCUS FILLIPI ROSSO CASAGRANDE",
+        "amountBrl": 50.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "4e91705808c366a4c67b428f40fbe0b2a8cce4d8a08e4dad1e277bf6d1f4051b",
+        "type": "PF",
+        "name": "CAUA DE SOUZA DA LUZ",
+        "amountBrl": 14.0,
+        "date": "02/06/2026"
+      },
+      {
+        "donorId": "6178b1480787b2386f19644ca2c933ee4e20fa9a54629fb9dd826a9da22ec2a8",
+        "type": "PF",
+        "name": "RAMON ALEX ESPEZIM DA SILVA",
+        "amountBrl": 100.0,
+        "date": "02/06/2026"
+      },
+      {
+        "donorId": "2e32b36313853aacf02cec22970502adba3eb0ee034dcd922ecdbb78842c50da",
+        "type": "PF",
+        "name": "PAULO ELISLEI PRESTES FERNANDES",
+        "amountBrl": 20.0,
+        "date": "02/06/2026"
+      },
+      {
+        "donorId": "b57af907fa4ce99b56f8a55206f8a80228ee3fa232b0b46a9b48083f65bd99f0",
+        "type": "PF",
+        "name": "DOUGLAS CASAS BURGER",
+        "amountBrl": 20.0,
+        "date": "23/07/2026"
+      }
+    ],
+    "recordCount": 24
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

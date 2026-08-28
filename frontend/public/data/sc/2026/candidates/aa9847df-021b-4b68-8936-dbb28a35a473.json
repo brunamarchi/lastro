@@ -1,0 +1,149 @@
+{
+  "id": "aa9847df-021b-4b68-8936-dbb28a35a473",
+  "fullName": "MARCOS DORVAL SCHMITZ",
+  "ballotName": "MARCOS DORVAL",
+  "ballotNumber": "161",
+  "office": {
+    "name": "SENADOR",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSTU",
+    "name": "PARTIDO SOCIALISTA  DOS TRABALHADORES UNIFICADO",
+    "number": "16"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "06/10/1973",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "ANITÁPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "SERVIDOR PÚBLICO FEDERAL",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RF LP TESOURO SELIC",
+      "valueBrl": "92252,59"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RF REF DI PLUS",
+      "valueBrl": "5001,97"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOTE URBANO NO BAIRRO SUL DO RIO EM SANTO AMARO DA IMPERATRIZ/SC",
+      "valueBrl": "270000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "99 COTAS DA MDS - MANUTENÇÃO DE AR CONDICIONADO CLIMATIZAÇÃO E REFRIGERAÇÃO LTDA",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RF LP HIGH",
+      "valueBrl": "82991,88"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO CHEVROLET MONTANA 2019",
+      "valueBrl": "51756,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "02 APARTAMENTOS NO BAIRRO PRAIA COMPRIDA EM SÃO JOSÉ/SC",
+      "valueBrl": "340000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RF LP TESOURO SELIC",
+      "valueBrl": "136383,84"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 998386.28,
+  "photoPath": "photos/aa9847df-021b-4b68-8936-dbb28a35a473.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 8150.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 8000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 150.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "66a37b91e397e910123398a77bde083f6f5bbec1aa709223d59359c6f4181ce1",
+        "type": "PJ",
+        "name": "PARTIDO SOCIALISTA DOS TRABALHADORES UNIFICADO PSTU",
+        "isCandidateOrParty": true,
+        "totalBrl": 8000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "60ea1e4713e539509edd03c8e1d34d4a51740e9780f45c13df54437216c7f77a",
+        "type": "PF",
+        "name": "MARCOS DORVAL SCHMITZ",
+        "isCandidateOrParty": true,
+        "totalBrl": 150.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

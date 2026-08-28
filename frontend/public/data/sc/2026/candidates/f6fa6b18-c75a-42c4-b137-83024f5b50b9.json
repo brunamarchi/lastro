@@ -1,0 +1,278 @@
+{
+  "id": "f6fa6b18-c75a-42c4-b137-83024f5b50b9",
+  "fullName": "DANIELA CRISTINA REINEHR",
+  "ballotName": "DANIELA REINEHR",
+  "ballotNumber": "2210",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "04/04/1977",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "MARAVILHA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DEPUTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO ADQUIRIDO EM JANEIRO DE 2023, COM FINANCIAMENTO JUNTO A CAIXA ECONOMICA FEDERAL E POUPANCA PESSOAL.",
+      "valueBrl": "950000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "INFORMADO POR CNPJ [CNPJ removido]. O VALOR INFORMADO E DA CONTA PARLAMENTAR, PARA MANUTENCAO DO GABINETE NA CAMARA DE DEPUTADOS. NAO SE TRATA DE BENS E DIREITOS PARTICULARES.",
+      "valueBrl": "968,52"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "FINANCIAMENTO NO VALOR SE R$ 369.000,00 PARA AQUISICAO DE IMOVEL URBANO A SER PAGO EM 415 MESES COM PARCELAS MENSAIS.",
+      "valueBrl": "44769,88"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 995738.4,
+  "photoPath": "photos/f6fa6b18-c75a-42c4-b137-83024f5b50b9.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 1517500.0,
+    "totalExpenseBrl": 68832.17,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 1500000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 17500.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 48523.35
+      },
+      {
+        "origem": "Publicidade por adesivos",
+        "totalBrl": 15308.82
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 5000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL (PL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 1500000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "d6d37c54a9c473e00861957e9f2507fe35934ace9426207fe87353d80e6d487c",
+        "type": "PF",
+        "name": "DANIELA CRISTINA REINEHR",
+        "isCandidateOrParty": true,
+        "totalBrl": 17500.0,
+        "transactionCount": 2
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "78aca85feb879d9f41c419939509c23b47c26b5e43324363474caa3d94519d21",
+        "type": "PJ",
+        "name": "GL EDITORA GRAFICA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 37654.17,
+        "transactionCount": 18
+      },
+      {
+        "supplierId": "4a40d0b096881b9a02a43e69e65371a1bff6e17d362405569bb66b271c82aeda",
+        "type": "PJ",
+        "name": "ARCUS INDUSTRIA GRAFICA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 11500.0,
+        "transactionCount": 3
+      },
+      {
+        "supplierId": "e1da803103192af9cef2a63cb8d2d7501891580e5b6211268fde2a6150a43de5",
+        "type": "PJ",
+        "name": "PHOENIX SUBLIMASTER LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 7475.0,
+        "transactionCount": 3
+      },
+      {
+        "supplierId": "6f0451a796512f1f2d0d948e88f8b72c94143d0807cdfaff1c1924aba20a9696",
+        "type": "PJ",
+        "name": "TIPOTIL - INDUSTRIA GRAFICA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 5178.0,
+        "transactionCount": 2
+      },
+      {
+        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "type": "PJ",
+        "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "d837744e74ab65a43f35ebb3e719af5489a820ea13b63f5f52922cbfbc39e66c",
+        "type": "PJ",
+        "name": "DJENIFER PATRICIA SIEBERT RIBEIRO 05932854928",
+        "isCandidateOrParty": true,
+        "totalBrl": 2025.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 31
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL"
+        },
+        "ballotNumber": "2210",
+        "electionResult": {
+          "tse_code": "3",
+          "description": "ELEITO POR MÉDIA",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643662",
+        "type": "REC",
+        "year": 2026,
+        "number": 18,
+        "summary": "Recurso contra a apreciação conclusiva do Projeto de Lei nº 5.094, de 2019",
+        "presentedAt": "2026-08-13T12:43",
+        "propositionId": "2643662"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641752",
+        "type": "RIC",
+        "year": 2026,
+        "number": 2268,
+        "summary": "Requer informações ao Senhor Ministro de Estado dos Transportes acerca das condições atuais da Ferrovia Tronco Sul e das providências relacionadas à devolução da infraestrutura ao Poder Concedente ao término da concessão.",
+        "presentedAt": "2026-07-31T10:15",
+        "propositionId": "2641752"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641538",
+        "type": "REQ",
+        "year": 2026,
+        "number": 3959,
+        "summary": "Requer a realização de Sessão Solene, no Plenário Ulysses Guimarães, em homenagem aos 70 (setenta) anos da Fundação Bradesco, por sua trajetória de relevantes contribuições à educação e ao desenvolvimento social brasileiro.",
+        "presentedAt": "2026-07-22T16:48",
+        "propositionId": "2641538"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639372",
+        "type": "REQ",
+        "year": 2026,
+        "number": 29,
+        "summary": "Requer o envio de Indicação ao Ministério do Turismo para apoio à estruturação e ao reconhecimento da Rota Turística de Arabutã, no Estado de Santa Catarina.",
+        "presentedAt": "2026-07-14T12:50",
+        "propositionId": "2639372"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639370",
+        "type": "REQ",
+        "year": 2026,
+        "number": 28,
+        "summary": "Requer o envio de indicação ao Ministério do Turismo para inclusão da Kerb Fest, realizada no Município de Arabutã, Estado de Santa Catarina, no Calendário Nacional de Eventos Turísticos.",
+        "presentedAt": "2026-07-14T12:21",
+        "propositionId": "2639370"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638855",
+        "type": "REQ",
+        "year": 2026,
+        "number": 37,
+        "summary": "Moção de Aplauso e Louvor à arquiteta e urbanista Barbara Cereja, em reconhecimento à sua relevante atuação na promoção da acessibilidade, do desenho universal e da inclusão das pessoas com deficiência no planejamento e na ocupação dos espaços urbanos.",
+        "presentedAt": "2026-07-09T16:15",
+        "propositionId": "2638855"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2637964",
+        "type": "RPD",
+        "year": 0,
+        "number": 14,
+        "summary": "Requerimento de Retirada de Matéria da Pauta - PL 1659/2024",
+        "presentedAt": "2026-07-08T09:47",
+        "propositionId": "2637964"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2637400",
+        "type": "PL",
+        "year": 2026,
+        "number": 3490,
+        "summary": "Altera o art. 26-A da Lei nº 14.113, de 25 de dezembro de 2020, inserido pela Lei nº 14.276, de 27 de dezembro de 2021, e o caput do art. 1º da Lei nº 13.935, de 11 de dezembro de 2019, para incluir o terapeuta ocupacional entre os profissionais passíveis de remuneração com recursos do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação – FUNDEB e nas equipes multiprofissionais das redes públicas de educação básica.",
+        "presentedAt": "2026-07-06T16:46",
+        "propositionId": "2637400"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2637146",
+        "type": "PL",
+        "year": 2026,
+        "number": 3478,
+        "summary": "Confere ao Município de Arabutã, no Estado de Santa Catarina, o título de Capital Nacional do Bonsai.",
+        "presentedAt": "2026-07-06T11:05",
+        "propositionId": "2637146"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636618",
+        "type": "REQ",
+        "year": 2026,
+        "number": 32,
+        "summary": "Requer a realização de audiência pública para debater a importância estratégica das ferrovias para a integração nacional, o desenvolvimento regional, a reativação de malhas, a ampliação de investimentos e o aprimoramento da infraestrutura logística brasileira.",
+        "presentedAt": "2026-07-02T09:34",
+        "propositionId": "2636618"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "not_found",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

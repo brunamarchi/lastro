@@ -1,0 +1,122 @@
+{
+  "id": "1be2f4b7-4f03-4b03-b73b-ed9b86c5e320",
+  "fullName": "ATANIR ANTUNES",
+  "ballotName": "SUBTENENTE ANTUNES DO TRÂNSITO",
+  "ballotNumber": "20500",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "20/10/1967",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "MONTE CASTELO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "POLICIAL MILITAR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VW FUSCA 1980",
+      "valueBrl": "6000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "FIAT MOBI LIKE",
+      "valueBrl": "59000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO EM CONTA CORRENTE BANCO DO BRASIL",
+      "valueBrl": "16944,22"
+    },
+    {
+      "type": "Apartamento",
+      "description": "Apartamento",
+      "valueBrl": "600000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO EM CONTA CORRENTE CAIXA ECONÔMICA FEDERAL",
+      "valueBrl": "15538,85"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 697483.07,
+  "photoPath": "photos/1be2f4b7-4f03-4b03-b73b-ed9b86c5e320.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 2000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 2000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "4d08e2954cd006d36d395acfcb678ef1d0b9426cb364a454db7e09bb35c795ef",
+        "type": "PF",
+        "name": "ATANIR ANTUNES",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

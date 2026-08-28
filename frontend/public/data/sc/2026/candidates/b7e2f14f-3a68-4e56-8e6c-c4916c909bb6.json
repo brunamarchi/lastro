@@ -1,0 +1,436 @@
+{
+  "id": "b7e2f14f-3a68-4e56-8e6c-c4916c909bb6",
+  "fullName": "ANA PAULA DE SOUZA LIMA",
+  "ballotName": "ANA PAULA LIMA",
+  "ballotNumber": "1313",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "19/04/1964",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "CURITIBA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DEPUTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "1,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "50% DE TERRENO",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÕES",
+      "valueBrl": "163428,56"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "87519,24"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "CRÉDITOS DE CONTRATOS IMOBILIÁRIOS",
+      "valueBrl": "1550000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "50% DE APARTAMENTO",
+      "valueBrl": "350000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO",
+      "valueBrl": "100000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS DO CAPITAL SOCIAL",
+      "valueBrl": "710500,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA POUPANÇA",
+      "valueBrl": "62069,38"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 3173518.18,
+  "photoPath": "photos/b7e2f14f-3a68-4e56-8e6c-c4916c909bb6.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 2375010.0,
+    "totalExpenseBrl": 19185.72,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 2340000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 35010.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 10000.0
+      },
+      {
+        "origem": "Locação/cessão de bens imóveis",
+        "totalBrl": 9000.0
+      },
+      {
+        "origem": "Doações financeiras a outros candidatos/partidos",
+        "totalBrl": 100.0
+      },
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 85.72
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "68cd1a536890dbda4d08d4ab73b35792118bf54ac67e750be1e588c17dedb4c8",
+        "type": "PJ",
+        "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 2340000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "44190d286c3cbcd7b34ae2da6aac757ad8cf2c73aa4d4fe12e6172cceea17f92",
+        "type": "PF",
+        "name": "OSNI VICENTE DE SOUZA JUNIOR",
+        "isCandidateOrParty": true,
+        "totalBrl": 16000.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "745ffe5093466d0aba39bd50709639f6e4b5dc666b67eb499c940148a0584e0c",
+        "type": "PF",
+        "name": "ANA PAULA DE SOUZA LIMA",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "270ae14f14457077e65a31a20b9206cda64de93d068043a2c233447aacb1e373",
+        "type": "PF",
+        "name": "JORGE JOSE CHAVES",
+        "isCandidateOrParty": true,
+        "totalBrl": 4800.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 4210.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "type": "PJ",
+        "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "f4ee7f6bf40ef72a3ba2a673b94e2d9850d1324c9798b131e8a40941cb7cf202",
+        "type": "PJ",
+        "name": "ADMINISTRADORA DE BENS SCHWANKE LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 9000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "ac02195a821bf3d61f80c406ca429233ed932a3193518ed7b93a48fdab365ef0",
+        "type": "PJ",
+        "name": "ELEICAO 2026 MARISA ZANONI FERNANDES DEPUTADO ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 100.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 85.72,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "a95c636bf79a435c4b04ab4c58ee0edbb2262d07e2803bb7570b152dd2001763",
+        "type": "PF",
+        "name": "ARTUR ANTUNES PEREIRA",
+        "amountBrl": 1000.0,
+        "date": "11/06/2026"
+      },
+      {
+        "donorId": "e343f358d36f1f231f7895f31cf5ace0da7d1a6c08eb3dd19f99839771d6f3ac",
+        "type": "PF",
+        "name": "CASSIO UBIRAJARA PEREIRA",
+        "amountBrl": 10.0,
+        "date": "11/06/2026"
+      },
+      {
+        "donorId": "44190d286c3cbcd7b34ae2da6aac757ad8cf2c73aa4d4fe12e6172cceea17f92",
+        "type": "PF",
+        "name": "OSNI VICENTE DE SOUZA JUNIOR",
+        "amountBrl": 1000.0,
+        "date": "12/06/2026"
+      },
+      {
+        "donorId": "db1e026cb6793874acd671351bc0cf2935c58667eb3c81d2e4162361144e17af",
+        "type": "PF",
+        "name": "CEDENIR ALBERTO SIMON",
+        "amountBrl": 100.0,
+        "date": "12/06/2026"
+      },
+      {
+        "donorId": "b2afd5dce0e553a825dd336083d7e0b741d856ee9bf760eb232c89bacbbd4faf",
+        "type": "PF",
+        "name": "MARCONDES FRONTORIO",
+        "amountBrl": 100.0,
+        "date": "13/06/2026"
+      },
+      {
+        "donorId": "9da7c6c674b7b8e5954a2eb61031ff1e8f517502123a8761ffd4558322cb7a3a",
+        "type": "PF",
+        "name": "ISRAEL ALFREDO DE ANHAYA",
+        "amountBrl": 10.0,
+        "date": "17/07/2026"
+      },
+      {
+        "donorId": "97d8c54b56a22177fe64db1888bda04956a50e14458420944da8b1afd2c0ad7b",
+        "type": "PF",
+        "name": "LUCIMARA ROSANA CARDOZO",
+        "amountBrl": 50.0,
+        "date": "11/06/2026"
+      },
+      {
+        "donorId": "a719d5c01311a93add7a0462a83341ecc26f77ac8f7e7c2e7976b4cd900d224f",
+        "type": "PF",
+        "name": "ROBERTA CAMPOS DA CRUZ GOMES",
+        "amountBrl": 20.0,
+        "date": "11/06/2026"
+      },
+      {
+        "donorId": "fba67ba1e0989aa2920b52fd861423ec04c8b0a515dc54783a15424fe10ab45b",
+        "type": "PF",
+        "name": "LARISSA ROGOWSKI RIBEIRO DE JESUS",
+        "amountBrl": 50.0,
+        "date": "11/06/2026"
+      },
+      {
+        "donorId": "29b65d9469cd58619cbcdbfb946bd0c60e80c66f2c4b134ee37278477317a511",
+        "type": "PF",
+        "name": "RAFAEL SIDNEI CUNHA",
+        "amountBrl": 20.0,
+        "date": "11/06/2026"
+      },
+      {
+        "donorId": "8cd4a2f250240fa47f56b944aa5816f07fb2846fdd9af8eb88c0f07a4851cbb1",
+        "type": "PF",
+        "name": "MARIA HELENA GUEDES PIMENTEL",
+        "amountBrl": 1000.0,
+        "date": "29/07/2026"
+      },
+      {
+        "donorId": "1a162aa6a49705f8d6d4335ca13dab40ac1d287983a9f15ec6a4d67b51b89880",
+        "type": "PF",
+        "name": "JULIO RESNIZEK PARADA DOS SANTOS",
+        "amountBrl": 100.0,
+        "date": "12/06/2026"
+      },
+      {
+        "donorId": "42cc5182e324e390b88e41fb49135131c55b126b5f9cb677fdf1783ab307174b",
+        "type": "PF",
+        "name": "ANDERSON ANTENOR VIEIRA",
+        "amountBrl": 100.0,
+        "date": "17/07/2026"
+      },
+      {
+        "donorId": "c395696ef779d1ca93bec8639f61722509eaea8d37e964ea24c8725af33c47d2",
+        "type": "PF",
+        "name": "LUIZ CLAUDIO HEINE DOMINGUES",
+        "amountBrl": 100.0,
+        "date": "24/07/2026"
+      },
+      {
+        "donorId": "800212bb4e0d7a63aca103a7e2711ec68ec859c46ff7a811dfa24096c3ec0a99",
+        "type": "PF",
+        "name": "EMIDIO CAPISTRANO DE OLIVEIRA",
+        "amountBrl": 50.0,
+        "date": "17/07/2026"
+      },
+      {
+        "donorId": "50c54569b3ca1937d737af4b7f761a00a13ed23ee928563ad17991e44d6e8c59",
+        "type": "PF",
+        "name": "ADRIANA REMIAO LUZARDO",
+        "amountBrl": 500.0,
+        "date": "17/07/2026"
+      }
+    ],
+    "recordCount": 26
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PT",
+          "name": "PARTIDO DOS TRABALHADORES"
+        },
+        "ballotNumber": "1313",
+        "electionResult": {
+          "tse_code": "2",
+          "description": "ELEITO POR QP",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644734",
+        "type": "REQ",
+        "year": 2026,
+        "number": 4125,
+        "summary": "Requer a criação da Frente Parlamentar Mista pela Integração Continental e Desenvolvimento Sul-Americano",
+        "presentedAt": "2026-08-27T15:19",
+        "propositionId": "2644734"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644209",
+        "type": "SBR",
+        "year": 0,
+        "number": 1,
+        "summary": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para estabelecer a necessidade de autorização judicial para a atuação de crianças e adolescentes como influenciadores digitais mirins, bem como para dispor sobre a proteção de crianças e adolescentes na produção e divulgação de conteúdo em aplicações de internet.",
+        "presentedAt": "2026-08-19T15:32",
+        "propositionId": "2644209"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644207",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer da Relatora, Dep. Ana Paula Lima (PT-SC), pela aprovação do PL 785/25 e do substitutivo da Comissão de Comunicação, com subemenda.",
+        "presentedAt": "2026-08-19T14:26",
+        "propositionId": "2644207"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644051",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer da Relatora, Dep. Ana Paula Lima (PT-SC), pela constitucionalidade, juridicidade e técnica legislativa.",
+        "presentedAt": "2026-08-19T12:08",
+        "propositionId": "2644051"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643821",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer da Relatora, Dep. Ana Paula Lima (PT-SC), pela constitucionalidade, juridicidade e técnica legislativa.",
+        "presentedAt": "2026-08-14T13:23",
+        "propositionId": "2643821"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643776",
+        "type": "PL",
+        "year": 2026,
+        "number": 5076,
+        "summary": "Institui a Lei de Proteção da Soberania Econômica Nacional contra a Aplicação Extraterritorial de Medidas Estrangeiras, dispõe sobre a proteção das pessoas submetidas à jurisdição brasileira contra medidas coercitivas unilaterais incompatíveis com o ordenamento jurídico nacional, e dá outras providências.",
+        "presentedAt": "2026-08-14T10:28",
+        "propositionId": "2643776"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643741",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer da Relatora, Dep. Ana Paula Lima (PT-SC), pela constitucionalidade, juridicidade e técnica legislativa.",
+        "presentedAt": "2026-08-13T15:48",
+        "propositionId": "2643741"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643283",
+        "type": "PL",
+        "year": 2026,
+        "number": 5042,
+        "summary": "Determina que as despesas de capital e parcela das despesas custeadas com receitas próprias de autarquias federais não sejam alcançadas pelo mecanismo de limitação de empenho e movimentação financeira previsto na LRF, e não sejam incluídas na base de cálculo e nos limites estabelecidos no Novo Arcabouço Fiscal para as despesas primárias do Governo Federal.",
+        "presentedAt": "2026-08-12T17:56",
+        "propositionId": "2643283"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642802",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer da Relatora, Dep. Ana Paula Lima (PT-SC), pela constitucionalidade, juridicidade e técnica legislativa.",
+        "presentedAt": "2026-08-11T20:38",
+        "propositionId": "2642802"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642800",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer da Relatora, Dep. Ana Paula Lima (PT-SC), pela constitucionalidade, juridicidade e técnica legislativa.",
+        "presentedAt": "2026-08-11T20:38",
+        "propositionId": "2642800"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "not_found",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

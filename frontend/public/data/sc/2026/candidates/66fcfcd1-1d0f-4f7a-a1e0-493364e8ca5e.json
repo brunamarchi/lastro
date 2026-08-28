@@ -1,0 +1,153 @@
+{
+  "id": "66fcfcd1-1d0f-4f7a-a1e0-493364e8ca5e",
+  "fullName": "TIAGO BOLAN FRIGO",
+  "ballotName": "FRIGO",
+  "ballotNumber": "22100",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "05/12/1980",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ENGENHEIRO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "JEEP COMPASS ANO 2021",
+      "valueBrl": "136600,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "VALOR PAGO EM FINANCIAMENTO CEF",
+      "valueBrl": "308510,34"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA BANCO DO BRASIL",
+      "valueBrl": "4866,27"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE BANCO DO BRASIL",
+      "valueBrl": "35000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE CEF",
+      "valueBrl": "15677,13"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 500653.74,
+  "photoPath": "photos/66fcfcd1-1d0f-4f7a-a1e0-493364e8ca5e.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 7000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 7000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "c0b59c00bca4a80caa3371fdaa706f2a5beb632b52109b9b990ddb11161b1559",
+        "type": "PF",
+        "name": "TIAGO BOLAN FRIGO",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "aac975dfa8b108dd4017fe631ea90ed83783641ce0a696c9d60d6464212fe882",
+        "type": "PF",
+        "name": "JOSE CARLOS DE ALMEIDA CAMARGO FILHO",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "3a3c16616adcb71756a9d3d7978711065137552977c08330d9020f81611dc075",
+        "type": "PF",
+        "name": "ALECINDRO STEINKE CASTILHO",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 4
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL"
+        },
+        "ballotNumber": "22100",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

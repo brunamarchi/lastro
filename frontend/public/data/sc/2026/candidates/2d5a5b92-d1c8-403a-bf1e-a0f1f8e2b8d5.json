@@ -1,0 +1,226 @@
+{
+  "id": "2d5a5b92-d1c8-403a-bf1e-a0f1f8e2b8d5",
+  "fullName": "AFRANIO TADEU BOPPRE",
+  "ballotName": "AFRÂNIO BOPPRÉ",
+  "ballotNumber": "500",
+  "office": {
+    "name": "SENADOR",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSOL",
+    "name": "PARTIDO SOCIALISMO E LIBERDADE",
+    "number": "50"
+  },
+  "federation": {
+    "acronym": "PSOL/REDE",
+    "name": "FEDERAÇÃO PSOL REDE"
+  },
+  "coalition": {
+    "name": "CORAGEM PARA MUDAR"
+  },
+  "uf": "SC",
+  "birthDate": "30/10/1960",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "TERRENO EM FLORIANÓPOLIS",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "PREVIDÊNCIA PRIVADA ITAÚ",
+      "valueBrl": "238259,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CBD ITAÚ",
+      "valueBrl": "37780,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "FIAT PALIO WEEKEND 2012",
+      "valueBrl": "37000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM FLORIANÓPOLIS",
+      "valueBrl": "700000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM FLORIANÓPOLIS",
+      "valueBrl": "190000,00"
+    },
+    {
+      "type": "Fundos: Ações, Mútuos de Privatização, Invest. Empresas Emergentes, Invest.Participação e Invest. Índice Mercado",
+      "description": "FUNDOS DE INVESTIMENTO ITAÚ",
+      "valueBrl": "163000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1516039.0,
+  "photoPath": "photos/2d5a5b92-d1c8-403a-bf1e-a0f1f8e2b8d5.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 380649.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 377176.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 3473.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "c358abce50f3b25b07659bf1c229b55f1a1e970d55ec466b0c102fadefd013f2",
+        "type": "PJ",
+        "name": "PARTIDO SOCIALISMO E LIBERDADE (P-SOL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 377176.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "9d13650847f61dc2cf21938a0bbc403e5bf2b1676eddaff73ecf312d762822fa",
+        "type": "PF",
+        "name": "CORALIA TERESINHA PIACENTINI",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "382e2fcd60b6a754ae3222ad607ab39c4d519c2ec2f6c71f856259ae19b873e9",
+        "type": "PF",
+        "name": "AFRANIO TADEU BOPPRE",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "f237104d3624e20709288c08e7b91ae70ed93eff4bf2ed1120315913dd9fee7c",
+        "type": "PF",
+        "name": "ENIO SILVA DA COSTA FILHO",
+        "isCandidateOrParty": true,
+        "totalBrl": 104.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "f4d32415e0af8e57de2625850dd206981bac7ae62946607fb5d67b02083ecede",
+        "type": "PF",
+        "name": "LEANDRO PEREIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 80.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "0eeb0e0d3ad73dc8d62a0263b74cea55face32ed05e5496af9e38445d40cf68c",
+        "type": "PF",
+        "name": "EDUARDO BREVIGLIERI",
+        "isCandidateOrParty": true,
+        "totalBrl": 58.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "a9795258c4806115bde67e3ec3372a867b26f2228864ea2ed245339bdad58607",
+        "type": "PF",
+        "name": "ROBERTO TONERA",
+        "isCandidateOrParty": true,
+        "totalBrl": 57.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "8ad7d1236369cc31162ca442dc9fedeef7b3c1cc0a58cc19218d72c169d22654",
+        "type": "PF",
+        "name": "DINEUSA PATRICIA MACHADO",
+        "isCandidateOrParty": true,
+        "totalBrl": 51.0,
+        "transactionCount": 3
+      },
+      {
+        "donorId": "7949019df0b64513ef7851ccac6febc9ec9d13fb92bfeab664f3cdb2911bcecc",
+        "type": "PF",
+        "name": "CLAUDIA CRISTINA FRANCISCO",
+        "isCandidateOrParty": true,
+        "totalBrl": 50.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "21d953c06f455c66e19d4a56be31b51a1009f66f04bf1c09e2d365d704c44b5e",
+        "type": "PF",
+        "name": "EDINA DA ROSA ANTUNES",
+        "isCandidateOrParty": true,
+        "totalBrl": 35.0,
+        "transactionCount": 2
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 105
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "SENADOR",
+        "party": {
+          "acronym": "PSOL",
+          "name": "PARTIDO SOCIALISMO E LIBERDADE"
+        },
+        "ballotNumber": "500",
+        "electionResult": {
+          "tse_code": "4",
+          "description": "NÃO ELEITO",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

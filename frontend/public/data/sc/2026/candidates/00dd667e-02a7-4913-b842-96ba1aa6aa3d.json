@@ -1,0 +1,76 @@
+{
+  "id": "00dd667e-02a7-4913-b842-96ba1aa6aa3d",
+  "fullName": "LILIANE FREITAS LOVATO TISSEI",
+  "ballotName": "LILIANE DA FRADA",
+  "ballotNumber": "2007",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "05/04/1972",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "CAMPO MOURÃO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA LOCALIZADA EM JOINVILLE/SC",
+      "valueBrl": "360000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMÓVEL CHEVROLET/TRACKER 2024/2025",
+      "valueBrl": "199067,60"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO CONTA CORRENTE",
+      "valueBrl": "9339,27"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 568406.87,
+  "photoPath": "photos/00dd667e-02a7-4913-b842-96ba1aa6aa3d.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

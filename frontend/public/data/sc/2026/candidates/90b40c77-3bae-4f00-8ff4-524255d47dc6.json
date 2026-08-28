@@ -1,0 +1,107 @@
+{
+  "id": "90b40c77-3bae-4f00-8ff4-524255d47dc6",
+  "fullName": "CIRO ANDRÉ QUINTINO",
+  "ballotName": "CIRO",
+  "ballotNumber": "1567",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "11/01/1973",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "GASPAR"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "125000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "20000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 145000.0,
+  "photoPath": "photos/90b40c77-3bae-4f00-8ff4-524255d47dc6.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 3000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 3000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "6021245d3cd1e411f25914f74e63c1540795908b49ecf4c21764e591cf2d0829",
+        "type": "PF",
+        "name": "CLAUDIONEI DE OLIVEIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 2
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

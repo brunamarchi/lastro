@@ -1,0 +1,213 @@
+{
+  "id": "07f6edd4-f9cd-4b0c-8aaf-f22ee6288bdb",
+  "fullName": "EUNICE ANTUNES",
+  "ballotName": "KEREXU",
+  "ballotNumber": "1388",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "14/07/1979",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CHAPECÓ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO MÉDIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [],
+  "totalDeclaredAssetsBrl": 0.0,
+  "photoPath": "photos/07f6edd4-f9cd-4b0c-8aaf-f22ee6288bdb.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 2440.0,
+    "totalExpenseBrl": 93.79,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 2440.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 93.79
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 2440.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 93.79,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "c1730df47f03a51065d7a446d0a360f58ba562e46ab2d9fe0dc5cdec05373eb8",
+        "type": "PF",
+        "name": "JESSICA CASTRO ANTUNES",
+        "amountBrl": 50.0,
+        "date": "01/07/2026"
+      },
+      {
+        "donorId": "906397f3d8fe914d474c1c60ac801d518b9ec3a70cec3033bc73f5e8bda3d0f0",
+        "type": "PF",
+        "name": "THOMAS ANTONIO RODRIGUES DE SOUSA",
+        "amountBrl": 20.0,
+        "date": "01/07/2026"
+      },
+      {
+        "donorId": "3d5ae7199c7475b37bd04fdbc2d1136cdabbec81895300bc03dd08cc3ecf8bd4",
+        "type": "PF",
+        "name": "FLORA NEVES",
+        "amountBrl": 100.0,
+        "date": "01/07/2026"
+      },
+      {
+        "donorId": "3eeb5f2154c075983e5ab301694eb513fca11d0ea765389fcfef3a6f06f6c439",
+        "type": "PF",
+        "name": "CARMEN BEATRIZ HEISECKE DE ALMEIDA",
+        "amountBrl": 30.0,
+        "date": "02/07/2026"
+      },
+      {
+        "donorId": "a5b5c5bb738d17b4b1589a1818011d46656452a2d369cb5fed2be30771ee5b76",
+        "type": "PF",
+        "name": "NATHALIA BASSOLI MINARI",
+        "amountBrl": 50.0,
+        "date": "02/07/2026"
+      },
+      {
+        "donorId": "7ff7bc018f7e54c6a9018237b7ab30fd434d03158bccb54dc3afbbd16315939d",
+        "type": "PF",
+        "name": "ANA PAULA MACIEL SOUKEF MENDES",
+        "amountBrl": 200.0,
+        "date": "02/07/2026"
+      },
+      {
+        "donorId": "f424947f7bb146dc4d6f4b63771c57ab7addccf9b157553ff01f76d81abb956f",
+        "type": "PF",
+        "name": "LUIZ INACIO WAGNER",
+        "amountBrl": 50.0,
+        "date": "02/07/2026"
+      },
+      {
+        "donorId": "7fca2e8569b57b1706bd43d6639dc9be3012ced56bd27db1fcff5e7bdc9898fd",
+        "type": "PF",
+        "name": "GABRIELA OPPITZ",
+        "amountBrl": 100.0,
+        "date": "03/07/2026"
+      },
+      {
+        "donorId": "3d08dc67fbc6c10549d6139e5cdbc41e7aa94400b2cf3bbcffacd9d736aabb62",
+        "type": "PF",
+        "name": "ROSEMARI BRUN",
+        "amountBrl": 200.0,
+        "date": "13/07/2026"
+      },
+      {
+        "donorId": "d4e0d11653f2cc36e888e5126794da2febf39e8e4afac6a6d3494cd4f0cbf571",
+        "type": "PF",
+        "name": "KARINA SIGNORI",
+        "amountBrl": 20.0,
+        "date": "20/07/2026"
+      },
+      {
+        "donorId": "41a63a79e617760589ba344fdcd0a68dc239d62ed21242f8887daba018544a5e",
+        "type": "PF",
+        "name": "DAVID SELHORST DA SILVA",
+        "amountBrl": 1000.0,
+        "date": "29/07/2026"
+      },
+      {
+        "donorId": "7ead5cb201de9253db5a935b60b25a114a3eb6ef1c6d07b198f94512ca788cf3",
+        "type": "PF",
+        "name": "GILBERTO JOSE SOARES",
+        "amountBrl": 500.0,
+        "date": "04/08/2026"
+      },
+      {
+        "donorId": "a5c4264684cb254a6531ade5a805e7845857c7731a80b0fbd3e2a34e115abcf1",
+        "type": "PF",
+        "name": "ANA CAROLINA DE OLIVEIRA DIONISIO",
+        "amountBrl": 50.0,
+        "date": "01/07/2026"
+      },
+      {
+        "donorId": "c014d5dbc71919095e479d8e7eb787db79d74f99daa78d703abb124bc5cce51b",
+        "type": "PF",
+        "name": "AURORA LIUZZI",
+        "amountBrl": 20.0,
+        "date": "01/07/2026"
+      }
+    ],
+    "recordCount": 16
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PSOL",
+          "name": "PARTIDO SOCIALISMO E LIBERDADE"
+        },
+        "ballotNumber": "5001",
+        "electionResult": {
+          "tse_code": "4",
+          "description": "NÃO ELEITO",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

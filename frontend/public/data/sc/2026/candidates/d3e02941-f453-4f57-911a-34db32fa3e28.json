@@ -1,0 +1,118 @@
+{
+  "id": "d3e02941-f453-4f57-911a-34db32fa3e28",
+  "fullName": "ANDRESSA DE OLIVEIRA",
+  "ballotName": "ANDRESSA DE OLIVEIRA",
+  "ballotNumber": "1422",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MISSÃO",
+    "name": "PARTIDO MISSÃO",
+    "number": "14"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "29/07/1993",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FRAIBURGO"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "ALFAIATE E COSTUREIRO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [],
+  "totalDeclaredAssetsBrl": 0.0,
+  "photoPath": "photos/d3e02941-f453-4f57-911a-34db32fa3e28.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 110.0,
+    "totalExpenseBrl": 1.63,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 110.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 1.63
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 110.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1.63,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "75a91663d56a5ed52fba6b4e77f2c55e80ecf9656749e7febc51ba8981f8882f",
+        "type": "PF",
+        "name": "FERNANDA ROSENO DA SILVA",
+        "amountBrl": 50.0,
+        "date": "11/07/2026"
+      },
+      {
+        "donorId": "6602a43a9688cb3a862d94b1488e4d9fbd9534c533600e5dbfeb4c5485e82d80",
+        "type": "PF",
+        "name": "ROZILENE DOS SANTOS DE OLIVEIRA",
+        "amountBrl": 50.0,
+        "date": "11/07/2026"
+      },
+      {
+        "donorId": "a9c8b032b8a05f9cc9b6d778edc5c8a40123234abe1838a2830dc966a905c4f7",
+        "type": "PF",
+        "name": "CARINE APARECIDA DO PRADO ALVES DOS SANTOS",
+        "amountBrl": 10.0,
+        "date": "23/07/2026"
+      }
+    ],
+    "recordCount": 5
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

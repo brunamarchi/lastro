@@ -1,0 +1,198 @@
+{
+  "id": "bcb6dff8-9a51-4172-ad52-861a591508a7",
+  "fullName": "ITALMAR JOSE PETTERS NETO",
+  "ballotName": "NETO PETTERS DO NOVO",
+  "ballotNumber": "30456",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "17/08/1986",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "JOINVILLE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "CONTADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES (INCLUSIVE AS PROVENIENTES DE LINHA TELEFÔNICA)",
+      "valueBrl": "225985,21"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO DE RENDA FIXA (CDB, RDB E OUTROS)",
+      "valueBrl": "110091,08"
+    },
+    {
+      "type": "Fundo de Investimento Imobiliário",
+      "description": "FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+      "valueBrl": "89285,90"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "DEPÓSITO BANCÁRIO EM CONTA CORRENTE NO PAÍS",
+      "valueBrl": "21518,02"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO AUTOMOTOR TERRESTRE: CAMINHÃO, AUTOMÓVEL, MOTO, ETC.",
+      "valueBrl": "86420,39"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 533300.6,
+  "photoPath": "photos/bcb6dff8-9a51-4172-ad52-861a591508a7.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 72124.8,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 57124.8
+      },
+      {
+        "fonte": "FUNDO PARTIDARIO",
+        "totalBrl": 15000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "d122bf7b6a05d14fd602d90722924b7a291bad2e7e5e4341c059623e093a4cd9",
+        "type": "PJ",
+        "name": "ELEICAO 2026 ERICO VINICIUS PEREIRA DEPUTADO FEDERAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 15000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "ea1a140eec2eb6cf1d032d524b2b605ff780890cbda2700fde9197122e239156",
+        "type": "PF",
+        "name": "LUAN ROBERTO TAVARES",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "3b7bb25153a202e0e41457c7a669f7be5b4f565c612746b4079847aecd07e1e2",
+        "type": "PF",
+        "name": "GABRIELA FREITAG NEERMANN",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "9caf7c6ba8968be6c74175dc60e5f203c12f3d05e1ef8ea6de515d03c60936a5",
+        "type": "PF",
+        "name": "ITALMAR JOSE PETTERS NETO",
+        "isCandidateOrParty": true,
+        "totalBrl": 5030.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "c2801ece4bb5c2d6423fbe5e78d0229b58311437305f7c4b3fa48244e4a63b7b",
+        "type": "PF",
+        "name": "FILIPE AUGUSTO ZANICHELLI DE OLIVEIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "ea1963de4ae3546b8a7f77df8e88eaf814ae0b3959e8ad2560e59bd24da1b9da",
+        "type": "PF",
+        "name": "FABIO ROSA RODRIGUES",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "455cf696fe57778a4190bc517138fb3aa97d671e0828d86a6f3dc2a6184eea2c",
+        "type": "PF",
+        "name": "PAULO HENRIQUE AUADA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "e9abe376ae2fa04c3eb53ea3b855b50d31fad1f1fd2508fc28411d73e07c2812",
+        "type": "PF",
+        "name": "JAMES ADEMIR ALVES",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "afebe33bf9d7430614e3f9dc1ad20e37b484fb5627acfe3e250f34dc847898b5",
+        "type": "PF",
+        "name": "ANDERSON MEIER",
+        "isCandidateOrParty": true,
+        "totalBrl": 2500.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "ebd3f0c981b06a03ca1031260780f88e30c208a5c1c1b768dad2a4a07984da48",
+        "type": "PF",
+        "name": "ALESSANDRO MEIER",
+        "isCandidateOrParty": true,
+        "totalBrl": 2500.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 42
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

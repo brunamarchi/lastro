@@ -4,107 +4,7 @@
   "uf": "SC",
   "candidates": [
     {
-      "id": "1d01c57a-f929-4926-913f-2f05512a1830",
-      "fullName": "EDUPERCIO PRATTS",
-      "ballotName": "COMANDANTE EDUPERCIO PRATTS",
-      "ballotNumber": "144",
-      "officeSlug": "1o-suplente",
-      "officeName": "1º SUPLENTE",
-      "partyAcronym": "MISSÃO",
-      "uf": "SC"
-    },
-    {
-      "id": "24eafa63-8804-4c04-a1dd-28f43e445d51",
-      "fullName": "JOCEMIR ADENILSON DE SOUZA",
-      "ballotName": "JOCEMIR",
-      "ballotNumber": "160",
-      "officeSlug": "1o-suplente",
-      "officeName": "1º SUPLENTE",
-      "partyAcronym": "PSTU",
-      "uf": "SC"
-    },
-    {
-      "id": "8af3c5ac-1cda-4d11-9064-cb50eaf93393",
-      "fullName": "MARCOS BECKER",
-      "ballotName": "MARCOS BECKER",
-      "ballotNumber": "161",
-      "officeSlug": "1o-suplente",
-      "officeName": "1º SUPLENTE",
-      "partyAcronym": "PSTU",
-      "uf": "SC"
-    },
-    {
-      "id": "a88f70ec-4810-458f-9aea-a5b3c622cd5e",
-      "fullName": "DOMINGOS LUIZ PRESTES",
-      "ballotName": "DOMINGOS",
-      "ballotNumber": "290",
-      "officeSlug": "1o-suplente",
-      "officeName": "1º SUPLENTE",
-      "partyAcronym": "PCO",
-      "uf": "SC"
-    },
-    {
-      "id": "0abd67cf-5f6e-4a08-aafd-18a13831cc0c",
-      "fullName": "ELAINE CRISTINA HUBER",
-      "ballotName": "ELAINE BERGER",
-      "ballotNumber": "133",
-      "officeSlug": "1o-suplente",
-      "officeName": "1º SUPLENTE",
-      "partyAcronym": "PDT",
-      "uf": "SC"
-    },
-    {
-      "id": "1d12aa5a-aed4-4efb-b89f-a59539a1b7f6",
-      "fullName": "LUCI TERESINHA KOSWOSKI CHOINACKI",
-      "ballotName": "LUCI CHOINACKI",
-      "ballotNumber": "500",
-      "officeSlug": "1o-suplente",
-      "officeName": "1º SUPLENTE",
-      "partyAcronym": "PT",
-      "uf": "SC"
-    },
-    {
-      "id": "bc3c9814-56e9-4689-a779-1e55b0ecc68a",
-      "fullName": "ADRIANA ALVES DA SILVA",
-      "ballotName": "ADRIANA RIO",
-      "ballotNumber": "808",
-      "officeSlug": "1o-suplente",
-      "officeName": "1º SUPLENTE",
-      "partyAcronym": "UP",
-      "uf": "SC"
-    },
-    {
-      "id": "23bc0bb5-90b1-4e17-896e-ebe90e7a8018",
-      "fullName": "JAQUELINE ALMEIDA CAMARGO",
-      "ballotName": "JAQUELINE ALMEIDA CAMARGO",
-      "ballotNumber": "800",
-      "officeSlug": "1o-suplente",
-      "officeName": "1º SUPLENTE",
-      "partyAcronym": "UP",
-      "uf": "SC"
-    },
-    {
-      "id": "53a17beb-77ba-4204-afcc-c83e9e494f34",
-      "fullName": "GERALDO WETZEL NETO",
-      "ballotName": "GERALDO WETZEL NETO",
-      "ballotNumber": "221",
-      "officeSlug": "1o-suplente",
-      "officeName": "1º SUPLENTE",
-      "partyAcronym": "NOVO",
-      "uf": "SC"
-    },
-    {
-      "id": "65856b97-a61f-406b-b289-806f918ca08f",
-      "fullName": "RAFAEL CALEFFI",
-      "ballotName": "RAFAEL CALEFFI",
-      "ballotNumber": "222",
-      "officeSlug": "1o-suplente",
-      "officeName": "1º SUPLENTE",
-      "partyAcronym": "PL",
-      "uf": "SC"
-    },
-    {
-      "id": "3416e96b-7fb0-4713-9fad-a5dfaf232696",
+      "id": "ea2a83c9-73a2-4a41-9f2f-8eeca2d9095b",
       "fullName": "CLENILTON CARLOS PEREIRA",
       "ballotName": "CLENILTON",
       "ballotNumber": "155",
@@ -114,7 +14,97 @@
       "uf": "SC"
     },
     {
-      "id": "300de8e1-d0ba-43fc-8025-2392c0cb4fff",
+      "id": "8e450607-ebc6-4575-a8e3-39471480719c",
+      "fullName": "GERALDO WETZEL NETO",
+      "ballotName": "GERALDO WETZEL NETO",
+      "ballotNumber": "221",
+      "officeSlug": "1o-suplente",
+      "officeName": "1º SUPLENTE",
+      "partyAcronym": "NOVO",
+      "uf": "SC"
+    },
+    {
+      "id": "838ac98e-ed22-4127-bc3d-75c229d6c69f",
+      "fullName": "ADRIANA ALVES DA SILVA",
+      "ballotName": "ADRIANA RIO",
+      "ballotNumber": "808",
+      "officeSlug": "1o-suplente",
+      "officeName": "1º SUPLENTE",
+      "partyAcronym": "UP",
+      "uf": "SC"
+    },
+    {
+      "id": "1797f646-2884-4b40-a385-12ffb5151a37",
+      "fullName": "LUCI TERESINHA KOSWOSKI CHOINACKI",
+      "ballotName": "LUCI CHOINACKI",
+      "ballotNumber": "500",
+      "officeSlug": "1o-suplente",
+      "officeName": "1º SUPLENTE",
+      "partyAcronym": "PT",
+      "uf": "SC"
+    },
+    {
+      "id": "0f6a4f57-f761-4c3e-8c8a-08548064f913",
+      "fullName": "DOMINGOS LUIZ PRESTES",
+      "ballotName": "DOMINGOS",
+      "ballotNumber": "290",
+      "officeSlug": "1o-suplente",
+      "officeName": "1º SUPLENTE",
+      "partyAcronym": "PCO",
+      "uf": "SC"
+    },
+    {
+      "id": "aace7712-37d6-4ce2-b56d-f7897e0156d6",
+      "fullName": "RAFAEL CALEFFI",
+      "ballotName": "RAFAEL CALEFFI",
+      "ballotNumber": "222",
+      "officeSlug": "1o-suplente",
+      "officeName": "1º SUPLENTE",
+      "partyAcronym": "PL",
+      "uf": "SC"
+    },
+    {
+      "id": "c068d5ae-0e93-418b-a52b-842b1ad079e9",
+      "fullName": "JOCEMIR ADENILSON DE SOUZA",
+      "ballotName": "JOCEMIR",
+      "ballotNumber": "160",
+      "officeSlug": "1o-suplente",
+      "officeName": "1º SUPLENTE",
+      "partyAcronym": "PSTU",
+      "uf": "SC"
+    },
+    {
+      "id": "67c4e93a-5740-47e2-b30a-8adc3556f958",
+      "fullName": "MARCOS BECKER",
+      "ballotName": "MARCOS BECKER",
+      "ballotNumber": "161",
+      "officeSlug": "1o-suplente",
+      "officeName": "1º SUPLENTE",
+      "partyAcronym": "PSTU",
+      "uf": "SC"
+    },
+    {
+      "id": "7bb9e5ad-d663-4777-82df-ea339d5696eb",
+      "fullName": "EDUPERCIO PRATTS",
+      "ballotName": "COMANDANTE EDUPERCIO PRATTS",
+      "ballotNumber": "144",
+      "officeSlug": "1o-suplente",
+      "officeName": "1º SUPLENTE",
+      "partyAcronym": "MISSÃO",
+      "uf": "SC"
+    },
+    {
+      "id": "5cd52e68-7540-4d36-8610-dd2bd7b7136f",
+      "fullName": "JAQUELINE ALMEIDA CAMARGO",
+      "ballotName": "JAQUELINE ALMEIDA CAMARGO",
+      "ballotNumber": "800",
+      "officeSlug": "1o-suplente",
+      "officeName": "1º SUPLENTE",
+      "partyAcronym": "UP",
+      "uf": "SC"
+    },
+    {
+      "id": "c2482163-a046-4802-9bf5-c9c687de9de9",
       "fullName": "VOLNEI WEBER",
       "ballotName": "VOLNEI WEBER",
       "ballotNumber": "111",
@@ -124,13 +114,23 @@
       "uf": "SC"
     },
     {
-      "id": "16378149-4691-48e1-99ca-8799b5a86589",
+      "id": "d911166f-18e5-472d-9467-502c525e1844",
       "fullName": "CAMILA GUIMARÃES MOREIRA ZIMMER",
       "ballotName": "CAMILA ZIMMER",
       "ballotNumber": "250",
       "officeSlug": "1o-suplente",
       "officeName": "1º SUPLENTE",
       "partyAcronym": "SOLIDARIEDADE",
+      "uf": "SC"
+    },
+    {
+      "id": "3412f024-146d-43e8-a1bb-c9994c8d3a46",
+      "fullName": "ELAINE CRISTINA HUBER",
+      "ballotName": "ELAINE BERGER",
+      "ballotNumber": "133",
+      "officeSlug": "1o-suplente",
+      "officeName": "1º SUPLENTE",
+      "partyAcronym": "PDT",
       "uf": "SC"
     }
   ]

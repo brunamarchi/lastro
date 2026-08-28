@@ -1,0 +1,114 @@
+{
+  "id": "eb9f7320-58cd-4cf1-aff4-f76d62a438ab",
+  "fullName": "MARCIO JOSE GONCALVES",
+  "ballotName": "MARCIO DEDÉ",
+  "ballotNumber": "44444",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "UNIÃO",
+    "name": "UNIÃO BRASIL",
+    "number": "44"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "13/04/1978",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BALNEÁRIO CAMBORIÚ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [],
+  "totalDeclaredAssetsBrl": 0.0,
+  "photoPath": "photos/eb9f7320-58cd-4cf1-aff4-f76d62a438ab.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 1000.0,
+    "totalExpenseBrl": 130.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 1000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 130.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "98052e47a8f14c69b2122b1bc034f49c771d8d720986ab56c1be963c9a8a008d",
+        "type": "PF",
+        "name": "MARCIO JOSE GONCALVES",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 130.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "UNIÃO",
+          "name": "UNIÃO BRASIL"
+        },
+        "ballotNumber": "4411",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

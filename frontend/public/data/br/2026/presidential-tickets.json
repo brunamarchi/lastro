@@ -1,0 +1,3308 @@
+{
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+    "datasetHash": {
+      "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+      "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+      "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+    },
+    "uf": null,
+    "year": 2026
+  },
+  "tickets": [
+    {
+      "ballotNumber": "13",
+      "party": {
+        "acronym": "PT",
+        "name": "PARTIDO DOS TRABALHADORES",
+        "number": "13"
+      },
+      "federation": {
+        "acronym": "PT/PC do B/PV",
+        "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+      },
+      "coalition": {
+        "name": "BRASIL PRONTO PRA MAIS"
+      },
+      "president": {
+        "id": "e631a6eb-4d7e-41ae-afe8-a87835461e17",
+        "fullName": "LUIZ INÁCIO LULA DA SILVA",
+        "ballotName": "LULA",
+        "ballotNumber": "13",
+        "office": {
+          "name": "PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "PT",
+          "name": "PARTIDO DOS TRABALHADORES",
+          "number": "13"
+        },
+        "federation": {
+          "acronym": "PT/PC do B/PV",
+          "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+        },
+        "coalition": {
+          "name": "BRASIL PRONTO PRA MAIS"
+        },
+        "uf": null,
+        "birthDate": "06/10/1945",
+        "bornInMunicipality": {
+          "uf": "PE",
+          "municipality_name": "GARANHUNS"
+        },
+        "educationLevel": "ENSINO FUNDAMENTAL COMPLETO",
+        "occupation": "TORNEIRO MECÂNICO",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Terreno",
+            "description": "64,08% DE TERRENO LOCALIZADO NO DISTRITO DO RIACHO GRANDE, SÃO BERNARDO DO CAMPO",
+            "valueBrl": "265000,00"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "98% DO CAPITAL SOCIAL DA L.I.L.S PALESTRAS, EVENTOS E PUBLICAÇÕES",
+            "valueBrl": "49000,00"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "CREDITO DECORRENTE DO DISTRATO DATADO  EM 11/2015., COM SOLICITACAO DE RESGATE,  DA QUOTA PARTE DO TERMO DE ADESAO E COMPROMISSO DE PARTICIPACAO PARA  IMPLANTACAO E CONSTRUCAO ATRAVES DA BANCOOP",
+            "valueBrl": "179298,96"
+          },
+          {
+            "type": "Fundo de Curto Prazo",
+            "description": "FUNDO DI PLUS AGIL",
+            "valueBrl": "132834,20"
+          },
+          {
+            "type": "Caderneta de poupança",
+            "description": "CADERNETA DE POUPANÇA",
+            "valueBrl": "0,13"
+          },
+          {
+            "type": "Apartamento",
+            "description": "50% DO APARTAMENTO LOCALIZADO EM SÃO BERNARDO DO CAMPO",
+            "valueBrl": "94571,25"
+          },
+          {
+            "type": "VGBL - Vida Gerador de Benefício Livre",
+            "description": "BANCO BRADESCO",
+            "valueBrl": "1380000,00"
+          },
+          {
+            "type": "Terreno",
+            "description": "26,68% DE SÍTIO  NO DISTRITO DE RIACHO GRANDE, SÃO BERNARDO DO CAMPO",
+            "valueBrl": "130000,00"
+          },
+          {
+            "type": "Outras aplicações e Investimentos",
+            "description": "APLICAÇÃO FINANCEIRA - BANCO DO BRASIL",
+            "valueBrl": "485,39"
+          },
+          {
+            "type": "Fundo de Investimento Imobiliário",
+            "description": "TVRI11",
+            "valueBrl": "50000,00"
+          },
+          {
+            "type": "Caderneta de poupança",
+            "description": "SALDO EM CADERNETA DE POUPANÇA",
+            "valueBrl": "14,99"
+          },
+          {
+            "type": "Construção",
+            "description": "CASA EM CONSTRUÇÃO SÃO BERNARDO DO CAMPO",
+            "valueBrl": "246918,82"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "BRADESCO FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO RENDA FIXA SIMPLES",
+            "valueBrl": "6277,62"
+          },
+          {
+            "type": "Terreno",
+            "description": "SITUADO NO DISTRITO DE RIACHO GRANDE EM SÃO BERNARDO DO CAMPO",
+            "valueBrl": "2733,45"
+          },
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "MARCA CHEVROLET, ANO 2010/2011",
+            "valueBrl": "50000,00"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "BRADESCO",
+            "valueBrl": "56671,07"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "BB RF LP HIGH",
+            "valueBrl": "207917,40"
+          },
+          {
+            "type": "VGBL - Vida Gerador de Benefício Livre",
+            "description": "BRASILPREV SEGUROS",
+            "valueBrl": "1923927,36"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 4775650.64,
+        "photoPath": "photos/e631a6eb-4d7e-41ae-afe8-a87835461e17.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      },
+      "vicePresident": {
+        "id": "86efc0ae-d1ce-4a15-a210-e6ab91bc51fe",
+        "fullName": "GERALDO JOSE RODRIGUES ALCKMIN FILHO",
+        "ballotName": "GERALDO ALCKMIN",
+        "ballotNumber": "13",
+        "office": {
+          "name": "VICE-PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "PSB",
+          "name": "PARTIDO SOCIALISTA BRASILEIRO",
+          "number": "40"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "BRASIL PRONTO PRA MAIS"
+        },
+        "uf": null,
+        "birthDate": "07/11/1952",
+        "bornInMunicipality": {
+          "uf": "SP",
+          "municipality_name": "PINDAMONHANGABA"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "MÉDICO",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "BANCO DO BRASIL - LCA",
+            "valueBrl": "161000,00"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "SANTANDER CENTRUM DI",
+            "valueBrl": "218147,34"
+          },
+          {
+            "type": "Terreno",
+            "description": "TERRENO NO BAIRRO DE TETEQUERA EM PINDAMONHAGABA",
+            "valueBrl": "110959,51"
+          },
+          {
+            "type": "Casa",
+            "description": "CASA EM PINDAMONHAGABA",
+            "valueBrl": "52822,98"
+          },
+          {
+            "type": "Terreno",
+            "description": "TERRENO EM TETEQUERA EM PINDAMONHAGABA",
+            "valueBrl": "30091,04"
+          },
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "AUTOMÓVEL HYUNDAI",
+            "valueBrl": "41210,00"
+          },
+          {
+            "type": "Apartamento",
+            "description": "APARTAMENTO EM SÃO PAULO",
+            "valueBrl": "323806,02"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "SANTANDER",
+            "valueBrl": "28000,00"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "SANTANDER",
+            "valueBrl": "563513,95"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "SANTANDER CENTRUM DI",
+            "valueBrl": "490831,57"
+          },
+          {
+            "type": "Outras aplicações e Investimentos",
+            "description": "BRANCO DO BRASIL - DEB RAIZEN",
+            "valueBrl": "25951,42"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "SANTANDER INFRA CDI",
+            "valueBrl": "39999,99"
+          },
+          {
+            "type": "VGBL - Vida Gerador de Benefício Livre",
+            "description": "BRASILPREV",
+            "valueBrl": "189441,42"
+          },
+          {
+            "type": "Outras aplicações e Investimentos",
+            "description": "SANTANDER COE",
+            "valueBrl": "50000,00"
+          },
+          {
+            "type": "Outras aplicações e Investimentos",
+            "description": "BANCO DO BRASIL DEB ENEVA",
+            "valueBrl": "25870,11"
+          },
+          {
+            "type": "Fundos: Ações, Mútuos de Privatização, Invest. Empresas Emergentes, Invest.Participação e Invest. Índice Mercado",
+            "description": "BANCO DO BRASIL JP INCOME",
+            "valueBrl": "39791,95"
+          },
+          {
+            "type": "Outras aplicações e Investimentos",
+            "description": "BANCO DO BRASIL DEB CTEEP",
+            "valueBrl": "25670,70"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "BANCO SANTANDER",
+            "valueBrl": "1159,81"
+          },
+          {
+            "type": "VGBL - Vida Gerador de Benefício Livre",
+            "description": "SANTANDER",
+            "valueBrl": "812037,42"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "BANCO DO BRASIL DI PLUS AGIL",
+            "valueBrl": "7390,09"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "BANCO DO BRASIL",
+            "valueBrl": "33762,09"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "1/3 DE IMÓVEL RURAL EM RIBEIRÃO GRANDE EM PINDAMONHABAGA",
+            "valueBrl": "20000,00"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 3291457.41,
+        "photoPath": "photos/86efc0ae-d1ce-4a15-a210-e6ab91bc51fe.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      }
+    },
+    {
+      "ballotNumber": "14",
+      "party": {
+        "acronym": "MISSÃO",
+        "name": "PARTIDO MISSÃO",
+        "number": "14"
+      },
+      "federation": null,
+      "coalition": {
+        "name": "PARTIDO ISOLADO"
+      },
+      "president": {
+        "id": "173c703a-a4ca-4e0c-ad4e-741240cc0be5",
+        "fullName": "RENAN ANTONIO FERREIRA DOS SANTOS",
+        "ballotName": "RENAN SANTOS",
+        "ballotNumber": "14",
+        "office": {
+          "name": "PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "MISSÃO",
+          "name": "PARTIDO MISSÃO",
+          "number": "14"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "14/02/1984",
+        "bornInMunicipality": {
+          "uf": "SP",
+          "municipality_name": "SÃO PAULO"
+        },
+        "educationLevel": "SUPERIOR INCOMPLETO",
+        "occupation": "EMPRESÁRIO",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "QUOTAS DE CAPITAL",
+            "valueBrl": "100000,00"
+          },
+          {
+            "type": "Bem relacionado com o exercício da atividade autônoma",
+            "description": "BEM RELACIONADO COM O EXERCÍCIO DA ATIVIDADE AUTÔNOMA",
+            "valueBrl": "275329,00"
+          },
+          {
+            "type": "Outros créditos e poupança vinculados",
+            "description": "OUTROS CRÉDITOS E POUPANÇA VINCULADOS",
+            "valueBrl": "300000,00"
+          },
+          {
+            "type": "Outras participações societárias",
+            "description": "QUOTAS DE SOCIEDADE",
+            "valueBrl": "119760,00"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 795089.0,
+        "photoPath": "photos/173c703a-a4ca-4e0c-ad4e-741240cc0be5.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      },
+      "vicePresident": {
+        "id": "457d27a6-5795-42ab-872f-7cfa01636536",
+        "fullName": "AROLDO MEDINA",
+        "ballotName": "CORONEL MEDINA",
+        "ballotNumber": "14",
+        "office": {
+          "name": "VICE-PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "MISSÃO",
+          "name": "PARTIDO MISSÃO",
+          "number": "14"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "31/03/1964",
+        "bornInMunicipality": {
+          "uf": "RS",
+          "municipality_name": "SANT ANA DO LIVRAMENTO"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "POLICIAL MILITAR",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "PEUGEOT 2008 ALLURE AT, ANO 2016/2017",
+            "valueBrl": "54000,00"
+          },
+          {
+            "type": "Jóia, quadro, objeto de arte, de coleção, antiguidade, etc.",
+            "description": "MEDALHA DE OURO MACIÇO ALUSIVA AO CENTENÁRIO DO COLÉGIO MILITAR DE PORTO ALEGRE",
+            "valueBrl": "200000,00"
+          },
+          {
+            "type": "Construção",
+            "description": "PRÉDIO RESIDENCIAL DE ALVENARIA",
+            "valueBrl": "750000,00"
+          },
+          {
+            "type": "Casa",
+            "description": "PRÉDIO COM DUAS CASAS DE ALVENARIA",
+            "valueBrl": "480000,00"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "PISTOLA MARCA TAURUS",
+            "valueBrl": "12000,00"
+          },
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "VOLKSWAGEN VIRTUS, ANO 2021/2022.",
+            "valueBrl": "85000,00"
+          },
+          {
+            "type": "Jóia, quadro, objeto de arte, de coleção, antiguidade, etc.",
+            "description": "ESPADA DE OFICIAL DE CARREIRA DE POLÍCIA MILITAR, ANO 1988",
+            "valueBrl": "10000,00"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 1591000.0,
+        "photoPath": "photos/457d27a6-5795-42ab-872f-7cfa01636536.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      }
+    },
+    {
+      "ballotNumber": "16",
+      "party": {
+        "acronym": "PSTU",
+        "name": "PARTIDO SOCIALISTA  DOS TRABALHADORES UNIFICADO",
+        "number": "16"
+      },
+      "federation": null,
+      "coalition": {
+        "name": "PARTIDO ISOLADO"
+      },
+      "president": {
+        "id": "16621883-ebf6-4cff-a466-1a6f7ce81775",
+        "fullName": "HERTZ DA CONCEICAO DIAS",
+        "ballotName": "HERTZ DIAS",
+        "ballotNumber": "16",
+        "office": {
+          "name": "PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "PSTU",
+          "name": "PARTIDO SOCIALISTA  DOS TRABALHADORES UNIFICADO",
+          "number": "16"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "20/10/1970",
+        "bornInMunicipality": {
+          "uf": "MA",
+          "municipality_name": "SÃO JOSÉ DE RIBAMAR"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "PROFESSOR DE ENSINO FUNDAMENTAL",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [],
+        "totalDeclaredAssetsBrl": 0.0,
+        "photoPath": "photos/16621883-ebf6-4cff-a466-1a6f7ce81775.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      },
+      "vicePresident": {
+        "id": "59823cc5-e5ff-40b9-b3e9-be91b471f2de",
+        "fullName": "VANESSA PORTUGAL BARBOSA",
+        "ballotName": "VANESSA PORTUGAL",
+        "ballotNumber": "16",
+        "office": {
+          "name": "VICE-PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "PSTU",
+          "name": "PARTIDO SOCIALISTA  DOS TRABALHADORES UNIFICADO",
+          "number": "16"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "12/04/1970",
+        "bornInMunicipality": {
+          "uf": "MG",
+          "municipality_name": "BOA ESPERANÇA"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "PROFESSOR DE ENSINO FUNDAMENTAL",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Terreno",
+            "description": "1/3 DE 26 HECTARES DE TERRENO EM BOA ESPERANÇA/MG",
+            "valueBrl": "80000,00"
+          },
+          {
+            "type": "Casa",
+            "description": "01 CASA NA CIDADE DE BOA ESPERANÇA/MG",
+            "valueBrl": "200000,00"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 280000.0,
+        "photoPath": "photos/59823cc5-e5ff-40b9-b3e9-be91b471f2de.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      }
+    },
+    {
+      "ballotNumber": "21",
+      "party": {
+        "acronym": "PCB",
+        "name": "PARTIDO COMUNISTA BRASILEIRO",
+        "number": "21"
+      },
+      "federation": null,
+      "coalition": {
+        "name": "PARTIDO ISOLADO"
+      },
+      "president": {
+        "id": "df4044fe-4554-415b-aada-ced0ae26f43c",
+        "fullName": "EDMILSON SILVA COSTA",
+        "ballotName": "EDMILSON COSTA",
+        "ballotNumber": "21",
+        "office": {
+          "name": "PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "PCB",
+          "name": "PARTIDO COMUNISTA BRASILEIRO",
+          "number": "21"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "08/04/1950",
+        "bornInMunicipality": {
+          "uf": "MA",
+          "municipality_name": "PEDREIRAS"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "APOSENTADO (EXCETO SERVIDOR PÚBLICO)",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Caderneta de poupança",
+            "description": "VALOR APLICADO",
+            "valueBrl": "51403,07"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "VALOR APLICADO",
+            "valueBrl": "232,61"
+          },
+          {
+            "type": "Apartamento",
+            "description": "50% DO APARTAMENTO",
+            "valueBrl": "350000,00"
+          },
+          {
+            "type": "VGBL - Vida Gerador de Benefício Livre",
+            "description": "VALOR",
+            "valueBrl": "52850,00"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 454485.68,
+        "photoPath": "photos/df4044fe-4554-415b-aada-ced0ae26f43c.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      },
+      "vicePresident": {
+        "id": "bb145f70-2295-4ca9-a30e-b011a20260d0",
+        "fullName": "CLEUSA DOS SANTOS",
+        "ballotName": "CLEUSA SANTOS",
+        "ballotNumber": "21",
+        "office": {
+          "name": "VICE-PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "PCB",
+          "name": "PARTIDO COMUNISTA BRASILEIRO",
+          "number": "21"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "07/04/1956",
+        "bornInMunicipality": {
+          "uf": "GO",
+          "municipality_name": "GOIÂNIA"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "SERVIDOR PÚBLICO CIVIL APOSENTADO",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Caderneta de poupança",
+            "description": "APLICAÇÃO",
+            "valueBrl": "7,02"
+          },
+          {
+            "type": "Casa",
+            "description": "50% DE CASA RIBEIRAO PRETO - SP",
+            "valueBrl": "55000,00"
+          },
+          {
+            "type": "Apartamento",
+            "description": "APARTAMENTO EM RIBEIRÃO PRETO - SP",
+            "valueBrl": "511000,00"
+          },
+          {
+            "type": "Apartamento",
+            "description": "APARTAMENTO  RIO DE JANEIRO-RJ",
+            "valueBrl": "180000,00"
+          },
+          {
+            "type": "Apartamento",
+            "description": "50% DE APARTAMENTO SANTOS -SP",
+            "valueBrl": "580000,00"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "APLICAÇÃO",
+            "valueBrl": "252159,04"
+          },
+          {
+            "type": "Apartamento",
+            "description": "APARTAMENTO RIBEIRÃO PRETO - SP",
+            "valueBrl": "215000,00"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 1793166.06,
+        "photoPath": "photos/bb145f70-2295-4ca9-a30e-b011a20260d0.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      }
+    },
+    {
+      "ballotNumber": "22",
+      "party": {
+        "acronym": "PL",
+        "name": "PARTIDO LIBERAL",
+        "number": "22"
+      },
+      "federation": null,
+      "coalition": {
+        "name": "PARTIDO ISOLADO"
+      },
+      "president": {
+        "id": "e52525cc-8213-4140-9061-4a3ef2ecb3cb",
+        "fullName": "FLAVIO NANTES BOLSONARO",
+        "ballotName": "FLAVIO BOLSONARO",
+        "ballotNumber": "22",
+        "office": {
+          "name": "PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL",
+          "number": "22"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "30/04/1981",
+        "bornInMunicipality": {
+          "uf": "RJ",
+          "municipality_name": "RESENDE"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "SENADOR",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Casa",
+            "description": "CASA, LAGO SUL, BRASÍLIA",
+            "valueBrl": "6226043,80"
+          },
+          {
+            "type": "Outros fundos",
+            "description": "FUNDO DE INVESTIMENTO EM COTAS MULTIMERCADO FIFCIC RL",
+            "valueBrl": "1090520,47"
+          },
+          {
+            "type": "Outras participações societárias",
+            "description": "QUOTA E QUINHÃO DE CAPITAL",
+            "valueBrl": "46000,00"
+          },
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "VEÍCULO  2014",
+            "valueBrl": "133000,00"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "APLICAÇÃO EM CDB - BANCO DO BRASIL",
+            "valueBrl": "8266,10"
+          },
+          {
+            "type": "Outras participações societárias",
+            "description": "QUOTA OU QUINHÃO DE CAPITAL - SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+            "valueBrl": "10000,00"
+          },
+          {
+            "type": "Caderneta de poupança",
+            "description": "SALDO CONTA POUPANÇA - BANCO ITAU",
+            "valueBrl": "103746,23"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "BANCOS DIVERSOS",
+            "valueBrl": "568730,23"
+          },
+          {
+            "type": "Outras participações societárias",
+            "description": "QUOTA OU QUINHÃO DE CAPITAL",
+            "valueBrl": "249,00"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 8186555.83,
+        "photoPath": "photos/e52525cc-8213-4140-9061-4a3ef2ecb3cb.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      },
+      "vicePresident": {
+        "id": "5bc476fb-9ec0-4f09-a68d-185caf12b2ca",
+        "fullName": "ALFREDO GASPAR DE MENDONÇA NETO",
+        "ballotName": "ALFREDO GASPAR",
+        "ballotNumber": "22",
+        "office": {
+          "name": "VICE-PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL",
+          "number": "22"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "13/08/1970",
+        "bornInMunicipality": {
+          "uf": "AL",
+          "municipality_name": "MACEIÓ"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "DEPUTADO",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Terreno",
+            "description": "TERRENO, GRUTA DE LOURDES, MACEIÓ/AL",
+            "valueBrl": "10121,45"
+          },
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "VEÍCULO JEEP COMPASS 2024",
+            "valueBrl": "158170,42"
+          },
+          {
+            "type": "Caderneta de poupança",
+            "description": "SALDO CONTA POUPANÇA - BANCO DO BRASIL",
+            "valueBrl": "144,29"
+          },
+          {
+            "type": "Apartamento",
+            "description": "21,36% DE APARTAMENTO, PONTA VERDE, MACEIÓ/AL (ESPÓLIO)",
+            "valueBrl": "26457,22"
+          },
+          {
+            "type": "Outras participações societárias",
+            "description": "50% QUOTAS SOCIETÁRIA DE POSTO DE COMBUSTÍVEL (ESPÓLIO)",
+            "valueBrl": "27345,31"
+          },
+          {
+            "type": "Terreno",
+            "description": "50% DE TERRENO, GRUTA DE LOURDES, MACEIÓ/AL (ESPÓLIO)",
+            "valueBrl": "4833,83"
+          },
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "VEÍCULO VW PASSAT 2018",
+            "valueBrl": "120000,00"
+          },
+          {
+            "type": "Casa",
+            "description": "50% DE CASA, GRUTA DE LOURDES, MACEIÓ/AL (ESPÓLIO)",
+            "valueBrl": "31542,72"
+          },
+          {
+            "type": "Casa",
+            "description": "CASA, GRUTA DE LOURDES, MACEIÓ/AL",
+            "valueBrl": "63085,44"
+          },
+          {
+            "type": "Casa",
+            "description": "CASA, MARECHAL DEODORO/AL",
+            "valueBrl": "95900,00"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "BANCOS DIVERSOS",
+            "valueBrl": "27065,48"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 564666.16,
+        "photoPath": "photos/5bc476fb-9ec0-4f09-a68d-185caf12b2ca.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      }
+    },
+    {
+      "ballotNumber": "27",
+      "party": {
+        "acronym": "DC",
+        "name": "DEMOCRACIA CRISTÃ",
+        "number": "27"
+      },
+      "federation": null,
+      "coalition": {
+        "name": "PARTIDO ISOLADO"
+      },
+      "president": {
+        "id": "e0206e7b-3426-4ee9-85da-6e235a7147fd",
+        "fullName": "CLARIANA ZACARKIM BARAO",
+        "ballotName": "CLARIANA BARAO",
+        "ballotNumber": "27",
+        "office": {
+          "name": "PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "DC",
+          "name": "DEMOCRACIA CRISTÃ",
+          "number": "27"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "03/04/1987",
+        "bornInMunicipality": {
+          "uf": "MT",
+          "municipality_name": "CUIABÁ"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "ADVOGADO",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Apartamento",
+            "description": "EDIFÍCIO",
+            "valueBrl": "261759,38"
+          },
+          {
+            "type": "Terreno",
+            "description": "TERRENO FRAÇÃO",
+            "valueBrl": "5000,00"
+          },
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "LAND ROVER DISCOVERY SPORT",
+            "valueBrl": "376006,08"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "SALDO BRADESCO",
+            "valueBrl": "151,70"
+          },
+          {
+            "type": "Casa",
+            "description": "RESIDENCIAL SFH CEF",
+            "valueBrl": "90933,51"
+          },
+          {
+            "type": "Casa",
+            "description": "RESIDENCIAL FINACIADA BRADESCO",
+            "valueBrl": "107409,50"
+          },
+          {
+            "type": "Casa",
+            "description": "CONDOMINIO",
+            "valueBrl": "979500,00"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 1820760.17,
+        "photoPath": "photos/e0206e7b-3426-4ee9-85da-6e235a7147fd.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      },
+      "vicePresident": {
+        "id": "6650a1df-eea1-4522-9b5b-60da5d32e04a",
+        "fullName": "FABIANA CRISTINA TAVARES TORQUATO",
+        "ballotName": "FABIANA TORQUATO",
+        "ballotNumber": "27",
+        "office": {
+          "name": "VICE-PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "DC",
+          "name": "DEMOCRACIA CRISTÃ",
+          "number": "27"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "04/07/1980",
+        "bornInMunicipality": {
+          "uf": "SP",
+          "municipality_name": "PARIQUERA-AÇU"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "ADVOGADO",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "MOTO HONDA NTR 160",
+            "valueBrl": "15000,00"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "SITIO EM ALEXÂNIA-GO",
+            "valueBrl": "1250261,11"
+          },
+          {
+            "type": "Apartamento",
+            "description": "APARTAMENTO EM BRASILIA - DF",
+            "valueBrl": "874166,80"
+          },
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "FIAT TORO",
+            "valueBrl": "84000,00"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 2223427.91,
+        "photoPath": "photos/6650a1df-eea1-4522-9b5b-60da5d32e04a.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      }
+    },
+    {
+      "ballotNumber": "28",
+      "party": {
+        "acronym": "PRTB",
+        "name": "PARTIDO RENOVADOR TRABALHISTA BRASILEIRO",
+        "number": "28"
+      },
+      "federation": null,
+      "coalition": {
+        "name": "PARTIDO ISOLADO"
+      },
+      "president": {
+        "id": "d9548451-681a-4000-bbc9-8b35d5a47a14",
+        "fullName": "PABLO HENRIQUE COSTA MARCAL",
+        "ballotName": "PABLO MARÇAL",
+        "ballotNumber": "28",
+        "office": {
+          "name": "PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "PRTB",
+          "name": "PARTIDO RENOVADOR TRABALHISTA BRASILEIRO",
+          "number": "28"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "18/04/1987",
+        "bornInMunicipality": {
+          "uf": "GO",
+          "municipality_name": "GOIÂNIA"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "DIRETOR DE EMPRESAS",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "APLICAÇÃO DE RENDA FIXA (CDB, RDB E OUTROS)  LFT - XP INVESTIMENTOS CCTVM S.A.",
+            "valueBrl": "138314,62"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "PARTICIPAÇÃO SOCIETÁRIA - MARÇAL PARTICIPAÇÕES LTDA (90%)  OUTRAS PARTICIPAÇÕES SOCIETÁRIAS",
+            "valueBrl": "2555475,00"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "IPO DO BEM DESCRIÇÃO BEM  VALOR (R$)  APLICAÇÃO DE RENDA FIXA (CDB, RDB E OUTROS) BANCO SAFRA - SALDO EM CONTA POUPANÇA",
+            "valueBrl": "1042,59"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "APLICAÇÃO DE RENDA FIXA (CDB, RDB E OUTROS)  BANCO ITAÚ - LETRA IMOBILIÁRIA GARANTIDA",
+            "valueBrl": "4900384,00"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "FUNDO DE INVESTIMENTO - BANCO SAFRA DI MAST RF REFERENCIADO LP",
+            "valueBrl": "6644693,42"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "APLICAÇÃO DE RENDA FIXA (CDB, RDB E OUTROS)  SALDO APLICAÇÃO CDB - BANCO ITAÚ",
+            "valueBrl": "26220,60"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "FUNDO DE INVESTIMENTO - GENIAL CORRETORA / XEQUE-MATE FIM",
+            "valueBrl": "583498,21"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "OUTRAS PARTICIPAÇÕES SOCIETÁRIAS  PARTICIPAÇÃO SOCIETÁRIA - INTEGRALIZAÇÃO CONTRATUAL (CNPJ [CNPJ removido], 75%)",
+            "valueBrl": "9232500,00"
+          },
+          {
+            "type": "Terreno",
+            "description": "TERRENO URBANO - ALAMEDA BIRMANIA, SANTANA DE PARNAÍBA/SP",
+            "valueBrl": "4900000,00"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "APLICAÇÃO DE RENDA FIXA (CDB, RDB E OUTROS)  SALDO RENDA FIXA BANCO ITAÚ - RDB/CDB",
+            "valueBrl": "6791824,75"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "FUNDO INCENTIVADO DE INVESTIMENTO EM INFRAESTRUTURA - ITAÚ DEB INC PÓS-FIXADO R",
+            "valueBrl": "6426476,03"
+          },
+          {
+            "type": "Terreno",
+            "description": "TERRENO (FRAÇÃO) RECEBIDO EM DAÇÃO EM PAGAMENTO - PIRENÓPOLIS/GO",
+            "valueBrl": "964726,00"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "DEPÓSITO BANCÁRIO EM CONTA CORRENTE NO PAÍS  SALDO EM CONTA CORRENTE - BANCO GENIAL S.A. R",
+            "valueBrl": "234887,39"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "PARTICIPAÇÃO SOCIETÁRIA - MARÇAL HOLDING LTDA (50%)  OUTRAS PARTICIPAÇÕES SOCIETÁRIAS",
+            "valueBrl": "19871592,00"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "DEPÓSITO BANCÁRIO EM CONTA CORRENTE NO PAÍS SALDO EM CONTA CORRENTE - XP INVESTIMENTOS CCTVM S.A.",
+            "valueBrl": "21146,41"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "FUNDO DE INVESTIMENTO - XEQUE-MATE MULTIMERCADO",
+            "valueBrl": "293646,63"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "PARTICIPAÇÃO SOCIETÁRIA - AVIATION PARTICIPAÇÕES LTDA (80%)  OUTRAS PARTICIPAÇÕES SOCIETÁRIAS",
+            "valueBrl": "80000000,00"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "SALDO EM CONTA CORRENTE - BANCO BTG PACTUAL S.A",
+            "valueBrl": "95,09"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "SALDO EM CONTA CORRENTE - BANCO ITAÚ (AG. 6374/CC 18487-4)",
+            "valueBrl": "1,01"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - DAMA11 R",
+            "valueBrl": "4653970,66"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "SALDO EM CONTA CORRENTE - BANCO ITAÚ (AG. 6374/CC 38488-8)",
+            "valueBrl": "1,00"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - HGIC11",
+            "valueBrl": "16835,19"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - IBCR11",
+            "valueBrl": "21123,51"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - KISU11",
+            "valueBrl": "15927,78"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - ARRI11",
+            "valueBrl": "52608,36"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - TGAR11",
+            "valueBrl": "58943,30"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - IRIM11",
+            "valueBrl": "17429,47"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - VIUR11",
+            "valueBrl": "4132,68"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - GLOG11",
+            "valueBrl": "35511,16"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - TRXF11",
+            "valueBrl": "24907,87"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - RBRX11",
+            "valueBrl": "40162,42"
+          },
+          {
+            "type": "Outras participações societárias",
+            "description": "PARTICIPAÇÃO SOCIETÁRIA - FLAT PARTICIPAÇÕES LTDA (50%)",
+            "valueBrl": "500000,00"
+          },
+          {
+            "type": "Outras participações societárias",
+            "description": "PARTICIPAÇÃO SOCIETÁRIA - MCAR PATRIMONIAL LTDA (80%)",
+            "valueBrl": "80000,00"
+          },
+          {
+            "type": "Outras participações societárias",
+            "description": "PARTICIPAÇÃO SOCIETÁRIA - MARÇAL LOTEAMENTO PARTICIPAÇÕES LTDA (100%)",
+            "valueBrl": "100000,00"
+          },
+          {
+            "type": "Outras participações societárias",
+            "description": "PARTICIPAÇÃO SOCIETÁRIA - PARVAIM GOLD MINERAÇÃO E PARTICIPAÇÕES LTDA (100%)",
+            "valueBrl": "10000,00"
+          },
+          {
+            "type": "Outras participações societárias",
+            "description": "PARTICIPAÇÃO SCP PRIMO RICO - BOSSA NOVA INVESTIMENTOS",
+            "valueBrl": "99073,63"
+          },
+          {
+            "type": "Outras participações societárias",
+            "description": "PARTICIPAÇÃO SCP POOL SPORTTECH - BOSSA NOVA INVESTIMENTOS",
+            "valueBrl": "95934,56"
+          },
+          {
+            "type": "Outras participações societárias",
+            "description": "PARTICIPAÇÃO SCP POOL BRASIL 6 - BOSSA NOVA INVESTIMENTOS",
+            "valueBrl": "93334,35"
+          },
+          {
+            "type": "Outras participações societárias",
+            "description": "PARTICIPAÇÃO SCP POOL EDUTECH - BOSSA NOVA INVESTIMENTOS",
+            "valueBrl": "93148,36"
+          },
+          {
+            "type": "Outras participações societárias",
+            "description": "PARTICIPAÇÃO SCP POOL O ANJO - BOSSA NOVA INVESTIMENTOS",
+            "valueBrl": "80305,96"
+          },
+          {
+            "type": "Outras participações societárias",
+            "description": "PARTICIPAÇÃO SCP POOL ANGEL LIST II - BOSSA NOVA INVESTIMENTOS",
+            "valueBrl": "144093,40"
+          },
+          {
+            "type": "Sala ou conjunto",
+            "description": "SALA COMERCIAL - GOIÁS CENTER MODAS, GOIÂNIA/GO",
+            "valueBrl": "100000,00"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "CHÁCARA EM TRINDADE/GO - CONDOMÍNIO DE CHÁCARA CANAÃ",
+            "valueBrl": "62184,33"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 149986151.74,
+        "photoPath": "photos/d9548451-681a-4000-bbc9-8b35d5a47a14.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      },
+      "vicePresident": {
+        "id": "74aaff04-0f95-48b2-809d-b97fb7ea9e8b",
+        "fullName": "LEONARDO ALVES DE ARAUJO",
+        "ballotName": "LEONARDO AVALANCHE",
+        "ballotNumber": "28",
+        "office": {
+          "name": "VICE-PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "PRTB",
+          "name": "PARTIDO RENOVADOR TRABALHISTA BRASILEIRO",
+          "number": "28"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "23/10/1977",
+        "bornInMunicipality": {
+          "uf": "GO",
+          "municipality_name": "ANÁPOLIS"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "SERVIDOR PÚBLICO ESTADUAL",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "INVESTIMENTOS EM CRIPTOMOEDAS ¿ BITCOIN",
+            "valueBrl": "491174496,00"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "100% DAS QUOTAS ¿ AVALANCHE CONSULTORIA PARTICIPAÇÃO   INCORPORAÇÃO LTDA. (CNPJ [CNPJ removido])",
+            "valueBrl": "100000,00"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "99% DAS QUOTAS ¿ AVALANCHE HOLDING PARTICIPAÇÃO S/A (CNPJ [CNPJ removido])",
+            "valueBrl": "9900,00"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "99% DAS QUOTAS ¿ L A HOLDING PATRIMONIAL S/A (CNPJ [CNPJ removido])",
+            "valueBrl": "9900,00"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "OBRAS DE ARTE",
+            "valueBrl": "2230000,00"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "JOIAS",
+            "valueBrl": "1200000,00"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "100% DAS QUOTAS ¿ AVALANCHE BANK LTDA. (CNPJ [CNPJ removido])",
+            "valueBrl": "500000,00"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 495224296.0,
+        "photoPath": "photos/74aaff04-0f95-48b2-809d-b97fb7ea9e8b.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      }
+    },
+    {
+      "ballotNumber": "29",
+      "party": {
+        "acronym": "PCO",
+        "name": "PARTIDO DA CAUSA OPERÁRIA",
+        "number": "29"
+      },
+      "federation": null,
+      "coalition": {
+        "name": "PARTIDO ISOLADO"
+      },
+      "president": {
+        "id": "4bf26716-531c-4ab6-a510-115471dc8e8f",
+        "fullName": "RUI COSTA PIMENTA",
+        "ballotName": "RUI COSTA PIMENTA",
+        "ballotNumber": "29",
+        "office": {
+          "name": "PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "PCO",
+          "name": "PARTIDO DA CAUSA OPERÁRIA",
+          "number": "29"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "25/06/1957",
+        "bornInMunicipality": {
+          "uf": "SP",
+          "municipality_name": "SÃO PAULO"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "JORNALISTA E REDATOR",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [],
+        "totalDeclaredAssetsBrl": 0.0,
+        "photoPath": "photos/4bf26716-531c-4ab6-a510-115471dc8e8f.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      },
+      "vicePresident": {
+        "id": "bd7e581c-ddc6-4a20-91d6-6d1caf5f046c",
+        "fullName": "ANTONIO CARLOS SILVA",
+        "ballotName": "ANTÔNIO CARLOS",
+        "ballotNumber": "29",
+        "office": {
+          "name": "VICE-PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "PCO",
+          "name": "PARTIDO DA CAUSA OPERÁRIA",
+          "number": "29"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "11/11/1962",
+        "bornInMunicipality": {
+          "uf": "RJ",
+          "municipality_name": "PETRÓPOLIS"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "SERVIDOR PÚBLICO ESTADUAL",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "AUTOMÓVEL CHEVROLET ONIX",
+            "valueBrl": "60000,00"
+          },
+          {
+            "type": "Casa",
+            "description": "50% DE UM IMÓVEL RESIDENCIAL",
+            "valueBrl": "50000,00"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 110000.0,
+        "photoPath": "photos/bd7e581c-ddc6-4a20-91d6-6d1caf5f046c.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      }
+    },
+    {
+      "ballotNumber": "30",
+      "party": {
+        "acronym": "NOVO",
+        "name": "PARTIDO NOVO",
+        "number": "30"
+      },
+      "federation": null,
+      "coalition": {
+        "name": "PARTIDO ISOLADO"
+      },
+      "president": {
+        "id": "b8fa2214-47f0-410f-bff9-c39f4b4021f4",
+        "fullName": "ROMEU ZEMA NETO",
+        "ballotName": "ZEMA",
+        "ballotNumber": "30",
+        "office": {
+          "name": "PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "NOVO",
+          "name": "PARTIDO NOVO",
+          "number": "30"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "28/10/1964",
+        "bornInMunicipality": {
+          "uf": "MG",
+          "municipality_name": "ARAXÁ"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "EMPRESÁRIO",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "CONTA CORRENTE EM COOPERATIVA",
+            "valueBrl": "9848,34"
+          },
+          {
+            "type": "Fundos: Ações, Mútuos de Privatização, Invest. Empresas Emergentes, Invest.Participação e Invest. Índice Mercado",
+            "description": "FUNDO DE INVESTIMENTO MULTIMERCADO",
+            "valueBrl": "56218194,15"
+          },
+          {
+            "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+            "description": "FUNDO DE INVESTIMENTO RENDA FIXA",
+            "valueBrl": "362,56"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "QUOTAS EM COOPERATIVA DE CRÉDITO",
+            "valueBrl": "393000,00"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "QUOTAS OU QUINHÕES DE CAPITAL",
+            "valueBrl": "3959,16"
+          },
+          {
+            "type": "Terreno",
+            "description": "TERRENO RECEBIDO EM DOAÇÃO",
+            "valueBrl": "70000,00"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "PARTICIPAÇÃO EM HOLDING FAMILIAR",
+            "valueBrl": "94498898,00"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "FUNDO DE INVESTIMENTO RENDA FIXA",
+            "valueBrl": "4306,56"
+          },
+          {
+            "type": "Fundos: Ações, Mútuos de Privatização, Invest. Empresas Emergentes, Invest.Participação e Invest. Índice Mercado",
+            "description": "FUNDO DE INVESTIMENTO EM COTAS",
+            "valueBrl": "397866,26"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "PARTICIPAÇÃO EM SEGURADORA",
+            "valueBrl": "3666680,00"
+          },
+          {
+            "type": "Fundos: Ações, Mútuos de Privatização, Invest. Empresas Emergentes, Invest.Participação e Invest. Índice Mercado",
+            "description": "FUNDO DE INVESTIMENTO EM AÇÕES",
+            "valueBrl": "1556006,67"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "APLICAÇÃO DE RENDA FIXA",
+            "valueBrl": "3964283,93"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "APLICAÇÃO EM CDB",
+            "valueBrl": "337400,33"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "CONTA CORRENTE EM COOPERATIVA",
+            "valueBrl": "14,86"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "PARTICIPAÇÃO EM EMPRESA IMOBILIÁRIA",
+            "valueBrl": "47000,00"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "PARTICIPAÇÃO EM INSTITUIÇÃO FINANCEIRA",
+            "valueBrl": "16834806,00"
+          },
+          {
+            "type": "Casa",
+            "description": "IMÓVEL RESIDENCIAL REFORMADO",
+            "valueBrl": "704864,25"
+          },
+          {
+            "type": "Caderneta de poupança",
+            "description": "POUPANÇA BANCÁRIA",
+            "valueBrl": "119,02"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 178707610.09,
+        "photoPath": "photos/b8fa2214-47f0-410f-bff9-c39f4b4021f4.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      },
+      "vicePresident": {
+        "id": "d2d55804-c436-4dac-9505-bf6aa975ec72",
+        "fullName": "LUIS EDUARDO GRANGEIRO GIRÃO",
+        "ballotName": "EDUARDO GIRÃO",
+        "ballotNumber": "30",
+        "office": {
+          "name": "VICE-PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "NOVO",
+          "name": "PARTIDO NOVO",
+          "number": "30"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "25/09/1972",
+        "bornInMunicipality": {
+          "uf": "CE",
+          "municipality_name": "FORTALEZA"
+        },
+        "educationLevel": "SUPERIOR INCOMPLETO",
+        "occupation": "SENADOR",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Terreno",
+            "description": "TERRENO EUSÉBIO 1",
+            "valueBrl": "20000,00"
+          },
+          {
+            "type": "Terreno",
+            "description": "TERRENO EUSÉBIO 2",
+            "valueBrl": "31537,50"
+          },
+          {
+            "type": "Outros bens móveis",
+            "description": "MÚTUO",
+            "valueBrl": "55000,00"
+          },
+          {
+            "type": "Outros bens móveis",
+            "description": "MÚTUO",
+            "valueBrl": "100000,00"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "QUOTAS DE CAPITAL SOCIAL EMPRESARIAL 5",
+            "valueBrl": "69000,00"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "QUOTAS DE CAPITAL SOCIAL EMPRESARIAL 1",
+            "valueBrl": "11432,00"
+          },
+          {
+            "type": "Outros bens móveis",
+            "description": "MÚTUO",
+            "valueBrl": "2735055,57"
+          },
+          {
+            "type": "Outras aplicações e Investimentos",
+            "description": "APLICAÇÕES",
+            "valueBrl": "999918,30"
+          },
+          {
+            "type": "Sala ou conjunto",
+            "description": "SALA COMERCIAL FORTALEZA 2",
+            "valueBrl": "140000,00"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "APLICAÇÃO RENDA FIXA",
+            "valueBrl": "4176164,46"
+          },
+          {
+            "type": "Caderneta de poupança",
+            "description": "POUPANCA ITAU UNIBANCO S.A.",
+            "valueBrl": "5252,80"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "APLICAÇÃO RENDA FIXA",
+            "valueBrl": "301139,29"
+          },
+          {
+            "type": "Outros bens móveis",
+            "description": "MÚTUO",
+            "valueBrl": "10000,00"
+          },
+          {
+            "type": "Outras aplicações e Investimentos",
+            "description": "FUNDO DE INVESTIMENTO",
+            "valueBrl": "403805,63"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "BB - CONTA CORRENTE",
+            "valueBrl": "613,24"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "PREVIDÊNCIA",
+            "valueBrl": "1533001,00"
+          },
+          {
+            "type": "Outras aplicações e Investimentos",
+            "description": "APLICAÇÕES",
+            "valueBrl": "46216,22"
+          },
+          {
+            "type": "Outras aplicações e Investimentos",
+            "description": "FUNDO DE INVESTIMENTO",
+            "valueBrl": "293322,23"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "XP - SALDO EM CONTA CORRENTE",
+            "valueBrl": "4207,79"
+          },
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "TOYOTA HILUX -  ANO 2017",
+            "valueBrl": "299890,00"
+          },
+          {
+            "type": "Outros bens móveis",
+            "description": "MÚTUO",
+            "valueBrl": "745000,00"
+          },
+          {
+            "type": "Outros bens móveis",
+            "description": "MÚTUO",
+            "valueBrl": "494854,06"
+          },
+          {
+            "type": "Ações (inclusive as provenientes de linha telefônica)",
+            "description": "DEPOSITO BANCÁRIO EXTERIOR US$ 1.802.002,00",
+            "valueBrl": "9914254,60"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "QUOTAS DE CAPITAL SOCIAL EMPRESARIAL 3",
+            "valueBrl": "115000,00"
+          },
+          {
+            "type": "Outros bens móveis",
+            "description": "MÚTUO",
+            "valueBrl": "226550,00"
+          },
+          {
+            "type": "Ações (inclusive as provenientes de linha telefônica)",
+            "description": "AÇÕES EMPRESA EXTERIOR US$25.000",
+            "valueBrl": "139497,50"
+          },
+          {
+            "type": "Outras aplicações e Investimentos",
+            "description": "APLICAÇÕES",
+            "valueBrl": "100001,05"
+          },
+          {
+            "type": "Sala ou conjunto",
+            "description": "SALA COMERCIAL FORTALEZA 1",
+            "valueBrl": "140000,00"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "QUOTAS DE CAPITAL SOCIAL EMPRESARIAL 2",
+            "valueBrl": "4206000,00"
+          },
+          {
+            "type": "Outras aplicações e Investimentos",
+            "description": "APLICAÇÕES",
+            "valueBrl": "98,20"
+          },
+          {
+            "type": "Outros bens móveis",
+            "description": "MÚTUO",
+            "valueBrl": "894766,50"
+          },
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "MERCEDEZ BENZ C200,ANO 2015",
+            "valueBrl": "145000,00"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "APLICAÇÃO RENDA FIXA",
+            "valueBrl": "84642,25"
+          },
+          {
+            "type": "Outros bens móveis",
+            "description": "MÚTUO",
+            "valueBrl": "436722,51"
+          },
+          {
+            "type": "Outras aplicações e Investimentos",
+            "description": "DEBÊNTURE",
+            "valueBrl": "699792,22"
+          },
+          {
+            "type": "Outras aplicações e Investimentos",
+            "description": "APLICAÇÃO",
+            "valueBrl": "454575,41"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "APLICAÇÃO RENDA FIXA",
+            "valueBrl": "83433,39"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "QUOTAS DE CAPITAL SOCIAL EMPRESARIAL 4",
+            "valueBrl": "896750,00"
+          },
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "DODGE DURANGO CITADEL, ANO 2013",
+            "valueBrl": "105000,00"
+          },
+          {
+            "type": "Apartamento",
+            "description": "APTO SOBRAL 2",
+            "valueBrl": "140000,00"
+          },
+          {
+            "type": "Outras aplicações e Investimentos",
+            "description": "FUNDO DE INVESTIMENTO",
+            "valueBrl": "300000,00"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "APLICAÇÃO RENDA FIXA",
+            "valueBrl": "1298039,73"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "APLICAÇÃO RENDA FIXA",
+            "valueBrl": "58745,60"
+          },
+          {
+            "type": "Apartamento",
+            "description": "APTO TERESINA",
+            "valueBrl": "53000,00"
+          },
+          {
+            "type": "Apartamento",
+            "description": "APTO SOBRAL 1",
+            "valueBrl": "140000,00"
+          },
+          {
+            "type": "Apartamento",
+            "description": "APTO AQUIRAZ",
+            "valueBrl": "292716,00"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no exterior",
+            "description": "DEPOSITO BANCÁRIO EXTERIOR USD 24.094,00",
+            "valueBrl": "132518,27"
+          },
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "JEEP CHEROKEE LTD 3.6 L, ANO 2012",
+            "valueBrl": "54000,00"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "APLICAÇÃO CDB",
+            "valueBrl": "689,19"
+          },
+          {
+            "type": "Outros bens móveis",
+            "description": "MÚTUO",
+            "valueBrl": "530000,00"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 34117202.51,
+        "photoPath": "photos/d2d55804-c436-4dac-9505-bf6aa975ec72.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      }
+    },
+    {
+      "ballotNumber": "35",
+      "party": {
+        "acronym": "DEMOCRATA",
+        "name": "DEMOCRATA",
+        "number": "35"
+      },
+      "federation": null,
+      "coalition": {
+        "name": "PARTIDO ISOLADO"
+      },
+      "president": {
+        "id": "d8d8b546-2bd9-44c4-91de-cd6697aafae3",
+        "fullName": "WILSON GRASSI JUNIOR",
+        "ballotName": "VETERINÁRIO WILSON GRASSI",
+        "ballotNumber": "35",
+        "office": {
+          "name": "PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "DEMOCRATA",
+          "name": "DEMOCRATA",
+          "number": "35"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "13/03/1970",
+        "bornInMunicipality": {
+          "uf": "SP",
+          "municipality_name": "SÃO PAULO"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "VETERINÁRIO",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "BENS IMÓVEIS: POSSE E DIREITOS SOBRE DIVERSOS IMÓVEIS FINANCIADOS JUNTO A INSTITUIÇÕES FINANCEIRAS. ¿ PARTICIPAÇÕES SOCIETÁRIAS: PARTICIPAÇÃO NO CAPITAL SOCIAL DE DIVERSAS SOCIEDADES EMPRESARIAIS.",
+            "valueBrl": "50000000,00"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 50000000.0,
+        "photoPath": "photos/d8d8b546-2bd9-44c4-91de-cd6697aafae3.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      },
+      "vicePresident": {
+        "id": "05570e54-5662-4c2a-9c9b-c5dfd7a2ba28",
+        "fullName": "SUÊD HAIDAR NOGUEIRA",
+        "ballotName": "SUÊD HAIDAR",
+        "ballotNumber": "35",
+        "office": {
+          "name": "VICE-PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "DEMOCRATA",
+          "name": "DEMOCRATA",
+          "number": "35"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "30/11/1958",
+        "bornInMunicipality": {
+          "uf": "MA",
+          "municipality_name": "SÃO LUÍS"
+        },
+        "educationLevel": "ENSINO MÉDIO COMPLETO",
+        "occupation": "EMPRESÁRIO",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Jóia, quadro, objeto de arte, de coleção, antiguidade, etc.",
+            "description": "JOIAS",
+            "valueBrl": "100000,00"
+          },
+          {
+            "type": "Casa",
+            "description": "BAIRRO PAVUNA - RJ",
+            "valueBrl": "300000,00"
+          },
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "CARRO ETIOS 2018",
+            "valueBrl": "60000,00"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 460000.0,
+        "photoPath": "photos/05570e54-5662-4c2a-9c9b-c5dfd7a2ba28.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      }
+    },
+    {
+      "ballotNumber": "55",
+      "party": {
+        "acronym": "PSD",
+        "name": "PARTIDO SOCIAL DEMOCRÁTICO",
+        "number": "55"
+      },
+      "federation": null,
+      "coalition": {
+        "name": "PARTIDO ISOLADO"
+      },
+      "president": {
+        "id": "7ed2d2e1-d644-4604-b0bc-18003613773a",
+        "fullName": "RONALDO RAMOS CAIADO",
+        "ballotName": "RONALDO CAIADO",
+        "ballotNumber": "55",
+        "office": {
+          "name": "PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "PSD",
+          "name": "PARTIDO SOCIAL DEMOCRÁTICO",
+          "number": "55"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "25/09/1949",
+        "bornInMunicipality": {
+          "uf": "GO",
+          "municipality_name": "ANÁPOLIS"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "MÉDICO",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Ações (inclusive as provenientes de linha telefônica)",
+            "description": "AÇÕES",
+            "valueBrl": "133,53"
+          },
+          {
+            "type": "Sala ou conjunto",
+            "description": "SALAS OU CONJUNTOS",
+            "valueBrl": "35711,94"
+          },
+          {
+            "type": "Outras aplicações e Investimentos",
+            "description": "TÍTULO DE CAPITALIZAÇÃO",
+            "valueBrl": "3385,99"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "QUOTAS OU QUINHÕES DE CAPITAL",
+            "valueBrl": "1008634,21"
+          },
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "VEÍCULO AUTOMOTOR TERRESTRE",
+            "valueBrl": "7100,00"
+          },
+          {
+            "type": "Casa",
+            "description": "CASA",
+            "valueBrl": "70000,00"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "DEPÓSITOS À VISTA / NUMERÁRIO",
+            "valueBrl": "44881,89"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "IMÓVEIS DO TIPO RURAL",
+            "valueBrl": "36213674,73"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "OUTROS BENS IMÓVEIS",
+            "valueBrl": "4640,34"
+          },
+          {
+            "type": "Terreno",
+            "description": "TERRENO",
+            "valueBrl": "243037,95"
+          },
+          {
+            "type": "Outros fundos",
+            "description": "FUNDOS DE INVESTIMENTO",
+            "valueBrl": "16,71"
+          },
+          {
+            "type": "Outras participações societárias",
+            "description": "OUTRAS PARTICIPAÇÕES SOCIETÁRIAS",
+            "valueBrl": "148613,18"
+          },
+          {
+            "type": "Outras aplicações e Investimentos",
+            "description": "TÍTULOS ISENTOS DE TRIBUTAÇÃO (LIG/LCI/LCA/CRI/CRA)",
+            "valueBrl": "4288620,51"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "SEMOVENTES (REBANHO) - VALOR TOTAL DE MERCADO - ESTIMADO",
+            "valueBrl": "10489480,00"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 52557930.98,
+        "photoPath": "photos/7ed2d2e1-d644-4604-b0bc-18003613773a.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      },
+      "vicePresident": {
+        "id": "8fa7d8d4-8093-4b86-a8d5-ef2be6632f2a",
+        "fullName": "GILBERTO KASSAB",
+        "ballotName": "GILBERTO KASSAB",
+        "ballotNumber": "55",
+        "office": {
+          "name": "VICE-PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "PSD",
+          "name": "PARTIDO SOCIAL DEMOCRÁTICO",
+          "number": "55"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "12/08/1960",
+        "bornInMunicipality": {
+          "uf": "SP",
+          "municipality_name": "SÃO PAULO"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "ENGENHEIRO",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Outras aplicações e Investimentos",
+            "description": "APLICAÇÕES BANCÁRIAS, CADERNETAS DE POUPANÇA E SALDOS BANCÁRIOS",
+            "valueBrl": "422159,00"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "QUOTAS DE CAPITAL EMPRESAS LIMITADAS NACIONAIS PRIVADAS",
+            "valueBrl": "19819970,00"
+          },
+          {
+            "type": "Título de clube e assemelhado",
+            "description": "TÍTULO PATRIMONIAL DE CLUBE",
+            "valueBrl": "8286,00"
+          },
+          {
+            "type": "Apartamento",
+            "description": "APARTAMENTO COM GARAGENS EM SÃO PAULO",
+            "valueBrl": "743934,00"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 20994349.0,
+        "photoPath": "photos/8fa7d8d4-8093-4b86-a8d5-ef2be6632f2a.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      }
+    },
+    {
+      "ballotNumber": "70",
+      "party": {
+        "acronym": "AVANTE",
+        "name": "AVANTE",
+        "number": "70"
+      },
+      "federation": null,
+      "coalition": {
+        "name": "PARTIDO ISOLADO"
+      },
+      "president": {
+        "id": "9a666e10-6bd2-44bb-a36b-bd0332dd623f",
+        "fullName": "AUGUSTO JORGE CURY",
+        "ballotName": "ESCRITOR AUGUSTO CURY",
+        "ballotNumber": "70",
+        "office": {
+          "name": "PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "AVANTE",
+          "name": "AVANTE",
+          "number": "70"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "02/10/1958",
+        "bornInMunicipality": {
+          "uf": "SP",
+          "municipality_name": "COLINA"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "ESCRITOR E CRÍTICO",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Outros créditos e poupança vinculados",
+            "description": "CRÉDITOS EM TRÂNSITO",
+            "valueBrl": "247299,54"
+          },
+          {
+            "type": "Apartamento",
+            "description": "APARTAMENTO",
+            "valueBrl": "560000,00"
+          },
+          {
+            "type": "Prédio comercial",
+            "description": "PRÉDIO COMERCIAL",
+            "valueBrl": "164654,85"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "FAZENDA PRATA",
+            "valueBrl": "45128,00"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "FAZENDA LAVARINTO",
+            "valueBrl": "500060,00"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "FAZENDA MARAVILHA/SAGARANA",
+            "valueBrl": "200000,00"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "FAZENDA PERNAMBUCO",
+            "valueBrl": "180000,00"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "FAZENDA TAMBORIL E SOBRADINHO",
+            "valueBrl": "1000000,00"
+          },
+          {
+            "type": "Prédio comercial",
+            "description": "PRÉDIO COMERCIAL",
+            "valueBrl": "3200000,00"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "SALDO EM CONTA",
+            "valueBrl": "16254,76"
+          },
+          {
+            "type": "Prédio residencial",
+            "description": "PRÉDIO URBANO",
+            "valueBrl": "6623800,00"
+          },
+          {
+            "type": "Terreno",
+            "description": "50% DE ÁREA EM CONDOMINIO",
+            "valueBrl": "2150000,00"
+          },
+          {
+            "type": "Apartamento",
+            "description": "APARTAMENTO",
+            "valueBrl": "160809,60"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "FAZENDA",
+            "valueBrl": "342503,28"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "EMPRÉSTIMO CONCEDIDO - INTELLIENCE SCHOOL LLC",
+            "valueBrl": "4125172,30"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "FAZENDA CAMPINA VERDE",
+            "valueBrl": "104998,00"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "FAZENDA CRUZ DA RETIRADA BONITA",
+            "valueBrl": "180000,00"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no exterior",
+            "description": "SALDO EM CONTA",
+            "valueBrl": "11500,04"
+          },
+          {
+            "type": "Casa",
+            "description": "18,25% DE IMÓVEL",
+            "valueBrl": "4388,94"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "FAZENDA SOBRADINHO/CORUMBÁ",
+            "valueBrl": "201727,91"
+          },
+          {
+            "type": "Ações (inclusive as provenientes de linha telefônica)",
+            "description": "AÇÕES BBDC3",
+            "valueBrl": "7090180,00"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "SÓCIO PARTICIPANTE - FICTOR INVEST LTDA",
+            "valueBrl": "31500000,00"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "FAZENDA SALTO E PONTE",
+            "valueBrl": "9025,63"
+          },
+          {
+            "type": "Casa",
+            "description": "18,25% DE IMÓVEL",
+            "valueBrl": "26597,48"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "FAZENDA SERRA BRANCA",
+            "valueBrl": "14535,70"
+          },
+          {
+            "type": "Outros bens móveis",
+            "description": "SÍTIO FIGUEIRA",
+            "valueBrl": "180000,00"
+          },
+          {
+            "type": "Ações (inclusive as provenientes de linha telefônica)",
+            "description": "AÇÕES PETR4",
+            "valueBrl": "799500,00"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "INSTITUTO ACADEMIA DE INTELIGENCIA LTDA",
+            "valueBrl": "95000,00"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "FILADÉLFIA NATURE PARTICIPAÇÕES E EMPREENDIMENTOS LTDA",
+            "valueBrl": "15607925,00"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "64% DE PARTICIPAÇÃO - INTELLIGENCE SCHOOL LLC",
+            "valueBrl": "115362,06"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "CAPITAL SOCIAL - SICOOB",
+            "valueBrl": "150582,92"
+          },
+          {
+            "type": "Caderneta de poupança",
+            "description": "BRADESCO",
+            "valueBrl": "9757,42"
+          },
+          {
+            "type": "Fundo de Curto Prazo",
+            "description": "FUNDO BB GESTÃO DE RECURSOS",
+            "valueBrl": "2558575,50"
+          },
+          {
+            "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+            "description": "SALDO CDB",
+            "valueBrl": "223970,64"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "ESTÂNCIA ECOLÓGICA EM COLINA/SP",
+            "valueBrl": "520750,00"
+          },
+          {
+            "type": "Crédito decorrente de alienação",
+            "description": "DE QUOTAS - FACULDADE METROPOLITANA",
+            "valueBrl": "2950000,00"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "COTAS DE CAPITAL - FLORIDA INVESTIMENTOS PARTICIPAÇÕES LTDA",
+            "valueBrl": "4739990,00"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "FAZENDA PERNAMBUCO",
+            "valueBrl": "1000000,00"
+          },
+          {
+            "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+            "description": "NAVI ENERGIAS SUSTENTÁVEIS II FIP INFRAESTRUTURA",
+            "valueBrl": "2733124,44"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no exterior",
+            "description": "SALDO EM CONTA",
+            "valueBrl": "40267,95"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "SALDO EM CONTA",
+            "valueBrl": "1518,00"
+          },
+          {
+            "type": "OUTROS BENS E DIREITOS",
+            "description": "EMPRÉSTIMO MUTUO - FILADÉLFIA NATURE PARTICIPAÇÕES",
+            "valueBrl": "121190451,65"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "FAZENDA",
+            "valueBrl": "36102,52"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "FAZENDA SANTOS REIS",
+            "valueBrl": "1325721,00"
+          },
+          {
+            "type": "Ações (inclusive as provenientes de linha telefônica)",
+            "description": "ATIVOS NEGOCIADOS BDR",
+            "valueBrl": "25827960,00"
+          },
+          {
+            "type": "Terreno",
+            "description": "40% ÁREA EM FAZENDA",
+            "valueBrl": "603288,00"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "80% DE PARTICIPAÇÃO - LOVE STORY JOSEFINA LLC",
+            "valueBrl": "2570476,79"
+          },
+          {
+            "type": "Outros créditos e poupança vinculados",
+            "description": "BANCO 001",
+            "valueBrl": "241,01"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "SALDO EM CONTA",
+            "valueBrl": "1361,47"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "FAZENDA SERRA BRANCA",
+            "valueBrl": "110000,00"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "QUOTAS DE CAPITAL - ACADEMIA DE GESTÃO DA EMOÇÃO LTDA",
+            "valueBrl": "244,00"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "FAZENDA SOBRADINHO",
+            "valueBrl": "176854,50"
+          },
+          {
+            "type": "Outros bens imóveis",
+            "description": "18,25% DE IMÓVEL",
+            "valueBrl": "46775,35"
+          },
+          {
+            "type": "Quotas ou quinhões de capital",
+            "description": "CAPITAL SOCIAL - COOPERATIVA DE CRÉDITO DE PROD. RURAIS DO TRIÂNGULO MINEIRO",
+            "valueBrl": "941,30"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "BANCO 001",
+            "valueBrl": "3918,95"
+          },
+          {
+            "type": "Depósito bancário em conta corrente no País",
+            "description": "SALDO EM CONTA",
+            "valueBrl": "1866,02"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 242281162.52,
+        "photoPath": "photos/9a666e10-6bd2-44bb-a36b-bd0332dd623f.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      },
+      "vicePresident": {
+        "id": "ca64679f-0b12-4259-84fe-365434016f27",
+        "fullName": "JULIO CESAR DELGADO",
+        "ballotName": "JÚLIO DELGADO",
+        "ballotNumber": "70",
+        "office": {
+          "name": "VICE-PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "AVANTE",
+          "name": "AVANTE",
+          "number": "70"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "18/11/1966",
+        "bornInMunicipality": {
+          "uf": "MG",
+          "municipality_name": "JUIZ DE FORA"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "ADVOGADO",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Apartamento",
+            "description": "IMÓVEL BELO HORIZONTE",
+            "valueBrl": "1500000,00"
+          },
+          {
+            "type": "Apartamento",
+            "description": "50% IMÓVEL JUIZ DE FORA",
+            "valueBrl": "400000,00"
+          },
+          {
+            "type": "Casa",
+            "description": "IMÓVEL OURO PRETO",
+            "valueBrl": "1500000,00"
+          },
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "VEÍCULO AUTOMOTOR TERRESTRE: AUTOMÓVEL",
+            "valueBrl": "120000,00"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 3520000.0,
+        "photoPath": "photos/ca64679f-0b12-4259-84fe-365434016f27.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      }
+    },
+    {
+      "ballotNumber": "80",
+      "party": {
+        "acronym": "UP",
+        "name": "UNIDADE POPULAR",
+        "number": "80"
+      },
+      "federation": null,
+      "coalition": {
+        "name": "PARTIDO ISOLADO"
+      },
+      "president": {
+        "id": "60c17438-e8d2-4671-b95e-e853e936cbc3",
+        "fullName": "SAMARA MARTINS DA SILVA FEITOSA",
+        "ballotName": "SAMARA",
+        "ballotNumber": "80",
+        "office": {
+          "name": "PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "UP",
+          "name": "UNIDADE POPULAR",
+          "number": "80"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "31/08/1987",
+        "bornInMunicipality": {
+          "uf": "MG",
+          "municipality_name": "BELO HORIZONTE"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "ODONTÓLOGO",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [
+          {
+            "type": "Caderneta de poupança",
+            "description": "POUPANÇA",
+            "valueBrl": "4000,00"
+          },
+          {
+            "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+            "description": "UNO VIVACE 2016",
+            "valueBrl": "29000,00"
+          }
+        ],
+        "totalDeclaredAssetsBrl": 33000.0,
+        "photoPath": "photos/60c17438-e8d2-4671-b95e-e853e936cbc3.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      },
+      "vicePresident": {
+        "id": "f5477061-578d-4578-a092-3c0aeb14bd42",
+        "fullName": "RAQUEL NONATO DE BRICIO",
+        "ballotName": "RAQUEL BRÍCIO",
+        "ballotNumber": "80",
+        "office": {
+          "name": "VICE-PRESIDENTE",
+          "level": "national"
+        },
+        "party": {
+          "acronym": "UP",
+          "name": "UNIDADE POPULAR",
+          "number": "80"
+        },
+        "federation": null,
+        "coalition": {
+          "name": "PARTIDO ISOLADO"
+        },
+        "uf": null,
+        "birthDate": "12/10/1991",
+        "bornInMunicipality": {
+          "uf": "PA",
+          "municipality_name": "MOJU"
+        },
+        "educationLevel": "SUPERIOR COMPLETO",
+        "occupation": "VIGILANTE",
+        "candidacyStatus": {
+          "tse_code": "-3",
+          "description": "#NE",
+          "pending_determination": true
+        },
+        "declaredAssets": [],
+        "totalDeclaredAssetsBrl": 0.0,
+        "photoPath": "photos/f5477061-578d-4578-a092-3c0aeb14bd42.jpg",
+        "campaignFinance": {
+          "status": "not_found"
+        },
+        "electoralHistory": {
+          "status": "not_found",
+          "candidacies": []
+        },
+        "propositions": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "rollCallVotes": {
+          "status": "not_applicable",
+          "items": []
+        },
+        "meta": {
+          "source": "Tribunal Superior Eleitoral",
+          "sourceGeneratedAt": "27/08/2026",
+          "lastroProcessedAt": "2026-08-28T07:58:39-03:00",
+          "datasetHash": {
+            "consultaCand": "eae2178d1d87c6f66c81ac5c6a56f10118a0bff373068135531315cec6f74a27",
+            "consultaCandComplementar": "de6709c3d26b707abcb0998d14c7a0c52d17375310bfef99c841e0687b3dc601",
+            "bemCandidato": "eb8cfec8e230bbe270dc8905305c62db5c01b2825accf323a1e33dd57669ef91"
+          },
+          "uf": null,
+          "year": 2026
+        }
+      }
+    }
+  ]
+}

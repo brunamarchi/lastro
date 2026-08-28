@@ -1,0 +1,229 @@
+{
+  "id": "0f11c081-7963-49b5-9a1c-b2db06173f5c",
+  "fullName": "GEAN MARQUES LOUREIRO",
+  "ballotName": "GEAN LOUREIRO",
+  "ballotNumber": "44123",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "UNIÃO",
+    "name": "UNIÃO BRASIL",
+    "number": "44"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "09/10/1972",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CHEVROLET ONIX 1.0 LT",
+      "valueBrl": "66123,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA DE ALVENARIA",
+      "valueBrl": "2612000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "45,92% DE APARTAMENTO",
+      "valueBrl": "2250080,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 4928203.0,
+  "photoPath": "photos/0f11c081-7963-49b5-9a1c-b2db06173f5c.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 6000.0,
+    "totalExpenseBrl": 3000.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 6000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 3000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "c6e08ce79725d5fc3db06a5e7d6237cf2ccc00ef9ad8fe2b16c4518dec43c5b0",
+        "type": "PF",
+        "name": "GEAN MARQUES LOUREIRO",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "bbd52d49bc645f71fe34404fba62ad60a5c080303c8e726b713868c48b4fcda2",
+        "type": "PF",
+        "name": "CINTIA SERRA DE QUEIROZ LOUREIRO",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 2
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 2
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 5
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "GOVERNADOR",
+        "party": {
+          "acronym": "UNIÃO",
+          "name": "UNIÃO BRASIL"
+        },
+        "ballotNumber": "44",
+        "electionResult": {
+          "tse_code": "4",
+          "description": "NÃO ELEITO",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=524388",
+        "type": "PRL",
+        "year": 0,
+        "number": 2,
+        "summary": "Parecer do Relator, Dep. Gean Loureiro (PMDB-SC), pela aprovação, com substitutivo.",
+        "presentedAt": "2011-10-20T15:06",
+        "propositionId": "524388"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=524386",
+        "type": "SBT",
+        "year": 0,
+        "number": 1,
+        "summary": "",
+        "presentedAt": "2011-10-20T15:06",
+        "propositionId": "524386"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=524195",
+        "type": "PL",
+        "year": 2011,
+        "number": 2547,
+        "summary": "Altera redação do art. 9º, da Medida Provisória nº 2.220, de 04 de setembro de 2001, que \"Dispõe sobre a concessão de uso especial de que trata o § 1º do art. 183 da Constituição, cria o Conselho Nacional de Desenvolvimento Urbano e dá outras providências\".",
+        "presentedAt": "2011-10-19T16:54",
+        "propositionId": "524195"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=524193",
+        "type": "INC",
+        "year": 2011,
+        "number": 1830,
+        "summary": "Sugere ao Senhor Ministro da Ciência, Tecnologia e Inovação, Senhor Aloísio Mercadante Oliva , a implantação de torres de expansão de sinais de Internet e telefonia, no Bairro Vila Nova, Zona Rural do Município de Joinville no Estado de Santa Catarina.",
+        "presentedAt": "2011-10-19T16:54",
+        "propositionId": "524193"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=522967",
+        "type": "REQ",
+        "year": 2011,
+        "number": 3426,
+        "summary": "Requer a inclusão na Ordem do Dia do Projeto de Lei 2295/2000,  que dispõe sobre a regulamentação da jornada de 30 horas semanais para os trabalhadores de Enfermagem.",
+        "presentedAt": "2011-10-05T17:51",
+        "propositionId": "522967"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=522465",
+        "type": "PRL",
+        "year": 0,
+        "number": null,
+        "summary": "Parecer do Relator, Dep. Gean Loureiro (pendente de análise)",
+        "presentedAt": "2011-10-04T09:40",
+        "propositionId": "522465"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=522464",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer do Relator, Dep. Gean Loureiro (PMDB-SC), pela aprovação.",
+        "presentedAt": "2011-10-04T09:40",
+        "propositionId": "522464"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=522339",
+        "type": "PL",
+        "year": 2011,
+        "number": 2439,
+        "summary": "Altera o art. 2º da Lei nº 11.096, de 13 de janeiro de 2005, que institui o Programa Universidade para Todos - PROUNI, regula a atuação de entidades beneficentes de assistência social no ensino superior; altera a Lei nº 10.891, de 9 de julho de 2004, e dá outras providências.",
+        "presentedAt": "2011-09-29T17:13",
+        "propositionId": "522339"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=520413",
+        "type": "REQ",
+        "year": 2011,
+        "number": 75,
+        "summary": "Requer a realização de Audiência Pública para o debate sobre o Projeto de Lei n° 720, de 2011, que dispõe sobre a vedação da chamada \"tarifa amarela\" na cobrança da tarifa de energia elétrica.",
+        "presentedAt": "2011-09-20T17:34",
+        "propositionId": "520413"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=520017",
+        "type": "SBT",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer do Relator, Dep. Gean Loureiro (pendente de análise)",
+        "presentedAt": "2011-09-15T14:31",
+        "propositionId": "520017"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "not_found",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

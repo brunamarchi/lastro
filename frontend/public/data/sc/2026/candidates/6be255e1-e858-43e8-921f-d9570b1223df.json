@@ -1,0 +1,258 @@
+{
+  "id": "6be255e1-e858-43e8-921f-d9570b1223df",
+  "fullName": "IRANI VALENTIN ALBERTON JUNIOR",
+  "ballotName": "DR. IRANI",
+  "ballotNumber": "11111",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PP",
+    "name": "PROGRESSISTAS",
+    "number": "11"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "05/02/1967",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "ORLEANS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "MÉDICO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "EDIFICIO RESIDENCIAL AQUARELA BRASIL EM BAL. CAMBORIÚ",
+      "valueBrl": "350000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APTO EDIFICIO RESIDENCIAL E COMERCIAL DUEVILLE EM CRICIÚMA",
+      "valueBrl": "120000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "1/3 CASA RESIDENCIAL EM ORLEANS",
+      "valueBrl": "12000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO RURAL EM LAURO MULLER/SC",
+      "valueBrl": "50880,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "1/3 LOTE URBANO EM ORLEANS",
+      "valueBrl": "800,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA ALVENARIA - PRAIA DO RINCÃO",
+      "valueBrl": "45000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "4 VAGAS DE ESTACIONAMENTO NO ED. RESIDENCIAL PARIZSKA EM CRICIÚMA/SC",
+      "valueBrl": "400000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "DEPOSITO N. 08 NO ED. RESIDENCIAL PARIZSKA EM CRICIÚMA/SC",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEICULO CADILLAC S62 ANO/MODELO 1963",
+      "valueBrl": "10000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CAIXA ECONOMICA FEDERAL",
+      "valueBrl": "1133,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEICULO JAGUAR F SPACE ANO/MODELO 2020",
+      "valueBrl": "398000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SOCIAL EMPRESA CLINICOM MEDICA EIRELI EPP",
+      "valueBrl": "100000,00"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "FUNDO INVESTIMENTO CAIXA ECONOMICA FEDERAL",
+      "valueBrl": "882,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA CAIXA ECONOMICA FEDERAL",
+      "valueBrl": "2029,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BANCO BRADESCO SA - CDB",
+      "valueBrl": "78000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEICULO HAVAL GT ANO/MODELO 2024/2025",
+      "valueBrl": "317000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO ED. RESIDENCIAL PARIZSKA EM CRICIÚMA",
+      "valueBrl": "3130000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "25% APTO COM GARAGEM NO EDIFICIO MOREIRA MAIA",
+      "valueBrl": "57000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "1/3 APARTAMENTO ED. MICHELINE EM ORLEANS",
+      "valueBrl": "1066,00"
+    },
+    {
+      "type": "Sala ou conjunto",
+      "description": "TERRENO COM INSTALAÇÃO DA CLINICA MÉDICA CLINICOM",
+      "valueBrl": "500000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA NA PRAIA DO RINCÃO",
+      "valueBrl": "137000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO NA PRAIA DO RICÃO",
+      "valueBrl": "90000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "25% TERRENO EM TUBARÃO/SC",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VW/KOMBI ANO/MODELO 1973",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "BRADESCO CAPITALIZAÇÃO",
+      "valueBrl": "31872,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "PARTICIPAÇÃO CAPITAL SOCIAL 9,9%EMPRESA GREEN EMPREENDIMENTOS FLORESTAIS LTDA",
+      "valueBrl": "70000,00"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "BRADESCO VIDA E PREVIDENCIA",
+      "valueBrl": "217000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEICULO FORD LANDAU ANO/MODELO 1983",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "25% CASA DE ALVENARIA EM ORLEANS/SC",
+      "valueBrl": "25000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SOCIAL EMPRESA RESULTRA DIAGNOSTICO POR IMAGEM LTDA",
+      "valueBrl": "3000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 6197662.0,
+  "photoPath": "photos/6be255e1-e858-43e8-921f-d9570b1223df.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 1800.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 1800.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "bed04de1d9ed85a3aef56ed9f3ac2205029a434af573f26940e38aac457ac3b7",
+        "type": "PF",
+        "name": "PRISCILA FRANCISCO FREITAS",
+        "isCandidateOrParty": true,
+        "totalBrl": 1750.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "eb898ccc50b55de75f0d16e22db5061f87e0d7f716eb490367ee98867504c881",
+        "type": "PF",
+        "name": "GUSTAVO DE MEDEIROS COELHO",
+        "isCandidateOrParty": true,
+        "totalBrl": 50.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

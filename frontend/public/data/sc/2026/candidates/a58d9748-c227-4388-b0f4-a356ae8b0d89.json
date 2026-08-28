@@ -1,0 +1,102 @@
+{
+  "id": "a58d9748-c227-4388-b0f4-a356ae8b0d89",
+  "fullName": "MOZARA CARVALHO SCHADECK",
+  "ballotName": "MOZARA SCHADECK",
+  "ballotNumber": "55500",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSD",
+    "name": "PARTIDO SOCIAL DEMOCRÁTICO",
+    "number": "55"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "11/01/1964",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CANOINHAS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ASSISTENTE SOCIAL",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "50% CASA",
+      "valueBrl": "700000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 700000.0,
+  "photoPath": "photos/a58d9748-c227-4388-b0f4-a356ae8b0d89.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 10000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO PARTIDARIO",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "640e43167f1cbe7173962e4317bc3313cb61900829a3a7112e8ff04f355b6729",
+        "type": "PJ",
+        "name": "PARTIDO SOCIAL DEMOCRATICO - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "id": "bd86ea79-cb79-4644-b049-0b798eb19df7",
+  "fullName": "CARLOS HENRIQUE DE LIMA",
+  "ballotName": "SARGENTO LIMA",
+  "ballotNumber": "2212",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "06/08/1972",
+  "bornInMunicipality": {
+    "uf": "MG",
+    "municipality_name": "BELO HORIZONTE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DEPUTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BB RENDA FIXA SIMPLES FUNDO DE INVESTIMENTO FINANCEIRO RESPONSABILIDADE LIMITADA - INFORMADO POR CNPJ [CNPJ removido]",
+      "valueBrl": "5213,64"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "INFORMADO POR CNPJ [CNPJ removido]",
+      "valueBrl": "5546,26"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "INFORMADO POR CNPJ [CNPJ removido]",
+      "valueBrl": "39457,81"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO RENAULT/DUSTER 2.0",
+      "valueBrl": "43000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA COM 90,0 M², NO LOGRADOURO N. 2 781, N.. 977, BAIRRO ENSEADA. SÃO FRANCISCO DO SUL/SC",
+      "valueBrl": "370000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "INFORMADO POR CNPJ [CNPJ removido]",
+      "valueBrl": "33806,17"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO SITUADO NA RUA NACAR, N.. 476, APTO N.. 102, BAIRRO GUANABARA, JOINVILLE/SC",
+      "valueBrl": "350000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 847023.88,
+  "photoPath": "photos/bd86ea79-cb79-4644-b049-0b798eb19df7.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 45496.0,
+    "totalExpenseBrl": 120005.59,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 45496.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesas com pessoal",
+        "totalBrl": 50240.0
+      },
+      {
+        "origem": "Cessão ou locação de veículos",
+        "totalBrl": 30000.0
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 30000.0
+      },
+      {
+        "origem": "Locação/cessão de bens imóveis",
+        "totalBrl": 7500.0
+      },
+      {
+        "origem": "Combustíveis e lubrificantes",
+        "totalBrl": 2265.59
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "d3981b77a8257c4101f5188264971e206a9b25b97ef986e542ba3057bc080776",
+        "type": "PF",
+        "name": "CARLOS HENRIQUE DE LIMA",
+        "isCandidateOrParty": true,
+        "totalBrl": 30000.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "70c70723e3d8dde4e94e493dd69a513bf82fa94ce3c1f17162192db2463809de",
+        "type": "PF",
+        "name": "JULIA KAROLINE MATIAS NOVARA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3999.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "483248a8cf66a2c719f32b6312487a7863a462d887fab034b1e2c1689b3e8914",
+        "type": "PF",
+        "name": "LUCINEI DA ROCHA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3999.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "9aeb403d575a06c8e66ead32f75a12e308cfc7611dccd5de7ec284c1b631f1a4",
+        "type": "PF",
+        "name": "SIPIONI PEDRO BISOLO ALLIEVI",
+        "isCandidateOrParty": true,
+        "totalBrl": 3999.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "c58d08ee65574e21f410e8d0084a14c8a89d08b39a5b9098d28382e4710bb4bc",
+        "type": "PF",
+        "name": "VLADEMIR ALUISIO COSTA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3499.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "64b51a0aa3b37ddb21a62fa77df01deac0d4d1df5d9bd02c8c384a3a0c00d1bc",
+        "type": "PF",
+        "name": "ANSELMO LUIZ DE MIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 30000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 30000.0,
+        "transactionCount": 4
+      },
+      {
+        "supplierId": "2a7c22a20af695fa9271d34cad0aec8e3ef9bb305189ff8e282acfc497865c65",
+        "type": "PF",
+        "name": "DIVA FRANZ",
+        "isCandidateOrParty": true,
+        "totalBrl": 7500.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "672588986f3099dcbef87d368791b8b2393b8aef0480e1ef59e900dffda6365e",
+        "type": "PF",
+        "name": "SIDNEI DE PAULA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3140.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "fb7b9681b612d565ab11227cb46b73fa68ceea3a5e543b4329d96c0d154fd7a5",
+        "type": "PF",
+        "name": "OLEGARIO GENGNAGEL",
+        "isCandidateOrParty": true,
+        "totalBrl": 3140.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "3fbb495e445f77a5d519db27acf9e715904bebe23257e48723771d0615b689c9",
+        "type": "PF",
+        "name": "VANESSA ADRIANA ALBANO",
+        "isCandidateOrParty": true,
+        "totalBrl": 3140.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "37b6217cb9a2bc30935f0c9df926021afc0ad755e65ac0f73416a823192cbd19",
+        "type": "PF",
+        "name": "CLAUDETE DE PAULA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3140.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "2faf9de9e50b3d6ceba24ac9aea7f925864389e776d958461575bd532629f07d",
+        "type": "PF",
+        "name": "DEJAMIR ANTONIO FARIAS BORDIN",
+        "isCandidateOrParty": true,
+        "totalBrl": 3140.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "088aecc095d97bc090caa7e89abf09976a49d2e0b0a9bdea623551d2af0a86ef",
+        "type": "PF",
+        "name": "FLAVIA DOMENES MARTINS SCHAPPO",
+        "isCandidateOrParty": true,
+        "totalBrl": 3140.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "8a160cc1e5bdba5f1a5d1ebc45584bfd2a2f3c0fa4ec40ccb68873dba61b80ea",
+        "type": "PF",
+        "name": "MURILLO MEURER DE SOUZA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3140.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 37
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL"
+        },
+        "ballotNumber": "22122",
+        "electionResult": {
+          "tse_code": "2",
+          "description": "ELEITO POR QP",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

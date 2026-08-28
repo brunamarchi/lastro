@@ -49,6 +49,24 @@ export function CandidateHeader({ candidate }: CandidateHeaderProps) {
         </div>
       </div>
 
+      {candidate.runningMate && (
+        <div className={styles.runningMate}>
+          <Avatar
+            initials={candidate.runningMate.avatarInitials}
+            color={candidate.runningMate.avatarColor}
+            name={candidate.runningMate.name}
+            size="sm"
+            photoUrl={candidate.runningMate.photoUrl}
+          />
+          <div>
+            <p className={styles.runningMateLabel}>Vice</p>
+            <p className={styles.runningMateName}>
+              {candidate.runningMate.name} · {candidate.runningMate.party}
+            </p>
+          </div>
+        </div>
+      )}
+
       <FollowButton candidateId={candidate.id} candidateName={candidate.name} variant="full" />
     </header>
   );

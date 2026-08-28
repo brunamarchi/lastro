@@ -1,0 +1,137 @@
+{
+  "id": "ebe1235a-3107-4590-9ef0-c618aadedb51",
+  "fullName": "VAGNER VISOLI",
+  "ballotName": "VAGNER VISOLI",
+  "ballotNumber": "1410",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MISSÃO",
+    "name": "PARTIDO MISSÃO",
+    "number": "14"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "13/12/1980",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "ABELARDO LUZ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADMINISTRADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTA CAPITAL EMPRESA VAGNER VISOLI CNPJ/MF 17392149/0001-66",
+      "valueBrl": "30000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE BANCO DO BRASIL",
+      "valueBrl": "688,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOTE N 94 CONDOMINIO COSTA DO SOL CONDOMINIO CLUBE LOCALIZADO NA RUA PROJETADA H CIDADE DE BIGUACU B",
+      "valueBrl": "200000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "PARATI CL ANO FAB 1989 ANO MODELO 1989 PLACAABD 9901 SC COR MARROM",
+      "valueBrl": "8000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "FORD/BELINA PLACA MVL 5I74/TO CHASSI LB4FTM99117 COR BRANCA ANO FAB 1977 ANO MOD 1977",
+      "valueBrl": "6000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 244688.0,
+  "photoPath": "photos/ebe1235a-3107-4590-9ef0-c618aadedb51.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 0.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": null,
+        "type": "PF",
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PROS",
+          "name": "PARTIDO REPUBLICANO DA ORDEM SOCIAL"
+        },
+        "ballotNumber": "9025",
+        "electionResult": {
+          "tse_code": "-1",
+          "description": "#NULO",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

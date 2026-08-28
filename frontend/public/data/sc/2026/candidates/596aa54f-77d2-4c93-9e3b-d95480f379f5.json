@@ -1,0 +1,96 @@
+{
+  "id": "596aa54f-77d2-4c93-9e3b-d95480f379f5",
+  "fullName": "SALMIR DA SILVA",
+  "ballotName": "SALMIR DA SILVA",
+  "ballotNumber": "10789",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "27/09/1970",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BLUMENAU"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "TERRENO COM AREA DE 70.000,00M2",
+      "valueBrl": "65000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "UTILITARIO VHEV/TRAIL BLAZER LTZ D 4A ANO 2014/201",
+      "valueBrl": "123792,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMOVEL HONDA/FIT LX CVT ANO 2019/2019",
+      "valueBrl": "29820,33"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "UTILITARIO JEEP/COMPASS TAILHAWK D ANO 2019/2020",
+      "valueBrl": "70848,40"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA DE ALVENARIA COM AREA DE 120,00M2 SITO",
+      "valueBrl": "120000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "100% COTAS DE CAPITAL DA EMPRESA LITORAL COM. DE PARAFUSOS E FERRAGENS LTDA",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "POUPANCA ITAU UNIBANCO S.A.",
+      "valueBrl": "6057,07"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 565517.8,
+  "photoPath": "photos/596aa54f-77d2-4c93-9e3b-d95480f379f5.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

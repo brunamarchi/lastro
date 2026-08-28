@@ -1,0 +1,341 @@
+{
+  "id": "1c8393f0-a06a-4fb7-8ab3-57bed3b2e84f",
+  "fullName": "RAFAEL PEZENTI",
+  "ballotName": "PEZENTI",
+  "ballotNumber": "1510",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "06/06/1987",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "PETROLÂNDIA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "JORNALISTA E REDATOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outras participações societárias",
+      "description": "PART SOC",
+      "valueBrl": "2525,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BB",
+      "valueBrl": "5288,94"
+    },
+    {
+      "type": "Terreno",
+      "description": "EM ITUPORANGA",
+      "valueBrl": "35000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "EM ITUPORANGA",
+      "valueBrl": "200000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "183745,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PARTICIPAÇÃO SOCIET.",
+      "valueBrl": "19150,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PART SOCI",
+      "valueBrl": "5961,87"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 MTOCICLETA",
+      "valueBrl": "6944,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "BB",
+      "valueBrl": "112,66"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "VGBL",
+      "valueBrl": "6535,08"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01",
+      "valueBrl": "4500,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "BB RENDE FAC",
+      "valueBrl": "17450,15"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA",
+      "valueBrl": "76729,23"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PART SOC",
+      "valueBrl": "85000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 648941.93,
+  "photoPath": "photos/1c8393f0-a06a-4fb7-8ab3-57bed3b2e84f.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 24000.0,
+    "totalExpenseBrl": 10409.58,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 24000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 9000.0
+      },
+      {
+        "origem": "Combustíveis e lubrificantes",
+        "totalBrl": 1409.58
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "178db2613e826e2e494c49c2e52ca69ab00e96289d7e9477cc3284a8af0c767d",
+        "type": "PF",
+        "name": "ROSINA DUARTE MENDONCA DEEKE",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "fb77deece6d4586a455001c4bf30361a0b649390c06e6a6f55e245f74b03df30",
+        "type": "PF",
+        "name": "RHUANA MARIAH MATTOS ROPELATTO",
+        "isCandidateOrParty": true,
+        "totalBrl": 9000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "153c8c65964ad34f4e3f01de5c32bbb951a8b2b952d084569a1ec6087b9e7d5f",
+        "type": "PF",
+        "name": "RAFAELA DUARTE MENDONCA CHEDE",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "type": "PJ",
+        "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
+        "isCandidateOrParty": true,
+        "totalBrl": 9000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "96a9f538ee44344a82dd8b50f2350ab62fe4c5c64a65c4527ad9a9b49ac28946",
+        "type": "PJ",
+        "name": "A. ANGELONI   CIA. LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 292.89,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "230956699f6f316416bcf19c6494d8d9794c565d086b6c9e4bccd0db8c8bf700",
+        "type": "PJ",
+        "name": "COOPERATIVA REGIONAL ITAIPU",
+        "isCandidateOrParty": true,
+        "totalBrl": 270.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "e8d3835d658293af52e0ec314480bc56bb0b1f8ea4534ea25f899744269ef144",
+        "type": "PJ",
+        "name": "CENTRO AUTOMOTIVO ABELARDO LUZ LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 261.11,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "ed4475b90ae916c80e9154be7ecb718aaaf882beae5d5fe4e3fcb4fc8bc602d1",
+        "type": "PJ",
+        "name": "AUTO POSTO CAPINZAL LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 223.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "49d47b294f6d95798ef4bad9b8f536a53c5ae1c5d027d374b25b6c2a7295ab13",
+        "type": "PJ",
+        "name": "POSTO FIREBALL LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 204.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "77133235060bb3ca9bfcff563be32821f2b5e9c14bb36ae3c656175cc071805f",
+        "type": "PJ",
+        "name": "MENEGATTI SAO BENTO DO SUL COMERCIO DE COMBUSTIVEIS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 158.58,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 10
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "MDB",
+          "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO"
+        },
+        "ballotNumber": "1510",
+        "electionResult": {
+          "tse_code": "3",
+          "description": "ELEITO POR MÉDIA",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644734",
+        "type": "REQ",
+        "year": 2026,
+        "number": 4125,
+        "summary": "Requer a criação da Frente Parlamentar Mista pela Integração Continental e Desenvolvimento Sul-Americano",
+        "presentedAt": "2026-08-27T15:19",
+        "propositionId": "2644734"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644348",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer do Relator, Dep. Pezenti (MDB-SC), pela aprovação.",
+        "presentedAt": "2026-08-22T09:54",
+        "propositionId": "2644348"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643940",
+        "type": "PL",
+        "year": 2026,
+        "number": 5100,
+        "summary": "Altera a Lei nº 9.433, de 8 de janeiro de 1997, para prever mecanismos de redução ou isenção da cobrança pelo uso de recursos hídricos em benefício da agricultura familiar, incentivar a eficiência no uso da água e a conservação dos recursos hídricos.",
+        "presentedAt": "2026-08-18T09:01",
+        "propositionId": "2643940"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643662",
+        "type": "REC",
+        "year": 2026,
+        "number": 18,
+        "summary": "Recurso contra a apreciação conclusiva do Projeto de Lei nº 5.094, de 2019",
+        "presentedAt": "2026-08-13T12:43",
+        "propositionId": "2643662"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641538",
+        "type": "REQ",
+        "year": 2026,
+        "number": 3959,
+        "summary": "Requer a realização de Sessão Solene, no Plenário Ulysses Guimarães, em homenagem aos 70 (setenta) anos da Fundação Bradesco, por sua trajetória de relevantes contribuições à educação e ao desenvolvimento social brasileiro.",
+        "presentedAt": "2026-07-22T16:48",
+        "propositionId": "2641538"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639117",
+        "type": "SBT",
+        "year": 0,
+        "number": 1,
+        "summary": "\"Institui o Programa Emergencial de Retomada do Setor Agroexportador, destinado a mitigar os efeitos econômicos decorrentes do aumento tarifário incidente sobre insumos e serviços utilizados pela agricultura preponderantemente exportadora, e dá outras providências.\"",
+        "presentedAt": "2026-07-13T09:53",
+        "propositionId": "2639117"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639116",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer do Relator, Dep. Pezenti (MDB-SC), pela aprovação, com substitutivo.",
+        "presentedAt": "2026-07-08T10:25",
+        "propositionId": "2639116"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2637836",
+        "type": "PL",
+        "year": 2026,
+        "number": 3539,
+        "summary": "\"Dispõe sobre garantias ao exercício da atividade fiscalizatória em propriedades rurais e estabelece limites à atuação dos agentes públicos durante ações de fiscalização.\"",
+        "presentedAt": "2026-07-07T18:50",
+        "propositionId": "2637836"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2637833",
+        "type": "PL",
+        "year": 2026,
+        "number": 3538,
+        "summary": "\"Confere ao Município de Ituporanga, no Estado de Santa Catarina, o título de Capital Nacional da Cebola.\"",
+        "presentedAt": "2026-07-07T18:48",
+        "propositionId": "2637833"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2635425",
+        "type": "PDL",
+        "year": 2026,
+        "number": 689,
+        "summary": "Susta a aplicação do art. 1º da Resolução do Conselho Monetário Nacional nº 5.314, de 25 de junho de 2026.",
+        "presentedAt": "2026-06-26T16:04",
+        "propositionId": "2635425"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "not_found",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "d4704b9f-103c-4a0e-8ea7-f24e7e98c9f0",
+  "fullName": "IARA ROSANA HAUSMANN O LOUGHLIN",
+  "ballotName": "IARA HAUSMANN",
+  "ballotNumber": "20122",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "30/09/1975",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BLUMENAU"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "TERRENO E EDIFICAÇÃO LOCALIZADO NO LOTEAMENTO VILAMAR, ITAJUBA, BARRA VELHA/SC",
+      "valueBrl": "188704,19"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM BLUMENAU/SC",
+      "valueBrl": "334674,24"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "HYUNDAI TUCSON 2018/2019",
+      "valueBrl": "115000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 638378.43,
+  "photoPath": "photos/d4704b9f-103c-4a0e-8ea7-f24e7e98c9f0.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "id": "40d4c2f5-a740-4454-8138-ab4e6f800487",
+  "fullName": "FERNANDO CORDEIRO DOS SANTOS",
+  "ballotName": "FERNANDO CORDEIRO",
+  "ballotNumber": "2221",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "14/11/1990",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CHAPECÓ"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outras participações societárias",
+      "description": "FERNANDO CORDEIRO DOS SANTOS SOC. INDV. ADV.",
+      "valueBrl": "1000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA BANCARIA CEF",
+      "valueBrl": "5000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 6000.0,
+  "photoPath": "photos/40d4c2f5-a740-4454-8138-ab4e6f800487.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 257000.0,
+    "totalExpenseBrl": 51252.5,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 250000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 7000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 27452.5
+      },
+      {
+        "origem": "Locação/cessão de bens móveis (exceto veículos)",
+        "totalBrl": 15000.0
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 7000.0
+      },
+      {
+        "origem": "Publicidade por adesivos",
+        "totalBrl": 1800.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL (PL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 250000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "b3486d897b20d05baa7272f9b13fa667b6286daea14f23921f8a9a850a5f4fbe",
+        "type": "PF",
+        "name": "IVONE IZABEL GROMOVSKI",
+        "isCandidateOrParty": true,
+        "totalBrl": 7000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "4a40d0b096881b9a02a43e69e65371a1bff6e17d362405569bb66b271c82aeda",
+        "type": "PJ",
+        "name": "ARCUS INDUSTRIA GRAFICA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 27452.5,
+        "transactionCount": 4
+      },
+      {
+        "supplierId": "8eae1c0882139a8cdd23c6e6f1a6f238629ef2f6c2acec523cf6844fcd442154",
+        "type": "PF",
+        "name": "MARILENE FONTANA",
+        "isCandidateOrParty": true,
+        "totalBrl": 15000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 7000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "78aca85feb879d9f41c419939509c23b47c26b5e43324363474caa3d94519d21",
+        "type": "PJ",
+        "name": "GL EDITORA GRAFICA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1800.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 9
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

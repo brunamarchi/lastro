@@ -1,0 +1,86 @@
+{
+  "id": "c5384480-5155-4cda-9afd-8a4e371dd1c8",
+  "fullName": "OSMAR ANIBAL TEIXEIRA JUNIOR",
+  "ballotName": "OSMAR TEIXEIRA",
+  "ballotNumber": "20106",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "29/05/1998",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "ITAJAÍ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "LOCUTOR E COMENTARISTA DE RÁDIO E TELEVISÃO E RADIALISTA",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "SALDO EM ESPÉCIE",
+      "valueBrl": "46000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "COTAS DE CAPITAL NA COOPERATIVA SICREDI",
+      "valueBrl": "4137,77"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 50137.77,
+  "photoPath": "photos/c5384480-5155-4cda-9afd-8a4e371dd1c8.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "SOLIDARIEDADE",
+          "name": "SOLIDARIEDADE"
+        },
+        "ballotNumber": "77777",
+        "electionResult": {
+          "tse_code": "4",
+          "description": "NÃO ELEITO",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

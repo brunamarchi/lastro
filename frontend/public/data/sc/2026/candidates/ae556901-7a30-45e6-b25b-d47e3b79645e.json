@@ -1,0 +1,154 @@
+{
+  "id": "ae556901-7a30-45e6-b25b-d47e3b79645e",
+  "fullName": "FRANCISCO ASSIS ROCHA",
+  "ballotName": "PROFESSOR CHICO",
+  "ballotNumber": "13690",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "21/09/1966",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "TOLEDO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO MÉDIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE",
+      "valueBrl": "330,71"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA",
+      "valueBrl": "382,10"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE",
+      "valueBrl": "0,85"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 713.66,
+  "photoPath": "photos/ae556901-7a30-45e6-b25b-d47e3b79645e.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 976.26,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 976.26
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "965a76c3ff2d8a0ce16aa88bf7ac50504751c16c1b3ead951d3113cbbfbf5e64",
+        "type": "PF",
+        "name": "ELOIZA ASAKO ARABORI ARAUJO",
+        "isCandidateOrParty": true,
+        "totalBrl": 313.13,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "3843c8acb0f6c31b35bf1396f44bbfe52d9d2d6ca41315ca825c9f55df30ae8e",
+        "type": "PF",
+        "name": "EDSON ARAUJO",
+        "isCandidateOrParty": true,
+        "totalBrl": 313.13,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "b2afd5dce0e553a825dd336083d7e0b741d856ee9bf760eb232c89bacbbd4faf",
+        "type": "PF",
+        "name": "MARCONDES FRONTORIO",
+        "isCandidateOrParty": true,
+        "totalBrl": 200.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "4765c80a77fdcec275e685da2e5e3e3fe91668514684213f1dc0ace1923472b2",
+        "type": "PF",
+        "name": "DEVETE DOMINGOS DOS SANTOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 150.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 5
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PT",
+          "name": "PARTIDO DOS TRABALHADORES"
+        },
+        "ballotNumber": "13690",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

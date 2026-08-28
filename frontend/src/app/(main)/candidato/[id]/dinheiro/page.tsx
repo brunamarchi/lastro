@@ -1,32 +1,26 @@
-import { DonationsList } from "@/components/DonationsList";
-import { PlaceholderScreen } from "@/components/PlaceholderScreen";
-import { IS_DEMO_DATA } from "@/config/dataMode";
-import { repository } from "@/data/repository";
+import { notFound } from "next/navigation";
 
-import styles from "./page.module.css";
+import { MoneyView } from "@/components/MoneyView";
+import { repository } from "@/data/repository";
 
 interface DinheiroPageProps {
   params: Promise<{ id: string }>;
 }
 
+/**
+ * Prestação de contas real (Fase 1C — Bloco B). `campaignFinance` sempre
+ * existe quando o dado vem do pipeline TSE real (default `not_found`,
+ * nunca `undefined`) — só fica `undefined` em fixtures sintéticas antigas
+ * de teste, tratadas aqui como "sem dado" também.
+ */
 export default async function DinheiroPage({ params }: DinheiroPageProps) {
-  // Doações de campanha ainda não têm fonte real — ver votacoes/page.tsx.
-  // Patrimônio declarado (diferente de doação) já é real e mora no Resumo.
-  if (!IS_DEMO_DATA) {
-    return (
-      <PlaceholderScreen
-        title="Dinheiro de campanha"
-        description="Dados ainda não disponíveis nesta versão."
-      />
-    );
+  const { id } = await params;
+  const candidate = await repository.getCandidate(id);
+  if (!candidate) notFound();
+
+  if (!candidate.campaignFinance) {
+    return <MoneyView finance={{ status: "not_found" }} />;
   }
 
-  const { id } = await params;
-  const donations = await repository.listDonationsByCandidate(id);
-
-  return (
-    <div className={styles.wrapper}>
-      <DonationsList donations={donations} />
-    </div>
-  );
+  return <MoneyView finance={candidate.campaignFinance} />;
 }

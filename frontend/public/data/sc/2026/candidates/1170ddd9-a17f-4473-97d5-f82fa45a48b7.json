@@ -1,0 +1,173 @@
+{
+  "id": "1170ddd9-a17f-4473-97d5-f82fa45a48b7",
+  "fullName": "ÉRICO VINICIUS PEREIRA",
+  "ballotName": "ÉRICO VINICIUS",
+  "ballotNumber": "3000",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "19/08/1976",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "JOINVILLE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO AUTOMOTOR TERRESTRE: SANDERO",
+      "valueBrl": "25000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO PIÇARRAS",
+      "valueBrl": "800000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "OUTRAS PARTICIPAÇÕES SOCIETÁRIAS",
+      "valueBrl": "10000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO AUTOMOTOR TERRESTRE: KOMBI",
+      "valueBrl": "45000,00"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONSÓRCIO NÃO CONTEMPLADO",
+      "valueBrl": "39000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "OUTROS BENS E DIREITOS - BARCO",
+      "valueBrl": "35000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "OUTROS BENS E DIREITOS - BARCO MENOR",
+      "valueBrl": "8000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO JOINVILLE",
+      "valueBrl": "280000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO AUTOMOTOR TERRESTRE: FUSCA ANTIGO",
+      "valueBrl": "10000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO AUTOMOTOR TERRESTRE: CARRETA REBOQUE",
+      "valueBrl": "3000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO AUTOMOTOR TERRESTRE: ECOESPORTE",
+      "valueBrl": "75000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO AUTOMOTOR TERRESTRE: CARRETA REBOQUE 2",
+      "valueBrl": "3000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1333000.0,
+  "photoPath": "photos/1170ddd9-a17f-4473-97d5-f82fa45a48b7.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 222900.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 112900.0
+      },
+      {
+        "fonte": "FUNDO PARTIDARIO",
+        "totalBrl": 100000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "e4a22553b90e1fe2075bd3c3c71b747ba585e50a87ddfaa02c8a8478ce5cf135",
+        "type": "PJ",
+        "name": "PARTIDO NOVO",
+        "isCandidateOrParty": true,
+        "totalBrl": 212900.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "a57f333a748acaefdff75b6a93df0d99a4f98ffe9ca0839511ecf692749bdc0f",
+        "type": "PF",
+        "name": "LIVIA FREITAG NEERMANN",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 4
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

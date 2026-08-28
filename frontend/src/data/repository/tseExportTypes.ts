@@ -9,7 +9,8 @@ export interface TseMeta {
   sourceGeneratedAt: string;
   lastroProcessedAt: string;
   datasetHash: Record<string, string>;
-  uf: string;
+  /** `null` só em `br/<ano>/presidential-tickets.json` — cargo nacional, não tem UF própria. */
+  uf: string | null;
   year: number;
 }
 
@@ -48,6 +49,98 @@ export interface TseCandidacyStatus {
   pending_determination: boolean;
 }
 
+/**
+ * Três estados, nunca `null`/campo ausente — cada um significa uma coisa
+ * diferente pro usuário (ver docs/frontend-data-contract.md, "Estados de
+ * disponibilidade por domínio"): `available` tem dado real; `not_found` é
+ * a fonte foi consultada e não achou nada (resultado real, não erro);
+ * `not_applicable` é o domínio nem se aplica a este candidato.
+ */
+export type TseDomainStatus = "available" | "not_found" | "not_applicable";
+
+export interface TseFonteBreakdown {
+  fonte: string;
+  totalBrl: number;
+}
+
+export interface TseOrigemBreakdown {
+  origem: string;
+  totalBrl: number;
+}
+
+export interface TseDonorOrSupplier {
+  donorId?: string | null;
+  supplierId?: string | null;
+  type: "PF" | "PJ" | null;
+  name: string | null;
+  isCandidateOrParty: boolean;
+  totalBrl: number;
+  transactionCount: number;
+}
+
+export interface TseOriginalDonor {
+  donorId: string | null;
+  type: "PF" | "PJ" | null;
+  name: string | null;
+  amountBrl: number;
+  date: string | null;
+}
+
+export interface TseCampaignFinance {
+  status: "available" | "not_found";
+  totalRevenueBrl?: number;
+  totalExpenseBrl?: number;
+  revenueByFonte?: TseFonteBreakdown[];
+  expenseByCategory?: TseOrigemBreakdown[];
+  topDonors?: TseDonorOrSupplier[];
+  topSuppliers?: TseDonorOrSupplier[];
+  originalDonors?: TseOriginalDonor[];
+  recordCount?: number;
+}
+
+export interface TseElectoralHistoryEntry {
+  year: number;
+  office: string;
+  party: { acronym: string; name: string };
+  ballotNumber: string | null;
+  electionResult: TseCandidacyStatus | null;
+}
+
+export interface TseElectoralHistory {
+  status: "available" | "not_found";
+  candidacies: TseElectoralHistoryEntry[];
+}
+
+export interface TseProposition {
+  propositionId: string;
+  type: string | null;
+  number: number | null;
+  year: number | null;
+  summary: string | null;
+  presentedAt: string | null;
+  url: string;
+}
+
+export interface TsePropositions {
+  status: TseDomainStatus;
+  items: TseProposition[];
+}
+
+export interface TseRollCallVote {
+  votacaoId: string;
+  propositionId: string | null;
+  date: string | null;
+  description: string | null;
+  approved: number | null;
+  officialVote: string | null;
+  voteRegisteredAt: string | null;
+}
+
+export interface TseRollCallVotes {
+  status: TseDomainStatus;
+  items: TseRollCallVote[];
+}
+
 export interface TseCandidateProfile {
   id: string;
   fullName: string | null;
@@ -67,5 +160,23 @@ export interface TseCandidateProfile {
   totalDeclaredAssetsBrl: number;
   /** Relativo ao mesmo diretório de `<uf>/<ano>/` (ex.: `"photos/<id>.jpg"`); `null` = sem foto divulgável no TSE. */
   photoPath: string | null;
+  campaignFinance: TseCampaignFinance;
+  electoralHistory: TseElectoralHistory;
+  propositions: TsePropositions;
+  rollCallVotes: TseRollCallVotes;
   meta: TseMeta;
+}
+
+export interface TsePresidentialTicket {
+  ballotNumber: string;
+  party: { acronym: string; name: string; number: string };
+  federation: { acronym: string; name: string } | null;
+  coalition: { name: string } | null;
+  president: TseCandidateProfile | null;
+  vicePresident: TseCandidateProfile | null;
+}
+
+export interface TsePresidentialTicketsFile {
+  meta: TseMeta;
+  tickets: TsePresidentialTicket[];
 }

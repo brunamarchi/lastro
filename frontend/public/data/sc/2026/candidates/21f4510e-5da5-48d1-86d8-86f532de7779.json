@@ -1,0 +1,164 @@
+{
+  "id": "21f4510e-5da5-48d1-86d8-86f532de7779",
+  "fullName": "GIOVANA VITO MONDARDO",
+  "ballotName": "GIOVANA MONDARDO",
+  "ballotNumber": "6565",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PCDOB",
+    "name": "PARTIDO COMUNISTA DO BRASIL",
+    "number": "65"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "01/02/1993",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CRICIÚMA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ODONTÓLOGO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "56433,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 56433.0,
+  "photoPath": "photos/21f4510e-5da5-48d1-86d8-86f532de7779.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 1190200.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 1175000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 15200.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "c3c60da095219ee469dc6f71cb4c2612d76bdc46b273eb0f7e97c78d0c9ef666",
+        "type": "PJ",
+        "name": "PARTIDO  COMUNISTA DO BRASIL - BRASIL - BR - NACIONAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 1175000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "12f2abab1a2279609138c32cf6cfd9209ed8cb7fd3a12fe3d48a52822b9b7d63",
+        "type": "PF",
+        "name": "EDNA BENEDET DA SILVA",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "3969327780c41bcbc22927eedc885de9ccf1f05b34f75dad248e729b0b8c5ef0",
+        "type": "PF",
+        "name": "JUCELIO PALADINI",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "4cf27f5f4c1d0dd5a85020aeeb0270c80f03e91835c22b5ba22143582495a3ff",
+        "type": "PF",
+        "name": "DOUGLAS SEBASTIAO ESPINDULA MATTOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "c073193925cb1da1979a6d216c4abe9a9c3e2e642d33fb4ba024f0e7e25815ae",
+        "type": "PF",
+        "name": "JANETE ELY",
+        "isCandidateOrParty": true,
+        "totalBrl": 100.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "a134d7ecbf9726663b540b505b38638e0c523d5fa9b150c9fa48d697c1e576e4",
+        "type": "PF",
+        "name": "ODILON DE SOUZA",
+        "isCandidateOrParty": true,
+        "totalBrl": 100.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 7
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PCDOB",
+          "name": "PARTIDO COMUNISTA DO BRASIL"
+        },
+        "ballotNumber": "6565",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

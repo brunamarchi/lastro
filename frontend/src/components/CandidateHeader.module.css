@@ -51,3 +51,31 @@
   font-size: 0.85rem;
   margin-top: 2px;
 }
+
+/*
+ * Composição da chapa — Vice aparece só aqui, aninhado dentro do
+ * Presidente, nunca como card navegável independente na cédula (ver
+ * `listPresidentialCandidates` em staticTseRepository.ts).
+ */
+.runningMate {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  background: var(--color-surface-muted);
+  border-radius: 12px;
+}
+
+.runningMateLabel {
+  color: var(--color-text-faint);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.runningMateName {
+  color: var(--color-text);
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-top: 2px;
+}

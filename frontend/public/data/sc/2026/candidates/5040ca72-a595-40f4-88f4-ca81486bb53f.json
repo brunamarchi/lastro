@@ -1,0 +1,238 @@
+{
+  "id": "5040ca72-a595-40f4-88f4-ca81486bb53f",
+  "fullName": "VANESSA DA ROSA",
+  "ballotName": "PROF. VANESSA DA ROSA",
+  "ballotNumber": "1326",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "04/12/1972",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "CURITIBA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO SUPERIOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "100000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "150000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 250000.0,
+  "photoPath": "photos/5040ca72-a595-40f4-88f4-ca81486bb53f.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 1049695.0,
+    "totalExpenseBrl": 13.8,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 1027000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 22695.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 13.8
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "68cd1a536890dbda4d08d4ab73b35792118bf54ac67e750be1e588c17dedb4c8",
+        "type": "PJ",
+        "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 1027000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "46260b063dab0dd37c46454d1eaf547a476be92c31d29aa6accbc760a5f9cecd",
+        "type": "PF",
+        "name": "CARLITO MERSS",
+        "isCandidateOrParty": true,
+        "totalBrl": 15000.0,
+        "transactionCount": 4
+      },
+      {
+        "donorId": "600ce4a15ce0bfdbc04fa1830708a67a17068411a3e04f49b40e378765c8f1f5",
+        "type": "PF",
+        "name": "GUILHERME LUIZ AMADO DUQUE ESTRADA",
+        "isCandidateOrParty": true,
+        "totalBrl": 7000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 695.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 13.8,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "e07398397585b8cfe9dded2cbdfb4ab5b808c490fceb38bbc9d67618ef281708",
+        "type": "PF",
+        "name": "RHUAN CARLOS FERNANDES",
+        "amountBrl": 5.0,
+        "date": "15/06/2026"
+      },
+      {
+        "donorId": "24bfc7e35bea6465f394a605ec6edb048b77318a45c2d0431aa1d7fce3b3ffbb",
+        "type": "PF",
+        "name": "JOSUEL DO ESPIRITO SANTO BACHMANN",
+        "amountBrl": 20.0,
+        "date": "15/06/2026"
+      },
+      {
+        "donorId": "30c2d6e9b54fcf966ebbcf35e1a192f9970fe70e579f195b5119ca74bce72c8c",
+        "type": "PF",
+        "name": "KALYNKA NIGG",
+        "amountBrl": 10.0,
+        "date": "07/08/2026"
+      },
+      {
+        "donorId": "44c7384c92326289ec931fafdb8513771551179f95bf6b57bc619f2a8d17799c",
+        "type": "PF",
+        "name": "MARCOS FERNANDES FAGUNDES",
+        "amountBrl": 30.0,
+        "date": "13/08/2026"
+      },
+      {
+        "donorId": "75082b345155b697cb838bdecd734c7002050bcf8a8876daa2c9ed405e470f42",
+        "type": "PF",
+        "name": "JOELMA MARIA",
+        "amountBrl": 30.0,
+        "date": "20/06/2026"
+      },
+      {
+        "donorId": "ee278d39d1f2b86c29185296c200924dbbd45963a2542073e3c276161b2bea94",
+        "type": "PF",
+        "name": "PAULO ROBERTO DE OLIVEIRA",
+        "amountBrl": 30.0,
+        "date": "25/06/2026"
+      },
+      {
+        "donorId": "5dcc5051b93fcc1a1e6664bfae1cab2d392cacab1ccd045d5b0b9ab74d4db520",
+        "type": "PF",
+        "name": "LUIZ FERNANDO DA SILVEIRA",
+        "amountBrl": 50.0,
+        "date": "26/06/2026"
+      },
+      {
+        "donorId": "14725c2e348afdf2f5789f047db6ed8693ddb58d12680b6481ec4c37700451e2",
+        "type": "PF",
+        "name": "MARCOS ANTONIO ALVES",
+        "amountBrl": 100.0,
+        "date": "26/06/2026"
+      },
+      {
+        "donorId": "b7ef578b6fd67e145f8edcae93bcdc2a478180ed5ba6239ce7755c150c22808e",
+        "type": "PF",
+        "name": "MARCIO MURILO DE CYSNE",
+        "amountBrl": 200.0,
+        "date": "29/06/2026"
+      },
+      {
+        "donorId": "089590f74bb48b74aed62bfd87ce0ca91f4b93cc35ae951ef1b37fec0f4f5923",
+        "type": "PF",
+        "name": "ADRIANE SHIBATA SANTOS",
+        "amountBrl": 100.0,
+        "date": "13/07/2026"
+      },
+      {
+        "donorId": "68a3ac2d962b8401914e1256cd62eb9574c5b4ee87eeb36dcbf7585990cd537b",
+        "type": "PF",
+        "name": "JOSIANE NEVES DA SILVA SANT ANNA",
+        "amountBrl": 20.0,
+        "date": "17/07/2026"
+      },
+      {
+        "donorId": "4c5249dc101afecd139705bf2fdab644c07ee539d9afab42216a450bcf3264b9",
+        "type": "PF",
+        "name": "LUIZ ALBERTO DE SOUZA",
+        "amountBrl": 100.0,
+        "date": "19/07/2026"
+      }
+    ],
+    "recordCount": 20
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PT",
+          "name": "PARTIDO DOS TRABALHADORES"
+        },
+        "ballotNumber": "13212",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

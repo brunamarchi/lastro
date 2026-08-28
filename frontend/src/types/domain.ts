@@ -134,6 +134,96 @@ export interface CandidacyStatus {
 }
 
 /**
+ * Três estados, nunca confundir com `undefined`/ausência: `available` tem
+ * dado real; `not_found` é a fonte foi consultada e não achou nada pra
+ * este candidato (resultado real, não erro/falha de carregamento);
+ * `not_applicable` é o domínio nem se aplica (ex.: Votações da Câmara pra
+ * quem nunca foi deputado federal). Ver docs/frontend-data-contract.md.
+ */
+export type DomainStatus = "available" | "not_found" | "not_applicable";
+
+export interface FinanceBreakdownItem {
+  label: string;
+  totalBrl: number;
+}
+
+export interface FinanceParty {
+  type: "PF" | "PJ" | null;
+  name: string;
+  isCandidateOrParty: boolean;
+  totalBrl: number;
+  transactionCount: number;
+}
+
+export interface OriginalDonor {
+  type: "PF" | "PJ" | null;
+  name: string;
+  amountBrl: number;
+  date?: string;
+}
+
+/**
+ * `donorId`/`supplierId` do contrato NUNCA chegam aqui — são só chave de
+ * agregação interna do pipeline (HMAC), a UI não tem motivo pra conhecer
+ * nem exibir esse identificador pseudonimizado.
+ */
+export interface CampaignFinance {
+  status: "available" | "not_found";
+  totalRevenueBrl?: number;
+  totalExpenseBrl?: number;
+  revenueByFonte?: FinanceBreakdownItem[];
+  expenseByCategory?: FinanceBreakdownItem[];
+  topDonors?: FinanceParty[];
+  topSuppliers?: FinanceParty[];
+  originalDonors?: OriginalDonor[];
+}
+
+export interface ElectoralHistoryEntry {
+  year: number;
+  office: string;
+  party: string;
+  ballotNumber?: string;
+  resultDescription?: string;
+  /** `true` quando a Justiça Eleitoral ainda não tinha determinado o resultado no momento da extração. */
+  resultPending: boolean;
+}
+
+export interface ElectoralHistory {
+  status: "available" | "not_found";
+  candidacies: ElectoralHistoryEntry[];
+}
+
+export interface RealProposition {
+  id: string;
+  type: string;
+  number: number | null;
+  year: number | null;
+  summary: string;
+  presentedAt?: string;
+  sourceUrl: string;
+}
+
+export interface PropositionsSection {
+  status: DomainStatus;
+  items: RealProposition[];
+}
+
+export interface RealRollCallVote {
+  id: string;
+  propositionId: string | null;
+  date?: string;
+  description: string;
+  /** Valor oficial verbatim (ex.: "Sim", "Não", "Abstenção") — nunca traduzido pra orientação política. */
+  officialVote: string;
+  approved?: boolean;
+}
+
+export interface RollCallVotesSection {
+  status: DomainStatus;
+  items: RealRollCallVote[];
+}
+
+/**
  * Campos abaixo divididos em dois grupos:
  * - sempre presentes quando a candidatura vem do pipeline TSE real
  *   (idade, naturalidade, ocupação, escolaridade, patrimônio, situação);
@@ -150,6 +240,17 @@ export interface CandidateProfile extends CandidateSummary {
   declaredAssets?: DeclaredAsset[];
   totalDeclaredAssetsBrl?: number;
   candidacyStatus?: CandidacyStatus;
+
+  /** Dinheiro de campanha real (Fase 1C — Bloco B). `undefined` só nas fixtures sintéticas/mock. */
+  campaignFinance?: CampaignFinance;
+  /** Candidaturas da mesma pessoa em eleições anteriores (Fase 1C — Bloco C). */
+  electoralHistory?: ElectoralHistory;
+  /** Proposições de autoria na Câmara — só quando a pessoa tem mandato federal identificado. */
+  propositions?: PropositionsSection;
+  /** Votos nominais na Câmara — cobertura parcial, ver contrato. */
+  rollCallVotes?: RollCallVotesSection;
+  /** Presente só na chapa presidencial — nunca é uma escolha de cédula própria. */
+  runningMate?: CandidateProfile;
 
   maritalStatus?: string;
   timeInState?: string;

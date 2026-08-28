@@ -1,0 +1,180 @@
+{
+  "id": "c46d17fb-536b-4329-a936-6e0dd11358f2",
+  "fullName": "CARLOS EDUARDO DE SOUZA",
+  "ballotName": "PROFESSOR CADU",
+  "ballotNumber": "13123",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "03/02/1979",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "ITAJAÍ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO FUNDAMENTAL",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO",
+      "valueBrl": "3000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "171,04"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA",
+      "valueBrl": "9917,50"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA",
+      "valueBrl": "39,05"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "5,39"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "MOTO",
+      "valueBrl": "11000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "180000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "40000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 244132.98,
+  "photoPath": "photos/c46d17fb-536b-4329-a936-6e0dd11358f2.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 111910.0,
+    "totalExpenseBrl": 3680.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 106700.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 5210.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 2000.0
+      },
+      {
+        "origem": "Publicidade por adesivos",
+        "totalBrl": 1680.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "68cd1a536890dbda4d08d4ab73b35792118bf54ac67e750be1e588c17dedb4c8",
+        "type": "PJ",
+        "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 106700.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "8013e8c5237cce40d72dd840808801429a04b4c8e869f7f6fec3630d3a5e2750",
+        "type": "PF",
+        "name": "ROGERIO CANALI",
+        "isCandidateOrParty": true,
+        "totalBrl": 3010.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "19bdca7173fc1a23a6ac6744e228f4e30701992487dce289936ef5f533183f8d",
+        "type": "PF",
+        "name": "LUIS ROBERTO DE OLIVEIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "72bddff161561ba2b7634aff6b7782afbcd7744996f3047495b37871160f7b11",
+        "type": "PF",
+        "name": "DINORAH MARIA RIBEIRO",
+        "isCandidateOrParty": true,
+        "totalBrl": 200.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 2
+      },
+      {
+        "supplierId": "a8432f37f073c2b9a733aedfaee2441fb46e9994482dfd4d3719a67f2d5108bf",
+        "type": "PJ",
+        "name": "EDITOGRAF INDUSTRIA GRAFICA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1680.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 8
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

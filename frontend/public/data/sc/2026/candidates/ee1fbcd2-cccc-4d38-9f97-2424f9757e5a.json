@@ -1,0 +1,257 @@
+{
+  "id": "ee1fbcd2-cccc-4d38-9f97-2424f9757e5a",
+  "fullName": "VALDIR COLATTO",
+  "ballotName": "VALDIR COLATTO",
+  "ballotNumber": "2216",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "15/10/1949",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "LAGOA VERMELHA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ENGENHEIRO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM BRASÍLIA/DF ¿ ADQUIRIDO EM 02/03/2000",
+      "valueBrl": "737328,82"
+    },
+    {
+      "type": "Terreno",
+      "description": "DOIS LOTES URBANOS ABELARDO LUZ/SC COM 1.480 M² - ADQUIRIDO EM  12/02/1974",
+      "valueBrl": "27758,52"
+    },
+    {
+      "type": "Terra nua",
+      "description": "ÁREA RURAL ABELARDO LUZ/SC ¿ 9.725 M² - ADQUIRIDA EM 01/12/1974",
+      "valueBrl": "2409,30"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTA EMPREENDIMENTO 1/40 AVOS COM FUNDO INVESTIMENTO ADQUIRIDA  EM 23/12/2022",
+      "valueBrl": "409905,71"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOTE URBANO CONDOMÍNIO VILLAGOS - CHAPECÓ/SC ¿ ADQUIRIDO EM  01/01/2021",
+      "valueBrl": "165500,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM CONSTRUÇÃO EM CHAPECÓ/SC¿ ADQUIRIDO EM  31/01/2023",
+      "valueBrl": "136860,86"
+    },
+    {
+      "type": "Terra nua",
+      "description": "ÁREA RURAL EM VILHENA/RO ¿ 472,5HA ¿ ADQUIRIDA EM 02/07/1980",
+      "valueBrl": "64202,10"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM XANXERÊ/SC ¿ ADQUIRIDO EM 19/03/1981",
+      "valueBrl": "13879,87"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM CONSTRUÇÃO EM CHAPECÓ/SC ¿ ADQUIRIDO EM  22/05/2020",
+      "valueBrl": "1443839,52"
+    },
+    {
+      "type": "Terra nua",
+      "description": "ÁREA RURAL DE 1.000 HECTARES (INVADIDA POR SEM TERRAS) - ADQUIRIDA  EM 02/07/1980",
+      "valueBrl": "138794,26"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMÓVEL TOYOTA SW4 ANO 2016",
+      "valueBrl": "208000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTA CAPITAL ¿ COOPERATIVA UNICRED",
+      "valueBrl": "21215,37"
+    },
+    {
+      "type": "Título de clube e assemelhado",
+      "description": "CRC TÍTULO PATRIMONIAL",
+      "valueBrl": "8000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "BRASILPREV ¿ APLICAÇÃO BB",
+      "valueBrl": "43795,41"
+    },
+    {
+      "type": "Casa",
+      "description": "UMA CHÁCARA RURAL EM ABELARDO LUZ/SC COM 21.150 M² - ADQUIRIDA  EM 07/12/1992",
+      "valueBrl": "6939,52"
+    },
+    {
+      "type": "Casa",
+      "description": "CHÁCARA ESPÓLIO MÃE 1/14 AVOS DE UMA CHÁCARA EM XANXERÊ/SC DE  6.400 M²",
+      "valueBrl": "38000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "ÁREA DE TERRA DO CONDOMÍNIO HORIZONTAL VILLAGOS ¿ FRAÇÃO IDEAL DE  0,5583 TOTAL DE 1.932,82 M²",
+      "valueBrl": "1928,12"
+    },
+    {
+      "type": "Apartamento",
+      "description": "UM APARTAMENTO EM CONSTRUÇÃO EM PORTO BELO/SC ¿ ADQUIRIDO EM  14/02/2023",
+      "valueBrl": "946964,46"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 4415321.84,
+  "photoPath": "photos/ee1fbcd2-cccc-4d38-9f97-2424f9757e5a.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL"
+        },
+        "ballotNumber": "2216",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2200246",
+        "type": "EMC",
+        "year": 2019,
+        "number": 10,
+        "summary": "Dá nova redação à MPV 863/2018",
+        "presentedAt": "2018-12-19T00:00",
+        "propositionId": "2200246"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190014",
+        "type": "INC",
+        "year": 2018,
+        "number": 5662,
+        "summary": "Sugere a alteração do decreto nº 4.887, de 2003, que institui o processo de concessão de títulos de propriedade aos remanescentes das comunidades de quilombos nos termos do art. 68 do ADCT",
+        "presentedAt": "2018-12-19T17:29",
+        "propositionId": "2190014"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2189437",
+        "type": "PRL",
+        "year": 0,
+        "number": 2,
+        "summary": "Parecer do Relator Substituto, Dep. Valdir Colatto (MDB-SC), pela aprovação.",
+        "presentedAt": "2018-12-12T17:07",
+        "propositionId": "2189437"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2186358",
+        "type": "VTS",
+        "year": 0,
+        "number": 1,
+        "summary": "Institui a Política Nacional de Redução de Agrotóxicos - PNARA, e dá outras providencias.",
+        "presentedAt": "2018-11-13T11:38",
+        "propositionId": "2186358"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2184671",
+        "type": "EMC",
+        "year": 2018,
+        "number": 28,
+        "summary": "Dá nova redação à MPV 843/2018",
+        "presentedAt": "2018-07-12T00:00",
+        "propositionId": "2184671"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2183436",
+        "type": "REQ",
+        "year": 2018,
+        "number": 9153,
+        "summary": "Requer, nos termos regimentais, revisão de despacho do PLP no. 404/2014, para que se inclua a Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural - CAPADR para apreciar o mérito do projeto.",
+        "presentedAt": "2018-08-29T16:16",
+        "propositionId": "2183436"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2181381",
+        "type": "EMC",
+        "year": 2018,
+        "number": 1,
+        "summary": "Altera o Sistema Tributário Nacional e dá outras providências.",
+        "presentedAt": "2018-07-10T16:35",
+        "propositionId": "2181381"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2181087",
+        "type": "EMC",
+        "year": 2018,
+        "number": 11,
+        "summary": "Dá nova redação à MPV 832/2018",
+        "presentedAt": "2018-05-30T00:00",
+        "propositionId": "2181087"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2180111",
+        "type": "CVO",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer com Complementação de Voto, Dep. Valdir Colatto (MDB-SC), pela aprovação deste.",
+        "presentedAt": "2018-06-20T18:08",
+        "propositionId": "2180111"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2179707",
+        "type": "EMP",
+        "year": 2018,
+        "number": 20,
+        "summary": "",
+        "presentedAt": "2018-06-20T14:12",
+        "propositionId": "2179707"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "not_found",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "4aa92e96-55c3-477a-aa0f-79c021f54629",
+  "fullName": "JOÃO NATANAEL DORNELLES DA FONTOURA",
+  "ballotName": "JOÃO FONTOURA",
+  "ballotNumber": "2700",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "DC",
+    "name": "DEMOCRACIA CRISTÃ",
+    "number": "27"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "26/12/1974",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "SÃO BORJA"
+  },
+  "educationLevel": "ENSINO FUNDAMENTAL COMPLETO",
+  "occupation": "ESCULTOR E PINTOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [],
+  "totalDeclaredAssetsBrl": 0.0,
+  "photoPath": "photos/4aa92e96-55c3-477a-aa0f-79c021f54629.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 10.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 10.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "56c5d55420e9ec4352dd7b6998322dabc22d759b947094209499bd33350e9a12",
+        "type": "PF",
+        "name": "JOAO NATANAEL DORNELLES DA FONTOURA",
+        "isCandidateOrParty": true,
+        "totalBrl": 10.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "19875d92-ae6e-4443-95bb-97f93f06422c",
+  "fullName": "RICARDO COSTA FRANCO DE CAMARGO",
+  "ballotName": "RICARDO GANEM",
+  "ballotNumber": "2010",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "12/05/1987",
+  "bornInMunicipality": {
+    "uf": "SP",
+    "municipality_name": "SÃO PAULO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "OUTROS",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "479 QUANTIDADES DE BDR",
+      "valueBrl": "6466,50"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM SÃO PAULO/SP",
+      "valueBrl": "667460,67"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "FUNDOS DE INVESTIMENTO",
+      "valueBrl": "23165,99"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "SALDO EM RDB",
+      "valueBrl": "116747,38"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 813840.54,
+  "photoPath": "photos/19875d92-ae6e-4443-95bb-97f93f06422c.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 800000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 800000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "80265ff635f8bf627f687426086e22da05180019dd4a2b8596218c085f7f8f44",
+        "type": "PJ",
+        "name": "PODEMOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 800000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

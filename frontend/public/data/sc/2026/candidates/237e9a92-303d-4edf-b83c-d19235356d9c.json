@@ -1,0 +1,162 @@
+{
+  "id": "237e9a92-303d-4edf-b83c-d19235356d9c",
+  "fullName": "MARCELO LEMOS DOS REIS",
+  "ballotName": "DR. MARCELO REIS",
+  "ballotNumber": "2223",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "29/01/1970",
+  "bornInMunicipality": {
+    "uf": "RJ",
+    "municipality_name": "RIO DE JANEIRO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "MÉDICO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA OURO BB",
+      "valueBrl": "97881,67"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB DI BANCO DO BRASIL",
+      "valueBrl": "375500,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda estrangeira",
+      "description": "DÓLARES AMERICANOS EM ESPÉCIE",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA CORRENTE - BANCO DO BRASIL",
+      "valueBrl": "31665,34"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA CORRENTE - UNICRED",
+      "valueBrl": "146,18"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "MERCEDES-BENZ C200",
+      "valueBrl": "345000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "HONDA CR-V",
+      "valueBrl": "350910,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "SALDO DE CAPITAL UNICRED",
+      "valueBrl": "5535,33"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "HONDA CIVIC",
+      "valueBrl": "133300,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "NUMERÁRIO EM ESPÉCIE",
+      "valueBrl": "30000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "SALDO DE CAPITAL UNICRED",
+      "valueBrl": "3511,62"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM FLORIANÓPOLI",
+      "valueBrl": "800000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no exterior",
+      "description": "SALDO BANCÁRIO BANCO COMMUNITY FEDERAL SAVINGS",
+      "valueBrl": "48,20"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2178498.34,
+  "photoPath": "photos/237e9a92-303d-4edf-b83c-d19235356d9c.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 250000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 250000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL (PL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 250000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

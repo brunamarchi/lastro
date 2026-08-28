@@ -1,0 +1,237 @@
+{
+  "id": "ae52daa6-cce3-4af6-a3d1-fb74f466f999",
+  "fullName": "SÉRGIO MOTTA RIBEIRO",
+  "ballotName": "SERGIO MOTTA",
+  "ballotNumber": "10123",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "12/05/1968",
+  "bornInMunicipality": {
+    "uf": "RJ",
+    "municipality_name": "RIO DE JANEIRO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "SACERDOTE OU MEMBRO DE ORDEM OU SEITA RELIGIOSA",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA CAIXA ECONOMICA FEDERAL",
+      "valueBrl": "286435,79"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RENDA FIXA BB",
+      "valueBrl": "504197,14"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RENDA FIXA BB",
+      "valueBrl": "310696,76"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "171492,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO LOTE 13, QUADRA 33",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "500000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE BANCO DO BRASIL",
+      "valueBrl": "146147,49"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE BANCO DO BRASIL",
+      "valueBrl": "29773,14"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "40000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RENDA FIXA BB",
+      "valueBrl": "9999,02"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "BYD SONG PRO GS 2024",
+      "valueBrl": "169000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "225000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "203000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RENDA FIXA BB",
+      "valueBrl": "20155,54"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO N 101",
+      "valueBrl": "700000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA EM CONSTRUÇÃO",
+      "valueBrl": "127658,44"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOTE 06",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "315000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "90000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOTE 13",
+      "valueBrl": "28000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOTE 55",
+      "valueBrl": "27000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "LOTE 12",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "POUPANÇA CAIXA ECONOMICA FEDERAL",
+      "valueBrl": "96,97"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "TAOS HL TSI",
+      "valueBrl": "199000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 4372652.29,
+  "photoPath": "photos/ae52daa6-cce3-4af6-a3d1-fb74f466f999.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 4000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 4000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "2e003cd719f514e94f4575313b6b0141404a385c0da8e1223c89517ad26a85bf",
+        "type": "PF",
+        "name": "JOAO BATISTA COSTA",
+        "isCandidateOrParty": true,
+        "totalBrl": 4000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "REPUBLICANOS",
+          "name": "REPUBLICANOS"
+        },
+        "ballotNumber": "10123",
+        "electionResult": {
+          "tse_code": "2",
+          "description": "ELEITO POR QP",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "f95a4bb1-0dd2-4dae-9960-b9dfc253723b",
+  "fullName": "DAVID CHRISTIAN BUSARELLO",
+  "ballotName": "DAVID BUSARELLO",
+  "ballotNumber": "44044",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "UNIÃO",
+    "name": "UNIÃO BRASIL",
+    "number": "44"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "27/06/1986",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "TIMBÓ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DEPÓSITO BANCÁRIO EM CONTA CORRENTE",
+      "valueBrl": "100,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "700000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DINHEIRO FÍSICO NACIONAL",
+      "valueBrl": "260000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DE CAPITAL DE EMPRESA",
+      "valueBrl": "9000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEICULO TIGUAN ALLSPACE",
+      "valueBrl": "185000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1154100.0,
+  "photoPath": "photos/f95a4bb1-0dd2-4dae-9960-b9dfc253723b.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

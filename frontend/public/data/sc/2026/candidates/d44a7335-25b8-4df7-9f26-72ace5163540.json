@@ -1,0 +1,125 @@
+{
+  "id": "d44a7335-25b8-4df7-9f26-72ace5163540",
+  "fullName": "SIMONE CRISTINA ANDRADE",
+  "ballotName": "SIMONE ANDRADE",
+  "ballotNumber": "11777",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PP",
+    "name": "PROGRESSISTAS",
+    "number": "11"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "20/06/1972",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR INCOMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA DE ALVENARIA EM FLORIANÓPOLIS/SC",
+      "valueBrl": "300000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTA CAPITAL - SIMONE CRISTINA ANDRADE",
+      "valueBrl": "50000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 350000.0,
+  "photoPath": "photos/d44a7335-25b8-4df7-9f26-72ace5163540.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 100.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 100.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "eaf40294c64fe00677b51ff71887218191839f7f8abc3c06cf6a8b0c57a05f40",
+        "type": "PF",
+        "name": "EDNA MAURILDA DOS SANTOS CARDOSO",
+        "isCandidateOrParty": true,
+        "totalBrl": 100.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PP",
+          "name": "PROGRESSISTAS"
+        },
+        "ballotNumber": "11777",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

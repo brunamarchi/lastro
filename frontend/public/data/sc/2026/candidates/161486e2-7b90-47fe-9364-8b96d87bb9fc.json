@@ -1,0 +1,665 @@
+{
+  "id": "161486e2-7b90-47fe-9364-8b96d87bb9fc",
+  "fullName": "GILSON MARQUES VIEIRA",
+  "ballotName": "GILSON MARQUES",
+  "ballotNumber": "3050",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "12/04/1981",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "RIO DO SUL"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DEPUTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Fundo de Investimento Imobiliário",
+      "description": "FUNDOS DE INVESTIMENTO IMOBILIÁRIO (DIVERSOS)",
+      "valueBrl": "453533,87"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO DE RENDA FIXA (CDB, RDB E OUTROS)",
+      "valueBrl": "71843,36"
+    },
+    {
+      "type": "Ouro, ativo financeiro",
+      "description": "CRIPTOMOEDAS",
+      "valueBrl": "144500,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM POMERODE",
+      "valueBrl": "300000,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "CADERNETA DE POUPANÇA",
+      "valueBrl": "14060,20"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DA VASSELAI   VIEIRA ADVOGADOS",
+      "valueBrl": "1000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DA PORTOAÇO CONSTRUTORA",
+      "valueBrl": "34500,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SOCIAL DA UNICRED",
+      "valueBrl": "4630,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO EM POMERODE",
+      "valueBrl": "260400,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no exterior",
+      "description": "DEPÓSITO BANCÁRIO EM CONTA CORRENTE NO EXTERIOR",
+      "valueBrl": "17762,20"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "DEPÓSITO BANCÁRIO EM CONTA CORRENTE NO PAÍS",
+      "valueBrl": "24770,95"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO VW TCROSS HL TSI",
+      "valueBrl": "155070,02"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES E ETFS CUSTODIADOS NA AVENUE",
+      "valueBrl": "1303724,79"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES NA B3",
+      "valueBrl": "493754,69"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DA LIBER CURSOS LTDA.",
+      "valueBrl": "2500,00"
+    },
+    {
+      "type": "Sala ou conjunto",
+      "description": "SALA COMERCIAL EM POMERODE",
+      "valueBrl": "625000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 3907050.08,
+  "photoPath": "photos/161486e2-7b90-47fe-9364-8b96d87bb9fc.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 1626244.0,
+    "totalExpenseBrl": 100.48,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 1030000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 596244.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 100.48
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "e4a22553b90e1fe2075bd3c3c71b747ba585e50a87ddfaa02c8a8478ce5cf135",
+        "type": "PJ",
+        "name": "PARTIDO NOVO",
+        "isCandidateOrParty": true,
+        "totalBrl": 1595000.0,
+        "transactionCount": 3
+      },
+      {
+        "donorId": "892038c94242baf8fc3b610770370b7961eea7f365d68195f48ee1dd70011fbc",
+        "type": "PF",
+        "name": "GERALDO LEONEL ESTEVAM DA SILVEIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "79a88b7efb134d4c6288934f67a9a334b695b87d2c8fbf94d0268661a7b353a0",
+        "type": "PF",
+        "name": "RICARDO NUNES MATEUS",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "3d628e07df8c09efcd4510d06f54d6069789809f15de2dc1e076eb228991c51f",
+        "type": "PF",
+        "name": "DIOGO SCHMITT TOMAZ",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 4744.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "0161ed74e0472e37bdb748272d2bb18a88f6269e8e2e9081548edae8ba041c03",
+        "type": "PF",
+        "name": "GILSON MARQUES VIEIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "34be1352cc034cfdfac0e650358ab426994f292b11346286da96eabfa60bf29c",
+        "type": "PF",
+        "name": "NELSON FABRICIO GOETTEN DE LIMA",
+        "isCandidateOrParty": true,
+        "totalBrl": 500.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 100.48,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "ee73cb17a7cd79ee6f32caacbf56ec1f51187cc55ce421f279f66bb4b121401a",
+        "type": "PF",
+        "name": "SALO DAVI SEIBEL",
+        "amountBrl": 24881.35,
+        "date": "17/08/2026"
+      },
+      {
+        "donorId": "2639b1230aa22d05be3acbb6992d4afe8b25c58088e1a138db34c73e52d38924",
+        "type": "PF",
+        "name": "JOSE SALIM MATTAR JUNIOR",
+        "amountBrl": 200000.0,
+        "date": "17/08/2026"
+      },
+      {
+        "donorId": "261dc4b04e20e204104d248e34bc75fa6cd99816b9a8669c77bfc282b71b1049",
+        "type": "PF",
+        "name": "FABIO PENTEADO DE ULHOA RODRIGUES",
+        "amountBrl": 23548.02,
+        "date": "17/08/2026"
+      },
+      {
+        "donorId": "a29e5829bd5d61379c533305d7455212cfd632a13aeca7681acce679617be1be",
+        "type": "PF",
+        "name": "HELIO SEIBEL",
+        "amountBrl": 24881.36,
+        "date": "17/08/2026"
+      },
+      {
+        "donorId": "8745ea0c7136f236bd1ae9d5e81b130db3e6a7611b6c55f161affefc3c091120",
+        "type": "PF",
+        "name": "FABIO COLLETTI BARBOSA",
+        "amountBrl": 4278.72,
+        "date": "17/08/2026"
+      },
+      {
+        "donorId": "df4f44e8efc4ae529e3814778c1e44d5296e62ed318d5f19392a24d461503df9",
+        "type": "PF",
+        "name": "LUCIANA MORAES DE ULHOA RODRIGUES",
+        "amountBrl": 23548.02,
+        "date": "17/08/2026"
+      },
+      {
+        "donorId": "4a3ae4ffab72a033a6b7705fe9ce40f7fb17165b43d409c2ca1526920da5800a",
+        "type": "PF",
+        "name": "OLIMPIO MATARAZZO NETO",
+        "amountBrl": 55563.09,
+        "date": "17/08/2026"
+      },
+      {
+        "donorId": "9651135185c9cc63d5751d6de4024e3f7ee31852f7bacb7666a2e1c195d29c3e",
+        "type": "PF",
+        "name": "JAYME BRASIL GARFINKEL",
+        "amountBrl": 74440.68,
+        "date": "17/08/2026"
+      },
+      {
+        "donorId": "70b7783a1430034e020d765df727eb79af55bba0c02ad2df934691eaa6ce5a0b",
+        "type": "PF",
+        "name": "JEAN MARC ROBERT NOGUEIRA BAPTISTA ETLIN",
+        "amountBrl": 59096.05,
+        "date": "17/08/2026"
+      },
+      {
+        "donorId": "4471ee0286a494d3dfe85fde4d7c6f06a256e6efa176b6c24151a54fcc108e1d",
+        "type": "PF",
+        "name": "PATRICE PHILIPPE NOGUEIRA BAPTISTA ETLIN",
+        "amountBrl": 49762.71,
+        "date": "17/08/2026"
+      },
+      {
+        "donorId": "66b97aaf226209d25236a98998888e1929027b1c566889d8b77e2270ccb21b2a",
+        "type": "PF",
+        "name": "RODRIGO DE ALMEIDA PIZZINATTO",
+        "amountBrl": 25000.0,
+        "date": "17/08/2026"
+      },
+      {
+        "donorId": "b8abe53ef5f6e525e3b2088c35e28dba652453ed10ed09a29518527937e3fa00",
+        "type": "PF",
+        "name": "RICARDO BORGES GOMIDE",
+        "amountBrl": 100.0,
+        "date": "18/05/2026"
+      },
+      {
+        "donorId": "589405eec6a3ccfe071ef984be1682f25aaa24bec9f8aa41ab218f094fe96888",
+        "type": "PF",
+        "name": "ANTONIO DE MEIROZ GRILO ZAPPA",
+        "amountBrl": 15.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "d73ed89d08809d2b4bb1c9b4d9610e5b505f66f67edb5c08ed8e3d843c07537f",
+        "type": "PF",
+        "name": "FABIO RICARDO DA SILVA",
+        "amountBrl": 100.0,
+        "date": "21/05/2026"
+      },
+      {
+        "donorId": "5dc8a0872acac80b0f69364164e839744b5537ea4d9a5e3c508d0a049cd5bab1",
+        "type": "PF",
+        "name": "CHRISTIAN DOS SANTOS JANUARIO",
+        "amountBrl": 30.0,
+        "date": "30/05/2026"
+      },
+      {
+        "donorId": "e60053a738f83b77a0d9a323c891a09b5369d363caf1e8133e5e2e104132a565",
+        "type": "PF",
+        "name": "MARLON KNISS",
+        "amountBrl": 15.0,
+        "date": "11/06/2026"
+      },
+      {
+        "donorId": "cc1febb036417fc56e08208ffda14aa1cd7a09f915b71ab0265bef5d3d43199d",
+        "type": "PF",
+        "name": "ODILON MANARIM CARDOSO",
+        "amountBrl": 50.0,
+        "date": "13/06/2026"
+      },
+      {
+        "donorId": "d76ca41f926cf86cdf436f6d5e2c92a07981a33dca84f8d6c82c580a70a7d2a2",
+        "type": "PF",
+        "name": "MARIO LUIZ DADA JUNIOR",
+        "amountBrl": 50.0,
+        "date": "13/06/2026"
+      },
+      {
+        "donorId": "168930cf0f7b347d1b26ed89e5560320f8c54bd8f73d3a375918d50382947f1d",
+        "type": "PF",
+        "name": "ACHILLES BRAUN",
+        "amountBrl": 200.0,
+        "date": "14/08/2026"
+      },
+      {
+        "donorId": "75302b1bde928fb2b800bfa179546ff72afbd910b47cf4af7fb4db65b8b5397b",
+        "type": "PF",
+        "name": "RUY FERNANDO GARCIA",
+        "amountBrl": 30.0,
+        "date": "13/06/2026"
+      },
+      {
+        "donorId": "f01ffd1130e67c4cfe01972d1f5ff495607895908dd0e76751cf19e20372eecd",
+        "type": "PF",
+        "name": "DANIEL HIRT",
+        "amountBrl": 50.0,
+        "date": "14/06/2026"
+      },
+      {
+        "donorId": "84a544a2bd0ca65a4d90391e052cf3b23c224be545c3803a327248c0e61972ef",
+        "type": "PF",
+        "name": "MARCEL CAVILHA JUPPA",
+        "amountBrl": 100.0,
+        "date": "15/06/2026"
+      },
+      {
+        "donorId": "810ab1855f618851c213cf68b7e1bf3afcfdce6c91adc4f7caec8204768d9845",
+        "type": "PF",
+        "name": "LUCIANA THEISS",
+        "amountBrl": 30.0,
+        "date": "15/06/2026"
+      },
+      {
+        "donorId": "3d79ea9d068c660a54eff9de93e8b430814917dfac99d96d528688c89b20838e",
+        "type": "PF",
+        "name": "WELYNTON STECKLING GRIEBLER",
+        "amountBrl": 50.0,
+        "date": "17/06/2026"
+      },
+      {
+        "donorId": "262b501fd3cf3ddc306b4d34b473fe02dae4d0f8144aa4085d77461833e290f0",
+        "type": "PF",
+        "name": "ORLANDO CELSO DA SILVA NETO",
+        "amountBrl": 1064.0,
+        "date": "05/08/2026"
+      },
+      {
+        "donorId": "304b623772692205f865b821d8170572c3383cd78187b22f4e268de722ca2cce",
+        "type": "PF",
+        "name": "DEIVID SILVA DE SOUZA",
+        "amountBrl": 100.0,
+        "date": "14/08/2026"
+      },
+      {
+        "donorId": "2d798e4ee7717402fc1b26107e746d0cfd8a91f9d886443cc3df82c287258395",
+        "type": "PF",
+        "name": "LUIS EDUARDO FERNANDES FAGUNDES",
+        "amountBrl": 5.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "ae1ceecd9b6c8c88cc1486c67a74651abf1f709e7c69cd8d28ad22c3fbe85cf1",
+        "type": "PF",
+        "name": "HELTON HONORATO ANDREAZZA DOS SANTOS",
+        "amountBrl": 50.0,
+        "date": "20/05/2026"
+      },
+      {
+        "donorId": "f798c055219248300c0d68d664a93c0d13355b23136992c94b2483fddad5bfc0",
+        "type": "PF",
+        "name": "CAROLINA DOS SANTOS FLORIANO",
+        "amountBrl": 50.0,
+        "date": "12/06/2026"
+      },
+      {
+        "donorId": "aba72088dad03ddd95ec9a6df0e1488fc28a9b2380197fe5e6ae0f6318e30109",
+        "type": "PF",
+        "name": "DENER BAUMGARTNER",
+        "amountBrl": 50.0,
+        "date": "13/06/2026"
+      },
+      {
+        "donorId": "64e0c6ed7926b19404205bc12cd4b71c27864145e692d0535e484c20c3ca3caf",
+        "type": "PF",
+        "name": "LEANDRO RAIMUNDO BRUNKEN",
+        "amountBrl": 100.0,
+        "date": "14/06/2026"
+      },
+      {
+        "donorId": "d20d9a40426eab13026f4df629b9e5c187dcb9912d22d745d9b7da8f6fb6a69a",
+        "type": "PF",
+        "name": "GUILHERME CAVALER TORRES",
+        "amountBrl": 20.0,
+        "date": "14/06/2026"
+      },
+      {
+        "donorId": "0332637b8c9d88ee1dd9bc18e03affe123ba13a152d9ea83d1aa561e8c7122b0",
+        "type": "PF",
+        "name": "SANDRO LUIS BONA",
+        "amountBrl": 100.0,
+        "date": "17/06/2026"
+      },
+      {
+        "donorId": "842e1600fb3afbb394aa3d9b111fda6fe32b6efdb35c67f95b3fb784542b79d6",
+        "type": "PF",
+        "name": "MARCELO MARCUZZO",
+        "amountBrl": 50.0,
+        "date": "17/06/2026"
+      },
+      {
+        "donorId": "74c46588f900ec5f90464700133d7d0447e8960e9d0e820988382e24d7d4b2a6",
+        "type": "PF",
+        "name": "ALBERT REICHERT",
+        "amountBrl": 500.0,
+        "date": "21/07/2026"
+      },
+      {
+        "donorId": "03ae9da8403c3400e7643ef14c6b0437e534f4556a549e3bc9ab1c8f07b31837",
+        "type": "PF",
+        "name": "AVELINO FRANCA NETTO",
+        "amountBrl": 30.0,
+        "date": "13/08/2026"
+      },
+      {
+        "donorId": "d31f53b2d18ba65a4a5cd9309432a52848de007b24e689ef41fd9398b78f0717",
+        "type": "PF",
+        "name": "MANUELLA MAZZOCCO",
+        "amountBrl": 100.0,
+        "date": "14/08/2026"
+      },
+      {
+        "donorId": "217fd027302e6fd49eb358058f0f050527d476eb47cb11cb49395fd01016a65a",
+        "type": "PF",
+        "name": "KARINE SILVEIRA DIAS AMORIM",
+        "amountBrl": 50.0,
+        "date": "15/05/2026"
+      },
+      {
+        "donorId": "08ad2f2b17cdc2f30fcb36511fab220919fbb1947f96817667cf7e29aa117f2c",
+        "type": "PF",
+        "name": "ERISON DAS CHAGAS LIMA",
+        "amountBrl": 75.0,
+        "date": "15/05/2026"
+      },
+      {
+        "donorId": "9fc894c7660622bbf94ccf8cfab0b4a810bad5378ba060276e70c39637cc870d",
+        "type": "PF",
+        "name": "GIOVANNI BRIGHENTE SILVEIRA",
+        "amountBrl": 25.0,
+        "date": "28/05/2026"
+      },
+      {
+        "donorId": "cc7ad0456d2727ed0c5bf61f63f7ec2082709fe29e66e9b202269cbd3db2e0e7",
+        "type": "PF",
+        "name": "SANDRA MARILDA DE ANDRADE BIANCO",
+        "amountBrl": 100.0,
+        "date": "11/06/2026"
+      },
+      {
+        "donorId": "a8072bb8123dad97fd196729dc626744e989177d9fdfe59b7ae9eef2acb48e27",
+        "type": "PF",
+        "name": "EDINALDO ROBERTO HUNTEMANN",
+        "amountBrl": 50.0,
+        "date": "13/06/2026"
+      },
+      {
+        "donorId": "1eac6468b7c3670fd35e4824e089603c3d0080bcebd63ed4d607cc54f23421cc",
+        "type": "PF",
+        "name": "JOAO VICENTE PELLIZZARO",
+        "amountBrl": 50.0,
+        "date": "13/06/2026"
+      },
+      {
+        "donorId": "48e1945bab9b109601d9291d98528df0280363475d93ab058ce7bd41f4c227ad",
+        "type": "PF",
+        "name": "CLEZIO ALEX ONUKI CASTRO",
+        "amountBrl": 500.0,
+        "date": "16/06/2026"
+      },
+      {
+        "donorId": "2b46ac3b31280c57792f6d2aeef964cc7763cc12769715511aa3f4fe96168279",
+        "type": "PF",
+        "name": "DANYELLE CARVALHO DA MOTTA",
+        "amountBrl": 20.0,
+        "date": "27/06/2026"
+      },
+      {
+        "donorId": "505f5c03dcad25fd035f92c8d421ea914df9c02c6208c1b0fb16e871d40d7b64",
+        "type": "PF",
+        "name": "HELIO DA SILVA",
+        "amountBrl": 250.0,
+        "date": "14/08/2026"
+      },
+      {
+        "donorId": "284b24e0b375922e3e8f81cc0ee2d6d5bddf37f199bf5166d4af9f31c20518f4",
+        "type": "PF",
+        "name": "RONNY ALBERT WESTPHAL",
+        "amountBrl": 500.0,
+        "date": "15/08/2026"
+      }
+    ],
+    "recordCount": 57
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "NOVO",
+          "name": "PARTIDO NOVO"
+        },
+        "ballotNumber": "3050",
+        "electionResult": {
+          "tse_code": "3",
+          "description": "ELEITO POR MÉDIA",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643448",
+        "type": "RPD",
+        "year": 0,
+        "number": 2,
+        "summary": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3540/2026-Requerimento de Retirada de Matéria da Pauta - PL 3540/2026",
+        "presentedAt": "2026-08-13T10:03",
+        "propositionId": "2643448"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643973",
+        "type": "RIC",
+        "year": 2026,
+        "number": 2453,
+        "summary": "Requer informações ao Ministro de Estado das Comunicações, Sr. Frederico de Siqueira Filho, sobre os registros de controle de acesso às dependências da Telecomunicações Brasileiras S.A. — Telebras no período de janeiro de 2023 a agosto de 2026, e sobre eventuais tratativas negociais mantidas pela estatal com particulares mencionados em reportagens jornalísticas sobre investigação da Polícia Federal.",
+        "presentedAt": "2026-08-18T14:25",
+        "propositionId": "2643973"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643962",
+        "type": "PL",
+        "year": 2026,
+        "number": 5111,
+        "summary": "Institui o Sistema Nacional de Informações sobre Emendas Parlamentares na Saúde.",
+        "presentedAt": "2026-08-18T13:02",
+        "propositionId": "2643962"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643662",
+        "type": "REC",
+        "year": 2026,
+        "number": 18,
+        "summary": "Recurso contra a apreciação conclusiva do Projeto de Lei nº 5.094, de 2019",
+        "presentedAt": "2026-08-13T12:43",
+        "propositionId": "2643662"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643447",
+        "type": "RPD",
+        "year": 0,
+        "number": 1,
+        "summary": "Requerimento de Retirada de Matéria da Pauta - PL 3540/2026",
+        "presentedAt": "2026-08-13T10:03",
+        "propositionId": "2643447"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643445",
+        "type": "RPD",
+        "year": 0,
+        "number": 2,
+        "summary": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3083/2026-Requerimento de Retirada de Matéria da Pauta - PL 3083/2026",
+        "presentedAt": "2026-08-13T10:03",
+        "propositionId": "2643445"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643443",
+        "type": "RPD",
+        "year": 0,
+        "number": 1,
+        "summary": "Requerimento de Retirada de Matéria da Pauta - PL 3083/2026",
+        "presentedAt": "2026-08-13T10:03",
+        "propositionId": "2643443"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643276",
+        "type": "RIC",
+        "year": 2026,
+        "number": 2392,
+        "summary": "Requer informações à Ministra de Estado da Casa Civil, Sra. Miriam Belchior, sobre registros administrativos, agenda pública, unidade responsável e eventual interlocução relacionada à reunião de 04/12/2024 envolvendo representantes do Banco Master.",
+        "presentedAt": "2026-08-12T17:46",
+        "propositionId": "2643276"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642938",
+        "type": "RPD",
+        "year": 0,
+        "number": 105,
+        "summary": "Votação Nominal do Requerimento de Retirada de Pauta - PL 613/2020-Requerimento de Retirada de Matéria da Pauta - PL 613/2020",
+        "presentedAt": "2026-08-12T12:36",
+        "propositionId": "2642938"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642937",
+        "type": "RPD",
+        "year": 0,
+        "number": 3,
+        "summary": "Votação Nominal do Requerimento de Retirada de Pauta - PL 5788/2025-Requerimento de Retirada de Matéria da Pauta - PL 5788/2025",
+        "presentedAt": "2026-08-12T12:36",
+        "propositionId": "2642937"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "not_found",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

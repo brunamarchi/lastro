@@ -25,11 +25,11 @@ describe("getElectionBallotConfig — cédula real de SC 2026", () => {
     expect(offices).not.toContain("2o-suplente");
   });
 
-  it("Presidente aparece na cédula mesmo sem candidatura ingerida (dataAvailability pending)", () => {
+  it("Presidente aparece na cédula com dado real (chapa nacional ingerida — Fase 1C, Bloco A)", () => {
     const ballot = getElectionBallotConfig("sc");
     const presidente = ballot?.offices.find((o) => o.office === "presidente");
     expect(presidente).toBeDefined();
-    expect(presidente?.dataAvailability).toBe("pending");
+    expect(presidente?.dataAvailability).toBe("available");
     expect(presidente?.label).toBe("Presidente da República");
   });
 

@@ -1,0 +1,142 @@
+{
+  "id": "4d4d6f75-dbf9-4164-b5ed-9ca4cedf4ea8",
+  "fullName": "SERGIO FREITAS",
+  "ballotName": "SERGINHO",
+  "ballotNumber": "45555",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSDB",
+    "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
+    "number": "45"
+  },
+  "federation": {
+    "acronym": "PSDB/CIDADANIA",
+    "name": "FEDERAÇÃO PSDB CIDADANIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "26/07/1972",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "ANITÁPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "SERVIDOR PÚBLICO MUNICIPAL",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [],
+  "totalDeclaredAssetsBrl": 0.0,
+  "photoPath": "photos/4d4d6f75-dbf9-4164-b5ed-9ca4cedf4ea8.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 10000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "d5165b47e91be379b6a8914d15c945f3e1c538f353ed9f1e8bc2b699ac3257c6",
+        "type": "PJ",
+        "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "8d8cb156cf048ea096f654efded2fb41a503b5c041b97ca80771c2bb1f94696f",
+        "type": "PF",
+        "name": "ENIO GENTIL VIEIRA JUNIOR",
+        "amountBrl": 1000.0,
+        "date": "25/08/2026"
+      },
+      {
+        "donorId": "4cd03558fb02bf6a5bfd3e69b859b8baa6416a7a620af1a7b9d22553980941ac",
+        "type": "PF",
+        "name": "CAROLINA JORDAO ZILLI DE SOUZA",
+        "amountBrl": 2000.0,
+        "date": "25/08/2026"
+      },
+      {
+        "donorId": "ee1f0e16a01029fce71cfc57472641999f6a91c89790535b109aa81bc0fbed0f",
+        "type": "PF",
+        "name": "ANA PAULA PRADO GERENT",
+        "amountBrl": 2000.0,
+        "date": "25/08/2026"
+      },
+      {
+        "donorId": "dec1f6759bf95703c14809dcb922d0be3abc59845df8fd5ce82108342481bd61",
+        "type": "PF",
+        "name": "KETLIN PRISCILA VENZON PAIVA",
+        "amountBrl": 2000.0,
+        "date": "25/08/2026"
+      },
+      {
+        "donorId": "4549476e03022e5a300c594148a4e4cd28112ef9f7445c1b4315c38e6b97007f",
+        "type": "PF",
+        "name": "PATRICIA DE AGUIAR",
+        "amountBrl": 2000.0,
+        "date": "25/08/2026"
+      },
+      {
+        "donorId": "7321d98c71b5e7145d259398070344725294166cbf299dc73dfa6a793531b1e3",
+        "type": "PF",
+        "name": "JUSSARA VIEIRA DA COSTA",
+        "amountBrl": 1000.0,
+        "date": "25/08/2026"
+      }
+    ],
+    "recordCount": 8
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

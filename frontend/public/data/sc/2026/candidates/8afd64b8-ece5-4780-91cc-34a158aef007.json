@@ -1,0 +1,146 @@
+{
+  "id": "8afd64b8-ece5-4780-91cc-34a158aef007",
+  "fullName": "BEATRIZ DA SILVA VARGAS",
+  "ballotName": "BIA VARGAS",
+  "ballotNumber": "13620",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "11/02/1987",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CRICIÚMA"
+  },
+  "educationLevel": "SUPERIOR INCOMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "31307,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 31307.0,
+  "photoPath": "photos/8afd64b8-ece5-4780-91cc-34a158aef007.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 36777.5,
+    "totalExpenseBrl": 2100.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 34677.5
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 2100.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 2100.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "68cd1a536890dbda4d08d4ab73b35792118bf54ac67e750be1e588c17dedb4c8",
+        "type": "PJ",
+        "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 34677.5,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "921a9180e93e579e1ddd24006f8f398ffb127f5ed1eac3554628cc8afd8af117",
+        "type": "PF",
+        "name": "BEATRIZ DA SILVA VARGAS",
+        "isCandidateOrParty": true,
+        "totalBrl": 2100.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 2100.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "VICE-GOVERNADOR",
+        "party": {
+          "acronym": "PSB",
+          "name": "PARTIDO SOCIALISTA BRASILEIRO"
+        },
+        "ballotNumber": "13",
+        "electionResult": {
+          "tse_code": "6",
+          "description": "2º TURNO",
+          "pending_determination": false
+        }
+      },
+      {
+        "year": 2022,
+        "office": "VICE-GOVERNADOR",
+        "party": {
+          "acronym": "PSB",
+          "name": "PARTIDO SOCIALISTA BRASILEIRO"
+        },
+        "ballotNumber": "13",
+        "electionResult": {
+          "tse_code": "4",
+          "description": "NÃO ELEITO",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

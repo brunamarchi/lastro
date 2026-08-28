@@ -1,0 +1,69 @@
+{
+  "id": "83db4fbd-5b9d-4e52-8c1e-8a222a5d911e",
+  "fullName": "JACKSON DE SOUZA GOETTEN",
+  "ballotName": "JACKSON GOETTEN",
+  "ballotNumber": "44333",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "UNIÃO",
+    "name": "UNIÃO BRASIL",
+    "number": "44"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "12/11/1996",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "SANTA CECÍLIA"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "RENAULT/LOGAN EXPR 1.6 M",
+      "valueBrl": "35000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 35000.0,
+  "photoPath": "photos/83db4fbd-5b9d-4e52-8c1e-8a222a5d911e.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

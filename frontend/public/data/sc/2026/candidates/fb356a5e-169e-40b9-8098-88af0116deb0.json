@@ -1,0 +1,285 @@
+{
+  "id": "fb356a5e-169e-40b9-8098-88af0116deb0",
+  "fullName": "SILVIO CARDOSO JUNIOR",
+  "ballotName": "JUNIOR CARDOSO",
+  "ballotNumber": "22322",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "27/03/1969",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CAMBORIÚ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA 230 M² - CENTRO CAMBORIÚ",
+      "valueBrl": "290000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "50% EMPRESA INFINITY CONSTRUTORA E INCORPORADORA LDTA",
+      "valueBrl": "7500,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS DE CAPITAL - CREDIFOZ",
+      "valueBrl": "1,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DINHEIRO EM ESPÉCIE",
+      "valueBrl": "120000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "ITAU - RDB/CDB",
+      "valueBrl": "3609,29"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BRASIL PLURAL",
+      "valueBrl": "655,25"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CEF",
+      "valueBrl": "1,46"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BB",
+      "valueBrl": "152467,40"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "ITAU CONTA CORRENTE",
+      "valueBrl": "1,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 574235.4,
+  "photoPath": "photos/fb356a5e-169e-40b9-8098-88af0116deb0.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 260000.0,
+    "totalExpenseBrl": 80176.9,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 250000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Publicidade por adesivos",
+        "totalBrl": 39934.4
+      },
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 29842.5
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 5000.0
+      },
+      {
+        "origem": "Serviços advocatícios",
+        "totalBrl": 3000.0
+      },
+      {
+        "origem": "Publicidade por carros de som",
+        "totalBrl": 2000.0
+      },
+      {
+        "origem": "Atividades de militância e mobilização de rua",
+        "totalBrl": 400.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL (PL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 250000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "fe489bb46ce21195e9cb7c4a7b3d4c2764599cb5ee302afd7b7d007ba54c7b55",
+        "type": "PF",
+        "name": "MAGDA MARTINS VIEIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 6000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "e70c798734a89b17ad0ba020e32f9ec8af0e971a211e62c062c06913963ad072",
+        "type": "PF",
+        "name": "CARLOS EDUARDO EYNG",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "eba0bfd4049ba487b87d178cd6fac361ea743656982eaa11a53d59d99b300c15",
+        "type": "PF",
+        "name": "SILVIO CARDOSO JUNIOR",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "99e64c5d623ca63092eb74183ceefaa93c452e437eaea626c0ebd3a009d53457",
+        "type": "PF",
+        "name": "LUIZ FILIPE DUARTE",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "eb7e439cda37e20033f6df49b55c1e4afe0fbdd890b9f337736ddd7b2063b70a",
+        "type": "PJ",
+        "name": "IGC - INDUSTRIA GRAFICA CATARINENSE LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 69776.9,
+        "transactionCount": 18
+      },
+      {
+        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "type": "PJ",
+        "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "32108056a6626ade78cad575efba63267d2b8bff04c2e4b45652ee0480c61381",
+        "type": "PF",
+        "name": "MATEUS DA COSTA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "a7df21fc8fbc5dcb552e882d2aec9ee6c69b7f72b14ba1e93025e62683fdf8f4",
+        "type": "PJ",
+        "name": "ABREU PUBLICIDADE LIMITADA",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "7a7366f5b99095dc5ce592a07a5099ed13c10cda96c8d874d6e3cc9cf9f4eb5c",
+        "type": "PF",
+        "name": "EMANOEL SANTOS DA SILVA",
+        "isCandidateOrParty": true,
+        "totalBrl": 50.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "82b0e1e24515ec8b45d51b5938ec1b9ade9cbbc67e1f155659e4c8ddc94817fc",
+        "type": "PF",
+        "name": "MARIA DAS DORES SILVA",
+        "isCandidateOrParty": true,
+        "totalBrl": 50.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "974fb932182c9f8dccce6036894d4f8299e2a540c99fb36c8eba459cf0fb78c1",
+        "type": "PF",
+        "name": "LUIZ PAULO DE OLIVEIRA DA SILVA",
+        "isCandidateOrParty": true,
+        "totalBrl": 50.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "8a62dd76a1d5a7c680e3465e1ffb74cd1f00666a5518639727c9b86337dd0769",
+        "type": "PF",
+        "name": "WILSON CAPPELLESSO",
+        "isCandidateOrParty": true,
+        "totalBrl": 50.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "c21cc955e84e218b5e56ab977ed49db34dea5b4432b340fed9022e150f35819b",
+        "type": "PF",
+        "name": "TAIS CARVALHO",
+        "isCandidateOrParty": true,
+        "totalBrl": 50.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "23ccc696e7d950d082164f1fbbb117ba4147cda9623748fc28cb9049dedc99e5",
+        "type": "PF",
+        "name": "VANESSA DE MELLO CORDOVA",
+        "isCandidateOrParty": true,
+        "totalBrl": 50.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 35
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "MISSÃO",
+          "name": "PARTIDO MISSÃO"
+        },
+        "ballotNumber": "14777",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

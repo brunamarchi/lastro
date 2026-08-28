@@ -1,0 +1,124 @@
+{
+  "id": "43269081-fd9c-465b-a22c-f3a89d776ffc",
+  "fullName": "VERA DO NASCIMENTO PINHEIRO GONÇALVES",
+  "ballotName": "VERA PINHEIRO",
+  "ballotNumber": "1010",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "25/11/1975",
+  "bornInMunicipality": {
+    "uf": "BA",
+    "municipality_name": "SALVADOR"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [],
+  "totalDeclaredAssetsBrl": 0.0,
+  "photoPath": "photos/43269081-fd9c-465b-a22c-f3a89d776ffc.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 4850.0,
+    "totalExpenseBrl": 3850.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 4850.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 3500.0
+      },
+      {
+        "origem": "Produção de jingles, vinhetas e slogans",
+        "totalBrl": 350.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "fa6fd846c5deb4e8a724ec87d8241dd6f7f2e275903ba74219c1e26d95b4c2fa",
+        "type": "PF",
+        "name": "JOSE EDVAN AMORIM PINTO",
+        "isCandidateOrParty": true,
+        "totalBrl": 3500.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "359828d5bc34a60f15d0a0f3ed370eed2977d4ad22efaf4c3a6bb2fc64da2c1f",
+        "type": "PF",
+        "name": "JOAO VITOR KUNZ DOS SANTOS HILLESHEIM",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "2e3d8cedfd6d7df17f5d1fc01c60381f88e0a0712f95ca7ee6d62c6f50af1e30",
+        "type": "PF",
+        "name": "JOAO CARLOS CASTRO CARVALHO",
+        "isCandidateOrParty": true,
+        "totalBrl": 350.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 3500.0,
+        "transactionCount": 2
+      },
+      {
+        "supplierId": "da8826fd0e2c577ea75777f8ac4f140b8fb5792bb8531bf582228eabc144e30d",
+        "type": "PJ",
+        "name": "35.374.318 SIMONE CORREA OBELAR",
+        "isCandidateOrParty": true,
+        "totalBrl": 350.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 7
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

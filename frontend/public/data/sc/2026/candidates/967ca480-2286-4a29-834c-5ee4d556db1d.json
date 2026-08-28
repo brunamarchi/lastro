@@ -1,0 +1,106 @@
+{
+  "id": "967ca480-2286-4a29-834c-5ee4d556db1d",
+  "fullName": "VALDEMAR IGNACZUK",
+  "ballotName": "RABUJA",
+  "ballotNumber": "20470",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "20/02/1977",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "RIO DO CAMPO"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "MOTORISTA DE VEÍCULOS DE TRANSPORTE DE CARGA",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VOLVO/FH 2006/2007",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SOCIAL NO CNPJ: [CNPJ removido]",
+      "valueBrl": "27118,19"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SOCIAL NO CNPJ: [CNPJ removido]",
+      "valueBrl": "10000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "RANDON SR 2015",
+      "valueBrl": "80000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "INVESTIMENTO EM RENDA FIXA",
+      "valueBrl": "125306,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA CORRENTE",
+      "valueBrl": "21773,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 414197.19,
+  "photoPath": "photos/967ca480-2286-4a29-834c-5ee4d556db1d.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL"
+        },
+        "ballotNumber": "22762",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

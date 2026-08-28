@@ -43,10 +43,10 @@ describe("CedulaOfficeList — cédula real (config explícita, não distinct da
     expect(screen.queryByText(/suplente/i)).not.toBeInTheDocument();
   });
 
-  it("Presidente aparece mesmo sem nenhum candidato carregado, com estado explícito", () => {
+  it("Presidente aparece com dado real ingerido, sem estado 'em preparação'", () => {
     render(<CedulaOfficeList ballot={ballot} candidates={[]} />);
     expect(screen.getByRole("heading", { name: "Presidente da República" })).toBeInTheDocument();
-    expect(screen.getByText("Em breve")).toBeInTheDocument();
+    expect(screen.queryByText("Em breve")).not.toBeInTheDocument();
     const presidenteLink = screen.getByRole("link", { name: /presidente da república/i });
     expect(presidenteLink).toHaveAttribute("href", "/cedula/sc/presidente");
   });

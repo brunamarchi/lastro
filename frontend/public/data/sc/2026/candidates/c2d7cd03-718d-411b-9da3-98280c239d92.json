@@ -1,0 +1,138 @@
+{
+  "id": "c2d7cd03-718d-411b-9da3-98280c239d92",
+  "fullName": "ERICK CALEB MAGALHÃES CLARINDO",
+  "ballotName": "PROF CALEB CLARINDO",
+  "ballotNumber": "13321",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "16/05/1998",
+  "bornInMunicipality": {
+    "uf": "CE",
+    "municipality_name": "MARACANAÚ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PEDAGOGO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "MOTO",
+      "valueBrl": "15700,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "43810,63"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 59510.63,
+  "photoPath": "photos/c2d7cd03-718d-411b-9da3-98280c239d92.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 2185.0,
+    "totalExpenseBrl": 885.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 2185.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Publicidade por adesivos",
+        "totalBrl": 585.0
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 300.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "57bbfc572157f7b15c765079bad8a21ba62e8f1607b194e180469a11ac98e7ab",
+        "type": "PF",
+        "name": "SERGI FREDERICO MENGARDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1300.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "45e1bab78bcace4ad235caaffd6fcddb4c590826db42398ee78981c996895659",
+        "type": "PF",
+        "name": "ERICK CALEB MAGALHAES CLARINDO",
+        "isCandidateOrParty": true,
+        "totalBrl": 585.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "8ca7e3d5caeaf4ac89b720f312f820c00904a8b89673ae0b2658a10b0074a955",
+        "type": "PF",
+        "name": "DIANA POLETTI",
+        "isCandidateOrParty": true,
+        "totalBrl": 300.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "e83d8b2d10c18427847cb280d3ac7a3dd6c01aefe4e10d0938f638ab4aee3c57",
+        "type": "PJ",
+        "name": "GTWEB GRAFICA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 585.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 300.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 5
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

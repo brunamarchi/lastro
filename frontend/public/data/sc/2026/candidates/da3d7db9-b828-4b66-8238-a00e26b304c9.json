@@ -1,0 +1,243 @@
+{
+  "id": "da3d7db9-b828-4b66-8238-a00e26b304c9",
+  "fullName": "JOAO PAULO KARAM KLEINUBING",
+  "ballotName": "JOÃO PAULO KLEINÜBING",
+  "ballotNumber": "2288",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "19/12/1972",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADMINISTRADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO EM DEBENTURES",
+      "valueBrl": "250000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "IMÓVEL EM BLUMENAU",
+      "valueBrl": "181272,16"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "PARTICIPAÇÃO NA SOCIEDADE ABL ADMINISTRADORA DE BENS LTDA",
+      "valueBrl": "109350,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO EM FUNDOS DE INVESTIMENTO",
+      "valueBrl": "34000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO NIVUS 2022/2022",
+      "valueBrl": "142397,48"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "IMÓVEL EM FLORIANÓPOLIS",
+      "valueBrl": "1599571,21"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDOS BANCÁRIOS",
+      "valueBrl": "8143,98"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2324734.83,
+  "photoPath": "photos/da3d7db9-b828-4b66-8238-a00e26b304c9.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 360000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 250000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 110000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL (PL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 250000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "727c91f87c9fd75cdb1e4dda849fff0b0fff8e92e9a852ae7f131f647436e070",
+        "type": "PF",
+        "name": "LEONARDO FAUSTO ZIPF",
+        "isCandidateOrParty": true,
+        "totalBrl": 100000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "b5bbb6b4fb5cda89f7b142d5d630a1627975af495905efc3cf1c1088c7b12cbb",
+        "type": "PF",
+        "name": "JOAO PAULO KARAM KLEINUBING",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 4
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2189695",
+        "type": "PRL",
+        "year": 0,
+        "number": 2,
+        "summary": "Parecer do Relator, Dep. João Paulo Kleinübing (DEM-SC), pela incompatibilidade e inadequação financeira e orçamentária do Projeto de Lei nº 409/2015, do Substitutivo adotado pela Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural, e da Emenda rejeitada ao Substitutivo da CAPADR.",
+        "presentedAt": "2018-12-13T10:45",
+        "propositionId": "2189695"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2189454",
+        "type": "PL",
+        "year": 2018,
+        "number": 11199,
+        "summary": "Dispõe sobre a oferta pública de títulos da dívida pública a pessoas jurídicas.",
+        "presentedAt": "2018-12-12T17:43",
+        "propositionId": "2189454"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2188993",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer do Relator, Dep. João Paulo Kleinübing (DEM-SC), pela inadequação financeira e orçamentária.",
+        "presentedAt": "2018-12-11T16:33",
+        "propositionId": "2188993"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2188188",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer do Relator, Dep. João Paulo Kleinübing (DEM-SC), pela compatibilidade e adequação financeira e orçamentária do PL 9510/2018 e do PL 9563/2018, apensado; e, no mérito, pela aprovação do PL 9510/2018, e pela rejeição do PL 9563/2018, apensado.",
+        "presentedAt": "2018-12-04T20:33",
+        "propositionId": "2188188"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2187481",
+        "type": "PRL",
+        "year": 0,
+        "number": 3,
+        "summary": "Parecer do Relator, Dep. João Paulo Kleinübing (DEM-SC), pela não implicação da matéria em aumento ou diminuição da receita ou da despesa públicas, não cabendo pronunciamento quanto à adequação financeira e orçamentária do Projeto de Lei 4015/2015 e do PL 8362/2017, apensado; e, no mérito, pela rejeição do PL 4015/2015 e do PL 8362/2017, apensado.",
+        "presentedAt": "2018-11-27T19:12",
+        "propositionId": "2187481"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2186657",
+        "type": "PRL",
+        "year": 0,
+        "number": 2,
+        "summary": "Parecer do Relator, Dep. João Paulo Kleinübing (DEM-SC), pela incompatibilidade e inadequação financeira e orçamentária do Projeto de Lei nº 5.018/2013, dos PL's nºs 739/2011, 5846/2013 e 4124/2012, apensados, do Substitutivo adotado pela Comissão de Integração Nacional, Desenvolvimento Regional e da Amazônia, e do Substitutivo adotado pela Comissão de Agricultura, Pecuária e Desenvolvimento Rural.",
+        "presentedAt": "2018-11-16T10:45",
+        "propositionId": "2186657"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2186652",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer do Relator, Dep. João Paulo Kleinübing (DEM-SC), pela incompatibilidade e inadequação financeira e orçamentária.",
+        "presentedAt": "2018-11-16T09:52",
+        "propositionId": "2186652"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2186576",
+        "type": "PRL",
+        "year": 0,
+        "number": 2,
+        "summary": "Parecer do Relator, Dep. João Paulo Kleinübing (DEM-SC), pela não implicação da matéria em aumento ou diminuição da receita ou da despesa públicas, não cabendo pronunciamento quanto à adequação financeira e orçamentária do Projeto de Lei Complementar nº 182/2012, principal, e dos PLP's 349/2013, 364/2013, 299/2016, 303/2016, 305/2016, e 482/2018, apensados, e do Substitutivo da Comissão de Trabalho, de Administração e Serviço Público - CTASP; e, no mérito, pela aprovação do PLP 182/2012, principal, na forma do substitutivo da CTASP, e pela rejeição do PLP 349/2013, do PLP 364/2013, do PLP 299/2016, do PLP 303/2016, do PLP 305/2016, e do PLP 482/2018, apensados.",
+        "presentedAt": "2018-11-14T11:09",
+        "propositionId": "2186576"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2183258",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer do Relator, Dep. João Paulo Kleinübing (DEM-SC), pela não implicação da matéria em aumento ou diminuição da receita ou da despesa públicas, não cabendo pronunciamento quanto à adequação financeira e orçamentária; e, no mérito, pela aprovação.",
+        "presentedAt": "2018-08-15T14:24",
+        "propositionId": "2183258"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2182101",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer do Relator, Dep. João Paulo Kleinübing (DEM-SC), pela não implicação da matéria em aumento ou diminuição da receita ou da despesa públicas, não cabendo pronunciamento quanto à adequação financeira e orçamentária do Projeto de Lei  2.362/2015, do Substitutivo da Comissão de Defesa dos Direitos da Mulher, e da Subemenda da Comissão de Seguridade Social e Família.",
+        "presentedAt": "2018-07-27T11:22",
+        "propositionId": "2182101"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "not_found",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

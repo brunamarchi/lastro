@@ -1,0 +1,155 @@
+{
+  "id": "3c118e16-ba99-477e-b6e8-ec7089bcd8ce",
+  "fullName": "CLOSMAR ZAGONEL",
+  "ballotName": "ZAGONEL",
+  "ballotNumber": "1590",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "01/01/1968",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CONCÓRDIA"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BB",
+      "valueBrl": "558,86"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO",
+      "valueBrl": "188,98"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 747.84,
+  "photoPath": "photos/3c118e16-ba99-477e-b6e8-ec7089bcd8ce.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 26000.0,
+    "totalExpenseBrl": 1000.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 26000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 1000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "21af8eab0224b7b1e034356dc165e263e5d8ca0c3c3bd7e488633ffaa9fa3f1e",
+        "type": "PF",
+        "name": "JOSE ALBERTO OLMI",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "7102fc5be5a80e4a7df7c2a5a2525f0b1129dda88bf7e509c941e2bffade8247",
+        "type": "PF",
+        "name": "FRANCIELE CRISTINA DA SILVA",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "b2bff32e94d7d67823f5cd22f614fbd9779c8efee7f265635ee22e8ae82ffdb2",
+        "type": "PF",
+        "name": "VALCIR BONATTO",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "5f84d4aeec33ebac58719332f6a66caeca53acfe707c7d02c12f07f80f0a596d",
+        "type": "PF",
+        "name": "ELISANDRA ZAGONEL MACHADO",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "4df1cd357e8eed4b3d08ea8b590f77eb8a0f4eeb5130802a9966742a557b6768",
+        "type": "PF",
+        "name": "NILSE DE LOURDES ZAGONEL RUBINI",
+        "isCandidateOrParty": true,
+        "totalBrl": 1100.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "0e8e653b5ea964e1c11ba2f01899eb35ea4b2f05fab94221193eef4484949d1f",
+        "type": "PF",
+        "name": "ANDRE PESSINI KRUTZMANN",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "1d87fbbf5aec909de94ace33c2e646060b69b576cbe647f632e7943a23c1a191",
+        "type": "PF",
+        "name": "DELIRES ZAGONEL DA SILVA",
+        "isCandidateOrParty": true,
+        "totalBrl": 900.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 8
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

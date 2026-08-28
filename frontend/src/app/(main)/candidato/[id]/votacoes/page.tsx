@@ -1,28 +1,23 @@
-import { PlaceholderScreen } from "@/components/PlaceholderScreen";
-import { VotingListView } from "@/components/VotingListView";
-import { IS_DEMO_DATA } from "@/config/dataMode";
+import { notFound } from "next/navigation";
+
+import { RollCallVotesView } from "@/components/RollCallVotesView";
 import { repository } from "@/data/repository";
 
 interface VotacoesPageProps {
   params: Promise<{ id: string }>;
 }
 
+/**
+ * Votos nominais na Câmara (Fase 1C — Bloco E, cobertura parcial). Ver
+ * RollCallVotesView pra o porquê de `not_found` nunca virar "nunca votou".
+ * `rollCallVotes` sempre existe quando o dado vem do pipeline TSE real
+ * (default `not_applicable`, nunca `undefined`).
+ */
 export default async function VotacoesPage({ params }: VotacoesPageProps) {
-  // Votações ainda não têm fonte real (o pipeline TSE não ingere isso
-  // nesta fase) — mostrar a tela normal com uma lista vazia seria "Este
-  // candidato não votou em nada", não "não temos esse dado ainda". Ver
-  // docs/DECISIONS.md e a regra real×mock desta integração.
-  if (!IS_DEMO_DATA) {
-    return (
-      <PlaceholderScreen
-        title="Votações"
-        description="Dados ainda não disponíveis nesta versão."
-      />
-    );
-  }
-
   const { id } = await params;
-  const votes = await repository.listVotesByCandidate(id);
+  const candidate = await repository.getCandidate(id);
+  if (!candidate) notFound();
 
-  return <VotingListView votes={votes} />;
+  const votes = candidate.rollCallVotes ?? { status: "not_applicable" as const, items: [] };
+  return <RollCallVotesView votes={votes} />;
 }

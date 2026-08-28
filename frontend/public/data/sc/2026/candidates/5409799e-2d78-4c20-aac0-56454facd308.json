@@ -1,0 +1,161 @@
+{
+  "id": "5409799e-2d78-4c20-aac0-56454facd308",
+  "fullName": "ADRIANO BORNSCHEIN SILVA",
+  "ballotName": "ADRIANO SILVA",
+  "ballotNumber": "22",
+  "office": {
+    "name": "VICE-GOVERNADOR",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "FÉ NO TRABALHO E PÉ NA TÁBUA"
+  },
+  "uf": "SC",
+  "birthDate": "01/03/1978",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "JOINVILLE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA (35,14% BIANCA)",
+      "valueBrl": "614860,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "CARDENETA DE POUPANÇA ",
+      "valueBrl": "1623,65"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEICULO AUTOMOTOR",
+      "valueBrl": "380000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "OUTRAS APLICAÇÕES E INVESTIMENTOS (SALDO MUTUO)",
+      "valueBrl": "1211600,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS OU QUINHÕES DE CAPITAL (BIANCA)",
+      "valueBrl": "638378,47"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO (35,14% BIANCA)",
+      "valueBrl": "175700,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS OU QUINHÕES DE CAPITAL",
+      "valueBrl": "13400,00"
+    },
+    {
+      "type": "Embarcação",
+      "description": "EMBARCAÇÃO (79% ADRIANO)",
+      "valueBrl": "850000,00"
+    },
+    {
+      "type": "Embarcação",
+      "description": "EMBARCAÇÃO (21% BIANCA)",
+      "valueBrl": "225000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DINHEIRO EM ESPECIE",
+      "valueBrl": "29000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS OU QUINHÕES DE CAPITAL (DEPENDENTE)",
+      "valueBrl": "4632873,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAAS OU QUINHÕES DE CAPITAL (DEPENDENTE)",
+      "valueBrl": "4632873,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA (64,86% ADRIANO)",
+      "valueBrl": "1135140,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO DE RENDA FIXA (CDB, RDB E OUTROS)",
+      "valueBrl": "4727951,90"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO DE RENDA FIXA (CDB, RDB E OUTROS) (BIANCA)",
+      "valueBrl": "10470,05"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "OUTRAS APLICAÇÕES E INVESTIMENTOS",
+      "valueBrl": "1934372,59"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO DE RENDA FIXA (CDB, RDB E OUTROS)(DEPENDENTE)",
+      "valueBrl": "102735,61"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO (64,86% ADRIANO)",
+      "valueBrl": "324300,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO DE RENDA FIXA (CDB, RDB E OUTROS) (DEPENDENTE)",
+      "valueBrl": "87367,42"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "GWM WEY 07",
+      "valueBrl": "429000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 22156645.69,
+  "photoPath": "photos/5409799e-2d78-4c20-aac0-56454facd308.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

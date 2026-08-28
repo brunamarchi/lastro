@@ -1,0 +1,300 @@
+{
+  "id": "72e557d7-be9c-41c2-9994-a5131933bfd4",
+  "fullName": "NAPOLEÃO BERNARDES NETO",
+  "ballotName": "NAPOLEÃO BERNARDES",
+  "ballotNumber": "55777",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSD",
+    "name": "PARTIDO SOCIAL DEMOCRÁTICO",
+    "number": "55"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "28/09/1982",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BLUMENAU"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "21 COTAS FII HOTEL MAXINVEST",
+      "valueBrl": "3435,69"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "EMPRESA NAPOLEAO BERNARDES ADVOCACIA,",
+      "valueBrl": "10000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICACAO RENDA FIXA SICOOB",
+      "valueBrl": "38,78"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "2 COTAS SP DOWNTOWN",
+      "valueBrl": "80,40"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "FUNDO RF SIMPLES AGIL - BANCO DO BRASIL",
+      "valueBrl": "286,41"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "1 COTA FII BTG PACTUAL",
+      "valueBrl": "88,94"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "1 COTA FII URCA PRIME RENDA",
+      "valueBrl": "99,21"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "1.000 ACOES B3 - SALDO EM 2022 DE 600 ACOES",
+      "valueBrl": "9377,98"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO CONTA CORRENTE SICOOB",
+      "valueBrl": "126,20"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "1 COTA FII RIZA TERRAX",
+      "valueBrl": "101,77"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "COTA CAPITAL SICOOB",
+      "valueBrl": "2529,30"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DINHEIRO EM ESPECIE",
+      "valueBrl": "16000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "1 COTA FIL TG ATIVO REAL",
+      "valueBrl": "121,09"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICACAO RENDA FIXA XP INVESTIMENTOS - RICO",
+      "valueBrl": "20634,40"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "FUNDO RF LP HIGH - BANCO DO BRASIL",
+      "valueBrl": "160048,47"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "COTA FII RIZA ARTIUM",
+      "valueBrl": "90,61"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "200 ACOES WEG",
+      "valueBrl": "5634,68"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO CONTA CORRENTE XP INVESTIMENTOS",
+      "valueBrl": "11,40"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "5 COTAS FII GUARDIN LOGISITCA",
+      "valueBrl": "46,32"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "10 COTAS FIAGRO VGIA, SALDO EM 2023 18 COTAS",
+      "valueBrl": "178,53"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "3 COTAS MOGNO SUNO LOGISITICA",
+      "valueBrl": "119,40"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "140 COTAS FII AJ MALLS, SALDO EM 2024 190 COTAS",
+      "valueBrl": "1836,76"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "500 ACOES AEIRS, SALDO EM 2024 475 ACOES",
+      "valueBrl": "4332,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "4.900 ACOES TECHNOS",
+      "valueBrl": "3313,74"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 238532.08,
+  "photoPath": "photos/72e557d7-be9c-41c2-9994-a5131933bfd4.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 51911.1,
+    "totalExpenseBrl": 31424.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 51911.1
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 21422.0
+      },
+      {
+        "origem": "Cessão ou locação de veículos",
+        "totalBrl": 6000.0
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 4000.0
+      },
+      {
+        "origem": "Encargos financeiros, taxas bancárias e/ou op. cartão de crédito",
+        "totalBrl": 2.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "4ee9a50d91707b0b56845b0c4b6bdcea0aa10c38958977ba75cea02d9d2b8dff",
+        "type": "PF",
+        "name": "RAFAEL BARRETO BORNHAUSEN",
+        "isCandidateOrParty": true,
+        "totalBrl": 25000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "f31803d9651f946811fd665a3e32c57dad510ddb1a157d79eeb2f15b612f5993",
+        "type": "PF",
+        "name": "NAPOLEAO BERNARDES NETO",
+        "isCandidateOrParty": true,
+        "totalBrl": 20410.1,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "c3ff274698b5f13b90a5fea62719cbcdffcbc5265135c817899a76f452ed02d4",
+        "type": "PF",
+        "name": "BRUNO WESLLEY BANHADO",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "95a87d67b841824c6afe55cda79a117311ef617fe473197dc1b407e83e0cbb48",
+        "type": "PF",
+        "name": "LUIZ FELIPE WEBER REBELLATO",
+        "isCandidateOrParty": true,
+        "totalBrl": 1.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "6f0451a796512f1f2d0d948e88f8b72c94143d0807cdfaff1c1924aba20a9696",
+        "type": "PJ",
+        "name": "TIPOTIL - INDUSTRIA GRAFICA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 13136.0,
+        "transactionCount": 2
+      },
+      {
+        "supplierId": "45ebb9530ea179017f6513f279d3e8252b44294296ca5c51a2cd9950c9efd574",
+        "type": "PJ",
+        "name": "FOVALENCIO.LAB COMUNICACAO LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 8286.0,
+        "transactionCount": 2
+      },
+      {
+        "supplierId": "1e0b2081973b246b851050c740479e2cf4c0fc3ec6e77a58583307419dcdf592",
+        "type": "PJ",
+        "name": "REIS LOCACOES DE VEICULOS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 6000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 4000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": null,
+        "type": "PF",
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 2.0,
+        "transactionCount": 3
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 14
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PSD",
+          "name": "PARTIDO SOCIAL DEMOCRÁTICO"
+        },
+        "ballotNumber": "55777",
+        "electionResult": {
+          "tse_code": "3",
+          "description": "ELEITO POR MÉDIA",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

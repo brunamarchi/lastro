@@ -1,0 +1,107 @@
+{
+  "id": "c07f16d9-d9a3-40d3-b37a-abf4a683773a",
+  "fullName": "ADRIANE BIAVA",
+  "ballotName": "PRETA",
+  "ballotNumber": "20600",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "21/05/1971",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "ARROIO TRINTA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "APOSENTADO (EXCETO SERVIDOR PÚBLICO)",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "SALDO EM ESPÉCIE",
+      "valueBrl": "103000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "conta corrente",
+      "valueBrl": "6800,24"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 109800.24,
+  "photoPath": "photos/c07f16d9-d9a3-40d3-b37a-abf4a683773a.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 10000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "f53bda04f0efbf9e9a00fe21f88a6a0b1c90acb0129f1102f69c92296a1383d5",
+        "type": "PF",
+        "name": "VILCO DE MEDEIROS",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

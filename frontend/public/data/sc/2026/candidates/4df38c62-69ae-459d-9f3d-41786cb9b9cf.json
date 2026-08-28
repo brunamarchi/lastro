@@ -1,0 +1,238 @@
+{
+  "id": "4df38c62-69ae-459d-9f3d-41786cb9b9cf",
+  "fullName": "JORGE GOETTEN DE LIMA",
+  "ballotName": "JORGE GOETTEN",
+  "ballotNumber": "1001",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "10/04/1962",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "MIRIM DOCE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DEPUTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outras participações societárias",
+      "description": "CAPITAL SOCIAL LANCHONETE MINISTER",
+      "valueBrl": "180000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "CAPITAL SOCIAL GUDFUD RESTAURANTE",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO URBANO EM BALNEÁRIO PIÇARRAS",
+      "valueBrl": "50400,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "CAPITAL SOCIAL BEST FOOD RESTAURANTE",
+      "valueBrl": "25000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO URBANO EM RIO DO SUL",
+      "valueBrl": "450000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO URBANO EM NAVEGANTES",
+      "valueBrl": "110000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO URBANO EM NAVEGANTES",
+      "valueBrl": "140000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1105400.0,
+  "photoPath": "photos/4df38c62-69ae-459d-9f3d-41786cb9b9cf.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 40000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 40000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "5981a27a8aa930fbc2d7ef14a49298af7218928705d1ff706cb487f532aae302",
+        "type": "PF",
+        "name": "JORGE GOETTEN DE LIMA",
+        "isCandidateOrParty": true,
+        "totalBrl": 40000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL"
+        },
+        "ballotNumber": "2222",
+        "electionResult": {
+          "tse_code": "2",
+          "description": "ELEITO POR QP",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644734",
+        "type": "REQ",
+        "year": 2026,
+        "number": 4125,
+        "summary": "Requer a criação da Frente Parlamentar Mista pela Integração Continental e Desenvolvimento Sul-Americano",
+        "presentedAt": "2026-08-27T15:19",
+        "propositionId": "2644734"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644704",
+        "type": "RIC",
+        "year": 2026,
+        "number": 2512,
+        "summary": "Requer ao Senhor Ministro de Estado dos Transportes informações acerca do transporte rodoviário interestadual de passageiros no Estado de Santa Catarina.",
+        "presentedAt": "2026-08-27T10:20",
+        "propositionId": "2644704"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643423",
+        "type": "SBT",
+        "year": 0,
+        "number": 1,
+        "summary": "Dispõe sobre a responsabilização de entidades privadas sem fins lucrativos que promovam descontos irregulares em benefícios previdenciários e assistenciais, estabelece sanções administrativas e vedações de acesso a recursos públicos, e dá outras providências.",
+        "presentedAt": "2026-08-12T22:13",
+        "propositionId": "2643423"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643421",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer do Relator, Dep. Jorge Goetten (REPUBLIC-SC), pela aprovação do Projeto de Lei nº 2.822/2025, com substitutivo.",
+        "presentedAt": "2026-08-12T17:26",
+        "propositionId": "2643421"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642557",
+        "type": "RPD",
+        "year": 0,
+        "number": 2,
+        "summary": "Requerimento de Retirada de Matéria da Pauta - PL 922/2025",
+        "presentedAt": "2026-08-11T14:04",
+        "propositionId": "2642557"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640403",
+        "type": "REQ",
+        "year": 2026,
+        "number": 3956,
+        "summary": "Requer a criação da Frente Parlamentar Mista em Defesa do Programa Espacial Brasileiro.",
+        "presentedAt": "2026-07-17T14:58",
+        "propositionId": "2640403"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2637644",
+        "type": "REQ",
+        "year": 2026,
+        "number": 3756,
+        "summary": "Requer a apensação do Projeto de Lei Complementar nº 186, de 2026, ao Projeto de Lei Complementar nº 108, de 2021.",
+        "presentedAt": "2026-07-07T14:51",
+        "propositionId": "2637644"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632836",
+        "type": "REQ",
+        "year": 2026,
+        "number": 3543,
+        "summary": "Requer regime de urgência para apreciação do Projeto de Lei nº 1.588, de 2026, que “reconhece a Oktoberfest de Blumenau, no Estado de Santa Catarina, como patrimônio cultural imaterial do Brasil. ”",
+        "presentedAt": "2026-06-16T18:14",
+        "propositionId": "2632836"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632740",
+        "type": "SBT",
+        "year": 0,
+        "number": 1,
+        "summary": "Dispõe sobre a forma de aplicabilidade dos percentuais referidos no art. 93, da Lei nº 8.213, de 24 de julho de 1991, nas empresas de segurança privada.",
+        "presentedAt": "2026-06-16T15:16",
+        "propositionId": "2632740"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632739",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer do Relator, Dep. Jorge Goetten (REPUBLIC-SC), pela aprovação do PL 6144/13 e dos PLs 5567/16, 1166/19, 2802/22, e 2713/23, apensados, com substitutivo.",
+        "presentedAt": "2026-06-16T10:49",
+        "propositionId": "2632739"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "not_found",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

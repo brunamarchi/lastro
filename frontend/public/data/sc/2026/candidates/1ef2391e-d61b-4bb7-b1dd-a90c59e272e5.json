@@ -1,0 +1,598 @@
+{
+  "id": "1ef2391e-d61b-4bb7-b1dd-a90c59e272e5",
+  "fullName": "ODAIR TRAMONTIN",
+  "ballotName": "ODAIR TRAMONTIN",
+  "ballotNumber": "30300",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "17/01/1962",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CAMPO ERÊ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO SUPERIOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "TESOURO DIRETO",
+      "valueBrl": "20357,92"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÕES NO BTG",
+      "valueBrl": "3038511,83"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "DEPÓSITO BANCÁRIO EM CONTA CORRENTE NA COOMARCA",
+      "valueBrl": "5204,30"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÕES NO BANCO DO BRASIL",
+      "valueBrl": "286978,88"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO URBANO FLORIANÓPOLIS",
+      "valueBrl": "190000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "MOTO BMW 1300GS",
+      "valueBrl": "119000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO BLUMENAU",
+      "valueBrl": "2100000,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES DIVERSAS",
+      "valueBrl": "170453,52"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "1050 COTAS NA EI ADM. DE BENS",
+      "valueBrl": "6255799,72"
+    },
+    {
+      "type": "Fundo de Investimento Imobiliário",
+      "description": "FUNDOS DE INVESTIMENTO IMOBILIÁRIO DIVERSOS",
+      "valueBrl": "195239,51"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "30.000 COTAS NA OP ADM DE BENS",
+      "valueBrl": "1227967,30"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "HAVAL GWM",
+      "valueBrl": "270000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÕES NO SAFRA",
+      "valueBrl": "130193,46"
+    },
+    {
+      "type": "Terreno",
+      "description": "50% TERRENO RURAL EM ILHOTA",
+      "valueBrl": "671866,21"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 14681572.65,
+  "photoPath": "photos/1ef2391e-d61b-4bb7-b1dd-a90c59e272e5.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 44410.0,
+    "totalExpenseBrl": 187.12,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 44410.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 187.12
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "e9936dd8d882bd21d28ce8f110e4e204eb03abcb0ef72671e8bfce14239191a8",
+        "type": "PF",
+        "name": "ODAIR TRAMONTIN",
+        "isCandidateOrParty": true,
+        "totalBrl": 23000.0,
+        "transactionCount": 3
+      },
+      {
+        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 6860.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "97c0f2b01e6755749d8bab69eb9199c7fb5863cdd01700e799adf18ad9369c8c",
+        "type": "PF",
+        "name": "FRANCISCO MANOEL SOARES SENS",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "d749f08ff3afc593d4bbd4bcd6680c12cdbf1e7760a362e8dbad6e3f39709d2a",
+        "type": "PF",
+        "name": "DARCI DE MARCO DEBASTIANI",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "91f654f4073328d6f26391c6619e73eef014c5b9d8fee72d7ba1428c5a892a1d",
+        "type": "PF",
+        "name": "ELDO UMBELINO",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "601d25afcbf44aafb87338a637c9b5812bc88b729d60313a49e2ebfb3bd8681f",
+        "type": "PF",
+        "name": "CARLOS ALBERTO D AVILA",
+        "isCandidateOrParty": true,
+        "totalBrl": 500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "34ee8af7e9b0dcb6937eb7b817cd5dbd965858c771bcbb0cddefab91cb0d53fc",
+        "type": "PF",
+        "name": "GUILHERME VILLANOVA DE LEON",
+        "isCandidateOrParty": true,
+        "totalBrl": 500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "ec5fdbcce6467f05f620e25137d783bc12a0c4fa7e9c18db97a25745450b83c1",
+        "type": "PF",
+        "name": "HENRIQUE DEMARCO",
+        "isCandidateOrParty": true,
+        "totalBrl": 250.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "505f5c03dcad25fd035f92c8d421ea914df9c02c6208c1b0fb16e871d40d7b64",
+        "type": "PF",
+        "name": "HELIO DA SILVA",
+        "isCandidateOrParty": true,
+        "totalBrl": 250.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "4c88a3a3a6a297579b0725aaf78700b940707d39976db70bd9531529b1a2dd99",
+        "type": "PF",
+        "name": "RODRIGO LEAL SILVA",
+        "isCandidateOrParty": true,
+        "totalBrl": 50.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 187.12,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "2954c08718d32ab826d760dcdcee4305ba6c711705b49c3c0ae66de72db76a83",
+        "type": "PF",
+        "name": "EDUARDO TRAMONTIN",
+        "amountBrl": 10.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "52d866f304c550b1ea37b7960de03244a427376b42d26b4550d4fa1d60e27bac",
+        "type": "PF",
+        "name": "RAFAEL MEYER",
+        "amountBrl": 100.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "7a860d85f5423257ed3ff78cc2fdbfaf8719f372a5402954031b0bf4c8a1e8ba",
+        "type": "PF",
+        "name": "BRUNO RICARDO WINZEWSKI",
+        "amountBrl": 30.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "578f92323870ffb22ec3866a8fd34b2421cc812bf9d96ae92ae25017b6707a1e",
+        "type": "PF",
+        "name": "FERNANDO FALLGATTER",
+        "amountBrl": 50.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "155f63e086a30d55944506302fb2a5dc3c768e11388cafc92e08644c768fda17",
+        "type": "PF",
+        "name": "JAMILLE CARDOSO",
+        "amountBrl": 20.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "ae1ceecd9b6c8c88cc1486c67a74651abf1f709e7c69cd8d28ad22c3fbe85cf1",
+        "type": "PF",
+        "name": "HELTON HONORATO ANDREAZZA DOS SANTOS",
+        "amountBrl": 30.0,
+        "date": "20/05/2026"
+      },
+      {
+        "donorId": "5dc8a0872acac80b0f69364164e839744b5537ea4d9a5e3c508d0a049cd5bab1",
+        "type": "PF",
+        "name": "CHRISTIAN DOS SANTOS JANUARIO",
+        "amountBrl": 30.0,
+        "date": "30/05/2026"
+      },
+      {
+        "donorId": "b681f2e631f8b0b7712ed21cf1ee4eb368127ab053d78641c243351d06cba3a4",
+        "type": "PF",
+        "name": "MARCIO KREUTZFELD",
+        "amountBrl": 100.0,
+        "date": "23/06/2026"
+      },
+      {
+        "donorId": "604a46b3ab6573aebd3222e3a28ac7b992142b22b466a6c12b5543cabf126805",
+        "type": "PF",
+        "name": "FELIPE ARTHUR MACIEL FRANCA",
+        "amountBrl": 100.0,
+        "date": "23/06/2026"
+      },
+      {
+        "donorId": "97efbd9f2cb026d0acd2172f54840a4bb67dda48c9b9e0b8a9bfe0534db2d630",
+        "type": "PF",
+        "name": "SANDRO ROBERTO DE CARVALHO",
+        "amountBrl": 30.0,
+        "date": "24/06/2026"
+      },
+      {
+        "donorId": "13e383ded56faf47cbd38d193054df54e7cabde47fe1cc4b91a3af7142e2cfe6",
+        "type": "PF",
+        "name": "YHON CESAR SILVA",
+        "amountBrl": 1000.0,
+        "date": "24/06/2026"
+      },
+      {
+        "donorId": "14049ebc0a956fa58b4deefb5753194db2b68f77e36861bfae0dcdb904b789c1",
+        "type": "PF",
+        "name": "ANSELMO WILWERT",
+        "amountBrl": 50.0,
+        "date": "29/06/2026"
+      },
+      {
+        "donorId": "58a4dd01b5491cf9401385b11fb06df3f77fef5ad761efa2b0f332b57488e15c",
+        "type": "PF",
+        "name": "GUSTAVO LUIS PASQUALOTTO",
+        "amountBrl": 100.0,
+        "date": "29/06/2026"
+      },
+      {
+        "donorId": "04bbcbf32715d8ec3e47c31f132029d1d08632c894e76e8e092dc4d2d5746c50",
+        "type": "PF",
+        "name": "WALDIR CESAR PADILHA",
+        "amountBrl": 250.0,
+        "date": "23/07/2026"
+      },
+      {
+        "donorId": "d1085f69b625ca1d014b87cb4b7645e485541277897068f608043625d4c81025",
+        "type": "PF",
+        "name": "JAISSON ROBSON MAZZOLA",
+        "amountBrl": 100.0,
+        "date": "23/07/2026"
+      },
+      {
+        "donorId": "0fc22dbeb1532885a41ef1cdc6699fa4660dd2b1e32b88f2bbbc5a9ffdc822e7",
+        "type": "PF",
+        "name": "NEWTON HENRIQUE TRENNEPOHL",
+        "amountBrl": 500.0,
+        "date": "29/07/2026"
+      },
+      {
+        "donorId": "f811dbd694412e2d953a0f770c1c69326ca0b4f44ad4ea5923cf4a0a9e5d3de4",
+        "type": "PF",
+        "name": "JANAINNA DA SILVA REZENDE",
+        "amountBrl": 50.0,
+        "date": "01/08/2026"
+      },
+      {
+        "donorId": "c93848c1838b07a6632e5a8e20b486ee10d01d12e0400727f2ef2d26277ee4d0",
+        "type": "PF",
+        "name": "JORGE LUIS COSTA BEBER",
+        "amountBrl": 1000.0,
+        "date": "04/08/2026"
+      },
+      {
+        "donorId": "3d55e46e4a815240b733c4e4a36e7c421afa6a95410ce7f42d6536958d765554",
+        "type": "PF",
+        "name": "DIOGO ANTONIO PATERNOLLI",
+        "amountBrl": 50.0,
+        "date": "04/08/2026"
+      },
+      {
+        "donorId": "4f8031db0d3ba3ec27dc06493f340e0dd49a34a26b1fdc7fac25bbc19bdcbe6b",
+        "type": "PF",
+        "name": "ADOLFO LUIS DE SOUZA",
+        "amountBrl": 30.0,
+        "date": "04/08/2026"
+      },
+      {
+        "donorId": "168930cf0f7b347d1b26ed89e5560320f8c54bd8f73d3a375918d50382947f1d",
+        "type": "PF",
+        "name": "ACHILLES BRAUN",
+        "amountBrl": 100.0,
+        "date": "04/08/2026"
+      },
+      {
+        "donorId": "21f5a976ceadc24a1373f0a0d1e86bab99cc612540f5ee915b33233ccc6b61d9",
+        "type": "PF",
+        "name": "RAFAEL ANDERSON MACHADO",
+        "amountBrl": 30.0,
+        "date": "09/08/2026"
+      },
+      {
+        "donorId": "f01d4fde6767647445b10f28c87aa8db38ccf73323320045045b34b428dda92e",
+        "type": "PF",
+        "name": "GILBERTO GONCALVES",
+        "amountBrl": 10.0,
+        "date": "12/08/2026"
+      },
+      {
+        "donorId": "f6c1ab8bae7223edf11f189b0fc1c05a9a0bd7953823dc47a91d5235d49c81bf",
+        "type": "PF",
+        "name": "THIAGO MOISES TILLMANN",
+        "amountBrl": 250.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "9cc5f6ae6d8d2ee83c6d94253c079e452fb3d1bfb3d51953b041c952820b7150",
+        "type": "PF",
+        "name": "SIDNEY TETSUO HAMADA",
+        "amountBrl": 50.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "05909ccf068b5d30303c98a3982e218867f76c3db790a3d1ca363e3922260974",
+        "type": "PF",
+        "name": "CHARLENE ROSIRIS CIPRIANI RIBEIRO",
+        "amountBrl": 50.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "2574b7f98c4b51e9da6efcd3bb116eb06581a2769eb89925e49e560339343a2b",
+        "type": "PF",
+        "name": "ERIC WESSLER BARDINI",
+        "amountBrl": 10.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "2e36cff6c9c63922dfd19d7f647d1e2dc2e62cfb740f50e05aff1a50d001fbb9",
+        "type": "PF",
+        "name": "DALMO BARDINI",
+        "amountBrl": 50.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "954e4b386baf366ef5dc45cd5b6347a3e5077c6a47df6819b6de5915a496f4ef",
+        "type": "PF",
+        "name": "CAIO RAFAEL SILVA MATIAS",
+        "amountBrl": 50.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "49a8c746613d540b26ce6d54fdb8e45872c6973fca5e5536d59d8f351197b93f",
+        "type": "PF",
+        "name": "CLAUDIA CRISTINA PEDRASSOLLI BUBECK",
+        "amountBrl": 100.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "0893ed1f746f3464aa294b3b47c123f5753696ae206cf6fe36de26ceb86a7583",
+        "type": "PF",
+        "name": "MATHEUS SCHAPPO",
+        "amountBrl": 100.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "86f1e3207aacdf3b85d99555f0a36b4f6c5cccd576db47ba1d08188673e1889f",
+        "type": "PF",
+        "name": "CHRISTIAN MEYER",
+        "amountBrl": 1000.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "c9947411f7492b474daab2a24769cd927914f9dec707c3ccd3c579b42c30357c",
+        "type": "PF",
+        "name": "GABRIEL MULLER CAMPIGOTTO",
+        "amountBrl": 100.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "3a22e7f1105d01352b88bcb543d7f6c159ee9f99be7ca4da60f1c0bbebb96788",
+        "type": "PF",
+        "name": "DECIO ISLEB",
+        "amountBrl": 10.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "08fa79cbcd03ce55d75fcdd063e612dadac13c8ca0d6448e229dd4fb9f8e9d1d",
+        "type": "PF",
+        "name": "JAMES ANDREI ZUCCO",
+        "amountBrl": 100.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "2a2de4ff06e07cfd0bdc9f57e615ad922ef16e8f5d6a0e0e0df14686a22fe619",
+        "type": "PF",
+        "name": "ROMEU ZEMA NETO",
+        "amountBrl": 30.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "3dbf21cdb716c436cccf2ee433e83ee044557673867e66a0e78eb3898c5e9177",
+        "type": "PF",
+        "name": "ARNO JOSE SCHMITT JUNIOR",
+        "amountBrl": 20.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "a6a4f870e2861174c64a619b89873ffed9d681e8716b4e73308d5e8ab760a7a0",
+        "type": "PF",
+        "name": "LUIS CARLOS PIVESSO",
+        "amountBrl": 50.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "638b8e81776f671c587a3535d9be7d061eaf4a32ab6db76e6380d449d375046a",
+        "type": "PF",
+        "name": "FLAVIO LUIZ PEITER",
+        "amountBrl": 50.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "94fb6f50ad5eaa0ca78ca1f448aa4caedf53ce7f70aa05f0fcfb56d9af21ed14",
+        "type": "PF",
+        "name": "ORLANDO CESAR KOCH PAMPLONA",
+        "amountBrl": 50.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "fc01d0699bc3b3d01f9fd50951194c9e16874c5f07a191341fc61a95f6cc2918",
+        "type": "PF",
+        "name": "MARCEL ALESSI SOCCOL",
+        "amountBrl": 50.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "d749f08ff3afc593d4bbd4bcd6680c12cdbf1e7760a362e8dbad6e3f39709d2a",
+        "type": "PF",
+        "name": "DARCI DE MARCO DEBASTIANI",
+        "amountBrl": 100.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "88437f8063a73d6023771d860a79183a40fdfc614c7a422fda597c26bc493ad8",
+        "type": "PF",
+        "name": "STEPHAN MARLUS BUTTENDORF",
+        "amountBrl": 50.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "8253922f1c532c95460707e0244a62dd01d89150f788ea65c7fecea57b66b24e",
+        "type": "PF",
+        "name": "ROSANE FERREIRA ZATTONI",
+        "amountBrl": 10.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "f74a0f769356055b1ec791d432a20abfba9af8a59a6222b6762bdd07191a8bbe",
+        "type": "PF",
+        "name": "FERNANDA RONCHI MENDES COMPER",
+        "amountBrl": 100.0,
+        "date": "28/06/2026"
+      },
+      {
+        "donorId": "10333c7b0f4609da27f6db8e17d5fe2d9c10f712a595d189d47f06f9acec949d",
+        "type": "PF",
+        "name": "RICARDO VINICIUS ZIN",
+        "amountBrl": 100.0,
+        "date": "28/06/2026"
+      },
+      {
+        "donorId": "f40dc9896d6ca9a47d9d36e32a1e61248d03c5b7e29540ac9fffaf97b6665dd0",
+        "type": "PF",
+        "name": "CLERIA MARIA ADLER",
+        "amountBrl": 50.0,
+        "date": "28/06/2026"
+      },
+      {
+        "donorId": "55e414e605393897dbdec8134d4d854c16ce952cb15c375420bb598372ee8f03",
+        "type": "PF",
+        "name": "MARLI PETRY WARMLING",
+        "amountBrl": 30.0,
+        "date": "28/06/2026"
+      },
+      {
+        "donorId": "8413a74cb44e431a585cd7e3eab6b0e0b31a332bbb47d531b7e4bdec66911d36",
+        "type": "PF",
+        "name": "IVANOY SANTIAGO",
+        "amountBrl": 30.0,
+        "date": "03/08/2026"
+      }
+    ],
+    "recordCount": 62
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "GOVERNADOR",
+        "party": {
+          "acronym": "NOVO",
+          "name": "PARTIDO NOVO"
+        },
+        "ballotNumber": "30",
+        "electionResult": {
+          "tse_code": "4",
+          "description": "NÃO ELEITO",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

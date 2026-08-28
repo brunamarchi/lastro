@@ -1,0 +1,130 @@
+{
+  "id": "64eda6a7-1fa5-46f5-b743-39bb3bcc8fdf",
+  "fullName": "MARIO CESAR FELIPPI FILHO",
+  "ballotName": "MARIO FELIPPI",
+  "ballotNumber": "30007",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "03/02/1984",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "JARAGUÁ DO SUL"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO SUPERIOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO AUTOMOTOR TERRESTRE: JEEP CHEROKEE 2012",
+      "valueBrl": "70000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO MORADIA PRINCIPAL",
+      "valueBrl": "300000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DINHEIRO EM ESPÉCIE - MOEDA NACIONAL",
+      "valueBrl": "95000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO RURAL SEM BENFEITORIAS",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO AUTOMOTOR TERRESTRE: COROLLA 2018",
+      "valueBrl": "80000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 595000.0,
+  "photoPath": "photos/64eda6a7-1fa5-46f5-b743-39bb3bcc8fdf.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 119998.3,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 119998.3
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "b2eed58e3d1fa6a6c968e1676a19c360270bbc9adda3d1a02291f722116f15f3",
+        "type": "PJ",
+        "name": "PARTIDO NOVO - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 119998.3,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "c5e431e9d1699b851d106a3dc762e1f6c4b4ce9b8e0b25f52d48564a3574ec24",
+        "type": "PF",
+        "name": "ANTONIO DECKER",
+        "amountBrl": 119998.3,
+        "date": "14/08/2026"
+      }
+    ],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

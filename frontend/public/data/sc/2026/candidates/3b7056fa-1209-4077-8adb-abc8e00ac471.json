@@ -1,0 +1,187 @@
+{
+  "id": "3b7056fa-1209-4077-8adb-abc8e00ac471",
+  "fullName": "JOSIAS BRANDEL JUNIOR",
+  "ballotName": "BRANDEL JUNIOR",
+  "ballotNumber": "10010",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "01/03/1975",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "JOINVILLE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "IMOVEL NA PLANTA",
+      "valueBrl": "40000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CONSTRUÇÃO GERMINADO",
+      "valueBrl": "178000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "25% DO IMOVEL SITIO EM NOME DA ESPOSA IZABEL BRANDEL, RECEBIDO POR DOAÇÃO DA MAE ANGELITA MAFRA",
+      "valueBrl": "104475,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO SITUADO A RUA URSA MAIOR",
+      "valueBrl": "1830000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "ESPECIE",
+      "valueBrl": "85000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "QUOTAS DE CAPITAL NA EMPRESA ACADEMIA GOLD E FITNESS LTDA",
+      "valueBrl": "9000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO CONTA CORRENTE",
+      "valueBrl": "7009,19"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "SICREDINVEST",
+      "valueBrl": "66370,24"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "25% DO IMOVEL SITIO RECEBIDO DE HERANÇA DA MARE ANGELITA MAFRA",
+      "valueBrl": "104475,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "CONTA CAPITAL",
+      "valueBrl": "1541,37"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2425870.8,
+  "photoPath": "photos/3b7056fa-1209-4077-8adb-abc8e00ac471.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 13500.0,
+    "totalExpenseBrl": 9530.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 13500.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Serviços contábeis",
+        "totalBrl": 8000.0
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 1000.0
+      },
+      {
+        "origem": "Produção de jingles, vinhetas e slogans",
+        "totalBrl": 530.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "bf825965bf948964f32e7084b65eed1f4cc8985be38dfbd2fe78245376f9f544",
+        "type": "PF",
+        "name": "ANDRE LUIS PEREIRA RAMOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 3
+      },
+      {
+        "donorId": "59be5c438e9925bb48a855e2d53b704542f6a841c005b4dbb4f156d7d812cc6b",
+        "type": "PF",
+        "name": "RENATO TRALDI NETO",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "a5f09bba1074fa18b9e3278a312c13ed53d392b062e57ac100ed09a890e0be1d",
+        "type": "PF",
+        "name": "JOSIAS BRANDEL JUNIOR",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 2
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "d77ccc7750a432871a8f98389c87ef0a6aa14a4c475a7b68ffa5faa44009d7d9",
+        "type": "PF",
+        "name": "JULIANO WILL",
+        "isCandidateOrParty": true,
+        "totalBrl": 8000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "8834ef9e03d98afca473bfc1e4e5314ce3647a47f060eff4449eca152fd6dded",
+        "type": "PJ",
+        "name": "ITAMAR BORGES 63115255934",
+        "isCandidateOrParty": true,
+        "totalBrl": 530.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 9
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

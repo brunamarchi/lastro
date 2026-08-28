@@ -1,0 +1,239 @@
+{
+  "id": "963ed11b-ff60-4af4-ab34-10269c86861f",
+  "fullName": "LUCIANE MARIA CARMINATTI",
+  "ballotName": "LUCIANE CARMINATTI",
+  "ballotNumber": "13601",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PT",
+    "name": "PARTIDO DOS TRABALHADORES",
+    "number": "13"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "09/07/1970",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CHAPECÓ"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DEPUTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA CORRENTE",
+      "valueBrl": "6629,78"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "99189,53"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "204969,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "203781,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "104854,84"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTA DE CAPITAL",
+      "valueBrl": "1615,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "COTA DE PARTICIPAÇÃO",
+      "valueBrl": "75367,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA CORRENTE",
+      "valueBrl": "3327,90"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "288743,13"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "COTAS DE PARTICIPAÇÃO DE SOCIEDADE",
+      "valueBrl": "285000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DINHEIRO EM ESPÉCIE",
+      "valueBrl": "70000,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "SALDO EM CONTA POUPANÇA",
+      "valueBrl": "69119,81"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1412596.99,
+  "photoPath": "photos/963ed11b-ff60-4af4-ab34-10269c86861f.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 374100.0,
+    "totalExpenseBrl": 30224.34,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 325000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 49100.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 21224.34
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 9000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "68cd1a536890dbda4d08d4ab73b35792118bf54ac67e750be1e588c17dedb4c8",
+        "type": "PJ",
+        "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 325000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "8eec70ee287aca172afd3b36a99195e3e1b90d02400d626a76857c3acce0a626",
+        "type": "PF",
+        "name": "LUCIANE MARIA CARMINATTI",
+        "isCandidateOrParty": true,
+        "totalBrl": 49000.0,
+        "transactionCount": 3
+      },
+      {
+        "donorId": "4a6cc0cf242db6741c94ff615d5a69657fe6f538d3b229cc0de118fb1fee0972",
+        "type": "PF",
+        "name": "CHRISTIAN DOS REIS",
+        "isCandidateOrParty": true,
+        "totalBrl": 100.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 9000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "a128a524c97921eef1e3102e987f0125c63adb9e962a05beb343042fb9e00507",
+        "type": "PJ",
+        "name": "MESTRES DA SUBLIMACAO ESTAMPARIA E CONFECCAO LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 8500.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "31a575fee8a364e1f29cefc6f8dcff8d6345631c9a83c5dddb87c64c29fed5e9",
+        "type": "PJ",
+        "name": "INDUSTRIA GRAFICA ESCALA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 4990.0,
+        "transactionCount": 2
+      },
+      {
+        "supplierId": "78aca85feb879d9f41c419939509c23b47c26b5e43324363474caa3d94519d21",
+        "type": "PJ",
+        "name": "GL EDITORA GRAFICA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3834.34,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "92e405c839c6a06aa25438d66e69a8f05c97d369c1777f750e0fe9db47c90a59",
+        "type": "PJ",
+        "name": "DESTAQUE ADESIVOS COMERCIO E SERVICOS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3150.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "48b7fe943a84749e5bfa492e7465239b066422bd58b2116e70285500a458fd4a",
+        "type": "PJ",
+        "name": "ROTA IMPRESSOS GRAFICOS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 750.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 12
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PT",
+          "name": "PARTIDO DOS TRABALHADORES"
+        },
+        "ballotNumber": "13601",
+        "electionResult": {
+          "tse_code": "2",
+          "description": "ELEITO POR QP",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

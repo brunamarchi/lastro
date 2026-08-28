@@ -1,0 +1,190 @@
+{
+  "id": "eee3986b-45fc-47e4-8057-fdc280ae6d5b",
+  "fullName": "LUIZ ARMANDO SCHROEDER REIS",
+  "ballotName": "CORONEL ARMANDO",
+  "ballotNumber": "1122",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PP",
+    "name": "PROGRESSISTAS",
+    "number": "11"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "23/06/1957",
+  "bornInMunicipality": {
+    "uf": "RJ",
+    "municipality_name": "RESENDE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "MEMBRO DAS FORÇAS ARMADAS",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "10% APTO ED. STELA MARIS",
+      "valueBrl": "6291,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA ALVENARIA EM BALNEÁRIO PIÇARRAS/SC",
+      "valueBrl": "27583,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "10% APTO ED. FONTANA DEI DRAGHI",
+      "valueBrl": "12583,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA DE ALVENARIA EM JOINVILLE/SC",
+      "valueBrl": "435000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 481457.0,
+  "photoPath": "photos/eee3986b-45fc-47e4-8057-fdc280ae6d5b.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL"
+        },
+        "ballotNumber": "2262",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2558136",
+        "type": "EMC",
+        "year": 2025,
+        "number": 256,
+        "summary": "Dá nova redação à MPV 1300/2025",
+        "presentedAt": "2025-05-27T00:00",
+        "propositionId": "2558136"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2551011",
+        "type": "PEC",
+        "year": 2025,
+        "number": 32,
+        "summary": "Esta Lei altera o artigo 5º, inciso XLIII, da Constituição Federal, o qual prevê que nos casos de crimes previstos neste inciso, a pena deverá ser cumprida integralmente em regime fechado, por eles respondendo os mandantes, os executores e os que, podendo evitá-los, se omitirem, e dá outras providências.",
+        "presentedAt": "2025-08-20T20:33",
+        "propositionId": "2551011"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2545887",
+        "type": "REQ",
+        "year": 2025,
+        "number": 3314,
+        "summary": "Requer a instalação da Frente parlamentar em defesa dos Controladores de tráfego aéreo, Operadores de Estação Aeronáutica, Meteorologistas e Profissionais da Navegação Aérea.",
+        "presentedAt": "2025-08-14T16:48",
+        "propositionId": "2545887"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2545799",
+        "type": "PL",
+        "year": 2025,
+        "number": 4000,
+        "summary": "Altera a Lei nº 13.675, de 11 de junho de 2018, para instituir, no âmbito do Sistema Único de Segurança Pública (SUSP), o Programa Nacional de Capacitação em Comunicação Operativa (PRONCOMOP).",
+        "presentedAt": "2025-08-14T14:37",
+        "propositionId": "2545799"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2545769",
+        "type": "REQ",
+        "year": 2025,
+        "number": 3286,
+        "summary": "Requer a criação da “Frente Parlamentar em Defesa do Desenvolvimento da Inteligência Artificial no Brasil e de seus Usuários.”",
+        "presentedAt": "2025-08-14T12:25",
+        "propositionId": "2545769"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2543402",
+        "type": "SBT",
+        "year": 0,
+        "number": 1,
+        "summary": "Acrescenta dispositivo ao rol de crimes da Lei nº 8.069, de 13 de julho de 1990, que dispõe sobre o Estatuto da Criança e do Adolescente.",
+        "presentedAt": "2025-08-12T18:38",
+        "propositionId": "2543402"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2543379",
+        "type": "PRL",
+        "year": 0,
+        "number": 2,
+        "summary": "Parecer do Relator, Dep. Coronel Armando (PP-SC), pela aprovação deste, com substitutivo.",
+        "presentedAt": "2025-08-12T18:38",
+        "propositionId": "2543379"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2543189",
+        "type": "REQ",
+        "year": 2025,
+        "number": 3218,
+        "summary": "Requer a criação da FRENTE PARLAMENTAR MISTA EM DEFESA DA OFTALMOLOGIA – FPOF que tem por objetivo Acompanhar e fiscalizar os programas e a Política Nacional de Saúde Oftalmológica no Brasil.",
+        "presentedAt": "2025-08-12T20:45",
+        "propositionId": "2543189"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2538982",
+        "type": "REQ",
+        "year": 2025,
+        "number": 3031,
+        "summary": "Requer a criação da Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais.",
+        "presentedAt": "2025-07-25T11:13",
+        "propositionId": "2538982"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2536850",
+        "type": "PROC",
+        "year": 2025,
+        "number": 91,
+        "summary": "Denúncia por Crime de Responsabilidade do Presidente da República por Atos Lesivos à Dignidade Nacional nas Relações Diplomáticas.\nO presente documento apresenta denúncia por crime de responsabilidade contra o Presidente Luiz Inácio Lula da Silva, com fundamento no art. 85 da Constituição Federal e na Lei nº 1.079/1950. A peça sustenta que o Presidente violou a dignidade da Nação e comprometeu a honra do cargo ao adotar sucessivas condutas diplomáticas hostis aos Estados Unidos da América, fragilizando alianças estratégicas, expondo o Brasil a sanções internacionais e promovendo aproximação ideológica com regimes autoritários, notadamente o Irã, além de incentivar a desdolarização no comércio global, afetando diretamente os interesses nacionais.",
+        "presentedAt": "2025-07-15T20:03",
+        "propositionId": "2536850"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "not_found",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

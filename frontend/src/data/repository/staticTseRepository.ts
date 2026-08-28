@@ -5,19 +5,35 @@ import { withBasePath } from "@/lib/basePath";
 import { slugify } from "@/lib/slugify";
 import type {
   CampaignDonation,
+  CampaignFinance,
   CandidateProfile,
   ConnectionGraphData,
   ElectionConfig,
+  ElectoralHistory,
+  FinanceParty,
   LegislativeProject,
   OfficeConfig,
   OfficeSlug,
+  PropositionsSection,
+  RollCallVotesSection,
   StateInfo,
   UfCode,
   VotingRecord,
 } from "@/types/domain";
 
 import type { LastroRepository } from "./types";
-import type { TseCandidateProfile, TseIndex, TseIndexEntry } from "./tseExportTypes";
+import type {
+  TseCampaignFinance,
+  TseCandidateProfile,
+  TseDonorOrSupplier,
+  TseElectoralHistory,
+  TseIndex,
+  TseIndexEntry,
+  TsePresidentialTicket,
+  TsePresidentialTicketsFile,
+  TsePropositions,
+  TseRollCallVotes,
+} from "./tseExportTypes";
 
 /**
  * Lê os JSONs estáticos exportados por `lastro_etl.export.static_export`
@@ -97,7 +113,94 @@ function ageFrom(birthDateBr: string | null): number | undefined {
   return age;
 }
 
-function toCandidateProfile(profile: TseCandidateProfile, uf: UfCode, year: string): CandidateProfile {
+function toFinanceParty(d: TseDonorOrSupplier): FinanceParty {
+  return {
+    type: d.type,
+    name: d.name ?? "Não identificado",
+    isCandidateOrParty: d.isCandidateOrParty,
+    totalBrl: d.totalBrl,
+    transactionCount: d.transactionCount,
+  };
+}
+
+function toCampaignFinance(finance: TseCampaignFinance): CampaignFinance {
+  if (finance.status === "not_found") return { status: "not_found" };
+  return {
+    status: "available",
+    totalRevenueBrl: finance.totalRevenueBrl,
+    totalExpenseBrl: finance.totalExpenseBrl,
+    revenueByFonte: finance.revenueByFonte?.map((r) => ({ label: r.fonte, totalBrl: r.totalBrl })),
+    expenseByCategory: finance.expenseByCategory?.map((e) => ({
+      label: e.origem,
+      totalBrl: e.totalBrl,
+    })),
+    topDonors: finance.topDonors?.map(toFinanceParty),
+    topSuppliers: finance.topSuppliers?.map(toFinanceParty),
+    originalDonors: finance.originalDonors?.map((d) => ({
+      type: d.type,
+      name: d.name ?? "Não identificado",
+      amountBrl: d.amountBrl,
+      date: d.date ?? undefined,
+    })),
+  };
+}
+
+function toElectoralHistory(history: TseElectoralHistory): ElectoralHistory {
+  return {
+    status: history.status,
+    candidacies: history.candidacies.map((c) => ({
+      year: c.year,
+      office: c.office,
+      party: c.party.acronym,
+      ballotNumber: c.ballotNumber ?? undefined,
+      resultDescription: c.electionResult?.description,
+      resultPending: c.electionResult?.pending_determination ?? false,
+    })),
+  };
+}
+
+function toPropositions(props: TsePropositions): PropositionsSection {
+  return {
+    status: props.status,
+    items: props.items.map((p) => ({
+      id: p.propositionId,
+      type: p.type ?? "—",
+      number: p.number,
+      year: p.year,
+      summary: p.summary ?? "",
+      presentedAt: p.presentedAt ?? undefined,
+      sourceUrl: p.url,
+    })),
+  };
+}
+
+function toRollCallVotes(votes: TseRollCallVotes): RollCallVotesSection {
+  return {
+    status: votes.status,
+    items: votes.items.map((v) => ({
+      id: v.votacaoId,
+      propositionId: v.propositionId,
+      date: v.date ?? undefined,
+      description: v.description ?? "",
+      officialVote: v.officialVote ?? "Não informado",
+      approved: v.approved === 1 ? true : v.approved === 0 ? false : undefined,
+    })),
+  };
+}
+
+/**
+ * `photoDir` é o segmento de diretório real onde o pipeline gravou as fotos
+ * (`sc` pra candidaturas estaduais, `br` pra chapa presidencial — ver
+ * `export_presidential_ticket`) — pode divergir de `uf` (campo de exibição
+ * da cédula) no caso de Presidente/Vice, que não têm UF própria no TSE mas
+ * são mostrados dentro da cédula de cada estado.
+ */
+function toCandidateProfile(
+  profile: TseCandidateProfile,
+  uf: UfCode,
+  year: string,
+  photoDir: string = uf,
+): CandidateProfile {
   const name = profile.fullName ?? profile.ballotName ?? "Nome não informado";
   return {
     id: profile.id,
@@ -108,12 +211,12 @@ function toCandidateProfile(profile: TseCandidateProfile, uf: UfCode, year: stri
     uf,
     avatarInitials: initialsFor(profile.ballotName ?? name),
     avatarColor: colorFor(profile.id),
-    // `photoPath` no contrato é relativo a `<uf>/<ano>/` (ex.: "photos/<id>.jpg").
-    // O diretório público real é servido em `/data/<uf>/<ano>/...`; basePath
+    // `photoPath` no contrato é relativo a `<photoDir>/<ano>/` (ex.: "photos/<id>.jpg").
+    // O diretório público real é servido em `/data/<photoDir>/<ano>/...`; basePath
     // do GitHub Pages é aplicado aqui, uma única vez, na origem do dado —
     // nunca recomputado nos componentes (ver src/lib/basePath.ts).
     photoUrl: profile.photoPath
-      ? withBasePath(`/data/${uf}/${year}/${profile.photoPath}`)
+      ? withBasePath(`/data/${photoDir}/${year}/${profile.photoPath}`)
       : undefined,
     age: ageFrom(profile.birthDate),
     birthplace: profile.bornInMunicipality
@@ -133,6 +236,10 @@ function toCandidateProfile(profile: TseCandidateProfile, uf: UfCode, year: stri
           pendingDetermination: profile.candidacyStatus.pending_determination,
         }
       : undefined,
+    campaignFinance: toCampaignFinance(profile.campaignFinance),
+    electoralHistory: toElectoralHistory(profile.electoralHistory),
+    propositions: toPropositions(profile.propositions),
+    rollCallVotes: toRollCallVotes(profile.rollCallVotes),
   };
 }
 
@@ -178,6 +285,67 @@ export class StaticTseRepository implements LastroRepository {
     return profiles.filter((profile): profile is CandidateProfile => profile !== undefined);
   }
 
+  /**
+   * Presidente/Vice não têm `candidates/<id>.json` próprio — a chapa
+   * nacional é exportada só em `br/<ano>/presidential-tickets.json` (ver
+   * `export_presidential_ticket`), sem `offices/`/`candidates/` (cargo não
+   * varia por UF). `displayUf` é a UF da cédula onde a chapa está sendo
+   * mostrada — puramente de exibição, nunca afeta o caminho da foto.
+   */
+  private async listPresidentialCandidates(displayUf: UfCode): Promise<CandidateProfile[]> {
+    const year = await this.latestYearDir("br");
+    if (!year) return [];
+    const file = await readJson<TsePresidentialTicketsFile>(
+      this.file("br", year, "presidential-tickets.json"),
+    );
+    if (!file) return [];
+
+    const profiles: CandidateProfile[] = [];
+    for (const ticket of file.tickets) {
+      const president = this.presidentialCandidateProfile(ticket.president, displayUf, year, ticket);
+      if (!president) continue;
+      const vice = this.presidentialCandidateProfile(ticket.vicePresident, displayUf, year, ticket);
+      // Vice nunca aparece como candidato independente na cédula — só
+      // aninhado dentro do Presidente (ver ElectionBallotOfficeConfig e
+      // CandidateProfile.runningMate).
+      if (vice) president.runningMate = vice;
+      profiles.push(president);
+    }
+    return profiles;
+  }
+
+  private presidentialCandidateProfile(
+    raw: TseCandidateProfile | null,
+    displayUf: UfCode,
+    year: string,
+    ticket: TsePresidentialTicket,
+  ): CandidateProfile | undefined {
+    if (!raw) return undefined;
+    const profile = toCandidateProfile(raw, displayUf, year, "br");
+    profile.office = "presidente";
+    // Federação/coligação da chapa não têm campo próprio em CandidateProfile
+    // hoje — nome do partido já cobre o essencial; `ticket` fica disponível
+    // aqui caso seja preciso estender no futuro sem reabrir o contrato.
+    void ticket;
+    return profile;
+  }
+
+  private async getPresidentialCandidateById(id: string): Promise<CandidateProfile | undefined> {
+    // Sem UF de exibição conhecida nesta chamada (getCandidate não recebe
+    // UF) — "sc" é só o rótulo cosmético de fallback, não afeta os dados
+    // reais do candidato (nome, partido, foto, chapa).
+    const candidates = await this.listPresidentialCandidates("sc");
+    for (const president of candidates) {
+      if (president.id === id) return president;
+      if (president.runningMate?.id === id) {
+        // Vice consultado diretamente por id (ex.: navegação profunda) ainda
+        // é um perfil completo — só não aparece list(ado) como cédula própria.
+        return president.runningMate;
+      }
+    }
+    return undefined;
+  }
+
   async listStates(): Promise<StateInfo[]> {
     const ufsWithData = new Set(await this.listUfsWithData());
     return Object.entries(UF_NAMES).map(([code, name]) => ({
@@ -220,20 +388,29 @@ export class StaticTseRepository implements LastroRepository {
       const profile = await this.loadFullProfile(uf, id);
       if (profile) return profile;
     }
-    return undefined;
+    // Presidente/Vice não têm candidates/<id>.json — só existem dentro de
+    // br/<ano>/presidential-tickets.json (ver listPresidentialCandidates).
+    return this.getPresidentialCandidateById(id);
   }
 
   async listAllCandidates(): Promise<CandidateProfile[]> {
+    const ufs = await this.listUfsWithData();
     const all: CandidateProfile[] = [];
-    for (const uf of await this.listUfsWithData()) {
+    for (const uf of ufs) {
       const index = await this.loadIndex(uf);
-      if (!index) continue;
-      all.push(...(await this.profilesFor(uf, index.candidates)));
+      if (index) all.push(...(await this.profilesFor(uf, index.candidates)));
     }
+    // Presidente/Vice são nacionais (uma chapa só, não por UF) — listados
+    // uma única vez aqui, não dentro do loop acima, senão duplicariam por
+    // UF quando mais de um estado tiver dado real.
+    if (ufs.length > 0) all.push(...(await this.listPresidentialCandidates(ufs[0])));
     return all;
   }
 
   async listCandidatesByOffice(uf: string, office: string): Promise<CandidateProfile[]> {
+    if (office === "presidente") {
+      return this.listPresidentialCandidates(uf as UfCode);
+    }
     const index = await this.loadIndex(uf);
     if (!index) return [];
     const entries = index.candidates.filter((entry) => entry.officeSlug === office);

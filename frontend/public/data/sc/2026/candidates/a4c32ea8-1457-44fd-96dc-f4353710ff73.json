@@ -1,0 +1,174 @@
+{
+  "id": "a4c32ea8-1457-44fd-96dc-f4353710ff73",
+  "fullName": "DANILO VISCONTI",
+  "ballotName": "DANILO VISCONTI",
+  "ballotNumber": "2000",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "06/03/1987",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BRUSQUE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO EM RENDA FIXA - BANCO DO BRASIL",
+      "valueBrl": "300000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO JEEP COMMANDER 2022/2022",
+      "valueBrl": "197761,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO LOCALIZADO EM BRUSQUE/SC",
+      "valueBrl": "180000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO LOCALIZADO EM GOVERNADOR CELSO RAMOS/SC",
+      "valueBrl": "1089000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA EM BRUSQUE/SC",
+      "valueBrl": "430000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO EM CDB / BANCO DO BRASIL",
+      "valueBrl": "69377,04"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO BANCÁRIO",
+      "valueBrl": "36069,65"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO RENAULT/DUSTER 2018/2019",
+      "valueBrl": "70507,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO VOLKSWAGEN VIRTUS 2018/2018",
+      "valueBrl": "80000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2452714.69,
+  "photoPath": "photos/a4c32ea8-1457-44fd-96dc-f4353710ff73.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 81000.0,
+    "totalExpenseBrl": 75160.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 81000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 66500.0
+      },
+      {
+        "origem": "Serviços prestados por terceiros",
+        "totalBrl": 8000.0
+      },
+      {
+        "origem": "Despesas com Hospedagem",
+        "totalBrl": 660.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "702dd150473440d8734d18f7acb19bfddcef3546540dc713abe65c2a2511bdbf",
+        "type": "PF",
+        "name": "DANILO VISCONTI",
+        "isCandidateOrParty": true,
+        "totalBrl": 71000.0,
+        "transactionCount": 7
+      },
+      {
+        "donorId": "dc0f5f980670f87a1cda21ea169a15e027f2fc29a9396b4c033c59e896c05ced",
+        "type": "PF",
+        "name": "CICERO EDUARDO VISCONTI",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 2
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 66500.0,
+        "transactionCount": 21
+      },
+      {
+        "supplierId": "37695ecf2d29abf317898c886c719d6839ef11d7cc458eb6c005bf521d417743",
+        "type": "PJ",
+        "name": "28.788.732 RAFAEL REIS MATOS ALEKSANDRAVICIUS",
+        "isCandidateOrParty": true,
+        "totalBrl": 8000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "410e2876d6e9b1f673b3906012ecaa31911fbfeceac3849a52d929360f12e0f0",
+        "type": "PJ",
+        "name": "VENEZA HOTEL LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 660.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 32
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

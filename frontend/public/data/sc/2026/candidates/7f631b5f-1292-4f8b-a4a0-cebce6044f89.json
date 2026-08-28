@@ -1,0 +1,146 @@
+{
+  "id": "7f631b5f-1292-4f8b-a4a0-cebce6044f89",
+  "fullName": "FABIANA DA SILVA",
+  "ballotName": "FABI DA EDUCAÇÃO",
+  "ballotNumber": "23456",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "CIDADANIA",
+    "name": "CIDADANIA",
+    "number": "23"
+  },
+  "federation": {
+    "acronym": "PSDB/CIDADANIA",
+    "name": "FEDERAÇÃO PSDB CIDADANIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "18/06/1980",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DONA DE CASA",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Caderneta de poupança",
+      "description": "CEF",
+      "valueBrl": "3295,55"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE",
+      "valueBrl": "312,95"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 3608.5,
+  "photoPath": "photos/7f631b5f-1292-4f8b-a4a0-cebce6044f89.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 10000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "d5165b47e91be379b6a8914d15c945f3e1c538f353ed9f1e8bc2b699ac3257c6",
+        "type": "PJ",
+        "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "7dd17d53ec6e2012916878e30e7f9880b45fa374c597806ddcc0c24553cc7aa6",
+        "type": "PF",
+        "name": "RODRIGO TADEU PIMENTA DE OLIVEIRA",
+        "amountBrl": 1000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "de20e56ffd38aa822dd57aa3fe8b434fcf4165eaaf290494b866add07f7376cf",
+        "type": "PF",
+        "name": "CLAIR DONZELLI DA SILVA",
+        "amountBrl": 1000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "5fc36ead25b1ff0914a4e69f99a79c442535ade21eca595b1c54552601bbd3a2",
+        "type": "PF",
+        "name": "FELIPE SCHMITZ DA SILVA",
+        "amountBrl": 3000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "be381a469bbe294120706238b0c24ce4e55d438b20de7f01f2472cc83a53538a",
+        "type": "PF",
+        "name": "LUIZ CARLOS BAZOTTI",
+        "amountBrl": 1000.0,
+        "date": "24/08/2026"
+      },
+      {
+        "donorId": "21278fde4744f7e53450bcfc82043c8523768d2a812cb1ff4f9c7e221549d026",
+        "type": "PF",
+        "name": "CARMEN LUCIA MASSULINI ACOSTA",
+        "amountBrl": 4000.0,
+        "date": "24/08/2026"
+      }
+    ],
+    "recordCount": 7
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "d1822e58-c20a-4e84-8de8-1bc6893ce5c3",
+  "fullName": "ALAN MARTINS DOS SANTOS",
+  "ballotName": "BOMBEIRO ALAN MARTINS",
+  "ballotNumber": "25193",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PRD",
+    "name": "PARTIDO RENOVACAO DEMOCRATICA",
+    "number": "25"
+  },
+  "federation": {
+    "acronym": "PRD/SOLIDARIEDADE",
+    "name": "FEDERAÇÃO RENOVAÇÃO SOLIDÁRIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "29/05/1993",
+  "bornInMunicipality": {
+    "uf": "AL",
+    "municipality_name": "SANTANA DO MUNDAÚ"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "OUTROS",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "15000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "15000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 30000.0,
+  "photoPath": "photos/d1822e58-c20a-4e84-8de8-1bc6893ce5c3.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

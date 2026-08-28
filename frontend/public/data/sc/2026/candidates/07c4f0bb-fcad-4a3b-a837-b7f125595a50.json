@@ -1,0 +1,119 @@
+{
+  "id": "07c4f0bb-fcad-4a3b-a837-b7f125595a50",
+  "fullName": "JULIANA MACIEL HOPPE",
+  "ballotName": "JULIANA MACIEL",
+  "ballotNumber": "22200",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "14/06/1993",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "CANOINHAS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "RDC UNICRED",
+      "valueBrl": "183217,82"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTA DE CONSORCIO HS",
+      "valueBrl": "49176,31"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 232394.13,
+  "photoPath": "photos/07c4f0bb-fcad-4a3b-a837-b7f125595a50.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 188000.0,
+    "totalExpenseBrl": 38000.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 150000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 38000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 38000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL (PL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 150000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "336b8e6453137342824a936c30a99de8bbfc61dbbe010f7a81b7f99ac82a9f3a",
+        "type": "PF",
+        "name": "JULIANA MACIEL HOPPE",
+        "isCandidateOrParty": true,
+        "totalBrl": 38000.0,
+        "transactionCount": 2
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 38000.0,
+        "transactionCount": 2
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 5
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

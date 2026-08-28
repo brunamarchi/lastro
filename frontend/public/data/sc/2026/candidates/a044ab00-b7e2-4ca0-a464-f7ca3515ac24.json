@@ -1,0 +1,76 @@
+{
+  "id": "a044ab00-b7e2-4ca0-a464-f7ca3515ac24",
+  "fullName": "DEISE DAIANA XAVIER CARDOSO",
+  "ballotName": "DEISE CARDOSO",
+  "ballotNumber": "5515",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSD",
+    "name": "PARTIDO SOCIAL DEMOCRÁTICO",
+    "number": "55"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "26/07/1981",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "LAGUNA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA NO BAIRRO CABEÇUDA, LAGUNA, SC",
+      "valueBrl": "350000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DINHEIRO EM ESPÉCIE",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "BYD - SONG PRO GS",
+      "valueBrl": "165000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 565000.0,
+  "photoPath": "photos/a044ab00-b7e2-4ca0-a464-f7ca3515ac24.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

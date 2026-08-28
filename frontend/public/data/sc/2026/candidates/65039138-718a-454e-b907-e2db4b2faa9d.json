@@ -1,0 +1,130 @@
+{
+  "id": "65039138-718a-454e-b907-e2db4b2faa9d",
+  "fullName": "EGIDIO DA ROSA BECKHAUSER",
+  "ballotName": "EGIDIO BECKHAUSER",
+  "ballotNumber": "1025",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "23/10/1976",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "ARMAZÉM"
+  },
+  "educationLevel": "SUPERIOR INCOMPLETO",
+  "occupation": "VEREADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE BANCO BRASIL",
+      "valueBrl": "0,08"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BB CDB RENDE FÁCIL",
+      "valueBrl": "348,43"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 348.51,
+  "photoPath": "photos/65039138-718a-454e-b907-e2db4b2faa9d.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 8400.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 8400.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "aef1c36e1dad9d2f8bdabb0b1166bc96df6de9981e16bff5e807b409c25df742",
+        "type": "PF",
+        "name": "EGIDIO DA ROSA BECKHAUSER",
+        "isCandidateOrParty": true,
+        "totalBrl": 7900.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "b14a0b1c066200477423e20c5999aae9825a9eb7d530526858e0a8a1af6e85bb",
+        "type": "PF",
+        "name": "MAYARA THAYS BECKHAUSER",
+        "isCandidateOrParty": true,
+        "totalBrl": 500.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "REPUBLICANOS",
+          "name": "REPUBLICANOS"
+        },
+        "ballotNumber": "10789",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

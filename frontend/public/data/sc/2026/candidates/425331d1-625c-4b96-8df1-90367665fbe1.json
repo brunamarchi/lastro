@@ -1,0 +1,112 @@
+{
+  "id": "425331d1-625c-4b96-8df1-90367665fbe1",
+  "fullName": "LETÍCIA PALOMA KWOLL VARGAS",
+  "ballotName": "LETICIA PALOMA",
+  "ballotNumber": "2733",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "DC",
+    "name": "DEMOCRACIA CRISTÃ",
+    "number": "27"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "24/09/2001",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "ERECHIM"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "CORRETOR DE IMÓVEIS, SEGUROS, TÍTULOS E VALORES",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "HONDA CG 150 TITAN 2015 NA COR BRANCA",
+      "valueBrl": "12349,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "RENAULT/CLIO PRI 10 16VH NA COR VERDE ANO 2004",
+      "valueBrl": "13600,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VOLKSWAGEN GOL PLUS 1.0, 16V, 1998, NA COR VERMELHA.",
+      "valueBrl": "10000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 35949.0,
+  "photoPath": "photos/425331d1-625c-4b96-8df1-90367665fbe1.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 1000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 1000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "3e4e3d2a00e9de9532c1e0be7162e347bced5f69eba1322902e0d3ef62b84f00",
+        "type": "PF",
+        "name": "LETICIA PALOMA KWOLL VARGAS",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

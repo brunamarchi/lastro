@@ -1,0 +1,60 @@
+{
+  "id": "2ea5c6d5-f8e8-4ecd-9026-3aa7efc71125",
+  "fullName": "EDISON PIMENTEL MACIEL",
+  "ballotName": "PIMENTEL",
+  "ballotNumber": "36007",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "AGIR",
+    "name": "AGIR",
+    "number": "36"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "21/11/1964",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "RIO NEGRO"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "APOSENTADO (EXCETO SERVIDOR PÚBLICO)",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [],
+  "totalDeclaredAssetsBrl": 0.0,
+  "photoPath": "photos/2ea5c6d5-f8e8-4ecd-9026-3aa7efc71125.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

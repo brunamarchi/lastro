@@ -1,0 +1,189 @@
+{
+  "id": "4b997eec-91ca-458c-b3d1-256a4708e45f",
+  "fullName": "THIAGO DE CASTRO MORETI",
+  "ballotName": "THIAGO MORETI - PROF. TATUADO",
+  "ballotNumber": "5001",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSOL",
+    "name": "PARTIDO SOCIALISMO E LIBERDADE",
+    "number": "50"
+  },
+  "federation": {
+    "acronym": "PSOL/REDE",
+    "name": "FEDERAÇÃO PSOL REDE"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "22/05/1984",
+  "bornInMunicipality": {
+    "uf": "SP",
+    "municipality_name": "ARARAQUARA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO FUNDAMENTAL",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "50% DA PROPRIEDADE DE UMA CASA NA CIDADE DE NAVEGANTES",
+      "valueBrl": "375000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 375000.0,
+  "photoPath": "photos/4b997eec-91ca-458c-b3d1-256a4708e45f.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 69020.0,
+    "totalExpenseBrl": 7.85,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 68125.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 895.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 7.85
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "c358abce50f3b25b07659bf1c229b55f1a1e970d55ec466b0c102fadefd013f2",
+        "type": "PJ",
+        "name": "PARTIDO SOCIALISMO E LIBERDADE (P-SOL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 68125.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "836ace8eec418ac8830f9b66d3fb3d5e63db8b112b402679289baf7564644ae8",
+        "type": "PF",
+        "name": "THIAGO DE CASTRO MORETI",
+        "isCandidateOrParty": true,
+        "totalBrl": 500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 395.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 7.85,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "836ace8eec418ac8830f9b66d3fb3d5e63db8b112b402679289baf7564644ae8",
+        "type": "PF",
+        "name": "THIAGO DE CASTRO MORETI",
+        "amountBrl": 50.0,
+        "date": "20/07/2026"
+      },
+      {
+        "donorId": "4be070a99a4c59c9e1a2750b896b614760f31352de9bf898702860f4f1ea701f",
+        "type": "PF",
+        "name": "LUCIANA WILLRICH COLZANI",
+        "amountBrl": 100.0,
+        "date": "21/07/2026"
+      },
+      {
+        "donorId": "ad32d8c8a7712fa729135d4ae7d00aaffb5bbd57b103097ee1675de741c6222a",
+        "type": "PF",
+        "name": "ALESSANDRA FELINI",
+        "amountBrl": 100.0,
+        "date": "21/07/2026"
+      },
+      {
+        "donorId": "3970e13980c7bb05bb85a5415bcb1d2e92f6cc1fa027deb246668f26dd5911ec",
+        "type": "PF",
+        "name": "GISSELE HELLMANN",
+        "amountBrl": 5.0,
+        "date": "21/07/2026"
+      },
+      {
+        "donorId": "401106412ae7c6a45312e617203538805dfa5d4ee96087026466cc7f7f7ddae5",
+        "type": "PF",
+        "name": "SIBELI MASCARENHAS GONCALVES",
+        "amountBrl": 20.0,
+        "date": "22/07/2026"
+      },
+      {
+        "donorId": "77a77fae4bf3db3e13d8c2ae62e51829600c28ae40a71d65bf31cb95fa3697a3",
+        "type": "PF",
+        "name": "LUCIANA CAMPOS RAUPP",
+        "amountBrl": 10.0,
+        "date": "29/07/2026"
+      },
+      {
+        "donorId": "24bfc7e35bea6465f394a605ec6edb048b77318a45c2d0431aa1d7fce3b3ffbb",
+        "type": "PF",
+        "name": "JOSUEL DO ESPIRITO SANTO BACHMANN",
+        "amountBrl": 5.0,
+        "date": "05/08/2026"
+      },
+      {
+        "donorId": "30c2d6e9b54fcf966ebbcf35e1a192f9970fe70e579f195b5119ca74bce72c8c",
+        "type": "PF",
+        "name": "KALYNKA NIGG",
+        "amountBrl": 5.0,
+        "date": "06/08/2026"
+      },
+      {
+        "donorId": "135300d2b903babe66a78dc1dc6bb1b119b7a64a04b07bd1e1cd65609abf4ed9",
+        "type": "PF",
+        "name": "FRANCISCO ALEXANDRE HAAS",
+        "amountBrl": 100.0,
+        "date": "16/08/2026"
+      }
+    ],
+    "recordCount": 13
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

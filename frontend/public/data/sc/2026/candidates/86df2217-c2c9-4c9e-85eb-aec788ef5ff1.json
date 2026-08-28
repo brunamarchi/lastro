@@ -1,0 +1,248 @@
+{
+  "id": "86df2217-c2c9-4c9e-85eb-aec788ef5ff1",
+  "fullName": "SERGIO DA ROSA GUIMARAES",
+  "ballotName": "SÉRGIO GUIMARÃES",
+  "ballotNumber": "44500",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "UNIÃO",
+    "name": "UNIÃO BRASIL",
+    "number": "44"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "13/01/1983",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "LAGUNA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DEPUTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "CADERNETA DE POUPANÇA",
+      "valueBrl": "196258,68"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "GWM HAVAL H6 PREM HEV",
+      "valueBrl": "216000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "MOTOCICLETA BMW/F850 GS, ANO/MODELO 2024",
+      "valueBrl": "67000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "50% APARTAMENTO",
+      "valueBrl": "142000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "50% IMÓVEL RESIDENCIAL",
+      "valueBrl": "142000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 763258.68,
+  "photoPath": "photos/86df2217-c2c9-4c9e-85eb-aec788ef5ff1.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 110600.0,
+    "totalExpenseBrl": 80890.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 110600.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 79670.0
+      },
+      {
+        "origem": "Publicidade por adesivos",
+        "totalBrl": 1220.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "11c88b0f0de12366078e3cb4d6a7586c082e541dc386e57ba1e896c55c9ca4bf",
+        "type": "PF",
+        "name": "SERGIO DA ROSA GUIMARAES",
+        "isCandidateOrParty": true,
+        "totalBrl": 50000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "e9778ae568696c69d08ccdc2ba484ceae6a1b1b58a7fa1cb058e84c7e363239e",
+        "type": "PF",
+        "name": "JULIO CESAR MARTINS",
+        "isCandidateOrParty": true,
+        "totalBrl": 26000.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "fa9491f7a76e7d8439393d5acaf1b12034b292bdedb80166a8698b5b0c66e553",
+        "type": "PF",
+        "name": "MATHEUS LUIS NIEHUES",
+        "isCandidateOrParty": true,
+        "totalBrl": 3800.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "89b702098447074d893ba369a638aff9f14032bdc786cc27216ba5663a2aac02",
+        "type": "PF",
+        "name": "MARCIO LUCIO DOS SANTOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 2800.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "ff57475ec3c5cd0a5eec74031d2881373c054f5cbdad450b0b53799738a77714",
+        "type": "PF",
+        "name": "ALEXANDRE JOAO DE SOUZA",
+        "isCandidateOrParty": true,
+        "totalBrl": 2800.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "c55ad9e147a96a87983e70caaf4eff815da5bd9cd14f7a4303ff1fa0a3ef0034",
+        "type": "PF",
+        "name": "WAGNER PEREIRA RAMOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 2800.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "4517362e9be4c2a2761a07f359ac68a95082f53ab2fedf29765779bf491970c9",
+        "type": "PF",
+        "name": "NELSON GODOFREDO MORAES NETO",
+        "isCandidateOrParty": true,
+        "totalBrl": 2800.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "7b629abe8f43df72c9767a0056ab5ec3e3eaa57dfe822a1ceb106366bba6a139",
+        "type": "PF",
+        "name": "JOSE JOAO DE AMORIM",
+        "isCandidateOrParty": true,
+        "totalBrl": 2800.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "66e5fdb155aa89fb8d34f5f88252afc8b22ebb9e8e80bcb12e01d33c2d44fbe5",
+        "type": "PF",
+        "name": "VOLMAR GANDOLFI",
+        "isCandidateOrParty": true,
+        "totalBrl": 2800.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "aae4dcb2f0c40c668d5373f59628160ad5c7a92177737c2ccac7439c3833341b",
+        "type": "PF",
+        "name": "FABIANO MIGUEL APELIAO",
+        "isCandidateOrParty": true,
+        "totalBrl": 2800.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "43cb749e362adaa58fc970b26e721518c0e06facc539f71cb528d5d44d369c4a",
+        "type": "PJ",
+        "name": "TECHGRAFF GRAFICA E DESIGNER LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 51800.0,
+        "transactionCount": 2
+      },
+      {
+        "supplierId": "e0f0ca5be4d9eb911bdf9f55ed4f71fa30251943a535fe11d024aa5210190bd4",
+        "type": "PJ",
+        "name": "AR UNIFORMES LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 24000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "132a2f4e0dba627ac2b87ef3eba7593025bee2a40f1b20f0c43580b61ccb0ee0",
+        "type": "PJ",
+        "name": "IMPRIME ONLINE LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3250.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "3d746642cdd500b8e04abaf5ca4f03c5cade8d280bcff0ec57e50dd4ee27659c",
+        "type": "PJ",
+        "name": "A A MAINARDES LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1220.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "8804a3041b99959497c736a6bf98eeb28f488cfc200b3cc4a1a661338df299e1",
+        "type": "PJ",
+        "name": "SYGA PLANEJAMENTO E MONTAGEM LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 620.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 21
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "UNIÃO",
+          "name": "UNIÃO BRASIL"
+        },
+        "ballotNumber": "44500",
+        "electionResult": {
+          "tse_code": "2",
+          "description": "ELEITO POR QP",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

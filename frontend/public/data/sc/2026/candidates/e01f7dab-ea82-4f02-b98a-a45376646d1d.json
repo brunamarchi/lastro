@@ -1,0 +1,204 @@
+{
+  "id": "e01f7dab-ea82-4f02-b98a-a45376646d1d",
+  "fullName": "ADILSON LUIZ GIRARDI",
+  "ballotName": "ADILSON GIRARDI",
+  "ballotNumber": "15123",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "28/11/1964",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "JOINVILLE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "JORNALISTA E REDATOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA EM JOINVILLE",
+      "valueBrl": "550000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "25000,00"
+    },
+    {
+      "type": "Fundos: Ações, Mútuos de Privatização, Invest. Empresas Emergentes, Invest.Participação e Invest. Índice Mercado",
+      "description": "FI 6800",
+      "valueBrl": "289,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB BB",
+      "valueBrl": "67500,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RF",
+      "valueBrl": "168,90"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB",
+      "valueBrl": "10446,29"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "LC",
+      "valueBrl": "36000,00"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "POUPANÇA BANCÁRIA",
+      "valueBrl": "49,60"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 689453.79,
+  "photoPath": "photos/e01f7dab-ea82-4f02-b98a-a45376646d1d.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 11200.0,
+    "totalExpenseBrl": 3000.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 11200.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 1200.0
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 1000.0
+      },
+      {
+        "origem": "Locação/cessão de bens imóveis",
+        "totalBrl": 500.0
+      },
+      {
+        "origem": "Combustíveis e lubrificantes",
+        "totalBrl": 300.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "74c53f0855262e608a2342d7baf5592b65c49ae28b07288b54659cdf48a7b07c",
+        "type": "PF",
+        "name": "ADEMIR MARIA",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "afe64ca61b3f90e2d081d3f0c4de57c6b298f8350a940790f25f4d499fa2c72b",
+        "type": "PF",
+        "name": "ADILSON LUIZ GIRARDI",
+        "isCandidateOrParty": true,
+        "totalBrl": 4200.0,
+        "transactionCount": 3
+      },
+      {
+        "donorId": "25acf92af690ced39045e38a5273dcb8d55a60a89884e385dd05e36ff4cf0bda",
+        "type": "PF",
+        "name": "MAURO COSTA FARIA",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "ee110649056ef8367d82877f21f3146940dbfc37e8252d2a4c2059b9e9cbf7a9",
+        "type": "PJ",
+        "name": "GRAFICA WILLEJACK LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1200.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "4dfa360400636b58845a4b0a0419ea8ed7b6ec4c62b496e492f205f072c2e7d9",
+        "type": "PJ",
+        "name": "68.546.754 MARCELO ZANELLA",
+        "isCandidateOrParty": true,
+        "totalBrl": 500.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "4eaa95380fcb391a306ff3f8a235fd487033302b6091dd73ef0ba65309946143",
+        "type": "PJ",
+        "name": "AUTO POSTO BRAS ALCOOL LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 300.0,
+        "transactionCount": 2
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 10
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "MDB",
+          "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO"
+        },
+        "ballotNumber": "15456",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

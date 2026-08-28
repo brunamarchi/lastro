@@ -1,0 +1,60 @@
+{
+  "id": "452638e0-a2e8-44d7-88d2-f5b5ad41d3a8",
+  "fullName": "FLÁVIO FERREIRA AMARAL",
+  "ballotName": "FLÁVIO AMARAL",
+  "ballotNumber": "29",
+  "office": {
+    "name": "VICE-GOVERNADOR",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PCO",
+    "name": "PARTIDO DA CAUSA OPERÁRIA",
+    "number": "29"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "27/10/1989",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ECONOMISTA",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [],
+  "totalDeclaredAssetsBrl": 0.0,
+  "photoPath": "photos/452638e0-a2e8-44d7-88d2-f5b5ad41d3a8.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

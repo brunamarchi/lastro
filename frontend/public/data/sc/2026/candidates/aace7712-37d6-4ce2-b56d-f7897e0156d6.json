@@ -1,0 +1,71 @@
+{
+  "id": "aace7712-37d6-4ce2-b56d-f7897e0156d6",
+  "fullName": "RAFAEL CALEFFI",
+  "ballotName": "RAFAEL CALEFFI",
+  "ballotNumber": "222",
+  "office": {
+    "name": "1º SUPLENTE",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "FÉ NO TRABALHO E PÉ NA TÁBUA"
+  },
+  "uf": "SC",
+  "birthDate": "12/08/1979",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "VITORINO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "OUTROS",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO RESIDENCIAL",
+      "valueBrl": "1000000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "I/VW AMOROK CD 4X4 HICH ANO 2018/2018 PLACA RHL2C06 RENAVAM 01174580191 CH WV1DB22H4JA060942",
+      "valueBrl": "135000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1135000.0,
+  "photoPath": "photos/aace7712-37d6-4ce2-b56d-f7897e0156d6.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

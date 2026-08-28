@@ -1,0 +1,123 @@
+{
+  "id": "918ce318-1567-4d4c-9af7-b48132e8e449",
+  "fullName": "ROBSON CALIXTO DOS REIS",
+  "ballotName": "ROBSON CALIXTO",
+  "ballotNumber": "30555",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "28/09/1973",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "CURITIBA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Terreno",
+      "description": "TERRENO",
+      "valueBrl": "1000000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO AUTOMOTOR TERRESTRE: CAMINHÃO, AUTOMÓVEL, MOTO, ETC.",
+      "valueBrl": "30000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1030000.0,
+  "photoPath": "photos/918ce318-1567-4d4c-9af7-b48132e8e449.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 10000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "cf3b3a719e60d160488b82d9a1e92e32118e41d7eee575d75fd72107d5c8467e",
+        "type": "PJ",
+        "name": "ELEICAO 2026 RODRIGO LIVRAMENTO ARAUJO DEPUTADO FEDERAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "c5bfbb59adfa49097f380c3940e67bd6ec2c2e00ad4133b3b01ef35107f3106c",
+        "type": "PF",
+        "name": "WOLFGANG RUDOLPH",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "5b79dfa0dcb880f7b2973bb5ca37a4e82fe979c3465996ffa5e25a38f939cefd",
+        "type": "PF",
+        "name": "RODRIGO LIVRAMENTO ARAUJO",
+        "amountBrl": 5000.0,
+        "date": "21/08/2026"
+      }
+    ],
+    "recordCount": 4
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": "4b57f973-e5ce-4000-9396-6b1072fc4822",
+  "fullName": "FABRICIO JOSE SATIRO DE OLIVEIRA",
+  "ballotName": "FABRICIO OLIVEIRA",
+  "ballotNumber": "1000",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "01/07/1975",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "CURITIBA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS DA EMPRESA LEGADO   IMPACTO ASSESSORIA E TREINAMENTOS (100%)",
+      "valueBrl": "20000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EDIFÍCIO VILLE DE FRANCE (BALNEÁRIO CAMBORIÚ/SC)",
+      "valueBrl": "554300,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÕES E SALDOS BANCÁRIOS (BANCO DO BRASIL, CAIXA E SANTANDER)",
+      "valueBrl": "5477,32"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DA EMPRESA RUAH PUBLICIDADE LTDA (50%)",
+      "valueBrl": "10000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 589777.32,
+  "photoPath": "photos/4b57f973-e5ce-4000-9396-6b1072fc4822.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 10000.0,
+    "totalExpenseBrl": 5000.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Diversas a especificar",
+        "totalBrl": 5000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "0f1b2269af82f9ade4720b0a7e89781293c46c541be73c30491c2c296355604c",
+        "type": "PF",
+        "name": "MIGUEL ABUHAB",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "47a3bc01646a98c23db6a4a446e0796e79a91815c98d3b8a89fbc59e240a5895",
+        "type": "PF",
+        "name": "OSMAR DE MIRANDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "type": "PJ",
+        "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2054901",
+        "type": "EMC",
+        "year": 2015,
+        "number": 97,
+        "summary": "Dá nova redação à MPV 691/2015",
+        "presentedAt": "2015-09-08T00:00",
+        "propositionId": "2054901"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2028612",
+        "type": "PEC",
+        "year": 2015,
+        "number": 161,
+        "summary": "Prevê a necessidade de concurso público para preenchimento de vagas de julgadores em colegiados do contencioso administrativo tributário - CARF.",
+        "presentedAt": "2015-11-03T19:09",
+        "propositionId": "2028612"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2026149",
+        "type": "PLP",
+        "year": 2015,
+        "number": 184,
+        "summary": "Modifica a Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional, para dispor sobre anterioridade mínima de exigibilidade na implementação de obrigações acessórias.",
+        "presentedAt": "2015-11-03T13:19",
+        "propositionId": "2026149"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2026148",
+        "type": "PL",
+        "year": 2015,
+        "number": 3484,
+        "summary": "Modifica o Decreto-lei nº 1.598, de 26 de dezembro de 1977, para dispor sobre a sanção de advertência.",
+        "presentedAt": "2015-11-03T13:18",
+        "propositionId": "2026148"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2025941",
+        "type": "EMC",
+        "year": 2015,
+        "number": 1,
+        "summary": "Acrescenta parágrafos ao artigo 100 da Constituição Federal, dispondo sobre o regime de pagamento de débitos públicos decorrentes de condenações judiciais, e acrescenta disposições ao Ato das Disposições Constitucionais Transitórias, instituindo regime especial de pagamento para os casos em mora.",
+        "presentedAt": "2015-10-29T12:23",
+        "propositionId": "2025941"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2025597",
+        "type": "PL",
+        "year": 2015,
+        "number": 3460,
+        "summary": "Altera a Lei nº 7.102, de 20 de junho de 1983, para que os estabelecimentos financeiros sejam obrigados a oferecer a seus clientes uma senha alternativa de segurança - chamada \"senha do pânico\" - para ser utilizada em caso de sequestro relâmpago ou outro tipo de delito.",
+        "presentedAt": "2015-10-28T19:37",
+        "propositionId": "2025597"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2017676",
+        "type": "PL",
+        "year": 2015,
+        "number": 3295,
+        "summary": "Altera o Decreto-Lei n. 2.848, de 07 de dezembro de 1940 - Código Penal, para aumentar a pena do agente público que desviar verbas públicas destinadas à saúde, à educação e à segurança pública, apropriando-se delas, desviando-as ou empregando-as irregularmente.",
+        "presentedAt": "2015-10-14T10:30",
+        "propositionId": "2017676"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2017674",
+        "type": "PL",
+        "year": 2015,
+        "number": 3294,
+        "summary": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal, para tipificar o crime de enriquecimento ilícito praticado por servidor público no exercício de seu cargo, emprego, função pública ou mandato eletivo.",
+        "presentedAt": "2015-10-14T10:29",
+        "propositionId": "2017674"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1805905",
+        "type": "REQ",
+        "year": 2015,
+        "number": 15,
+        "summary": "Requer a realização de Audiência Pública, com a presença do Desembargador Federal Leandro Paulsen do Tribunal Regional Federal da 4ª Região.",
+        "presentedAt": "2015-09-30T14:10",
+        "propositionId": "1805905"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1805821",
+        "type": "INC",
+        "year": 2015,
+        "number": 988,
+        "summary": "Sugere à Excelentíssima Senhora Presidente da República para que seja adotada providências relativa a redução dos Ministérios em no mínimo 50% da atual administração direta e a redução em gastos com passagens aéreas, contas de luz e telefones, serviços de limpeza e alugueis de imóveis.",
+        "presentedAt": "2015-09-30T10:22",
+        "propositionId": "1805821"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "not_found",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

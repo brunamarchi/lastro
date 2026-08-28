@@ -9,11 +9,10 @@ import type { ElectionBallotConfig } from "@/types/domain";
  * são um voto separado da cédula — ver docs/frontend-data-contract.md e o
  * relato da Fase 1B/fotos (2026-08-27) sobre o escopo do pipeline.
  *
- * Presidente entra como cargo real da cédula mesmo sem candidatura
- * ingerida ainda (`dataAvailability: "pending"`): o pipeline TSE só
- * processa o dataset por UF até aqui, não o dataset nacional de
- * candidaturas — Presidente nunca é removido da cédula por isso, só marca
- * o estado como "em preparação" (ver ElectionBallotOfficeConfig).
+ * Presidente ficou `dataAvailability: "pending"` enquanto o pipeline só
+ * processava o dataset por UF; desde a Fase 1C (Bloco A) o pipeline também
+ * ingere a chapa presidencial nacional (`br/<ano>/presidential-tickets.json`
+ * — ver `export_presidential_ticket`), então passa a "available" aqui.
  */
 const ELECTION_BALLOTS: ElectionBallotConfig[] = [
   {
@@ -26,7 +25,7 @@ const ELECTION_BALLOTS: ElectionBallotConfig[] = [
         label: "Presidente da República",
         order: 1,
         choicesAllowed: 1,
-        dataAvailability: "pending",
+        dataAvailability: "available",
       },
       {
         office: "governador",

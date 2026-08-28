@@ -1,0 +1,71 @@
+{
+  "id": "1112cb01-a44e-4646-a687-92240b595d26",
+  "fullName": "ADALBERTO DOS SANTOS JÚNIOR",
+  "ballotName": "JUNIOR DO ESPORTE",
+  "ballotNumber": "12220",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PDT",
+    "name": "PARTIDO DEMOCRÁTICO TRABALHISTA",
+    "number": "12"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "22/02/1969",
+  "bornInMunicipality": {
+    "uf": "SE",
+    "municipality_name": "ARACAJU"
+  },
+  "educationLevel": "ENSINO MÉDIO INCOMPLETO",
+  "occupation": "OUTROS",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "ITAPEMA",
+      "valueBrl": "1500000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "ITABAIANINHA/SERGIPE",
+      "valueBrl": "100000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1600000.0,
+  "photoPath": "photos/1112cb01-a44e-4646-a687-92240b595d26.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "id": "d62971ff-1278-4fce-a31b-01c8d6935bbf",
+  "fullName": "LUCAS FELIPE MELO NEVES",
+  "ballotName": "LUCAS NEVES",
+  "ballotNumber": "10282",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REPUBLICANOS",
+    "name": "REPUBLICANOS",
+    "number": "10"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "26/11/1988",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "LAGES"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DEPUTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "UM APARTAMENTO: N. 502, 5. ANDAR, CONDOMÍNIO RESIDENCIAL MARIAH, AV. PAPA JOÃO XXIII, 831, BAIRRO  IPIRANGA, LAGES/SC:",
+      "valueBrl": "514000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO FINANCEIRA C6 BANK S.A",
+      "valueBrl": "11000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "20,5886075 MUSD (MELI DÓLAR), CUSTODIADO POR MERCADO LIVRE (CRIPTOATIVOS)",
+      "valueBrl": "113,60"
+    },
+    {
+      "type": "Outros créditos e poupança vinculados",
+      "description": "POUPANÇA CAIXA ECONÔMICA FEDERAL",
+      "valueBrl": "2,50"
+    },
+    {
+      "type": "Apartamento",
+      "description": "UM APARTAMENTO (A SER CONSTRUÍDO): N. 604, ANNABELLA RESIDENCE, RUA NILO PEÇANHA, 44, BAIRRO CORAL,  LAGES/SC:",
+      "valueBrl": "550000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA CORRENTE C6 BANK S.A",
+      "valueBrl": "63,35"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "CONTA MERCADO PAGO",
+      "valueBrl": "0,21"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONSÓRCIO DE IMÓVEIS BB ADMINISTRADORA DE CONSÓRCIOS S/A",
+      "valueBrl": "3094,08"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONSÓRCIO DE AUTOMÓVEIS BB ADMINISTRADORA DE CONSÓRCIOS S/A",
+      "valueBrl": "3458,70"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO  VW TAOS HL TSI (IMPORTADO), ANO 2022/2022",
+      "valueBrl": "217000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO BB CDB PRÉ, BANCO DO BRASIL",
+      "valueBrl": "65900,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1364632.44,
+  "photoPath": "photos/d62971ff-1278-4fce-a31b-01c8d6935bbf.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 45750.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 45750.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "942295a731807a9aa4ac9b3c1fbb929d77abdd9ceb24f87b095dc69ae6b35381",
+        "type": "PF",
+        "name": "LUCAS FELIPE MELO NEVES",
+        "isCandidateOrParty": true,
+        "totalBrl": 20000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "0dd7692e6373d8ada19d59ef7846ef9b9938f9d1637fdf9780b2e967771417af",
+        "type": "PF",
+        "name": "JORDAO LUIZ MORATELLI",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "8d361eef774ea8945928ad779b48d3bb8e04ebbea43e7a82db0b4e5d48f36e50",
+        "type": "PF",
+        "name": "AFONSO LUIS SOUZA FARIA",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "dae4b0ee29ae503aca5c5567a02959119ba4aeaff603a55db91f5d9f94ee1ce3",
+        "type": "PF",
+        "name": "ADALBERTO DALL OGLIO",
+        "isCandidateOrParty": true,
+        "totalBrl": 6500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "8f6b3e10c9c039d2aefd8c7775ff0442e90d2bf9dd0af1350d32793f6afb9526",
+        "type": "PF",
+        "name": "MARIO CESAR ASSINK",
+        "isCandidateOrParty": true,
+        "totalBrl": 4000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "46a601dc8d6fe26a8b55f79bc69fbb91a810bcf1222f388b2aca2befc89bc3e3",
+        "type": "PF",
+        "name": "MARCO AURELIO JOSE TACK",
+        "isCandidateOrParty": true,
+        "totalBrl": 2250.0,
+        "transactionCount": 2
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 8
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PODE",
+          "name": "PODEMOS"
+        },
+        "ballotNumber": "19282",
+        "electionResult": {
+          "tse_code": "3",
+          "description": "ELEITO POR MÉDIA",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

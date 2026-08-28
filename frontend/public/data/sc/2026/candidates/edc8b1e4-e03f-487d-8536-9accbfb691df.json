@@ -1,0 +1,218 @@
+{
+  "id": "edc8b1e4-e03f-487d-8536-9accbfb691df",
+  "fullName": "PAULINHO DA SILVA",
+  "ballotName": "PAULINHO DA SILVA",
+  "ballotNumber": "65500",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PCDOB",
+    "name": "PARTIDO COMUNISTA DO BRASIL",
+    "number": "65"
+  },
+  "federation": {
+    "acronym": "PT/PC do B/PV",
+    "name": "FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "25/10/1969",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "ITATIBA DO SUL"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA CORRENTE",
+      "valueBrl": "1790,94"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "3,41"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "60000,00"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "FUNDO",
+      "valueBrl": "254959,72"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "ADIANTAMENTO PARA INVESTIMENTOS",
+      "valueBrl": "673451,69"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "220000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DE CAPITAL",
+      "valueBrl": "175000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "ADIANTAMENTO PARA INVESTIMENTO",
+      "valueBrl": "914075,76"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DINHEIRO EM MOEDA",
+      "valueBrl": "9885,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA",
+      "valueBrl": "3327,74"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO",
+      "valueBrl": "190000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "50% DE LOTE",
+      "valueBrl": "125000,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "POUPANÇA",
+      "valueBrl": "160,75"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO",
+      "valueBrl": "5200,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS DE CAPITAL",
+      "valueBrl": "250000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA",
+      "valueBrl": "1000,27"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÕES",
+      "valueBrl": "40000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÕES",
+      "valueBrl": "76000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2999855.28,
+  "photoPath": "photos/edc8b1e4-e03f-487d-8536-9accbfb691df.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 162100.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 150000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 12100.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "c3c60da095219ee469dc6f71cb4c2612d76bdc46b273eb0f7e97c78d0c9ef666",
+        "type": "PJ",
+        "name": "PARTIDO  COMUNISTA DO BRASIL - BRASIL - BR - NACIONAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 150000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "8d23d45e822323cda125623162b795e3d95f75b6686734d7744b7710fbb19c42",
+        "type": "PF",
+        "name": "PAULINHO DA SILVA",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "aa905a898725304e264812a2cd059aa97444b77c5f6d554f40b859c417e6fafc",
+        "type": "PF",
+        "name": "JOAO GHIZONI",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "c073193925cb1da1979a6d216c4abe9a9c3e2e642d33fb4ba024f0e7e25815ae",
+        "type": "PF",
+        "name": "JANETE ELY",
+        "isCandidateOrParty": true,
+        "totalBrl": 100.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 5
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

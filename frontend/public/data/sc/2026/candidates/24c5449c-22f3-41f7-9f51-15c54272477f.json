@@ -1,0 +1,211 @@
+{
+  "id": "24c5449c-22f3-41f7-9f51-15c54272477f",
+  "fullName": "GLENDA SILVA DOS SANTOS GERBER",
+  "ballotName": "GLENDA GERBER",
+  "ballotNumber": "3007",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "09/04/1988",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "TUBARÃO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO FUNDAMENTAL",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA",
+      "valueBrl": "700000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "DEPÓSITO BANCÁRIO EM CONTA CORRENTE NO PAÍS",
+      "valueBrl": "2200,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO AUTOMOTOR TERRESTRE: CAMINHÃO, AUTOMÓVEL, MOTO, ETC.",
+      "valueBrl": "60000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 762200.0,
+  "photoPath": "photos/24c5449c-22f3-41f7-9f51-15c54272477f.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 75250.0,
+    "totalExpenseBrl": 3952.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 35000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 20250.0
+      },
+      {
+        "fonte": "FUNDO PARTIDARIO",
+        "totalBrl": 20000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Serviços prestados por terceiros",
+        "totalBrl": 1500.0
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 1450.0
+      },
+      {
+        "origem": "Eventos de promoção da candidatura",
+        "totalBrl": 1000.0
+      },
+      {
+        "origem": "Encargos financeiros, taxas bancárias e/ou op. cartão de crédito",
+        "totalBrl": 2.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "e4a22553b90e1fe2075bd3c3c71b747ba585e50a87ddfaa02c8a8478ce5cf135",
+        "type": "PJ",
+        "name": "PARTIDO NOVO",
+        "isCandidateOrParty": true,
+        "totalBrl": 55000.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "1d070ae544e49d8311fa73366c8d9deab3f90b6fffa3f01e5b2a694796df188c",
+        "type": "PF",
+        "name": "RENATO CURCIO MOURA",
+        "isCandidateOrParty": true,
+        "totalBrl": 15000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "b2eed58e3d1fa6a6c968e1676a19c360270bbc9adda3d1a02291f722116f15f3",
+        "type": "PJ",
+        "name": "PARTIDO NOVO - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 4250.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "e01b9683dc5b5d5563d110100f1462d27ad57ad7b41fbf62a04899064cc6881d",
+        "type": "PF",
+        "name": "FABIO ALEXANDRE LENZI",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "d88ab88542444b11d5c0bad8a9a072ba94e366b0cf3509142b2bed1690cb6ad8",
+        "type": "PJ",
+        "name": "MR7 COMPANY LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1500.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "18b171b6b02e20c2f592d4571bd41585c60199334f7c5e4412d87e181be80e6b",
+        "type": "PJ",
+        "name": "58.495.844 MICHAEL RENAN DALLPOSSO DA SILVA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 2
+      },
+      {
+        "supplierId": "c89608a8ea245b850a7bfbf2cdc4a17a3a5bea3fa3f10a6c893700129890e2ce",
+        "type": "PJ",
+        "name": "63.011.954 LUANA RAMOS DA SILVA MARTINS",
+        "isCandidateOrParty": true,
+        "totalBrl": 450.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": null,
+        "type": "PF",
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 2.0,
+        "transactionCount": 2
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "57f5fb14463584dc96888e78d8f8eacedf042e11c7dec7f7a33fae22c1f913e3",
+        "type": "PF",
+        "name": "LUCAS HAETINGER",
+        "amountBrl": 4250.0,
+        "date": "11/08/2026"
+      }
+    ],
+    "recordCount": 13
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "NOVO",
+          "name": "PARTIDO NOVO"
+        },
+        "ballotNumber": "3007",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

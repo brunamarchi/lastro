@@ -1,0 +1,66 @@
+{
+  "id": "71b3e9fc-5f13-4b63-b4c1-04c6c4a1f0c2",
+  "fullName": "JOEL LEAL DOS SANTOS JUNIOR",
+  "ballotName": "JOEL SANTOS DA RÁDIO",
+  "ballotNumber": "20007",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "03/01/1977",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BALNEÁRIO PIÇARRAS"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "LOCUTOR E COMENTARISTA DE RÁDIO E TELEVISÃO E RADIALISTA",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO EM INVESTIMENTOS",
+      "valueBrl": "34916,49"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 34916.49,
+  "photoPath": "photos/71b3e9fc-5f13-4b63-b4c1-04c6c4a1f0c2.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

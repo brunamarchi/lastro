@@ -1,0 +1,104 @@
+{
+  "id": "1249230d-8f63-4033-8d98-9dfc717b9076",
+  "fullName": "CARLOS MOISES DA SILVA",
+  "ballotName": "CARLOS MOISÉS",
+  "ballotNumber": "4411",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "UNIÃO",
+    "name": "UNIÃO BRASIL",
+    "number": "44"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "17/08/1967",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "MEMBRO DAS FORÇAS ARMADAS",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Casa",
+      "description": "CASA ALVENARIA",
+      "valueBrl": "745000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO IMBITUBA",
+      "valueBrl": "25000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "WV FUSCA ANO 1970",
+      "valueBrl": "18000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA ALVENARIA",
+      "valueBrl": "1200000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "APLICAÇÃO EM FUNDO DE INVESTIMENTO",
+      "valueBrl": "509864,51"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2497864.51,
+  "photoPath": "photos/1249230d-8f63-4033-8d98-9dfc717b9076.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "GOVERNADOR",
+        "party": {
+          "acronym": "REPUBLICANOS",
+          "name": "REPUBLICANOS"
+        },
+        "ballotNumber": "10",
+        "electionResult": {
+          "tse_code": "4",
+          "description": "NÃO ELEITO",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

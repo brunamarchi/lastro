@@ -1,0 +1,251 @@
+{
+  "id": "d36a2ce2-645c-4f08-9cda-62dbf7b03a23",
+  "fullName": "ULISSES GABRIEL",
+  "ballotName": "DELEGADO ULISSES GABRIEL",
+  "ballotNumber": "22111",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "19/08/1982",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "TURVO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "POLICIAL CIVIL",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "AUTOMÓVEL I/PORSCHE 911 CARRERA S, COR PRATA,  ANO/MODELO 2022, PLACA RXW-9I11.",
+      "valueBrl": "970000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PARTICIPAÇÃO NO CAPITAL SOCIAL DA TSL PARTICIPAÇÕES  LTDA., CNPJ N. [CNPJ removido]",
+      "valueBrl": "36439,61"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO E SUA RESPECTIVA VAGA DE GARAGEM ADQUIRIDO EM 01/03/2023 DA ETAPLAN  ENGENHARIA   CONSTRUÇÃO LTDA., LOCALIZADO EM FLORIANÓPOLIS/SC, COM PARTICIPAÇÃO DE 100%.",
+      "valueBrl": "344582,00"
+    },
+    {
+      "type": "Construção",
+      "description": "PARTICIP. EM IMÓVEL EM CONSTRUÇÃO COMPOSTO POR 5  SALAS E 15 APTOS, LOCAL BALNEÁRIO ARROIO DO SILVA/SC,  CORRESP À FRAÇÃO IDEAL EM CONDOMÍNIO COM 20  SÓCIOS E ACORDO PART. DE DIVISÃO 50%",
+      "valueBrl": "85000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "PARTICIPAÇÃO NO CAPITAL SOCIAL DA TLUG PARTICIPAÇÕES E  ADMINISTRAÇÃO DE BENS LTDA., CNPJ N. 25.303.211/0001- 2",
+      "valueBrl": "345852,40"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "SALDO EM CONTA POUPANÇA JUNTO AO BANCO DO BRASIL S.A",
+      "valueBrl": "2011,53"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1783885.54,
+  "photoPath": "photos/d36a2ce2-645c-4f08-9cda-62dbf7b03a23.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 259811.0,
+    "totalExpenseBrl": 64465.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 150000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 109811.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Serviços advocatícios",
+        "totalBrl": 20000.0
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 15000.0
+      },
+      {
+        "origem": "Serviços contábeis",
+        "totalBrl": 15000.0
+      },
+      {
+        "origem": "Produção de programas de rádio, televisão ou vídeo",
+        "totalBrl": 14462.5
+      },
+      {
+        "origem": "Encargos financeiros, taxas bancárias e/ou op. cartão de crédito",
+        "totalBrl": 2.5
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL (PL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 150000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "5ad090049f80944803ee003ed6894e3f43d0cb4a430594709a18c1bfbd1272b2",
+        "type": "PF",
+        "name": "GILMAR LIBRELATO",
+        "isCandidateOrParty": true,
+        "totalBrl": 22111.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "06a37b76e63ab9317d896a668b81fae41f39f373b575c29afe5b2faa4e295689",
+        "type": "PF",
+        "name": "FERNANDO CALLFASS",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "1746375f3763bba0b7328c12ba6786804b6a6b51ad8f03f3891d149208daa7d8",
+        "type": "PF",
+        "name": "FABIO MOREIRA OSORIO",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "d800e6386d26144ec588b53d43b3a5c236ebe05ef4ba9f3d8c6d6e0bfeb913d7",
+        "type": "PF",
+        "name": "ISMAEL GUSTAVO JACOBUS MARMITT",
+        "isCandidateOrParty": true,
+        "totalBrl": 5000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "626f05c7d5ea23d15155e0a8fd5da9de6d303fc0664841924c155da8e4c26fb3",
+        "type": "PF",
+        "name": "DAVYD DE OLIVEIRA GIRARDI",
+        "isCandidateOrParty": true,
+        "totalBrl": 3500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "7b6e9ba3287860de31b49a1c8b69d6a0bceafd856cadbc9c6334c3901775b4b6",
+        "type": "PF",
+        "name": "MAURICIO PRETTO",
+        "isCandidateOrParty": true,
+        "totalBrl": 2500.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "7c43df8f93f230f853dd74cc3c02cceae0f322c2caeab2acb5c89d6f45964c6c",
+        "type": "PF",
+        "name": "DANIEL SA FORTES REGIS",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "9e6e40bbddb973ec775a4c4d83f2949aca2887b198bfe48204d277c7b2bdde8b",
+        "type": "PF",
+        "name": "ANTONIO LUCAS FERREIRA PINTO",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "34a5b0b6782af507e6e74f674a350dcb837c54798e50506629983f17aa6a95e9",
+        "type": "PF",
+        "name": "GUSTAVO MADEIRA DA SILVEIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "f217f98581a2bae65ef7e3acbd2319cf5a9fd549a13d8c032f56aa475af23233",
+        "type": "PJ",
+        "name": "PIERRE VANDERLINDE SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+        "isCandidateOrParty": true,
+        "totalBrl": 20000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 15000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "f57b6205a60bca60fa33e132bd86367c58a2648f29c94587d723c37e978f8a62",
+        "type": "PJ",
+        "name": "VCB CONTABILIDADE E GESTAO EMPRESARIAL LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 15000.0,
+        "transactionCount": 2
+      },
+      {
+        "supplierId": "752680ce54fad13da15ceeab8e28dc07b53a8abb9e2990ba67b5a9524ffdd585",
+        "type": "PJ",
+        "name": "65.529.561 ANDRE LUIS GONCALVES",
+        "isCandidateOrParty": true,
+        "totalBrl": 14462.5,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": null,
+        "type": "PF",
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 2.5,
+        "transactionCount": 4
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 80
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

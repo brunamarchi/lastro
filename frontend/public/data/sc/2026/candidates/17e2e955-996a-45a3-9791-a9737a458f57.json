@@ -1,0 +1,286 @@
+{
+  "id": "17e2e955-996a-45a3-9791-a9737a458f57",
+  "fullName": "CAROLINE FORMIGONI ALVES",
+  "ballotName": "CAROL FORMIGONI",
+  "ballotNumber": "14014",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MISSÃO",
+    "name": "PARTIDO MISSÃO",
+    "number": "14"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "03/12/2000",
+  "bornInMunicipality": {
+    "uf": "SP",
+    "municipality_name": "SÃO PAULO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "TÉCNICO DE ENFERMAGEM E ASSEMELHADOS (EXCETO ENFERMEIRO)",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO",
+      "valueBrl": "189000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 189000.0,
+  "photoPath": "photos/17e2e955-996a-45a3-9791-a9737a458f57.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 3318.14,
+    "totalExpenseBrl": 58.67,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 3318.14
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 58.67
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3168.14,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "17a8f0a9d7f057ba365375c9878eccff286cd75af4e657c295dcecccf92568b1",
+        "type": "PF",
+        "name": "GRACIANO STEDILE",
+        "isCandidateOrParty": true,
+        "totalBrl": 150.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 58.67,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "74f62c09cb37241dcc01a65c6901057cc2cae7c75e0bbe43bcac34e84a99e807",
+        "type": "PF",
+        "name": "LUCAS SOTHE LOES",
+        "amountBrl": 100.0,
+        "date": "18/08/2026"
+      },
+      {
+        "donorId": "17bf39e646c79d401e439df973f1037b97d8b5385c0aeb7b377bd8357a3d09cc",
+        "type": "PF",
+        "name": "BRUNO ZELLNER",
+        "amountBrl": 20.0,
+        "date": "20/08/2026"
+      },
+      {
+        "donorId": "62b88a3d04f49b33a229ab1f059985a4ace238ece943ffcc99c9b584106ac3b4",
+        "type": "PF",
+        "name": "JOSE RICARDO DE OLIVEIRA NETO",
+        "amountBrl": 100.0,
+        "date": "19/05/2026"
+      },
+      {
+        "donorId": "3888f04fa95cf87d179d6702e63db6c4bd99940d06dac0ddf0dd76c026831e7b",
+        "type": "PF",
+        "name": "FABIO ANTONIO DOS SANTOS",
+        "amountBrl": 140.0,
+        "date": "20/05/2026"
+      },
+      {
+        "donorId": "35292075344a8dfea609bfaa1c4ab5a457e3ac909fb13ed094d752e58dec6d73",
+        "type": "PF",
+        "name": "ROMULO TADEU DE MORAES PINTO",
+        "amountBrl": 100.0,
+        "date": "20/05/2026"
+      },
+      {
+        "donorId": "c772a87f2d383f7c88f76a6ce1f994a611edbbb6e44ba3fb2e5605bbe980745a",
+        "type": "PF",
+        "name": "LYRION MATHEUS DA SILVA",
+        "amountBrl": 14.0,
+        "date": "25/05/2026"
+      },
+      {
+        "donorId": "c6bf77f1f1a13d2fb6bc592730d494606f75f28d5e3d74edbb011ac81512adf0",
+        "type": "PF",
+        "name": "FELLIPE SCHEIFFER",
+        "amountBrl": 35.0,
+        "date": "25/05/2026"
+      },
+      {
+        "donorId": "d55c5eab54c7c3abedfcc6b9480de565e351bca21b5e32a6735b076d190c2baa",
+        "type": "PF",
+        "name": "LUCAS MELO ROSA",
+        "amountBrl": 20.14,
+        "date": "09/06/2026"
+      },
+      {
+        "donorId": "d8ce25defb33bd1b30bbf4e1e3aad740925c2b528b9242133b8e82ed67de2a18",
+        "type": "PF",
+        "name": "ADRIAN CESAR DOS SANTOS",
+        "amountBrl": 14.0,
+        "date": "09/06/2026"
+      },
+      {
+        "donorId": "943096e621ed36adb79a09e2d42e73c7f54f082ae11e352d26362a9c269e1bcd",
+        "type": "PF",
+        "name": "JHONNY WILLIAN DE ABREU",
+        "amountBrl": 20.0,
+        "date": "09/06/2026"
+      },
+      {
+        "donorId": "17a8f0a9d7f057ba365375c9878eccff286cd75af4e657c295dcecccf92568b1",
+        "type": "PF",
+        "name": "GRACIANO STEDILE",
+        "amountBrl": 50.0,
+        "date": "21/07/2026"
+      },
+      {
+        "donorId": "4d02dc14b37e5f3f2be8069384ade6756478095d70074f48da60471b57cae69a",
+        "type": "PF",
+        "name": "ALAN BATISTA",
+        "amountBrl": 214.0,
+        "date": "29/07/2026"
+      },
+      {
+        "donorId": "808ba21d0f74c813db9cddb8d895a621acd12a4622165a93600c34104c6cd817",
+        "type": "PF",
+        "name": "RAFAEL DE ARAUJO DE MIRANDA",
+        "amountBrl": 600.0,
+        "date": "09/08/2026"
+      },
+      {
+        "donorId": "714d30fb6e7642b4b5aaa1f5a2ae5a0fc73b9ec4f080afefeade248e10ba8df4",
+        "type": "PF",
+        "name": "CASSIANO PERETTI JUNIOR",
+        "amountBrl": 50.0,
+        "date": "11/08/2026"
+      },
+      {
+        "donorId": "4e47f54a2c53384cc28f75638ef65f1c4cd5096d6d06cd5d25dc0dd263eacf72",
+        "type": "PF",
+        "name": "HERON PEREIRA",
+        "amountBrl": 14.0,
+        "date": "11/08/2026"
+      },
+      {
+        "donorId": "d138671f5fc061016f0638b2f5635168833ac81f3228b26c52d3e2fa445dc849",
+        "type": "PF",
+        "name": "PAULO DE SOUZA GEYER",
+        "amountBrl": 50.0,
+        "date": "17/08/2026"
+      },
+      {
+        "donorId": "b28c438958c5ec73227b282e9f22d30445aa9b5900b7d2257fdfd447d0be3cf0",
+        "type": "PF",
+        "name": "GABRIEL ANTONIO SANTIN",
+        "amountBrl": 20.0,
+        "date": "18/08/2026"
+      },
+      {
+        "donorId": "5aff205769e6a621cba714b52f0e49fe35342a24cb7d318748f71d52dc7ae038",
+        "type": "PF",
+        "name": "EDSON SILVA RAMOS",
+        "amountBrl": 100.0,
+        "date": "20/05/2026"
+      },
+      {
+        "donorId": "21e2c31c351f41b5aee2689a6b32f5abc4692727ffff7e95ccc01af47086751a",
+        "type": "PF",
+        "name": "ANDRE LUIS ZAGATTI ADORNA",
+        "amountBrl": 203.0,
+        "date": "20/05/2026"
+      },
+      {
+        "donorId": "ae1ceecd9b6c8c88cc1486c67a74651abf1f709e7c69cd8d28ad22c3fbe85cf1",
+        "type": "PF",
+        "name": "HELTON HONORATO ANDREAZZA DOS SANTOS",
+        "amountBrl": 50.0,
+        "date": "20/05/2026"
+      },
+      {
+        "donorId": "7274ecea91f182c7204a8f3c3cd185bee89e2b180ecbdd972109084dcef67a86",
+        "type": "PF",
+        "name": "RAFAEL MEDEIROS",
+        "amountBrl": 20.0,
+        "date": "21/05/2026"
+      },
+      {
+        "donorId": "e98d5e0336f1f7d871c300a3af2b8562b070ceb2b1e16056deb5465627977a10",
+        "type": "PF",
+        "name": "PIETRO MARINS BERRETTA",
+        "amountBrl": 100.0,
+        "date": "25/05/2026"
+      },
+      {
+        "donorId": "671d40e2feb260c0bca6e900c646bad6324df37ca74ff0d60f01bdbdcf62911f",
+        "type": "PF",
+        "name": "RODRIGO KOERICH DE LIMA",
+        "amountBrl": 200.0,
+        "date": "01/06/2026"
+      },
+      {
+        "donorId": "bd47269dedf8d66a293da359fa0856b0da1e29c22d508f1f7658ff06ada2cf80",
+        "type": "PF",
+        "name": "MARCIO JOSE CORREA JUNIOR",
+        "amountBrl": 18.0,
+        "date": "05/06/2026"
+      },
+      {
+        "donorId": "ddbf3e48fe1d2b781893cd796fb10bdae1d4ee71680ebe6411a24e8308b4673b",
+        "type": "PF",
+        "name": "CLAUDEMIR LUIZ ROSENBACH",
+        "amountBrl": 100.0,
+        "date": "10/06/2026"
+      }
+    ],
+    "recordCount": 28
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "id": "e01eab45-7240-4648-ae16-0184ca89f1a8",
+  "fullName": "CLAUDIO ALCIDES JACOSKI",
+  "ballotName": "REITOR CLAUDIO JACOSKI",
+  "ballotNumber": "3090",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "NOVO",
+    "name": "PARTIDO NOVO",
+    "number": "30"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "05/02/1968",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "Chapecó"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "PROFESSOR DE ENSINO SUPERIOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO 902 - ED. IOLANDA A=282,43 M2",
+      "valueBrl": "1114249,17"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO DE RENDA FIXA (CDB, RDB E OUTROS)",
+      "valueBrl": "321732,61"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no exterior",
+      "description": "DEPÓSITO BANCÁRIO EM CONTA CORRENTE NO EXTERIOR E APLIC",
+      "valueBrl": "31528,74"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO GARDÊNIA 1/3 DO VALOR TOTAL DE R$ 180.000,00",
+      "valueBrl": "60000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "10,00% DAS QUOTAS DE CAPITAL DA EMPRESA AGRO INTELECTO - INTELIGENCIA EM NEGOCIOS AGRICOLAS LTDA, CNPJ: [CNPJ removido],",
+      "valueBrl": "60000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "VEÍCULO NIVUS CINZA CHASSI:9BWCH6CHOMP035411",
+      "valueBrl": "108980,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO 303 ED. CONDÁ TOWER MATR. 97393 A= 181,36 M2",
+      "valueBrl": "300000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "QUOTAS OU QUINHÕES DE CAPITAL DA EMPRESA CHAPECÓ INVESTIMENTOS",
+      "valueBrl": "60629,19"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "VGBL - VIDA GERADOR DE BENEFÍCIO LIVRE - CEF CAIXA VIDA PREVIDENCIA E BB",
+      "valueBrl": "70772,04"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 2127891.75,
+  "photoPath": "photos/e01eab45-7240-4648-ae16-0184ca89f1a8.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 125860.0,
+    "totalExpenseBrl": 17.1,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 75000.0
+      },
+      {
+        "fonte": "FUNDO PARTIDARIO",
+        "totalBrl": 50000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 860.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Taxa de Administração de Financiamento Coletivo",
+        "totalBrl": 17.1
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "e4a22553b90e1fe2075bd3c3c71b747ba585e50a87ddfaa02c8a8478ce5cf135",
+        "type": "PJ",
+        "name": "PARTIDO NOVO",
+        "isCandidateOrParty": true,
+        "totalBrl": 125000.0,
+        "transactionCount": 2
+      },
+      {
+        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 860.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "type": "PJ",
+        "name": "QUEROAPOIAR.COM.BR LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 17.1,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "a3d34f022493b88d145a84ab57eee787945c30e2689c145c9852642dc1306e45",
+        "type": "PF",
+        "name": "WOLNEI LUIZ AMADO CENTENARO",
+        "amountBrl": 50.0,
+        "date": "24/05/2026"
+      },
+      {
+        "donorId": "5dc8a0872acac80b0f69364164e839744b5537ea4d9a5e3c508d0a049cd5bab1",
+        "type": "PF",
+        "name": "CHRISTIAN DOS SANTOS JANUARIO",
+        "amountBrl": 30.0,
+        "date": "30/05/2026"
+      },
+      {
+        "donorId": "d931874a1fe4bffe9ebf8b9e46ea558c71f1782941b8cd273367950d6de0cd21",
+        "type": "PF",
+        "name": "MARIO GILSONE RITTER",
+        "amountBrl": 200.0,
+        "date": "06/07/2026"
+      },
+      {
+        "donorId": "b506b2d8ce8e0c72d195388b04433f40b4ec3c1af0a7350dea7c8b8d3c8e4ead",
+        "type": "PF",
+        "name": "DIEGO RICARDO ANGONEZE",
+        "amountBrl": 50.0,
+        "date": "23/07/2026"
+      },
+      {
+        "donorId": "f29869562e60d3fb1641cffe6dfcfc514ded33748a5da2e9c42b386e43216e7d",
+        "type": "PF",
+        "name": "FERNANDO SLOMSKI",
+        "amountBrl": 200.0,
+        "date": "22/05/2026"
+      },
+      {
+        "donorId": "d240549a1ebd434d83fb49b51a9d8d34d6a1ad3789be0face222016c45351c19",
+        "type": "PF",
+        "name": "KARINA MUNHOZ DE PAULA ALVES COELHO",
+        "amountBrl": 30.0,
+        "date": "21/05/2026"
+      },
+      {
+        "donorId": "5537e2831dc5827ce6d87b3a94ad0baa05b6be45f48ee59a56a615e00743cb5b",
+        "type": "PF",
+        "name": "JORGE DE ALENCAR MUELLER",
+        "amountBrl": 100.0,
+        "date": "21/05/2026"
+      },
+      {
+        "donorId": "a7755114aee3e32d78f9c2b5a62c92849dcf2beaa92edd35e1691ad4896b39c3",
+        "type": "PF",
+        "name": "RAFAEL CELUPPI",
+        "amountBrl": 150.0,
+        "date": "22/05/2026"
+      },
+      {
+        "donorId": "68dfd0a1bfcf476de0090a88ffdd2f363e4429cb3355470b7e0c1d0ae2c73d4a",
+        "type": "PF",
+        "name": "LISSANDRO MACHADO HOFFMEISTER",
+        "amountBrl": 50.0,
+        "date": "06/07/2026"
+      }
+    ],
+    "recordCount": 13
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

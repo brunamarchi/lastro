@@ -1,0 +1,288 @@
+{
+  "id": "3779be10-6637-4f99-b43c-e4f4e5e27349",
+  "fullName": "LEATRICE MENDONCA BEZ DE OLIVEIRA GOMES",
+  "ballotName": "LEATRICE BEZ",
+  "ballotNumber": "15104",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "22/02/1979",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "SÃO MIGUEL DO OESTE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "50% DE SALDO DE OPER",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "50% DE AÇÕES",
+      "valueBrl": "9727,12"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "50% AÇOES",
+      "valueBrl": "4599,44"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "50% DE UM VEICULO",
+      "valueBrl": "72500,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "50% AÇÕES",
+      "valueBrl": "4587,87"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "RF",
+      "valueBrl": "300,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SICCOB",
+      "valueBrl": "32,81"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SICRED",
+      "valueBrl": "1559,63"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "50% CDB",
+      "valueBrl": "132,09"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "50% DO IMOVEL - SÃO JOSE/SC",
+      "valueBrl": "410000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "50% AÇOES",
+      "valueBrl": "4977,86"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "50% AÇÕES",
+      "valueBrl": "8527,66"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "50% BDRS",
+      "valueBrl": "1675,24"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "50% BDRS",
+      "valueBrl": "1953,75"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "50% CRA",
+      "valueBrl": "1279,61"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "50% MAN",
+      "valueBrl": "30000,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "50% AÇÕES",
+      "valueBrl": "4548,67"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "50% AÇÕES",
+      "valueBrl": "2677,95"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "50%  DO BEM INFORMADO POR CNPJ",
+      "valueBrl": "45,57"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "50% BDRS",
+      "valueBrl": "3012,74"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "50% CRI",
+      "valueBrl": "765,48"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "50% BDRS",
+      "valueBrl": "3573,91"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "50% INVESTIMENTO",
+      "valueBrl": "2581,39"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "50 %",
+      "valueBrl": "110974,78"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "50% BDRS",
+      "valueBrl": "1132,67"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "50% SAF",
+      "valueBrl": "20176,04"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "SOCIEDADE",
+      "valueBrl": "2500,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "50% FIC",
+      "valueBrl": "30000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "50 CREDITOS A RECEBER",
+      "valueBrl": "502,76"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "50% AÇÕES",
+      "valueBrl": "5213,85"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "50% SAFRA",
+      "valueBrl": "19101,94"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "50% SAF",
+      "valueBrl": "160606,65"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "50% AÇÕES",
+      "valueBrl": "1222,48"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "50% BEM INFORMADO POR CNPJ",
+      "valueBrl": "1300,18"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "50% BDRS",
+      "valueBrl": "1697,04"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 928487.18,
+  "photoPath": "photos/3779be10-6637-4f99-b43c-e4f4e5e27349.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 5000.0,
+    "totalExpenseBrl": 2500.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 5000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 2500.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "aa300e9793014cdcb074770a5ece1728c17e343de0b98878b188740dc4d1524b",
+        "type": "PF",
+        "name": "EDSON BEZ DE OLIVEIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "16082bd58ffe6d40dfdfe46ec21b9e360ffe2657c74951516f0844d07e0b2dfc",
+        "type": "PF",
+        "name": "VERALICE NEVES DE OLIVEIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "927b27170670ed7a783e85856ce084e2cc22f003339bbfe78e6e21ec0b292814",
+        "type": "PF",
+        "name": "EDVAM BEZ DE OLIVEIRA",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 2500.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 4
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

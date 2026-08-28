@@ -1,0 +1,121 @@
+{
+  "id": "d5f84b63-b894-4c6a-b690-22a8b3fdf42c",
+  "fullName": "JESSICA DEGERING RODRIGUES",
+  "ballotName": "JESSICA RODRIGUES",
+  "ballotNumber": "45199",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSDB",
+    "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
+    "number": "45"
+  },
+  "federation": {
+    "acronym": "PSDB/CIDADANIA",
+    "name": "FEDERAÇÃO PSDB CIDADANIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "22/02/1992",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "SÃO JOÃO BATISTA"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "DONA DE CASA",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [],
+  "totalDeclaredAssetsBrl": 0.0,
+  "photoPath": "photos/d5f84b63-b894-4c6a-b690-22a8b3fdf42c.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 10000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "d5165b47e91be379b6a8914d15c945f3e1c538f353ed9f1e8bc2b699ac3257c6",
+        "type": "PJ",
+        "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "94f0b35a49338b1aacb1f463cf27b3c607f1a8715bf79270ed7b875b60f886e2",
+        "type": "PF",
+        "name": "ELIZA CARDOSO VIEIRA",
+        "amountBrl": 5000.0,
+        "date": "21/08/2026"
+      },
+      {
+        "donorId": "319c7ea235111f7e5900980f15b964fcc15ed15621caf37c9f0e0c6df0b34f81",
+        "type": "PF",
+        "name": "EDISON MARCONI DITTRICH SCHMITT",
+        "amountBrl": 4000.0,
+        "date": "21/08/2026"
+      },
+      {
+        "donorId": "a264b45f372521b527af8f77b78f5b59e38caf6f7cdcc6075e2a26411d59eb6b",
+        "type": "PF",
+        "name": "RONALDO FRANCISCO",
+        "amountBrl": 1000.0,
+        "date": "21/08/2026"
+      }
+    ],
+    "recordCount": 5
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

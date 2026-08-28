@@ -1,0 +1,182 @@
+{
+  "id": "7c3c7905-2653-468d-8709-7935fccbb0e3",
+  "fullName": "LETÍCIA MADUELL DE MATTOS",
+  "ballotName": "LETÍCIA MATTOS",
+  "ballotNumber": "22888",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "03/08/1981",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "CORONEL BICACO"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ODONTÓLOGO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Apartamento",
+      "description": "16,66% APTO 21 RES. BOM ABRIGO",
+      "valueBrl": "23918,72"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "UNICRED",
+      "valueBrl": "3994,09"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "16,66% VG 02 RES. BOM ABRIGO",
+      "valueBrl": "4166,66"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "UNICRED",
+      "valueBrl": "94000,00"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO UNICRED",
+      "valueBrl": "24474,30"
+    },
+    {
+      "type": "Apartamento",
+      "description": "16,66% APTO 11 RES. BOM ABRIGO",
+      "valueBrl": "23918,72"
+    },
+    {
+      "type": "Apartamento",
+      "description": "6,66% APTO 12 RES. BOM ABRIGO",
+      "valueBrl": "32660,52"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "EMPRESTIMO UNICRED",
+      "valueBrl": "22849,58"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "TOYOTA YARIS HATCH XLS 2019/2020 BRANCO",
+      "valueBrl": "86670,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "16,66% VG 04 RES. BOM ABRIGO",
+      "valueBrl": "4166,66"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BTG",
+      "valueBrl": "3439,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "16,66% VG 01 RES. BOM ABRIGO",
+      "valueBrl": "4166,66"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "16,66% VG 03 RES. BOM ABRIGO",
+      "valueBrl": "4166,66"
+    },
+    {
+      "type": "Apartamento",
+      "description": "16,66% APTO 22 RES. BOM ABRIGO",
+      "valueBrl": "81677,58"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 414269.15,
+  "photoPath": "photos/7c3c7905-2653-468d-8709-7935fccbb0e3.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 2000.0,
+    "totalExpenseBrl": 1000.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 2000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 1000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "7da7fa2ee77b2e4f3ef9fb81c56b41bf48fbfc440042888fd13e1b352080b774",
+        "type": "PF",
+        "name": "LETICIA MADUELL DE MATTOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 2000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "type": "PJ",
+        "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
+        "isCandidateOrParty": true,
+        "totalBrl": 1000.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "PL",
+          "name": "PARTIDO LIBERAL"
+        },
+        "ballotNumber": "22888",
+        "electionResult": {
+          "tse_code": "5",
+          "description": "SUPLENTE",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

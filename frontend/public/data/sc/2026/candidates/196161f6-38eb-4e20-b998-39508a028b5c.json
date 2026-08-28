@@ -1,0 +1,268 @@
+{
+  "id": "196161f6-38eb-4e20-b998-39508a028b5c",
+  "fullName": "JERRY EDSON COMPER",
+  "ballotName": "JERRY COMPER",
+  "ballotNumber": "15010",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "MDB",
+    "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO",
+    "number": "15"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "28/01/1975",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "IBIRAMA"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "DEPUTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "ESPECIE",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB",
+      "valueBrl": "31806,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BB",
+      "valueBrl": "39221,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "300000,00"
+    },
+    {
+      "type": "Outros fundos",
+      "description": "VGBL",
+      "valueBrl": "5296,24"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "01 VEICULO",
+      "valueBrl": "205000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "EM FLORIANÓPOLIS/SC",
+      "valueBrl": "1031376,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "BRASILPREV",
+      "valueBrl": "5293,24"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 1767992.48,
+  "photoPath": "photos/196161f6-38eb-4e20-b998-39508a028b5c.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 9000.0,
+    "totalExpenseBrl": 288073.87,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 9000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 81710.0
+      },
+      {
+        "origem": "Cessão ou locação de veículos",
+        "totalBrl": 69080.8
+      },
+      {
+        "origem": "Serviços prestados por terceiros",
+        "totalBrl": 51760.0
+      },
+      {
+        "origem": "Serviços contábeis",
+        "totalBrl": 30000.0
+      },
+      {
+        "origem": "Publicidade por adesivos",
+        "totalBrl": 24300.0
+      },
+      {
+        "origem": "Locação/cessão de bens imóveis",
+        "totalBrl": 19500.0
+      },
+      {
+        "origem": "Serviços advocatícios",
+        "totalBrl": 5000.0
+      },
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 4000.0
+      },
+      {
+        "origem": "Combustíveis e lubrificantes",
+        "totalBrl": 2722.57
+      },
+      {
+        "origem": "Encargos financeiros, taxas bancárias e/ou op. cartão de crédito",
+        "totalBrl": 0.5
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "9cbda7ee43bd6e41ffdbe297a1ee6f4546179b0451b4c687979e59e5ebf09290",
+        "type": "PF",
+        "name": "WILLIAM POSSAMAI POFFO",
+        "isCandidateOrParty": true,
+        "totalBrl": 6000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "2469a3d4ec2b630708898970659c64fd1719a5b8f896922f8dfa8921d5caf1d2",
+        "type": "PF",
+        "name": "ADRIENY TALINY COMPER FRAGA",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "ce05a342cef0573af0636a109dd2cfcb9136807560346caf5203744ad5b1a990",
+        "type": "PJ",
+        "name": "DISK CAR LOCACAO DE VEICULOS SA",
+        "isCandidateOrParty": true,
+        "totalBrl": 47790.0,
+        "transactionCount": 7
+      },
+      {
+        "supplierId": "9ba406b191da3de752655d63bec45007ae87bc668521df0b39cb586a8668b873",
+        "type": "PJ",
+        "name": "VCR COMUNICACAO VISUAL LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 41870.0,
+        "transactionCount": 3
+      },
+      {
+        "supplierId": "e1da803103192af9cef2a63cb8d2d7501891580e5b6211268fde2a6150a43de5",
+        "type": "PJ",
+        "name": "PHOENIX SUBLIMASTER LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 39680.0,
+        "transactionCount": 2
+      },
+      {
+        "supplierId": "0c5b824dd235d56d59e5e197dd08c9d064b80bbba26719efc55bbdeee6414163",
+        "type": "PJ",
+        "name": "ALEXANDRO JOSE BATISTA",
+        "isCandidateOrParty": true,
+        "totalBrl": 30000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "ca62f09aafc2c41c50d0ba307c8ca6ddd7202f12ecf55c4ea2739b4926dd71c5",
+        "type": "PJ",
+        "name": "JAWI INDUSTRIA GRAFICA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 21760.0,
+        "transactionCount": 4
+      },
+      {
+        "supplierId": "12c4de71298089cc786d0201868126d78cb4f7544d0eeb996adb446407e892e4",
+        "type": "PJ",
+        "name": "LOCA AUTO LOCADORA DE VEICULOS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 21290.8,
+        "transactionCount": 3
+      },
+      {
+        "supplierId": "2c0b6c01c804d31bc06292377ab52059d85f9e7ddc87c0055844f95b060b67be",
+        "type": "PJ",
+        "name": "TEIXEIRA S ADMINISTRADORA DE BENS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 19500.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "2c29d59a029c3730d524f751aa3ee2bbe474910d05dd462d4c7d15d33f874a20",
+        "type": "PF",
+        "name": "LUCIANO OSMAR DA SILVA",
+        "isCandidateOrParty": true,
+        "totalBrl": 10045.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "19057148cfa6475fae6a479bf7fcbe1cd28cf1ce55e4ddecc89f88907f73fdb4",
+        "type": "PF",
+        "name": "ERALDO NEVES",
+        "isCandidateOrParty": true,
+        "totalBrl": 10045.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "00844847bac53c6a48925c27f89c6e3ff03f0a33057716050f6e2c2e122e5ada",
+        "type": "PF",
+        "name": "HAROLD VOIGT",
+        "isCandidateOrParty": true,
+        "totalBrl": 10045.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 47
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO ESTADUAL",
+        "party": {
+          "acronym": "MDB",
+          "name": "MOVIMENTO DEMOCRÁTICO BRASILEIRO"
+        },
+        "ballotNumber": "15010",
+        "electionResult": {
+          "tse_code": "2",
+          "description": "ELEITO POR QP",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

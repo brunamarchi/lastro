@@ -1,0 +1,425 @@
+{
+  "id": "faea3c50-9e8f-4187-ad28-7224cf0d6515",
+  "fullName": "DALTON PARUCKER LUEDERS",
+  "ballotName": "DALTON LUEDERS",
+  "ballotNumber": "11033",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PP",
+    "name": "PROGRESSISTAS",
+    "number": "11"
+  },
+  "federation": {
+    "acronym": "UNIÃO/PP",
+    "name": "FEDERAÇÃO UNIÃO PROGRESSISTA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "15/08/1975",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "JARAGUÁ DO SUL"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADMINISTRADOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Outros bens imóveis",
+      "description": "4 GARAGENS EM CONDOMÍNIO EM JARAGUÁ DO SUL/SC",
+      "valueBrl": "300000,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES WEGE3 - WEG S.A. (CUSTODIA BTG PACTUAL)",
+      "valueBrl": "354679,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "NTN-B ¿ TESOURO NACIONAL",
+      "valueBrl": "177680,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CERTIFICADO DE OPERAÇÕES ESTRUTURADAS - BANCO BTG PACTUAL",
+      "valueBrl": "76600,00"
+    },
+    {
+      "type": "Prédio residencial",
+      "description": "CDB FLU ¿ BANCO PINE S.A.",
+      "valueBrl": "44000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CERTIFICADO DE OPERAÇÕES ESTRUTURADAS ¿ BANCO SAFRA (BTG)",
+      "valueBrl": "450666,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB FLU ¿ DM FINANCEIRA S.A.",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "LETRA DE CRÉDITO DO AGRONEGÓCIO ¿ DIVERSOS BANCOS",
+      "valueBrl": "933232,00"
+    },
+    {
+      "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+      "description": "FUNDO ITAÚ - DIVERSOS",
+      "valueBrl": "1741310,00"
+    },
+    {
+      "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+      "description": "FUNDO JHSF",
+      "valueBrl": "330003,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "GARAGEM EM CONDOMÍNIO EM JARAGUÁ DO SUL/SC",
+      "valueBrl": "5000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CERTIFICADO DE RECEBÍVEIS IMOBILIÁRIOS - DIVERSOS",
+      "valueBrl": "4955943,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "LETRAS IMOBILIÁRIAS",
+      "valueBrl": "252145,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "DEPÓSITO EM CONTA CORRENTE BANCOS ITAU E BRADESCO",
+      "valueBrl": "2565,00"
+    },
+    {
+      "type": "Outras aplicações e Investimentos",
+      "description": "JUROS SOBRE CAPITAL PRÓPRIO CREDITADOS E NÃO PAGOS ¿ VALE S.A",
+      "valueBrl": "109890,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CRA ¿ ECO SECURITIZADORA DE DIREITOS",
+      "valueBrl": "211937,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "2.700 AÇÕES BESA3 - BE S.A.",
+      "valueBrl": "26292,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES VALE3 - VALE S.A. (CUSTODIA XP)",
+      "valueBrl": "85787,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES WEGE3 - WEG S.A. (CUSTODIA AGORA)",
+      "valueBrl": "354383,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM BALNEÁRIO PIÇARRAS/SC",
+      "valueBrl": "3700000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM JARAGUÁ DO SUL/SC",
+      "valueBrl": "120400,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES WEGE3 - WEG S.A. (CUSTODIA XP)",
+      "valueBrl": "157449,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES VALE3 - VALE S.A. (CUSTODIA BTG)",
+      "valueBrl": "939280,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES SLCE3 - SLC AGRICOLA S.A. (CUSTODIA XP)",
+      "valueBrl": "19986,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB - ITAÚ",
+      "valueBrl": "20035,00"
+    },
+    {
+      "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+      "description": "FUNDO ¿ TIVIO",
+      "valueBrl": "165100,00"
+    },
+    {
+      "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+      "description": "FUNDO ¿ WARREN - DIVERSOS",
+      "valueBrl": "8514257,00"
+    },
+    {
+      "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+      "description": "FUNDO ¿ XP - DIVERSOS",
+      "valueBrl": "577942,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "4 TERRENOS URBANO EM JARAGUÁ DO SUL/SC",
+      "valueBrl": "200000,00"
+    },
+    {
+      "type": "Terreno",
+      "description": "TERRENO URBANO EM JARAGUÁ DO SUL/SC",
+      "valueBrl": "24492,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM JARAGUÁ DO SUL/SC",
+      "valueBrl": "2500000,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM JARAGUÁ DO SUL/SC",
+      "valueBrl": "168391,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "APLICAÇÃO RENDA FIXA CDB - BRADESCO",
+      "valueBrl": "693068,00"
+    },
+    {
+      "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+      "description": "FUNDO BRADESCO - DIVERSOS",
+      "valueBrl": "1758407,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "LETRA FINANCEIRA FLU ¿ BRADESCO",
+      "valueBrl": "59215,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "DEBÊNTURES - DIVERSAS",
+      "valueBrl": "4112729,00"
+    },
+    {
+      "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+      "description": "FUNDO ¿ PSL FI EM COTAS INCENTIVADO",
+      "valueBrl": "205539,00"
+    },
+    {
+      "type": "Crédito decorrente de empréstimo",
+      "description": "EMPRÉSTIMO CONCEDIDO (PERMUTA ENTRE APARTAMENTOS)",
+      "valueBrl": "3073838,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM JARAGUÁ DO SUL/SC",
+      "valueBrl": "1350000,00"
+    },
+    {
+      "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+      "description": "FUNDO ¿ COTAS ISHARES",
+      "valueBrl": "86068,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SALDO EM CONTA INVESTIMENTO",
+      "valueBrl": "8550,00"
+    },
+    {
+      "type": "Apartamento",
+      "description": "APARTAMENTO EM JARAGUÁ DO SUL/SC",
+      "valueBrl": "85079,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES VALE3 - VALE S.A. (CUSTODIA AGORA)",
+      "valueBrl": "5072116,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇOES BBAS3 - BANCO DO BRASIL S.A. 9CUSTÓDIA XP)",
+      "valueBrl": "22976,00"
+    },
+    {
+      "type": "Ações (inclusive as provenientes de linha telefônica)",
+      "description": "AÇÕES ENGI11 - ENERGIA S.A. (CUSTODIA XP)",
+      "valueBrl": "14939,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CÉDULA DE PRODUTOR RURAL ¿ BTG PACTUAL",
+      "valueBrl": "27776,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CRA ¿ VAMOS LOCAÇÃO DE CAMINHÕES S.A",
+      "valueBrl": "86058,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "NTN-B TESOURO NACIONAL",
+      "valueBrl": "118525,00"
+    },
+    {
+      "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+      "description": "FUNDO BTG PACTUAL - DIVERSOS",
+      "valueBrl": "3141019,00"
+    },
+    {
+      "type": "Fundos: Ações, Mútuos de Privatização, Invest. Empresas Emergentes, Invest.Participação e Invest. Índice Mercado",
+      "description": "CONTRATOS DE OPÇÃO WEGE3",
+      "valueBrl": "850288,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB FLU ¿ FACTA FINANCEIRA S.A.",
+      "valueBrl": "150000,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "COTAS DE CAPITAL MERCADO LIVRE E NIKE",
+      "valueBrl": "29920,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB BANCO MASTER (BTG)",
+      "valueBrl": "17000,00"
+    },
+    {
+      "type": "Outras participações societárias",
+      "description": "ADIANTAMENTO DE CAPITAL ¿ NAVEAH INTERNATIONAL INVESTIMENTS LTD.",
+      "valueBrl": "2573732,00"
+    },
+    {
+      "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+      "description": "FUNDO ¿ PSO FI EM COTAS INCENTIVADO  BTG PACTUAL",
+      "valueBrl": "134275,00"
+    },
+    {
+      "type": "Prédio residencial",
+      "description": "CDB FLU ¿ WILL FINANCEIRA S.A.",
+      "valueBrl": "50000,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "COE ¿ BANCO XP",
+      "valueBrl": "378170,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CRA ¿ VERT COMPANHIA SECURITIZADORA",
+      "valueBrl": "105885,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CRA ¿ VIRGO COMPANHIA DE SECURITIZAÇÃO",
+      "valueBrl": "202590,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "LETRAS DO TESOURO NACIONAL",
+      "valueBrl": "9709,00"
+    },
+    {
+      "type": "Fundo de Longo Prazo e Fundo de Investimentos em Direitos Creditórios (FIDC)",
+      "description": "FUNDO ¿ TREND PÓS-FIXADO  (XP)",
+      "valueBrl": "25365,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "CDB DIVERSOS BANCOS",
+      "valueBrl": "668636,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "LETRAS FINANCEIRAS WARREN",
+      "valueBrl": "2011857,00"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "TESOURO IPCA",
+      "valueBrl": "360434,00"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "PREVIDÊNCIA PRIVADA VGBL",
+      "valueBrl": "4698836,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 59852043.0,
+  "photoPath": "photos/faea3c50-9e8f-4187-ad28-7224cf0d6515.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 11500.0,
+    "totalExpenseBrl": 500.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 11500.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Despesa com Impulsionamento de Conteúdos",
+        "totalBrl": 500.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "ee24471609ef528648cc8280b898ae62035bff095ac076d7c7e8f0b7128f5302",
+        "type": "PF",
+        "name": "DALTON PARUCKER LUEDERS",
+        "isCandidateOrParty": true,
+        "totalBrl": 11500.0,
+        "transactionCount": 3
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "type": "PJ",
+        "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
+        "isCandidateOrParty": true,
+        "totalBrl": 500.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 4
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

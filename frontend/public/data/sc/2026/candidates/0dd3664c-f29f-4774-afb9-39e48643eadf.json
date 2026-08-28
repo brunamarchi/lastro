@@ -1,0 +1,270 @@
+{
+  "id": "0dd3664c-f29f-4774-afb9-39e48643eadf",
+  "fullName": "ISMAEL DOS SANTOS",
+  "ballotName": "ISMAEL DOS SANTOS",
+  "ballotNumber": "2277",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "16/07/1965",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "BLUMENAU"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "DEPUTADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "NISSAN KICKS SL CVT ANO/MODELO: 2019/2020",
+      "valueBrl": "115000,00"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONSÓRCIO DE IMÓVEL",
+      "valueBrl": "144613,29"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONSÓRCIO AUTOMÓVEL",
+      "valueBrl": "13416,74"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "MOEDA CORRENTE NACIONAL",
+      "valueBrl": "25000,00"
+    },
+    {
+      "type": "Consórcio não contemplado",
+      "description": "CONSORCIO AUTOMÓVEL",
+      "valueBrl": "44050,08"
+    },
+    {
+      "type": "VGBL - Vida Gerador de Benefício Livre",
+      "description": "VGBL BANCO",
+      "valueBrl": "58561,26"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BANCO",
+      "valueBrl": "1956,51"
+    },
+    {
+      "type": "Prédio residencial",
+      "description": "APARTAMENTO",
+      "valueBrl": "478358,49"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "PGBL BANCO",
+      "valueBrl": "76141,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BANCO",
+      "valueBrl": "1,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "BANCO",
+      "valueBrl": "1,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 957099.37,
+  "photoPath": "photos/0dd3664c-f29f-4774-afb9-39e48643eadf.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 1503000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 1500000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 3000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL (PL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 1500000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "8c03b2c35af5f2e05395c590e10df9f3fec9d7d173bdb186231232b02c2036e4",
+        "type": "PF",
+        "name": "ANA PAULA DAROS",
+        "isCandidateOrParty": true,
+        "totalBrl": 3000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 3
+  },
+  "electoralHistory": {
+    "status": "available",
+    "candidacies": [
+      {
+        "year": 2022,
+        "office": "DEPUTADO FEDERAL",
+        "party": {
+          "acronym": "PSD",
+          "name": "PARTIDO SOCIAL DEMOCRÁTICO"
+        },
+        "ballotNumber": "5577",
+        "electionResult": {
+          "tse_code": "2",
+          "description": "ELEITO POR QP",
+          "pending_determination": false
+        }
+      }
+    ]
+  },
+  "propositions": {
+    "status": "available",
+    "items": [
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643662",
+        "type": "REC",
+        "year": 2026,
+        "number": 18,
+        "summary": "Recurso contra a apreciação conclusiva do Projeto de Lei nº 5.094, de 2019",
+        "presentedAt": "2026-08-13T12:43",
+        "propositionId": "2643662"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644734",
+        "type": "REQ",
+        "year": 2026,
+        "number": 4125,
+        "summary": "Requer a criação da Frente Parlamentar Mista pela Integração Continental e Desenvolvimento Sul-Americano",
+        "presentedAt": "2026-08-27T15:19",
+        "propositionId": "2644734"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644541",
+        "type": "SBT",
+        "year": 0,
+        "number": 1,
+        "summary": "Institui o Programa Nacional Permanente de Literatura para Crianças e Jovens, com a finalidade de promover a leitura e incentivar a produção editorial infantojuvenil no País.",
+        "presentedAt": "2026-08-25T15:54",
+        "propositionId": "2644541"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644480",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer do Relator, Dep. Ismael (PL-SC), pela aprovação, com substitutivo.",
+        "presentedAt": "2026-08-25T09:44",
+        "propositionId": "2644480"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642858",
+        "type": "SBT",
+        "year": 0,
+        "number": 1,
+        "summary": "Institui a “Campanha Nacional educativa sobre o desaparecimento de crianças e adolescentes” nas escolas de rede pública e privada.",
+        "presentedAt": "2026-08-12T09:52",
+        "propositionId": "2642858"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642857",
+        "type": "PRL",
+        "year": 0,
+        "number": 1,
+        "summary": "Parecer do Relator, Dep. Ismael (PL-SC), pela aprovação, com substitutivo.",
+        "presentedAt": "2026-08-11T18:10",
+        "propositionId": "2642857"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636016",
+        "type": "RPD",
+        "year": 0,
+        "number": 4,
+        "summary": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3888/2024-Requerimento de Retirada de Matéria da Pauta - PL 3888/2024",
+        "presentedAt": "2026-07-01T10:01",
+        "propositionId": "2636016"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636015",
+        "type": "RPD",
+        "year": 0,
+        "number": 3,
+        "summary": "Votação Nominal do Requerimento de Adiamento da Discussão - PL 3888/2024-Requerimento de Adiamento da Discussão - PL 3888/2024",
+        "presentedAt": "2026-07-01T10:01",
+        "propositionId": "2636015"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636013",
+        "type": "RPD",
+        "year": 0,
+        "number": 2,
+        "summary": "Requerimento de Retirada de Matéria da Pauta - PL 3888/2024",
+        "presentedAt": "2026-07-01T10:01",
+        "propositionId": "2636013"
+      },
+      {
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2635686",
+        "type": "SBT",
+        "year": 0,
+        "number": 1,
+        "summary": "Dispõe sobre sanções disciplinares e administrativas aplicáveis aos estudantes envolvidos em ações que visam obstruir ou impedir o regular funcionamento de instituição de ensino; altera a Lei n° 14.914, de 3 de julho de 2024, e a Lei n° 9.394, de 20 de dezembro de 1996.",
+        "presentedAt": "2026-06-30T17:52",
+        "propositionId": "2635686"
+      }
+    ]
+  },
+  "rollCallVotes": {
+    "status": "not_found",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

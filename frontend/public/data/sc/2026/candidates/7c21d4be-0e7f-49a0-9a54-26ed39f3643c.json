@@ -1,0 +1,63 @@
+{
+  "id": "7c21d4be-0e7f-49a0-9a54-26ed39f3643c",
+  "fullName": "AMANDA RIBEIRO DE PROENÇA",
+  "ballotName": "AMANDA RIBEIRO",
+  "ballotNumber": "18180",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "REDE",
+    "name": "REDE SUSTENTABILIDADE",
+    "number": "18"
+  },
+  "federation": {
+    "acronym": "PSOL/REDE",
+    "name": "FEDERAÇÃO PSOL REDE"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "26/01/2001",
+  "bornInMunicipality": {
+    "uf": "PR",
+    "municipality_name": "ORTIGUEIRA"
+  },
+  "educationLevel": "ENSINO MÉDIO COMPLETO",
+  "occupation": "OPERADOR DE APARELHOS DE PRODUÇÃO INDUSTRIAL",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [],
+  "totalDeclaredAssetsBrl": 0.0,
+  "photoPath": "photos/7c21d4be-0e7f-49a0-9a54-26ed39f3643c.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

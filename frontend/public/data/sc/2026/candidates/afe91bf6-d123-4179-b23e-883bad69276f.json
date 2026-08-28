@@ -1,0 +1,60 @@
+{
+  "id": "afe91bf6-d123-4179-b23e-883bad69276f",
+  "fullName": "MARLENE DE SOUZA SOCCAS",
+  "ballotName": "MARLENE SOCCAS",
+  "ballotNumber": "808",
+  "office": {
+    "name": "SENADOR",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "UP",
+    "name": "UNIDADE POPULAR",
+    "number": "80"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "25/09/1934",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "LAGUNA"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ODONTÓLOGO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [],
+  "totalDeclaredAssetsBrl": 0.0,
+  "photoPath": "photos/afe91bf6-d123-4179-b23e-883bad69276f.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

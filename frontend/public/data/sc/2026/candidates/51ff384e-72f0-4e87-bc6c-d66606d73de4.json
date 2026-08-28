@@ -1,0 +1,81 @@
+{
+  "id": "51ff384e-72f0-4e87-bc6c-d66606d73de4",
+  "fullName": "VOLMAR JOSÉ BOSQUETTI",
+  "ballotName": "VOLMAR BOSQUETTI",
+  "ballotNumber": "2004",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PODE",
+    "name": "PODEMOS",
+    "number": "20"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "15/08/1971",
+  "bornInMunicipality": {
+    "uf": "RS",
+    "municipality_name": "CAXIAS DO SUL"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "EMPRESÁRIO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SOCIAL EM EMPRESAS",
+      "valueBrl": "250000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA EM JARAGUÁ DO SUL",
+      "valueBrl": "57500,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "DINHEIRO EM ESPECIE",
+      "valueBrl": "16890,00"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "CAPITAL SOCIAL NA EMPRESA",
+      "valueBrl": "30000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 354390.0,
+  "photoPath": "photos/51ff384e-72f0-4e87-bc6c-d66606d73de4.jpg",
+  "campaignFinance": {
+    "status": "not_found"
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

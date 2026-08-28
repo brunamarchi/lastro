@@ -1,0 +1,187 @@
+{
+  "id": "6fb6bc5b-d392-4f24-aebf-1b9599d83432",
+  "fullName": "SHEYLA CRISTINA CHAVES",
+  "ballotName": "SHEYLA CHAVES",
+  "ballotNumber": "55155",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSD",
+    "name": "PARTIDO SOCIAL DEMOCRÁTICO",
+    "number": "55"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "01/09/1980",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "JOINVILLE"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Caderneta de poupança",
+      "description": "BB - POUPANCA OURO",
+      "valueBrl": "2005,53"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "SAFRA - SAF SOB MAX CIC RF SIMPLES",
+      "valueBrl": "19883,34"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "BB - OUROCAP MENSAL",
+      "valueBrl": "7855,28"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO BB",
+      "valueBrl": "160,10"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO CEF",
+      "valueBrl": "2374,11"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SICREDI - CONTA CAPITAL",
+      "valueBrl": "13591,50"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO CEF",
+      "valueBrl": "1652,22"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "SALDO BB",
+      "valueBrl": "1845,43"
+    },
+    {
+      "type": "Quotas ou quinhões de capital",
+      "description": "SOCIEDADE ADVOCACIA - SHEYLA CHAVES SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+      "valueBrl": "27000,00"
+    },
+    {
+      "type": "Outros bens imóveis",
+      "description": "GEMINADO EM ALVENARIA",
+      "valueBrl": "110000,00"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "JEEP COMPASS",
+      "valueBrl": "166510,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "SICREDI - POUPANCA TRADICIONAL",
+      "valueBrl": "8258,76"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SICREDI - CONTA CORRENTE",
+      "valueBrl": "213,34"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "BB - OUROCAP MENSAL",
+      "valueBrl": "1449,60"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA TERREA DE ALVENARIA",
+      "valueBrl": "357405,12"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "SICREDI - POUPANCA INTEGRADA",
+      "valueBrl": "11246,14"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "SALDO EM RDB NO NUBANK",
+      "valueBrl": "1397,84"
+    },
+    {
+      "type": "Aplicação de renda fixa (CDB, RDB e outros)",
+      "description": "BB - CDB RENDE FACIL",
+      "valueBrl": "14160,46"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 747008.77,
+  "photoPath": "photos/6fb6bc5b-d392-4f24-aebf-1b9599d83432.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 15000.0,
+    "totalExpenseBrl": 280.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO PARTIDARIO",
+        "totalBrl": 15000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Publicidade por materiais impressos",
+        "totalBrl": 280.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "640e43167f1cbe7173962e4317bc3313cb61900829a3a7112e8ff04f355b6729",
+        "type": "PJ",
+        "name": "PARTIDO SOCIAL DEMOCRATICO - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 15000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "ef85970fa507f738b96c07d6cfb01bc085cf1e5780912e9bc9ea7b46873cac37",
+        "type": "PJ",
+        "name": "GRAFICA E CARIMBOS GARUVA LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 280.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 2
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

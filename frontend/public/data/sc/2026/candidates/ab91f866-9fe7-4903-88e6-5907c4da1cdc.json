@@ -1,0 +1,135 @@
+{
+  "id": "ab91f866-9fe7-4903-88e6-5907c4da1cdc",
+  "fullName": "PATRICIA DA SILVA SOBREDA",
+  "ballotName": "PATRICIA SOBREDA",
+  "ballotNumber": "45000",
+  "office": {
+    "name": "DEPUTADO ESTADUAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PSDB",
+    "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
+    "number": "45"
+  },
+  "federation": {
+    "acronym": "PSDB/CIDADANIA",
+    "name": "FEDERAÇÃO PSDB CIDADANIA"
+  },
+  "coalition": {
+    "name": "FEDERAÇÃO"
+  },
+  "uf": "SC",
+  "birthDate": "02/03/1966",
+  "bornInMunicipality": {
+    "uf": "SC",
+    "municipality_name": "FLORIANÓPOLIS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "ADVOGADO",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Caderneta de poupança",
+      "description": "SANTANDER",
+      "valueBrl": "19443,01"
+    },
+    {
+      "type": "Apartamento",
+      "description": "PEDRA BRANCA",
+      "valueBrl": "350000,00"
+    },
+    {
+      "type": "Depósito bancário em conta corrente no País",
+      "description": "SANTANDER",
+      "valueBrl": "1414,72"
+    },
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "HYUNDAI",
+      "valueBrl": "50000,00"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 420857.73,
+  "photoPath": "photos/ab91f866-9fe7-4903-88e6-5907c4da1cdc.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 10000.0,
+    "totalExpenseBrl": 0.0,
+    "revenueByFonte": [
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 10000.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "#NULO",
+        "totalBrl": 0.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "d5165b47e91be379b6a8914d15c945f3e1c538f353ed9f1e8bc2b699ac3257c6",
+        "type": "PJ",
+        "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA - SANTA CATARINA - SC - ESTADUAL",
+        "isCandidateOrParty": true,
+        "totalBrl": 10000.0,
+        "transactionCount": 1
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": null,
+        "type": null,
+        "name": "#NULO",
+        "isCandidateOrParty": true,
+        "totalBrl": 0.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [
+      {
+        "donorId": "3933e75cd33f6a9f0d58822d1e3ad94fe9f3b079a634f5ad78710dd4baa5bda3",
+        "type": "PF",
+        "name": "ANDRESSA TRIBECK FERREIRA TOMAZ",
+        "amountBrl": 5000.0,
+        "date": "21/08/2026"
+      },
+      {
+        "donorId": "a4b9fbaf2a2edbf35cd790b8e11536c65032e40f51bb920af7078dda52b050bc",
+        "type": "PF",
+        "name": "JEAN CARLO ROVARIS",
+        "amountBrl": 5000.0,
+        "date": "21/08/2026"
+      }
+    ],
+    "recordCount": 4
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

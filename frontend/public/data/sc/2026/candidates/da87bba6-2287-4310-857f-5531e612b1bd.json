@@ -1,0 +1,159 @@
+{
+  "id": "da87bba6-2287-4310-857f-5531e612b1bd",
+  "fullName": "RUBENS ANGIOLETTI",
+  "ballotName": "ANGIOLETTI RUBENS",
+  "ballotNumber": "2299",
+  "office": {
+    "name": "DEPUTADO FEDERAL",
+    "level": "state"
+  },
+  "party": {
+    "acronym": "PL",
+    "name": "PARTIDO LIBERAL",
+    "number": "22"
+  },
+  "federation": null,
+  "coalition": {
+    "name": "PARTIDO ISOLADO"
+  },
+  "uf": "SC",
+  "birthDate": "30/05/1971",
+  "bornInMunicipality": {
+    "uf": "SP",
+    "municipality_name": "GUARULHOS"
+  },
+  "educationLevel": "SUPERIOR COMPLETO",
+  "occupation": "JORNALISTA E REDATOR",
+  "candidacyStatus": {
+    "tse_code": "-3",
+    "description": "#NE",
+    "pending_determination": true
+  },
+  "declaredAssets": [
+    {
+      "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+      "description": "CARRO DA MARCA VW NIVUS",
+      "valueBrl": "142000,00"
+    },
+    {
+      "type": "Dinheiro em espécie - moeda nacional",
+      "description": "SALDO GUARDADO EM CASA 2025",
+      "valueBrl": "23000,00"
+    },
+    {
+      "type": "Casa",
+      "description": "CASA DE ALVENARIA COM MELHORIAS EM 2025",
+      "valueBrl": "195000,00"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "SALDO NA CONTA POUPANÇA NO BANCO BRADESCO",
+      "valueBrl": "7203,16"
+    },
+    {
+      "type": "Caderneta de poupança",
+      "description": "SALDO NA CONTA POUPANÇA NO BANCO BRADESCO",
+      "valueBrl": "12084,45"
+    },
+    {
+      "type": "OUTROS BENS E DIREITOS",
+      "description": "INFORMADO POR CNPJ [CNPJ removido]",
+      "valueBrl": "843,60"
+    }
+  ],
+  "totalDeclaredAssetsBrl": 380131.21,
+  "photoPath": "photos/da87bba6-2287-4310-857f-5531e612b1bd.jpg",
+  "campaignFinance": {
+    "status": "available",
+    "totalRevenueBrl": 287001.0,
+    "totalExpenseBrl": 30000.0,
+    "revenueByFonte": [
+      {
+        "fonte": "FUNDO ESPECIAL",
+        "totalBrl": 250000.0
+      },
+      {
+        "fonte": "OUTROS RECURSOS",
+        "totalBrl": 37001.0
+      }
+    ],
+    "expenseByCategory": [
+      {
+        "origem": "Serviços advocatícios",
+        "totalBrl": 22000.0
+      },
+      {
+        "origem": "Serviços prestados por terceiros",
+        "totalBrl": 8000.0
+      }
+    ],
+    "topDonors": [
+      {
+        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "type": "PJ",
+        "name": "PARTIDO LIBERAL (PL)",
+        "isCandidateOrParty": true,
+        "totalBrl": 250000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "e3674f21a810d09181d3c992295ab571f540a2689e4350fa4e8b6252a591e262",
+        "type": "PF",
+        "name": "PEDRO PAULO MOLLERI",
+        "isCandidateOrParty": true,
+        "totalBrl": 30000.0,
+        "transactionCount": 1
+      },
+      {
+        "donorId": "35b84e64da4700d7eda5966288660483a54445428445cf85fa2fbed3945d02eb",
+        "type": "PF",
+        "name": "RAFAEL RAMOS ALBANEZ",
+        "isCandidateOrParty": true,
+        "totalBrl": 7001.0,
+        "transactionCount": 2
+      }
+    ],
+    "topSuppliers": [
+      {
+        "supplierId": "517523a47b71e6bed4e8ccefb3b8c6b394d0bf63628b68a528ace9b5aada66f9",
+        "type": "PJ",
+        "name": "BERNARDI   WANDERLINDE ADVOGADOS ASSOCIADOS",
+        "isCandidateOrParty": true,
+        "totalBrl": 22000.0,
+        "transactionCount": 1
+      },
+      {
+        "supplierId": "3d9a91914b7d045955670b225ca90cd6c44fd3c59fce9e3e390de8ba9f4d0194",
+        "type": "PJ",
+        "name": "TARGET GESTAO ESTRATEGICA E EVENTOS LTDA",
+        "isCandidateOrParty": true,
+        "totalBrl": 8000.0,
+        "transactionCount": 1
+      }
+    ],
+    "originalDonors": [],
+    "recordCount": 6
+  },
+  "electoralHistory": {
+    "status": "not_found",
+    "candidacies": []
+  },
+  "propositions": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "rollCallVotes": {
+    "status": "not_applicable",
+    "items": []
+  },
+  "meta": {
+    "source": "Tribunal Superior Eleitoral",
+    "sourceGeneratedAt": "27/08/2026",
+    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "datasetHash": {
+      "consultaCand": "h"
+    },
+    "uf": "SC",
+    "year": 2026
+  }
+}

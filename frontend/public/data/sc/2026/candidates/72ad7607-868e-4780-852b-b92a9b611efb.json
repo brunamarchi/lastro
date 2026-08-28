@@ -106,7 +106,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "687525ba61f86e4d0dcd782393e0c3e20d26f98644ec74252b92e9e16b670fbb",
+        "donorId": "19bb66f113260146ad9708447033e410f09655bff8cb659b4ea264882b942bbe",
         "type": "PJ",
         "name": "ELEICAO 2026 ANDRE DE OLIVEIRA DEPUTADO FEDERAL",
         "isCandidateOrParty": true,
@@ -142,7 +142,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

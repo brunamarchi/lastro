@@ -89,7 +89,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "48b4a5eaf8ad42ce99ee2ef18b788ef037c8f56c384ca53bab6cfb200be7234f",
+        "donorId": "475201a957352578a786b6a0674de59b85b518da34056467d53cc2aa28a57f43",
         "type": "PF",
         "name": "ANDERSON LUZ DOS SANTOS",
         "isCandidateOrParty": true,
@@ -140,7 +140,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

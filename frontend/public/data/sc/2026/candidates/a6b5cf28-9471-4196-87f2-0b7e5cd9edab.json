@@ -32,7 +32,7 @@
   "declaredAssets": [
     {
       "type": "Quotas ou quinhões de capital",
-      "description": "PARTICIPACAO DE 500 COTAS NO CAPITAL SOCIAL DA EMPRESA DMA ADMINISTRADORA DE BENS LTDA, CNPJ N  [CNPJ removido], CFE. REG. NA JUCESC SOB O NIRE 42204367713 EM 02/09/2009.",
+      "description": "PARTICIPACAO DE 500 COTAS NO CAPITAL SOCIAL DA EMPRESA DMA ADMINISTRADORA DE BENS LTDA, CNPJ N  [CNPJ removido], CFE. REG. NA JUCESC SOB O NIRE [documento removido] EM 02/09/2009.",
       "valueBrl": "500,00"
     }
   ],
@@ -92,7 +92,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

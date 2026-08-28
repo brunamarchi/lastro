@@ -79,7 +79,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "c765b8e72bb52a160b69645164ce8e61eadd95294b8f82778bd056eaa9c956b9",
+        "donorId": "2147ed98b33b0e1f1acd2094a1f210045cfa480c96da017bd80db0f4eb67dcaf",
         "type": "PF",
         "name": "ALCIR MANOEL MARCOS",
         "isCandidateOrParty": true,
@@ -115,7 +115,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

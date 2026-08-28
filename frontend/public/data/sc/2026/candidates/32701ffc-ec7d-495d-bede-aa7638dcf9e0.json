@@ -70,7 +70,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "c8214f89fbd710c54e6ff7a007be1b769fd571e3ddd1550bb272b9a4dc461573",
+        "donorId": "e74e2bbe28b95a9984487c837fd99b883cf9a45d14c3b18acddeff64e73ab49d",
         "type": "PF",
         "name": "JONI GILMAR CONSOLI",
         "isCandidateOrParty": true,
@@ -78,7 +78,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "b3ad353bd501493fae3604c31cf5a957bc7406a660bbecd0ea777ad195fc6457",
+        "donorId": "32d132f1e3b167f248f469f66afed71c8c649e036de9d28eb6f6e0d1c2ba13fe",
         "type": "PF",
         "name": "MAX CONSOLI",
         "isCandidateOrParty": true,
@@ -88,7 +88,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "ca62f09aafc2c41c50d0ba307c8ca6ddd7202f12ecf55c4ea2739b4926dd71c5",
+        "supplierId": "ff1721e0300f76f49840e6c2bd196ca14b0cc126b82f8ebfc27272a0992d0f7f",
         "type": "PJ",
         "name": "JAWI INDUSTRIA GRAFICA LTDA",
         "isCandidateOrParty": true,
@@ -96,7 +96,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "f7fe19b6ecb533ed4ac9fabfc048815943e0614c9fca3584496f91066adc9860",
+        "supplierId": "0a20e80aa26ef88c0fc0eb98ed3fab9c5c80741b66ea754f808e77f560ed323e",
         "type": "PF",
         "name": "JOSIANI DA ROCHA",
         "isCandidateOrParty": true,
@@ -137,7 +137,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

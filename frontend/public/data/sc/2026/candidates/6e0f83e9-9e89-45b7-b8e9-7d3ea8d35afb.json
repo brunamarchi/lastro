@@ -53,7 +53,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "00c7d0b1e912b294d99f44bfa2f776eb3dd3baa39d472e5fe41af14a6ebb564e",
+        "donorId": "e258dc27723503a0985dfa03664dd8a7f7d9dedf1da45f1951038977bc297042",
         "type": "PF",
         "name": "JULIA VIEIRA",
         "isCandidateOrParty": true,
@@ -89,7 +89,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

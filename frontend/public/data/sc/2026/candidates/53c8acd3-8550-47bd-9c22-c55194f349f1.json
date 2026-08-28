@@ -170,7 +170,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "68cd1a536890dbda4d08d4ab73b35792118bf54ac67e750be1e588c17dedb4c8",
+        "donorId": "69aea60fe404072cd503653bd84eca7116b3a649d15b2c2444f903e745e30bde",
         "type": "PJ",
         "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
         "isCandidateOrParty": true,
@@ -178,7 +178,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "ffb2e6a7ea3fb3fd086c322e1c7fbcd4e2a5ba72dd472c59db7bb4d7c34db2ae",
+        "donorId": "004b5156664033f2eb2794547bbe81db5e716809bad1ca17d8ab543c765a0f9a",
         "type": "PF",
         "name": "PEDRO BALDISSERA",
         "isCandidateOrParty": true,
@@ -186,7 +186,7 @@
         "transactionCount": 3
       },
       {
-        "donorId": "5c4c8fc0fafe62f47c2fda683cd25794ed1dd213f8befd873e0143f2a05d551e",
+        "donorId": "48cfc2c16b8249c41ef1850fde3c651b98a13ebb753cd8498e02066b6f1a2595",
         "type": "PF",
         "name": "ANSELMO CAMILO SPIES",
         "isCandidateOrParty": true,
@@ -194,7 +194,7 @@
         "transactionCount": 3
       },
       {
-        "donorId": "a7502aa27a346e892abef70d0f869c3f539c76d3fb4330af5d6d5dfbe1812d17",
+        "donorId": "9b917775b1b269da1771a1b9ac4a4156eec05612e3b097d9963d946da618ef53",
         "type": "PF",
         "name": "JUAREZ DA SILVA",
         "isCandidateOrParty": true,
@@ -202,7 +202,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "0ce10d4b9bedfb3f760a19704dbd8ca5fb110167ded8400937e32acf4a7ee5a2",
+        "donorId": "a36c96f39a1e45884ee19852a8413990de6960371fc664ec51cc265e374fd991",
         "type": "PF",
         "name": "ANECI ALFREDO FINGER",
         "isCandidateOrParty": true,
@@ -210,7 +210,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "45bc812855ed23b583d903caddc89263d80ed0bda77cd2eeaac9864cd55750eb",
+        "donorId": "ba686c4d074c7b9470ecfffb46a1f975d09ccc4f51fb3e7ab5933430d7e76483",
         "type": "PF",
         "name": "NEIVA MARIA FINATO FINGER",
         "isCandidateOrParty": true,
@@ -220,7 +220,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "78aca85feb879d9f41c419939509c23b47c26b5e43324363474caa3d94519d21",
+        "supplierId": "6b447ca77c097400aff62a340708c5648c0da82f9bafc4871fe3fb60d590ece3",
         "type": "PJ",
         "name": "GL EDITORA GRAFICA LTDA",
         "isCandidateOrParty": true,
@@ -228,7 +228,7 @@
         "transactionCount": 12
       },
       {
-        "supplierId": "bd68eb3739fdb15a3dc9632323b256c0ce09e0abe31d373694660095ffcc6938",
+        "supplierId": "a5df7af461ccf79f2033633be13af540835e0779553686fee84ebf59aba53fba",
         "type": "PJ",
         "name": "LETSROCKET COMUNICACAO DIGITAL LTDA",
         "isCandidateOrParty": true,
@@ -236,7 +236,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "b1fbcbe32b402f06106b8d2973c0eddc610e6da4de4e30daefaf4c56b2eb0be6",
+        "supplierId": "fad78d934b1bb2668e46ae419c50739bf596016b072070009f72e1d9acab4169",
         "type": "PJ",
         "name": "MEGAM NEGOCIOS EMPRESARIAIS E IMOBILIARIOS LTDA",
         "isCandidateOrParty": true,
@@ -244,7 +244,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -252,7 +252,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "supplierId": "dafb585c4da4dd46a428a93876d4a8e7b05b7bbd828d7bc09294ed307704abc9",
         "type": "PJ",
         "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
         "isCandidateOrParty": true,
@@ -260,7 +260,7 @@
         "transactionCount": 2
       },
       {
-        "supplierId": "e0f0ca5be4d9eb911bdf9f55ed4f71fa30251943a535fe11d024aa5210190bd4",
+        "supplierId": "c45dfbf0a1441ddca45286111f9b24ab67a62a9de3ab66e380a15b8576e7bf34",
         "type": "PJ",
         "name": "AR UNIFORMES LTDA",
         "isCandidateOrParty": true,
@@ -268,7 +268,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "f076497bdc389aa1198655db418359f8c55dd0606c6084916cbbd9938e8cc3ac",
+        "supplierId": "82aefbb832f709c22ff5a3ad4f4e136b0c9e8c87e8029d9ea5580a695b907620",
         "type": "PJ",
         "name": "LOQ LOCADORA DE VEICULOS LTDA",
         "isCandidateOrParty": true,
@@ -276,15 +276,15 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "a7ecd53f32c1396efd5a1176c1eca920949a305f58f2bf08efc7a0f723099a73",
+        "supplierId": "3609354b903e3f4fb8302adc07811dcf8221c1fef5636beafcc3baf5f0036b9c",
         "type": "PJ",
-        "name": "CHRISTIANO MARQUES 00367421984",
+        "name": "CHRISTIANO MARQUES [documento removido]",
         "isCandidateOrParty": true,
         "totalBrl": 2000.0,
         "transactionCount": 1
       },
       {
-        "supplierId": "e5521ed2722a6c36481864b33d886ba5cd9fbfbc6781c7641eb62da0ca05298a",
+        "supplierId": "988e425efc2494ad157493ebe3d7623d5455ea18ee2c97f56c9779b1e1bc5d5d",
         "type": "PJ",
         "name": "POSTMIX SERVICOS E SOLUCOES GRAFICAS LTDA",
         "isCandidateOrParty": true,
@@ -292,7 +292,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "310b2372b978b0f9a20997b23b3cb414df8dc9df897a431f929e1c5466a6e969",
+        "supplierId": "dc8843c5169b79b5f1dea476c42da92f6e3f78d6cbdff056c3b283c9c3e5eac5",
         "type": "PJ",
         "name": "ID PRODUCAO MUSICAL LTDA",
         "isCandidateOrParty": true,
@@ -333,7 +333,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

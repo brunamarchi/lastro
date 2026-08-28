@@ -66,7 +66,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "1505a4a1b429883b04692f4aefad16ea3effb9cc8d8fdaf790756aabb4e2dcba",
+        "donorId": "5b6f6f54a1331d1b9f18a000dfdbc6f397c4ec05c5ddf91d097010228d5e50c7",
         "type": "PF",
         "name": "ADRIANO SILVA",
         "isCandidateOrParty": true,
@@ -74,7 +74,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "659efa2d78ef6b5a19efa403d1c3da0dd2733e31652dc5ed098d5841c302a3fd",
+        "donorId": "3f53eebb3c0d6ff85a18cbc56565da4d04cb68404da75ada89a26945b4583d49",
         "type": "PF",
         "name": "MARCOS VINICIUS RUMPF",
         "isCandidateOrParty": true,
@@ -84,7 +84,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -110,7 +110,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

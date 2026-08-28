@@ -86,7 +86,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "1ca1e581dfa157033e74aa4ca0bbcb728a311040f623170cbb1b3f525d85527a",
+        "donorId": "e197907904f8f77078e07f5e6926ca5b41477abff8f5aefdd124e9943e4ac6a5",
         "type": "PF",
         "name": "SABRINA HOSTERT",
         "isCandidateOrParty": true,
@@ -94,7 +94,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "29c3e7e07d5570f7528ef3c20f4bad573ba2c59ff27f04c324f64a8f77d38cc3",
+        "donorId": "f39cf6581097f8dbc4a2c047ab288d7f287b0b02cdb8612c48070b0fb2f4ec20",
         "type": "PF",
         "name": "CAROLINE LUIZA PIAZ",
         "isCandidateOrParty": true,
@@ -130,7 +130,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

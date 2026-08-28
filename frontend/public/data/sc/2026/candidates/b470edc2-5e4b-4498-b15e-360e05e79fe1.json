@@ -131,7 +131,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "67481b3c8502fcac7ef3eaec7bd8e7fcd235cdee64f0d4b5638604a38af1b187",
+        "donorId": "0b2b193ec3a4311306f4b8e4be04df5e8b74e1ddbbc75f68c4cdfc7cc9d6ede8",
         "type": "PF",
         "name": "MAGDA GROSS PICCOLI",
         "isCandidateOrParty": true,
@@ -139,7 +139,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "afdadde9a10b8ff6c1ac80377fee5a29539eea40b04a6ec87278fa1aaefca8ad",
+        "donorId": "670b9f0f9e6bc5bd1c9a2f95b3e6433dcd403baf9a0ecf77e60bb1085db8409e",
         "type": "PF",
         "name": "BERENICE DE OLIVEIRA PICCOLI",
         "isCandidateOrParty": true,
@@ -147,7 +147,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "4fce0dcff5ce943570a10756858e372feb089e1b5f7c5f309396a2db097a63a9",
+        "donorId": "b5938abfa1e3200bf1e6e02bd3c441c1b0e1629b3d74f2824524e912d9080631",
         "type": "PF",
         "name": "MARWAN SAMAK EL AWAR",
         "isCandidateOrParty": true,
@@ -155,7 +155,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "1cf87dd50e3ad9c5429a631a6f03be4c413bdd5c0e52afdb28cef11752db0ec2",
+        "donorId": "73b8606d663624932afc9257f31398fe7cdd055d13a9cc0b2c94b8fb36680c46",
         "type": "PF",
         "name": "VALMIR DO AMARAL",
         "isCandidateOrParty": true,
@@ -163,7 +163,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "796fb66c34da8dda40ccfe9335c877d9a396957cd078046c77f3effebe7502dc",
+        "donorId": "e836bdebc1d44ebb7ad0c286d8dd12b36fc0c0e8eb0f68121516896faf1ee824",
         "type": "PF",
         "name": "FABIO BATISTA DE ALMEIDA",
         "isCandidateOrParty": true,
@@ -171,7 +171,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "cb6c477c869e3af594e4e6784eb72cf8d9c38afc85322ed146a790ce55145e56",
+        "donorId": "e915f4207592fe99a0895b10c443710868c4e1c9342eb94c0e7c6b3fa1e8d921",
         "type": "PF",
         "name": "CLAUDIO PICCOLI",
         "isCandidateOrParty": true,
@@ -179,7 +179,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "3f7aadb32e6613bd68783157e0096a94b498c476003b039813fe429faf5d6adf",
+        "donorId": "110fa8a8f4d2d4a15a27b1cd171613b269897392886c1891b9f45261d78956b7",
         "type": "PF",
         "name": "ALEXANDRE DA SILVA NASCIMENTO",
         "isCandidateOrParty": true,
@@ -215,7 +215,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

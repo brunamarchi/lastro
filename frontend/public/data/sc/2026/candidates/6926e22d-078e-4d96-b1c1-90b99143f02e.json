@@ -60,7 +60,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "640e43167f1cbe7173962e4317bc3313cb61900829a3a7112e8ff04f355b6729",
+        "donorId": "3493618655d0b2c7d956a453bd315f8e2d2171b63d71806f674e77df3b36a100",
         "type": "PJ",
         "name": "PARTIDO SOCIAL DEMOCRATICO - SANTA CATARINA - SC - ESTADUAL",
         "isCandidateOrParty": true,
@@ -68,7 +68,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "bb844ca61a246ffdc543de528ec89e0fe25d84089550ae5321531035f5809832",
+        "donorId": "1d0f817801b494493dfbaa41372c423255db9e45c6f445dfc65c8ed969b3f87f",
         "type": "PF",
         "name": "EDISON LINHARES",
         "isCandidateOrParty": true,
@@ -76,7 +76,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "440da75d028a966c43ba53497ef090cb1e3b4c718467acd0beaa78648b9de93d",
+        "donorId": "44083b2542a3d162cd3a77ab0cfc8fe6395ba3d533d7058cc59c3a3092bb71f6",
         "type": "PF",
         "name": "PATRICIA LISBOA SANTOS BISSONI",
         "isCandidateOrParty": true,
@@ -84,7 +84,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "5d49441da67a302c37768f145f8bd444f462094dce0120a2ed12289ac16bc57e",
+        "donorId": "75c9dc6e223534df04da7c294c75932338c1b0e46876d710563f92fb2954f940",
         "type": "PF",
         "name": "EVANDRO CERQUEIRA ARAUJO",
         "isCandidateOrParty": true,
@@ -92,7 +92,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "a268bf8e31f16b0c8316991981413a868896fb742a6ee3dc82c5d061954aff0a",
+        "donorId": "4aaeab8d082c5fa2d855a7e1f195eae59efd6f106e888a74624a6a424869fe11",
         "type": "PF",
         "name": "JONAS KAMCHEN",
         "isCandidateOrParty": true,
@@ -100,7 +100,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "7d0a522b3e095db4f60ae9d0e657f34a3e75a49cf914e68cfc8a2715f74e7095",
+        "donorId": "5dfa5e4236a57ba7338caa059e2bb1c67a21bf08efbec3612727793c8a8d62ed",
         "type": "PF",
         "name": "LUZENIR NASCIMENTO DOS SANTOS",
         "isCandidateOrParty": true,
@@ -108,7 +108,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "24aebf8606a5a3651dcaf05bbbf0ba89efc48572beadc38eba974980292440e7",
+        "donorId": "454b99d4ef1bbb733326eb0c63ca998dbc8cd0769cc6552e0aa52838ea378e34",
         "type": "PF",
         "name": "JOSE AVELINO DE SANTANA NETO",
         "isCandidateOrParty": true,
@@ -116,7 +116,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "b719a3082d62f36aa1ca75de9db10bfb2598c3f3eb40ddfdfb6c580b75ddb053",
+        "donorId": "7d24455e0812e0954906f9fe9d8fc38697f8bc4b16fa2f52410f70cce9d3f556",
         "type": "PF",
         "name": "PATRICK WANDRE LISBOA SANTOS ARAUJO",
         "isCandidateOrParty": true,
@@ -124,7 +124,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "2f211fde214a838061bb7948d86531a546c9455630a01b2073930fa121b6025f",
+        "donorId": "8bdf2575db1d0d45d3d79f37ccf54eb06396788a6b45a191943a220ee38b7d17",
         "type": "PF",
         "name": "VINICIUS LISBOA SANTOS MOURA",
         "isCandidateOrParty": true,
@@ -132,7 +132,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "f6d97d375497b3ce7d1545c094ffddef36c24eb71f050fe8ab4b08f54a70b696",
+        "donorId": "3bd9f9cf31a3735a26a4a39eef1731c567aacc1b960ebc366dfea2094ae2b377",
         "type": "PF",
         "name": "HILARIO PEREIRA",
         "isCandidateOrParty": true,
@@ -183,7 +183,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

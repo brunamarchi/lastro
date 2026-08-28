@@ -76,7 +76,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "c0b59c00bca4a80caa3371fdaa706f2a5beb632b52109b9b990ddb11161b1559",
+        "donorId": "351043afa96091539ad759973ca167114286942888518d09e72bfdf961c35bba",
         "type": "PF",
         "name": "TIAGO BOLAN FRIGO",
         "isCandidateOrParty": true,
@@ -84,7 +84,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "aac975dfa8b108dd4017fe631ea90ed83783641ce0a696c9d60d6464212fe882",
+        "donorId": "c13fed588397c63cd9587c1d02f5bb7ca9e93ed5450a13f96afa093ad8f7713c",
         "type": "PF",
         "name": "JOSE CARLOS DE ALMEIDA CAMARGO FILHO",
         "isCandidateOrParty": true,
@@ -92,7 +92,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "3a3c16616adcb71756a9d3d7978711065137552977c08330d9020f81611dc075",
+        "donorId": "ae4dcb93ddaeea47a5ccc6c5e437f75182e24ecb45370c66ef356d393141e2ea",
         "type": "PF",
         "name": "ALECINDRO STEINKE CASTILHO",
         "isCandidateOrParty": true,
@@ -143,7 +143,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

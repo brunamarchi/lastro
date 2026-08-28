@@ -93,7 +93,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "c358abce50f3b25b07659bf1c229b55f1a1e970d55ec466b0c102fadefd013f2",
+        "donorId": "51eda9c0b11a0470167bc89f5aacc7295afe6a8ce344fe58aca71ccf35337ee2",
         "type": "PJ",
         "name": "PARTIDO SOCIALISMO E LIBERDADE (P-SOL)",
         "isCandidateOrParty": true,
@@ -101,7 +101,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "9d13650847f61dc2cf21938a0bbc403e5bf2b1676eddaff73ecf312d762822fa",
+        "donorId": "1f0d06f3d44039c222db1f03e905c7139dd3c07f698e0278f1fce891da5be3ee",
         "type": "PF",
         "name": "CORALIA TERESINHA PIACENTINI",
         "isCandidateOrParty": true,
@@ -109,7 +109,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "382e2fcd60b6a754ae3222ad607ab39c4d519c2ec2f6c71f856259ae19b873e9",
+        "donorId": "84b7d139e2236663218a38e762d5ff044da7fe752583549b57dbd8f17cac4934",
         "type": "PF",
         "name": "AFRANIO TADEU BOPPRE",
         "isCandidateOrParty": true,
@@ -117,7 +117,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "f237104d3624e20709288c08e7b91ae70ed93eff4bf2ed1120315913dd9fee7c",
+        "donorId": "ca788c70036c6d16130741994b283b92af709c1c1964f5f3156a2919bcdea008",
         "type": "PF",
         "name": "ENIO SILVA DA COSTA FILHO",
         "isCandidateOrParty": true,
@@ -125,7 +125,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "f4d32415e0af8e57de2625850dd206981bac7ae62946607fb5d67b02083ecede",
+        "donorId": "d493eed24444a7b34c72c541dc094ff890d198bf13de3fa17205c54b3d070c6a",
         "type": "PF",
         "name": "LEANDRO PEREIRA",
         "isCandidateOrParty": true,
@@ -133,7 +133,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "0eeb0e0d3ad73dc8d62a0263b74cea55face32ed05e5496af9e38445d40cf68c",
+        "donorId": "3cd0777ecc79175fcf7b62299153683f252883131f1df7f1741e27c705e732a7",
         "type": "PF",
         "name": "EDUARDO BREVIGLIERI",
         "isCandidateOrParty": true,
@@ -141,7 +141,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "a9795258c4806115bde67e3ec3372a867b26f2228864ea2ed245339bdad58607",
+        "donorId": "c1431641dd225035a1b30b7350b5ffdf96739e4f150d5f1b5edcbcf7474c1f11",
         "type": "PF",
         "name": "ROBERTO TONERA",
         "isCandidateOrParty": true,
@@ -149,7 +149,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "8ad7d1236369cc31162ca442dc9fedeef7b3c1cc0a58cc19218d72c169d22654",
+        "donorId": "766f1dcac3e9cc60cb0fbb1c1d9db75d05d79890d00918b6daf46bff369ee16f",
         "type": "PF",
         "name": "DINEUSA PATRICIA MACHADO",
         "isCandidateOrParty": true,
@@ -157,7 +157,7 @@
         "transactionCount": 3
       },
       {
-        "donorId": "7949019df0b64513ef7851ccac6febc9ec9d13fb92bfeab664f3cdb2911bcecc",
+        "donorId": "928e4c54092b4fd3bff8d95cc36aebd3f3240c79323a1921f47ac83e3e2ceef5",
         "type": "PF",
         "name": "CLAUDIA CRISTINA FRANCISCO",
         "isCandidateOrParty": true,
@@ -165,7 +165,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "21d953c06f455c66e19d4a56be31b51a1009f66f04bf1c09e2d365d704c44b5e",
+        "donorId": "eb9abaf2badf6b1b0772d0979e75c3c23c06985f67f0f5283e958faff2212810",
         "type": "PF",
         "name": "EDINA DA ROSA ANTUNES",
         "isCandidateOrParty": true,
@@ -216,7 +216,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

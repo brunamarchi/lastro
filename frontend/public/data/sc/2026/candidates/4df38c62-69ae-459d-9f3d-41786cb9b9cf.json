@@ -86,7 +86,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "5981a27a8aa930fbc2d7ef14a49298af7218928705d1ff706cb487f532aae302",
+        "donorId": "34fe5b8fa4e652efa1c5e5b1f037badcd4b099a8956ca976d310e680b01798a6",
         "type": "PF",
         "name": "JORGE GOETTEN DE LIMA",
         "isCandidateOrParty": true,
@@ -228,7 +228,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

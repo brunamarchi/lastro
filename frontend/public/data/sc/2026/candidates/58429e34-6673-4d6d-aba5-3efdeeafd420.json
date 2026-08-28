@@ -89,7 +89,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d5165b47e91be379b6a8914d15c945f3e1c538f353ed9f1e8bc2b699ac3257c6",
+        "donorId": "a8ec0596f5011a09364420366bbae4e2bbc980ba65033555184280d1b585fbdf",
         "type": "PJ",
         "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA - SANTA CATARINA - SC - ESTADUAL",
         "isCandidateOrParty": true,
@@ -109,21 +109,21 @@
     ],
     "originalDonors": [
       {
-        "donorId": "ff08cea9816351f8c7864116966d0d3ccb7c10a5f173f3a9bfd9daec2997eada",
+        "donorId": "56b82d03afd3a788930df8e41fe96c83bb4ca856abdfdfa547408c6b6588b9f6",
         "type": "PF",
         "name": "TIAGO QUEIROZ DA COSTA",
         "amountBrl": 4000.0,
         "date": "24/08/2026"
       },
       {
-        "donorId": "537feacc87b74de6bfdeb5a7253b1548602738dae6cba5fd2995cc45662215bf",
+        "donorId": "82933fcfe7f4941bad30165d4b2ce02d3ca15f379fb0aebecb13959c4c47f8c6",
         "type": "PF",
         "name": "RENATA VON HOONHOLTZ TRINDADE",
         "amountBrl": 3000.0,
         "date": "24/08/2026"
       },
       {
-        "donorId": "a264b45f372521b527af8f77b78f5b59e38caf6f7cdcc6075e2a26411d59eb6b",
+        "donorId": "9bef0d776fe72ae8e0588a5abb5bf47b71e5365f1e2b8bb2dca66dba0447d7d8",
         "type": "PF",
         "name": "RONALDO FRANCISCO",
         "amountBrl": 3000.0,
@@ -147,7 +147,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

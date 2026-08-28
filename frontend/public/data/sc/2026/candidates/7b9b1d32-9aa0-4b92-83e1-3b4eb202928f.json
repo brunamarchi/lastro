@@ -76,7 +76,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "35dd69ef0bbc161f90f27bf82c251fc5fed66bd8c9b15c6ec7cc8e2154ed33a2",
+        "donorId": "b9ebe2d690aa09cfc1e87aa3af3d5b6b89f3e1b2ce47423a262755d1c81e37f8",
         "type": "PJ",
         "name": "GMT TECNOLOGIA LTDA",
         "isCandidateOrParty": true,
@@ -86,7 +86,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "35dd69ef0bbc161f90f27bf82c251fc5fed66bd8c9b15c6ec7cc8e2154ed33a2",
+        "supplierId": "b9ebe2d690aa09cfc1e87aa3af3d5b6b89f3e1b2ce47423a262755d1c81e37f8",
         "type": "PJ",
         "name": "GMT TECNOLOGIA LTDA",
         "isCandidateOrParty": true,
@@ -96,7 +96,7 @@
     ],
     "originalDonors": [
       {
-        "donorId": "01d53733b5866d15bc125a73fcf24bea91732104a88ac6f59c1d24c2b7a4c4d3",
+        "donorId": "047418a008668a9aa4c61edb4b03849e223fd20133e57a8b82dcc277e52008fa",
         "type": "PF",
         "name": "MATEUS BAIOCCHI CURADO",
         "amountBrl": 1064.09,
@@ -120,7 +120,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

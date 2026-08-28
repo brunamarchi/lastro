@@ -91,7 +91,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "626f8d6f52d37620621c3f7cae55d5177951fc49f0b4ac79810dee04e27ea747",
+        "donorId": "1884954652027d022c5a32b8e9133f77500b6f062866db6314565448fed3f811",
         "type": "PF",
         "name": "MARIA SESTREN VENERA",
         "isCandidateOrParty": true,
@@ -99,7 +99,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "3b6a1d9b6f5bfb2c3eb5f57b086a768c997f02aa8ff05d3a5d1ebc6a4c0fbce2",
+        "donorId": "ee9e4855e20b523e3df477126719bb2499a4b2cf0e8da136f0314f6e1bf8d113",
         "type": "PF",
         "name": "ERICA DUTRA",
         "isCandidateOrParty": true,
@@ -107,7 +107,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "5f9dfaea5598bc36796abf5dfa61cdbe7e87edfcb518f9bbe1e992331dd6a0a6",
+        "donorId": "09296de6759c2f8a3f41d58ae1a977aaa1ef0a8873a1d39a00ca959612106cf7",
         "type": "PF",
         "name": "MARCELO SESTREN VENERA",
         "isCandidateOrParty": true,
@@ -115,7 +115,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "bb2866e49f167e9f160a075f125402871d9867260c1c7144ff78eeafc3b9315c",
+        "donorId": "016c5acb8239c9134e0c65bab550707ad95c7df77b0a936320c4b1462709bacf",
         "type": "PF",
         "name": "GUSTAVO FONTENELLE MATIAS",
         "isCandidateOrParty": true,
@@ -123,7 +123,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "156a4526b902372652231ab2d803c70f227c1de5bb7871702b25c387790bb9f8",
+        "donorId": "412169d7a85110d5a98c0074cf4397a705bd3842647dba4916662ad739654e8b",
         "type": "PF",
         "name": "LUIZ FELIPE DE OLIVEIRA",
         "isCandidateOrParty": true,
@@ -131,7 +131,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "0bfac8e7c5b004a8962d5bba53a34deda4b26dc33e2f5b445854eebc7bfe133a",
+        "donorId": "e175aad2a77a92137caf9ae368fcbc7a141bc49e44b9057154c8e49a71f12ba9",
         "type": "PF",
         "name": "BRUNO DANTAS DE LIMA",
         "isCandidateOrParty": true,
@@ -167,7 +167,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

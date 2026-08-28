@@ -96,7 +96,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "aecfebb95e06629b0d2d94bef324320ec7bcfa09ecb237ac60dc7ba824904db1",
+        "donorId": "086caa64a5ffc97748877ac8de68f94c9d7e3f01e878bb8391db802c6f4f399e",
         "type": "PF",
         "name": "FERNANDA DE SOUZA CORDOVA",
         "isCandidateOrParty": true,
@@ -106,7 +106,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -132,7 +132,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

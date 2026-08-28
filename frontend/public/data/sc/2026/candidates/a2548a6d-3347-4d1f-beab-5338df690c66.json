@@ -78,7 +78,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "donorId": "795d1be92827fcf4ff7e57602dca33d895d1970fc0943abc87600504a6a745e2",
         "type": "PJ",
         "name": "PARTIDO LIBERAL (PL)",
         "isCandidateOrParty": true,
@@ -88,7 +88,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "11f22ea7c23427ddd44558be825d00dd16f54916d49d82e25d1e29d20e4d2e5f",
+        "supplierId": "b825085698ddfeaa0a81e1438398e3f15c7012ccfd643ab9d85171c7edaf535c",
         "type": "PJ",
         "name": "ASSOCIACAO LITERARIA SAO BOAVENTURA",
         "isCandidateOrParty": true,
@@ -96,7 +96,7 @@
         "transactionCount": 6
       },
       {
-        "supplierId": "6f033d50f0e875e70b0c66a7575bc31b7fd5571f568d30f431d5e0e72a841dbd",
+        "supplierId": "f28c6fea06605f5ec24e4836202eeb655c53dbe81c7c83947cb2cfa88a8fdac2",
         "type": "PJ",
         "name": "REDBLUE ESTAMPARIA E ACABAMENTOS LTDA",
         "isCandidateOrParty": true,
@@ -104,7 +104,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "1d56d1d6b1124f703344cab9d520d33c482971fc0493064cd35ce3ddfef8b413",
+        "supplierId": "6a373c7e48439e3161260bfa2430c714d5299535e2f96ad82ff32a9f94385c9c",
         "type": "PJ",
         "name": "FLEX IMPRESSOES LTDA",
         "isCandidateOrParty": true,
@@ -112,7 +112,7 @@
         "transactionCount": 2
       },
       {
-        "supplierId": "5a5086fd11c09a0370fc392fd7637c073837fcd287868a735bfb8074face9215",
+        "supplierId": "ab11b5adf8333ae5f3abcab6ab81f1979173e13e6eefaccde69bbabd992ddf21",
         "type": "PF",
         "name": "CELITA OURIQUES MEDEIROS",
         "isCandidateOrParty": true,
@@ -120,7 +120,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "0fda5f9bcef9740315ec925503d29e36f76184a70dcfaa3fc18f8691e01d6303",
+        "supplierId": "b210c7b6b8386c166d2ee16449822fa279bc281bd0fed8739b9003c5a4a3afcb",
         "type": "PJ",
         "name": "CENTRAL ADMINISTRADORA DE IMOVEIS PROPRIOS LTDA",
         "isCandidateOrParty": true,
@@ -128,7 +128,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "a0f03fa387fa74ba6a3a62ebd77b38fc69ed6a9d51f1ddcfaa9eff9390e35de9",
+        "supplierId": "08bc7bb396d89bd7c57fd22cd35e14cba52b6507d54d36aec9480bc0751015f2",
         "type": "PJ",
         "name": "CIZESKI LOCADORA LTDA",
         "isCandidateOrParty": true,
@@ -136,7 +136,7 @@
         "transactionCount": 2
       },
       {
-        "supplierId": "73a671ee9582f747c812c7bb3f55e1550bffdef7eb47158d0438cd6f8e495b78",
+        "supplierId": "593670cd77789600be6ea135717b267e00a4303cdef2cff20c21b0c6b5dad1c4",
         "type": "PJ",
         "name": "GRAFICA E EDITORA GUEDIN LTDA",
         "isCandidateOrParty": true,
@@ -144,7 +144,7 @@
         "transactionCount": 2
       },
       {
-        "supplierId": "c7dbf8e0298812f2f74da8de8d867a99e063717a301f86f15ca34c66482f180a",
+        "supplierId": "307bac476cfb8baa66a2817ee73cd4887aba560359c3e1f3a49772aad4d867da",
         "type": "PJ",
         "name": "TIKKI THAIO PARTICIPACOES SOCIETARIAS S/A",
         "isCandidateOrParty": true,
@@ -152,7 +152,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "8760b5e0b5fc12a4a5d70b16716d93b983a41ff33be10fefa94aecce05811873",
+        "supplierId": "9a7ba930d8f992e16e926d3201a5b01fa1dc1b53dddc64ee16c271b6bb6f4512",
         "type": "PF",
         "name": "NAOR BATISTA",
         "isCandidateOrParty": true,
@@ -160,7 +160,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "6d73dc8bcfd2ac86937b4ddb85c6389a8ed2b8afdcbb70c38436f2589c9c1613",
+        "supplierId": "5cb42f3641b5fc9f7c3ef9551a0abf0024b4489e94efd6c9b9406e27659e0a29",
         "type": "PJ",
         "name": "AMAURI COMERCIO DE AUTOMOVEIS LTDA",
         "isCandidateOrParty": true,
@@ -292,7 +292,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

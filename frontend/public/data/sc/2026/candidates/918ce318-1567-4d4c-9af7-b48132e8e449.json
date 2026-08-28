@@ -61,7 +61,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "cf3b3a719e60d160488b82d9a1e92e32118e41d7eee575d75fd72107d5c8467e",
+        "donorId": "73eb93060391f9a2951a50b5754868c66be5a8ad8567fbeffd064e3b4b8f9a38",
         "type": "PJ",
         "name": "ELEICAO 2026 RODRIGO LIVRAMENTO ARAUJO DEPUTADO FEDERAL",
         "isCandidateOrParty": true,
@@ -69,7 +69,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "c5bfbb59adfa49097f380c3940e67bd6ec2c2e00ad4133b3b01ef35107f3106c",
+        "donorId": "ceb18bbe12dc4e942284a203c47f53251294caf7250eda99d0d9a1c1009457e9",
         "type": "PF",
         "name": "WOLFGANG RUDOLPH",
         "isCandidateOrParty": true,
@@ -89,7 +89,7 @@
     ],
     "originalDonors": [
       {
-        "donorId": "5b79dfa0dcb880f7b2973bb5ca37a4e82fe979c3465996ffa5e25a38f939cefd",
+        "donorId": "239bca947beffda7bdefdbb264b05a5609646535ae1d169a48cadafc85115739",
         "type": "PF",
         "name": "RODRIGO LIVRAMENTO ARAUJO",
         "amountBrl": 5000.0,
@@ -113,7 +113,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -106,7 +106,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d1d871af6cfc2fbcf1b1087f0f67c8c2f94d260ca88dfae7eac14cda510a9887",
+        "donorId": "7132dc919e8e93279493e861d40e61864158dc89d7751ebd83bf073e135a94c8",
         "type": "PF",
         "name": "LUCIANO JOSE BULIGON",
         "isCandidateOrParty": true,
@@ -157,7 +157,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

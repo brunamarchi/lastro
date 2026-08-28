@@ -42,7 +42,7 @@
     },
     {
       "type": "OUTROS BENS E DIREITOS",
-      "description": "SALDO EM CONTA CORRENTE NO BANCO SANTANDER (BANCO 033, AG. 3872, CONTA 00001087580-5).",
+      "description": "SALDO EM CONTA CORRENTE NO BANCO SANTANDER (BANCO 033, AG. 3872, CONTA [documento removido]-5).",
       "valueBrl": "0,01"
     },
     {
@@ -97,7 +97,7 @@
     },
     {
       "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
-      "description": "VEÍCULO I/OMODA 5 HEV PRESTIGE, ANO 2025/2026, COR PRATA, PLACA TPS5J20, ADQUIRIDO DE BARIGUI MOVE LTDA (CNPJ [CNPJ removido]) EM 26/12/2025, NF-E 506. RENAVAM 01481872050.",
+      "description": "VEÍCULO I/OMODA 5 HEV PRESTIGE, ANO 2025/2026, COR PRATA, PLACA TPS5J20, ADQUIRIDO DE BARIGUI MOVE LTDA (CNPJ [CNPJ removido]) EM 26/12/2025, NF-E 506. RENAVAM [documento removido].",
       "valueBrl": "179700,00"
     },
     {
@@ -141,7 +141,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "donorId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -151,7 +151,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "supplierId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -161,105 +161,105 @@
     ],
     "originalDonors": [
       {
-        "donorId": "88f3eff6e45f436300b02c8b49fe0141bd676326c3a41dc163ae0d74205d892e",
+        "donorId": "a75caf10495f39b898ed7fd831f1d0c91bbf541ba1036c0a925d7c37584453ad",
         "type": "PF",
         "name": "BRUNO BORBA DE CASTRO",
         "amountBrl": 1000.0,
         "date": "26/05/2026"
       },
       {
-        "donorId": "6b74520d08a50489d949084205566058026516e00ebe28a1518358989d62df87",
+        "donorId": "581f44c6d6038408bb263bfcd98f09dcaaac8fca4d51fec89d9923dfb76d3209",
         "type": "PF",
         "name": "PAULO HENRIQUE ALVES KAMMRADT",
         "amountBrl": 50.0,
         "date": "27/05/2026"
       },
       {
-        "donorId": "e2e4de42c2d5817eca13ef473af442dd506aa81b17fec2b426182397c18a76b0",
+        "donorId": "46988171fba53a0efb7e5bf73ffdd4636bec1356bd391b5dadf259c50f0106e2",
         "type": "PF",
         "name": "CLEDSON TESTONI",
         "amountBrl": 100.0,
         "date": "27/05/2026"
       },
       {
-        "donorId": "dbb091d4507d89d47595a4da151308507a09cb01db588910dcc1b39878bbedd9",
+        "donorId": "0e993016600130c9871ce359e8121c1f3268858e9fce3e1039abefad543599ff",
         "type": "PF",
         "name": "ENDREW GATTIS",
         "amountBrl": 20.0,
         "date": "26/05/2026"
       },
       {
-        "donorId": "930212a183c21b15ff0c67979b2275d728516b2095ee73909b432e1293094467",
+        "donorId": "0f70303db0cff7a042fce722ce507b9e7c49d09c0bdd0d9ee3c8cd90eb19466b",
         "type": "PF",
         "name": "FELIPE DE NEGREDO",
         "amountBrl": 100.0,
         "date": "27/05/2026"
       },
       {
-        "donorId": "137210e2497e66c318d77b3b57cb9368d7892e3bf8dec549f4da3e78e0443988",
+        "donorId": "62e95da4a5438c1ee5418ead4d54932d287b2e00174c8a9974a1e262ef41a871",
         "type": "PF",
         "name": "MARCIA RIGHETTO CESAR",
         "amountBrl": 500.0,
         "date": "06/07/2026"
       },
       {
-        "donorId": "8f5ff623a854df838e0eff5acf2ed876d42b5d84446d19ad2c3fdfbd9e6dd35f",
+        "donorId": "6cf0a3c844b49714e1e01280967c5133e88e250805b37ce9ff8912c7782b51ee",
         "type": "PF",
         "name": "MATHEUS RODRIGUES STAUFFERT",
         "amountBrl": 10.0,
         "date": "24/07/2026"
       },
       {
-        "donorId": "4854ebfc0d9fec7469a48fb01f5e81c6bbd32da10d693d6fee43e2f202644184",
+        "donorId": "9f3c8c79a3895fa87a2377b7b3d607bddee944e391b770e6edbc83c2121a7bb6",
         "type": "PF",
         "name": "RANIERI LEAL OLIVEIRA",
         "amountBrl": 10.0,
         "date": "08/08/2026"
       },
       {
-        "donorId": "409118253aab8ac6a62c3e31847d7528ab99e469e357adc6626bf6c6a8970c93",
+        "donorId": "db2ddf36fc777a5a6686a47209442ed75885042a6b4cd01fd5a4cd33e19b047a",
         "type": "PF",
         "name": "ROSIMAR ROSA DA SILVA",
         "amountBrl": 100.0,
         "date": "28/05/2026"
       },
       {
-        "donorId": "9902e64268ab466b80b739e0cd42c2401778c794478fcc7de6a9abf87b837495",
+        "donorId": "0e739c422cd0c75ec53c7a6c8e58e03e9a5933f153d0e0d7484bd368d4ef0388",
         "type": "PF",
         "name": "DOUGLAS ROGERIO WINCH",
         "amountBrl": 10.0,
         "date": "27/05/2026"
       },
       {
-        "donorId": "f70993f148aa3128f326aea05bb956a28eacb12cf5a801e11873c9fd99330a2a",
+        "donorId": "2a9e6bbd1c14d1bf1553a1a55a641f3d1f1e402b4e7b5903003d0cca46f1d8e8",
         "type": "PF",
         "name": "JULIAN ELIAS BUDAG",
         "amountBrl": 50.0,
         "date": "28/05/2026"
       },
       {
-        "donorId": "d86b578f32b4b0cafd6fceef1da00d8d90558a9b42f031c02c1330ce123d43ad",
+        "donorId": "cedea2b3acc54c9235c1861479e0744b495ea7b6e63ff40a4de672107ceea33b",
         "type": "PF",
         "name": "RAPHAEL LUIS RONQUE MORENO",
         "amountBrl": 10.0,
         "date": "28/05/2026"
       },
       {
-        "donorId": "23d858f972bf0aef922d95eb18b51dbe0ec60ac076ae4a5a7ca78371aeaa06a1",
+        "donorId": "aa40a7cc08676d160857a40765cebf4301179d52e780a5d8224c1104376671d1",
         "type": "PF",
         "name": "ROMEU ELIAS ZUMACH",
         "amountBrl": 10.0,
         "date": "29/05/2026"
       },
       {
-        "donorId": "b153790fed87b9ad70b3f6bbd577c306c7c8c2d505e7dddc31fcbdfb2f4ac600",
+        "donorId": "099382a0af67139db48894665e1d4c30624362158728da9ca6e03eb068b8f05f",
         "type": "PF",
         "name": "EDUARDO GUILHERME BRANDT",
         "amountBrl": 20.0,
         "date": "01/06/2026"
       },
       {
-        "donorId": "9b2dc4900d66caebbdf731e9d0fc850129961c183729a0984f8a27b6b5146edb",
+        "donorId": "11cf963e62ce230665348a98762cae1a0b9ac7eaa34ef07b034c2b2bf6df7822",
         "type": "PF",
         "name": "FREDERICO ALEXANDRE GREENBERG",
         "amountBrl": 250.0,
@@ -283,7 +283,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

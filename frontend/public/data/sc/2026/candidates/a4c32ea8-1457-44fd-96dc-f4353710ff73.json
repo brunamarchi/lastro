@@ -104,7 +104,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "702dd150473440d8734d18f7acb19bfddcef3546540dc713abe65c2a2511bdbf",
+        "donorId": "c9e0958cf489ebfbd35f7b84a42fec6ac5f1b1c33f2378e0877635bc4b5d00c8",
         "type": "PF",
         "name": "DANILO VISCONTI",
         "isCandidateOrParty": true,
@@ -112,7 +112,7 @@
         "transactionCount": 7
       },
       {
-        "donorId": "dc0f5f980670f87a1cda21ea169a15e027f2fc29a9396b4c033c59e896c05ced",
+        "donorId": "3744a6a726d1a90f91eb013257a5c75cc5a0ddb9c60b8f3af6579444ddb58c18",
         "type": "PF",
         "name": "CICERO EDUARDO VISCONTI",
         "isCandidateOrParty": true,
@@ -122,7 +122,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -130,7 +130,7 @@
         "transactionCount": 21
       },
       {
-        "supplierId": "37695ecf2d29abf317898c886c719d6839ef11d7cc458eb6c005bf521d417743",
+        "supplierId": "add2dfeb29d2136fd8810ea4ad0bfed691be7fc8d1be70d0a5fc59ef1fad1590",
         "type": "PJ",
         "name": "28.788.732 RAFAEL REIS MATOS ALEKSANDRAVICIUS",
         "isCandidateOrParty": true,
@@ -138,7 +138,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "410e2876d6e9b1f673b3906012ecaa31911fbfeceac3849a52d929360f12e0f0",
+        "supplierId": "2bb77e4532810ccd62f31478101344444590b3f738a3a44747db60dc92a420c7",
         "type": "PJ",
         "name": "VENEZA HOTEL LTDA",
         "isCandidateOrParty": true,
@@ -164,7 +164,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

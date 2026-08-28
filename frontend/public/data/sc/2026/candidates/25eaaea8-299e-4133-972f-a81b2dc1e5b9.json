@@ -181,7 +181,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "12805689528608959de2708b02ffd84ddedbc6d2388bbd85a835888b0b05af16",
+        "donorId": "6a5af1fea42d0512b391e87b1ddad792beec203e2185cb6a2b7e6cbd521e65d0",
         "type": "PF",
         "name": "DANIEL BOSO GONCALVES",
         "isCandidateOrParty": true,
@@ -189,7 +189,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "5771702c583786910ab18d53f2a795e6e76b60f02ec082f0d0a055ab74ba3f5f",
+        "donorId": "bb9745b41f8100893ace260dfdb41e3e59a0f4c8021010ea799e378dd82ccb36",
         "type": "PF",
         "name": "FERNANDO KRELLING",
         "isCandidateOrParty": true,
@@ -197,7 +197,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "04a21bc3069f8889bfff76fa9ce6bc090e55cc88af14f9e2fce825de533737e9",
+        "donorId": "530caff7143d2a4438f4e4e26d407f541902b0d9a714e154bd00dec1ced29dcf",
         "type": "PF",
         "name": "DOUGLAS JOSE BERNARDES",
         "isCandidateOrParty": true,
@@ -248,7 +248,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

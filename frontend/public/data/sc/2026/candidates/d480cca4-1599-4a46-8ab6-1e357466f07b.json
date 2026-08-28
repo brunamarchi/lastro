@@ -71,7 +71,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "920f705358c1b4631fae5c5a8e8b663f35ca18afa9e6bc1a934be2e6e3d33f97",
+        "donorId": "9715efcdac90d68f801592c42211f27905d5d29c5b972ea779c949f2ad86bbc6",
         "type": "PF",
         "name": "JUAREZ FOCHESATTO",
         "isCandidateOrParty": true,
@@ -79,7 +79,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "c65833b1ebd7edc14cb8567c1f87f55914e0944160a2288338aaf75ba9a3e71e",
+        "donorId": "96fe021a74bb2126acfc44e97c5bb0006aa521ccf8f803e2f52eb5864b5aca1f",
         "type": "PF",
         "name": "FABIANO ZANOL",
         "isCandidateOrParty": true,
@@ -87,7 +87,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "cd34982222a575da47a448f5735f604c96f1f946a115f325e717c43fa4573c62",
+        "donorId": "b0ff4bf833186661fbafee4c85fd67cfa1172dcf2b4eb64266a4e16e72dbb4d6",
         "type": "PF",
         "name": "LORIEN PASQUAL",
         "isCandidateOrParty": true,
@@ -95,7 +95,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "5fde51d1bcc075eb3240a3d52457b3603f1d796db5c7148f9d0d357a7f04e607",
+        "donorId": "08fd5dca5e76341892295ac7a8fecd7b2611fefa4b9ab7867687fb72863c5ce9",
         "type": "PF",
         "name": "GEMIR ANTONIO SUSIN",
         "isCandidateOrParty": true,
@@ -103,7 +103,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "05f071c0bc1b6baaef1c55976d976e5c5bfb3b2fc731730954385630947f15bc",
+        "donorId": "0d578f2a582aaee0853a1026f54c1f57cd0acf134a272f0068254fc6c76055f9",
         "type": "PF",
         "name": "ALEXANDRE TAVARES DE ANDRADE CUNHA",
         "isCandidateOrParty": true,
@@ -111,7 +111,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "3b3402accec0d26a81ecb6e1ad2d650fd54f7619e2e8659856fd181d573d09d3",
+        "donorId": "58baeeea4f5499ee09d25fd73a6aa565061cfa18754caa7e94c9a24f63669caf",
         "type": "PF",
         "name": "FRANCISCO BRUNO QUEIROGA DA SILVA",
         "isCandidateOrParty": true,
@@ -119,7 +119,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "c7fe1114a45e38a553089099dbcaa866bb4d85750ffe4809dd58a228b0a7ea44",
+        "donorId": "717b83f8625bc2a6d7a766fc3a6edcdc23ae5fa22a6261d4ec37f4292e8ee3d9",
         "type": "PF",
         "name": "EVERTON DE BONI SANTOS",
         "isCandidateOrParty": true,
@@ -127,7 +127,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "8afc6356f8214f60311dc1fc1d68475febee9f6798de2fc0bc0390031c46feea",
+        "donorId": "7a02ac7a6a89a412cce8f1cb1d19edf04877e39f2692d2f9c67ea0d7d210277b",
         "type": "PF",
         "name": "SERGIO LUIZ NASI",
         "isCandidateOrParty": true,
@@ -135,7 +135,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "8abf98937c7ba30e36d53cc0a2a07d22aac71171d0668507d7a9d3bf255167a6",
+        "donorId": "d940a377497149331e6ac627636a3d7f2d4b775649025c13f33b9cbb1cf1e0dd",
         "type": "PF",
         "name": "SADI SARTOR",
         "isCandidateOrParty": true,
@@ -143,7 +143,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "76ef83fe5649ece4a796d03b5e8616a69a0f3a1edbb8fd8b083b14501458beef",
+        "donorId": "dd129bef919645703744aba86e9b334b322ef8ccc3324602cbbe6f86fa1a3dae",
         "type": "PF",
         "name": "EVERTON LOUZADA RODRIGUES",
         "isCandidateOrParty": true,
@@ -179,7 +179,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

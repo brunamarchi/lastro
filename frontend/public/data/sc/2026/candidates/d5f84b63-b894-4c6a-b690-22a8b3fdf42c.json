@@ -53,7 +53,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d5165b47e91be379b6a8914d15c945f3e1c538f353ed9f1e8bc2b699ac3257c6",
+        "donorId": "a8ec0596f5011a09364420366bbae4e2bbc980ba65033555184280d1b585fbdf",
         "type": "PJ",
         "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA - SANTA CATARINA - SC - ESTADUAL",
         "isCandidateOrParty": true,
@@ -73,21 +73,21 @@
     ],
     "originalDonors": [
       {
-        "donorId": "94f0b35a49338b1aacb1f463cf27b3c607f1a8715bf79270ed7b875b60f886e2",
+        "donorId": "237fca308aeb2919720fd801cdc305ad76d5614bd3ccc020702df200ffee331f",
         "type": "PF",
         "name": "ELIZA CARDOSO VIEIRA",
         "amountBrl": 5000.0,
         "date": "21/08/2026"
       },
       {
-        "donorId": "319c7ea235111f7e5900980f15b964fcc15ed15621caf37c9f0e0c6df0b34f81",
+        "donorId": "f4ded4687235c70cffc290ce0c0a0915b83a89d3bf4eed7d07114e746f86eddd",
         "type": "PF",
         "name": "EDISON MARCONI DITTRICH SCHMITT",
         "amountBrl": 4000.0,
         "date": "21/08/2026"
       },
       {
-        "donorId": "a264b45f372521b527af8f77b78f5b59e38caf6f7cdcc6075e2a26411d59eb6b",
+        "donorId": "9bef0d776fe72ae8e0588a5abb5bf47b71e5365f1e2b8bb2dca66dba0447d7d8",
         "type": "PF",
         "name": "RONALDO FRANCISCO",
         "amountBrl": 1000.0,
@@ -111,7 +111,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

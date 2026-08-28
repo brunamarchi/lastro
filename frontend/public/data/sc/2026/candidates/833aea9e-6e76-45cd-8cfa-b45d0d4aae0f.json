@@ -66,7 +66,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "efc76718d29b55d37d096a9038fad02b45e973f4f687c8f6ea64373602af3b67",
+        "donorId": "30f83fcfbd32b5f25e51e6bbc073f74e3e304b54c2373d6688675d73d2978347",
         "type": "PF",
         "name": "RODRIGO LIMA",
         "isCandidateOrParty": true,
@@ -74,7 +74,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "6ce19319d5ed101dfc1e9d1e36a56f346128bad6ef8fd0b18170eaa76baffe43",
+        "donorId": "69cabfc5bf98ac93baaf00f1e3d8e2168b1c4be0a1eda4f0b86e59bd9e41b046",
         "type": "PF",
         "name": "VALMIR MARTINI JUNIOR",
         "isCandidateOrParty": true,
@@ -82,7 +82,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "a71944a42326715c4a1d370e58acc369fca5789a2beee2276d009fbec10821bd",
+        "donorId": "e594ca0d05099e0fd27a8735f129eab10a38a40f055ab18771f069218408e363",
         "type": "PF",
         "name": "MARCELO WERNER",
         "isCandidateOrParty": true,
@@ -90,7 +90,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "413626ed9dcecec6ec7eb6bea8843f72498be59f7764e338d3d8e22b622c67a4",
+        "donorId": "b9cf703df114bf50df8f2c5685ad013a01a9df28dfa7bd58f2f66bd42a01570e",
         "type": "PF",
         "name": "RAFAEL DA CUNHA",
         "isCandidateOrParty": true,
@@ -141,7 +141,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

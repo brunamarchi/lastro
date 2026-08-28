@@ -81,7 +81,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "6c67a1e8f6244559155445c92ef30d82f51880cf43c96bc197804f1335be6cac",
+        "donorId": "47a554765c75052f99d23c8653feb56df22d5b0973db54b9064ac765770a9a6b",
         "type": "PF",
         "name": "RODRIGO PEDRINI",
         "isCandidateOrParty": true,
@@ -117,7 +117,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

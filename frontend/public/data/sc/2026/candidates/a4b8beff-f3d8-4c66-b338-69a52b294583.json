@@ -118,7 +118,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "donorId": "795d1be92827fcf4ff7e57602dca33d895d1970fc0943abc87600504a6a745e2",
         "type": "PJ",
         "name": "PARTIDO LIBERAL (PL)",
         "isCandidateOrParty": true,
@@ -126,7 +126,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "3686818db2bfb6c96b40bd34d21f80b1f27edb304e94975c1cc3e9b99c536c51",
+        "donorId": "32f98ca5d6f3aae56afa7782d3aedb3406d31b2d58a94a167ebbb1c80bc436ae",
         "type": "PF",
         "name": "MANOELLA VIEIRA DA SILVA",
         "isCandidateOrParty": true,
@@ -134,7 +134,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "33ce72fee964e21b757a2aad297add0ef255d061351d04159f10a8da6b23e25f",
+        "donorId": "b0d1a0510cff2351cfb0891d021d54f4620ef0a2f952cc2ba69568a173c16794",
         "type": "PF",
         "name": "FERNANDA FIALHO DAUX",
         "isCandidateOrParty": true,
@@ -142,7 +142,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "a4320d26c812bc031138670cd823032345e532d6cf4ed8ab6cec56d791f13369",
+        "donorId": "4b9c73a56e01081242181b6b272acc5187f2712d47f6cb4e357c49329fa8dfbf",
         "type": "PF",
         "name": "ALEXANDRA FLORES DAUX",
         "isCandidateOrParty": true,
@@ -150,7 +150,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "a425c2385822df87a2e44f15cd339106d49d9c9d28460fd453757a37b09a3df5",
+        "donorId": "8953d5d951fd75acfcc5cc2ab0bd8fe9d05d4a58b465a51baf5d79db5bd860ea",
         "type": "PF",
         "name": "ELEDINALVA GUIMARAES FERREIRA",
         "isCandidateOrParty": true,
@@ -158,7 +158,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "6023deadf41d93b47a95621b5ab846a8f47ae37939117a5d7dad67dfea0c2cd1",
+        "donorId": "1acd453ea1fc32eede6e3ec504e25d8b7df043f9bdc74e69ad8995cf7bdb5d56",
         "type": "PF",
         "name": "CAROLINA FERREIRA DAUX",
         "isCandidateOrParty": true,
@@ -166,7 +166,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "eb1bcf0d0114d0e0945e8f8c1b2749c458ce3e11d6db58f633a04b2450787ff2",
+        "donorId": "67457988c0662425796818ca71bcac99df39d20021556079ffda24455ca81786",
         "type": "PF",
         "name": "LUCIANE FIALHO DAUX",
         "isCandidateOrParty": true,
@@ -174,7 +174,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "2d4351ab6c778af69cb113124f178565e7bab9e6b9d26c0a7a31d6b91ed8b831",
+        "donorId": "639bbe5e41cbc6a8b20aaa06c363242e7facba719c735ab96243bfe532b449ae",
         "type": "PF",
         "name": "CLAUDIA FIALHO DAUX",
         "isCandidateOrParty": true,
@@ -182,7 +182,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "9dbfdfd6038f384889908bd5cb98c77d38d704e7f5eb0a225c8ccf0bd0de5e02",
+        "donorId": "55340eb45266fa594f29c9c199e6fb4f99f95d713f6a5fed40b495303f9ec29e",
         "type": "PF",
         "name": "ROBERTA FLORES DAUX",
         "isCandidateOrParty": true,
@@ -190,7 +190,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "aac975dfa8b108dd4017fe631ea90ed83783641ce0a696c9d60d6464212fe882",
+        "donorId": "c13fed588397c63cd9587c1d02f5bb7ca9e93ed5450a13f96afa093ad8f7713c",
         "type": "PF",
         "name": "JOSE CARLOS DE ALMEIDA CAMARGO FILHO",
         "isCandidateOrParty": true,
@@ -200,7 +200,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -208,7 +208,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "51209ac9d1884d9af8d5d449de3ec2e62a8f699f50f596291912a43a9f889ac7",
+        "supplierId": "462216a0c1b0dfb5150f15bc45c5c77f1bfd08dd1e797f1e34cc299590e77480",
         "type": "PF",
         "name": "CLEZIO DE OLIVEIRA VIEIRA",
         "isCandidateOrParty": true,
@@ -216,7 +216,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "dc7b41b6a23fecaa27895141223068bbefc7feebb00da3d73cd43a9a9d1171e6",
+        "supplierId": "bbe4b12a44e890318050196dccb621435268c1295d2becc477b7d55dd5d21821",
         "type": "PF",
         "name": "DEIVID DE SOUSA NOGUEIRA",
         "isCandidateOrParty": true,
@@ -224,7 +224,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "557cf38b12d53b72766e34314021d93682af0e3992ed0fce826b3a32343234f4",
+        "supplierId": "d420c9a315e6444c90aa5b822039173a1075717c1de20511753328bb95a29e07",
         "type": "PF",
         "name": "WILLIAN ROCHA DE SOUZA",
         "isCandidateOrParty": true,
@@ -232,7 +232,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "d45dbf976066c5c16262ee03aaf7eb1f4f97622a7149b65e3a6d3c6f0ae81495",
+        "supplierId": "577628cec2cd9be9f09977de069038de72bf9c45f602a21ed1c7b41c7c606f22",
         "type": "PF",
         "name": "ALEXANDRE NATHAN DE FREITAS",
         "isCandidateOrParty": true,
@@ -240,7 +240,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "767c5411d59cf598bc8b8962c89ee5f1f4197b4c8c99af8e92017d52a00261ee",
+        "supplierId": "a1b45bc98cf440a72343907bc729d984ba10e404416dcc682a974e834366cdc9",
         "type": "PF",
         "name": "ANDRE LUIZ TEIXEIRA TESKE",
         "isCandidateOrParty": true,
@@ -266,7 +266,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

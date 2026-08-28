@@ -121,7 +121,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "donorId": "795d1be92827fcf4ff7e57602dca33d895d1970fc0943abc87600504a6a745e2",
         "type": "PJ",
         "name": "PARTIDO LIBERAL (PL)",
         "isCandidateOrParty": true,
@@ -129,7 +129,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "e33b9edc8197fb2c0c8c57b3eea14962dc92a5f5014fc4bb1c1e20855030cf9b",
+        "donorId": "2e94c5f312ca4a9ff0ad2fa10db13e152c7401b451cd9916da71d4c4ed01b1a5",
         "type": "PF",
         "name": "JOAO PAULO PACKER SILVA",
         "isCandidateOrParty": true,
@@ -137,7 +137,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "756abba20d94098caaab7df9c5f12b05ef247cf7c8a91b45a1895b57b45df8a5",
+        "donorId": "f219446c3663a9432e1b1512d20cbc078eb0350046741402a3fdee90cf3809f9",
         "type": "PF",
         "name": "CARLOS HUMBERTO METZNER SILVA",
         "isCandidateOrParty": true,
@@ -145,7 +145,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "7576c5de9a95d59b3f5c146b720f6a9c11b165d9bb5ad77b5877b3a19987f3e9",
+        "donorId": "92281d498fc31ff543b84749a07e097926b30946d6fa4679d966fd14b733421c",
         "type": "PF",
         "name": "JEFFERSON ANDRE DE SA",
         "isCandidateOrParty": true,
@@ -155,7 +155,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "112000c42cf73b01d4f3460acc5c3e8b4b2e4d2ce6481712e0bbdb63217dbb07",
+        "supplierId": "4f561919f828f7629ac917d0842381deea5af8a56b902811559f395b39e38f2e",
         "type": "PJ",
         "name": "PRECISA GESTAO LTDA",
         "isCandidateOrParty": true,
@@ -163,7 +163,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "52e310d1dfa4e5a2128e0b1244f29a813939ad11f74e93cc4ea32bee00dabb44",
+        "supplierId": "407eac74d99ea932cd09539ed06252129adaf3dd521529c18a6b85b0c70e8b59",
         "type": "PJ",
         "name": "LIKE BUSINESS LTDA",
         "isCandidateOrParty": true,
@@ -171,7 +171,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cbba658a68bdf0523daf25950aa5e47bb538143c10e494385ff6b647673ceac0",
+        "supplierId": "e0e71480b9a104589a98eb8158a1385e6e8ae5387b45321502477945a3d461b5",
         "type": "PJ",
         "name": "VORTEX FLORIPA LTDA",
         "isCandidateOrParty": true,
@@ -179,7 +179,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -187,7 +187,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "8e38d1e0ed887e01f00769dca4e44835e4f43993c18e127f182ecef410d27dc1",
+        "supplierId": "e9d1683d237a2f719ecd994f8ce2e7633094ee93e2eeefd7864f8c82bcb70e45",
         "type": "PJ",
         "name": "VELORA 360 SERVICOS LTDA",
         "isCandidateOrParty": true,
@@ -236,7 +236,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

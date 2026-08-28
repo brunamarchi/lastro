@@ -121,7 +121,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "7da7fa2ee77b2e4f3ef9fb81c56b41bf48fbfc440042888fd13e1b352080b774",
+        "donorId": "2f006588e387bb5f2625ccf3981c0cf21cebddf33d8724896aa246f24f11b75d",
         "type": "PF",
         "name": "LETICIA MADUELL DE MATTOS",
         "isCandidateOrParty": true,
@@ -131,7 +131,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "supplierId": "dafb585c4da4dd46a428a93876d4a8e7b05b7bbd828d7bc09294ed307704abc9",
         "type": "PJ",
         "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
         "isCandidateOrParty": true,
@@ -172,7 +172,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

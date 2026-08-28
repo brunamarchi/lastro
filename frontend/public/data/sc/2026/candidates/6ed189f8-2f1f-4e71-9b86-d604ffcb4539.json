@@ -116,7 +116,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "0f1b2269af82f9ade4720b0a7e89781293c46c541be73c30491c2c296355604c",
+        "donorId": "6ead964d792df1051fcd3cf3ec30f1cc17a7778dec989f18f3fc17f81248e20d",
         "type": "PF",
         "name": "MIGUEL ABUHAB",
         "isCandidateOrParty": true,
@@ -124,7 +124,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "2e67464304bb3e60fafc590eb31ad5a0f7d280966a4309dfc1239157f94d2d1d",
+        "donorId": "5bd2c29180cd1a91150d99679bd0b5ae2d2af40357572d7eeb8afbb3c718d25e",
         "type": "PF",
         "name": "MARA BEATRIZ SOUZA",
         "isCandidateOrParty": true,
@@ -132,7 +132,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "91f7a7c42a11ace45394e5e7faa474f49ee02a2a71a4fda2e05f668ac58c9233",
+        "donorId": "f21c24ff5f4506c1aa435a610064ab506876ec8d0691ca321c5e6dc526082529",
         "type": "PF",
         "name": "RODRIGO COELHO",
         "isCandidateOrParty": true,
@@ -142,7 +142,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -274,7 +274,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

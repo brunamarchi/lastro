@@ -95,7 +95,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "80265ff635f8bf627f687426086e22da05180019dd4a2b8596218c085f7f8f44",
+        "donorId": "b08988c6e880b7bee69f306994516c6e673196579e5ba3de2af47e602fa3a46a",
         "type": "PJ",
         "name": "PODEMOS",
         "isCandidateOrParty": true,
@@ -103,7 +103,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "1542e8f9a5d32e4eb769b4e0431d03368563de799cdc9d89a609512c945d0b7f",
+        "donorId": "b5b2755cf8c3e19f71fe739a89ec90bab0e449e2964d91629f7b0698e2075746",
         "type": "PF",
         "name": "FABIO MURILO BOTELHO",
         "isCandidateOrParty": true,
@@ -111,7 +111,7 @@
         "transactionCount": 3
       },
       {
-        "donorId": "7dbcb025b2f69959d3aff48a1db2d8ef28d8515528952af6ddc3c0ca64c7b9c3",
+        "donorId": "373bd9bd7db087ebf5553aa98515b828deffe636e4ceb3c48b9ab58272a85124",
         "type": "PF",
         "name": "JOAO GAUDENCIO NETO",
         "isCandidateOrParty": true,
@@ -147,7 +147,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

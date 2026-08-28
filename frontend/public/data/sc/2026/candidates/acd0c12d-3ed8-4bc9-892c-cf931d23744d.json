@@ -73,7 +73,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "68cd1a536890dbda4d08d4ab73b35792118bf54ac67e750be1e588c17dedb4c8",
+        "donorId": "69aea60fe404072cd503653bd84eca7116b3a649d15b2c2444f903e745e30bde",
         "type": "PJ",
         "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
         "isCandidateOrParty": true,
@@ -81,7 +81,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "f7261ff1836c83bbeff978b142a3e30b0c465549ae0f0063866a594e31f6a278",
+        "donorId": "2fb43c27c6e26b443e677af4918735ce8a010f994f5468fee5a64c0cd7d8b42f",
         "type": "PF",
         "name": "RICARDO SCHMITT MAES",
         "isCandidateOrParty": true,
@@ -89,7 +89,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "333617545e9721f8741bea5d449a733babfcfd58aafb0513c6158228e099bb27",
+        "donorId": "9c3783ebd9c6f1d276292325fdc9cf6d13d074e61d94e172e73f8bc6ac67186c",
         "type": "PF",
         "name": "JUMERI ZANETTI",
         "isCandidateOrParty": true,
@@ -125,7 +125,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -107,7 +107,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "68cd1a536890dbda4d08d4ab73b35792118bf54ac67e750be1e588c17dedb4c8",
+        "donorId": "69aea60fe404072cd503653bd84eca7116b3a649d15b2c2444f903e745e30bde",
         "type": "PJ",
         "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
         "isCandidateOrParty": true,
@@ -115,7 +115,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "bdba24c3822e419b6e822f8a954ccbef06dbaa51a3517d18a7e250fbf35ef0b0",
+        "donorId": "f6add9527d9177b4ce655b688e8de4b2370d6af0dab9d3b6e38175b4a742a9ba",
         "type": "PF",
         "name": "ARLINDO ROCHA",
         "isCandidateOrParty": true,
@@ -125,7 +125,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -133,7 +133,7 @@
         "transactionCount": 2
       },
       {
-        "supplierId": "f4781d2a58342f3b92fd73d52f4b57def60025b7b567c57e1ce57126f9178fac",
+        "supplierId": "356e809e0e057f5af26441d6691ead462417ba58510dc800a291a7606c5d147f",
         "type": "PJ",
         "name": "PEDRO ERNESTO VOGEL NUNES",
         "isCandidateOrParty": true,
@@ -159,7 +159,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

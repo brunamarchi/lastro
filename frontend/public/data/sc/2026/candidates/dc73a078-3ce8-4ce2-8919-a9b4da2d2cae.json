@@ -61,7 +61,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "4006807ea7057ca52e741e146c6268f5eb2c9fe927c4132dfe562cceb65c06df",
+        "donorId": "632a4b0679d92b39c7f01ee32fde50a94027e72f5a547f809a36d9ba235f7f30",
         "type": "PF",
         "name": "EMERSON MAAS",
         "isCandidateOrParty": true,
@@ -97,7 +97,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

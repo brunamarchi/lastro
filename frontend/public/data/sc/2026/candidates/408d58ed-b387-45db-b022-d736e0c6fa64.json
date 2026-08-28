@@ -59,7 +59,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d5165b47e91be379b6a8914d15c945f3e1c538f353ed9f1e8bc2b699ac3257c6",
+        "donorId": "a8ec0596f5011a09364420366bbae4e2bbc980ba65033555184280d1b585fbdf",
         "type": "PJ",
         "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA - SANTA CATARINA - SC - ESTADUAL",
         "isCandidateOrParty": true,
@@ -79,28 +79,28 @@
     ],
     "originalDonors": [
       {
-        "donorId": "0030f5d809ea98d075bc0794cd9d918bc956d3eea24eaf783496c827e04a8a32",
+        "donorId": "b0ef76b6a475320cea579402a29ae186f6d46c4d4f3107e93d7a399db39fcf5f",
         "type": "PF",
         "name": "EDMUNDO ALVES DE SA",
         "amountBrl": 1000.0,
         "date": "24/08/2026"
       },
       {
-        "donorId": "720ee4148da9e64faa8a6937feae331ee52aae08aabdc365576983960cfba92d",
+        "donorId": "39b074d5302279fbdff5afe54688546b75e4751f54c7aead65ebdb29e5e1c30b",
         "type": "PF",
         "name": "CARLOS JOSE STUPP",
         "amountBrl": 2000.0,
         "date": "24/08/2026"
       },
       {
-        "donorId": "be0963f332a5e69e987eb59f723c83d19bf28393617fd74819a687931735a015",
+        "donorId": "85b081bf2328bc3daa1716b56fb99fa9a66fda62a02291359860b63a8d241e70",
         "type": "PF",
         "name": "DANIEL DEGGAU BASTOS",
         "amountBrl": 4000.0,
         "date": "24/08/2026"
       },
       {
-        "donorId": "228afe465c8abedcb71932c8400ff40f2a49e83b9f47092deb0dc06ab5463698",
+        "donorId": "40b4e09dc35628cadc254254b9b1f4a9788a8549835da6c88e934dbc8719e065",
         "type": "PF",
         "name": "JOAO JOFFILY COUTINHO",
         "amountBrl": 3000.0,
@@ -124,7 +124,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

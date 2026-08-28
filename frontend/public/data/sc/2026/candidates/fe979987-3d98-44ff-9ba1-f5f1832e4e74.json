@@ -89,7 +89,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "687525ba61f86e4d0dcd782393e0c3e20d26f98644ec74252b92e9e16b670fbb",
+        "donorId": "19bb66f113260146ad9708447033e410f09655bff8cb659b4ea264882b942bbe",
         "type": "PJ",
         "name": "ELEICAO 2026 ANDRE DE OLIVEIRA DEPUTADO FEDERAL",
         "isCandidateOrParty": true,
@@ -97,7 +97,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "e4a22553b90e1fe2075bd3c3c71b747ba585e50a87ddfaa02c8a8478ce5cf135",
+        "donorId": "9def61b2c0e14400e2420a8daa43633bc2a15010e210305eece93de6b3eac72b",
         "type": "PJ",
         "name": "PARTIDO NOVO",
         "isCandidateOrParty": true,
@@ -105,7 +105,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "donorId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -113,7 +113,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "f61dab307647b9a608d79803aad6ff3d85f59cf31eca5e566073ab4d5f9e836d",
+        "donorId": "4e346a9170ab969fcf76d57fe04edd932b352e31b364dc45a11ce47dff004b9f",
         "type": "PF",
         "name": "GUILHERME LONGO TRICHES",
         "isCandidateOrParty": true,
@@ -121,7 +121,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "9e87daa3a11bfa5bab170c3d8a7cf9520a043a06447c889b0f4095213d0bf164",
+        "donorId": "6cfd2462897a094e86d893f3647f04ea8197d609cb58d49cd8d15a7dbfe4b55a",
         "type": "PF",
         "name": "LOURIVAL MANOEL MACHADO",
         "isCandidateOrParty": true,
@@ -131,7 +131,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "supplierId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -141,49 +141,49 @@
     ],
     "originalDonors": [
       {
-        "donorId": "5dc8a0872acac80b0f69364164e839744b5537ea4d9a5e3c508d0a049cd5bab1",
+        "donorId": "ad7cc00aa414c733c7e85e0d722a20d98e5b18c9183077ab7cb9427b4b4e544c",
         "type": "PF",
         "name": "CHRISTIAN DOS SANTOS JANUARIO",
         "amountBrl": 30.0,
         "date": "30/05/2026"
       },
       {
-        "donorId": "f61dab307647b9a608d79803aad6ff3d85f59cf31eca5e566073ab4d5f9e836d",
+        "donorId": "4e346a9170ab969fcf76d57fe04edd932b352e31b364dc45a11ce47dff004b9f",
         "type": "PF",
         "name": "GUILHERME LONGO TRICHES",
         "amountBrl": 1000.0,
         "date": "31/05/2026"
       },
       {
-        "donorId": "05648ddd4f643c800e811d565498f975a0e2c893b282e86e460b298d87c054cc",
+        "donorId": "d7939a74230f1b48a8c5f0c41253b15ea609a4b87fea5884002c7c79d7e8e50c",
         "type": "PF",
         "name": "LINDOMAR PINTO",
         "amountBrl": 500.0,
         "date": "01/06/2026"
       },
       {
-        "donorId": "af64b0bda01892485b9d11e5ae1b8a3cd44e14f40c3378c1dfb5776eefea8463",
+        "donorId": "0ee17132aeb29c6ce970eb2e178f579ae84332751ba463066dd9de56f9303b06",
         "type": "PF",
         "name": "GISELE MANGILI RONSONI LENHANI",
         "amountBrl": 50.0,
         "date": "02/06/2026"
       },
       {
-        "donorId": "78d53e424401914a5f4b68148297813a6116c8c5bd44877b484923eae8aa3579",
+        "donorId": "5dc3fc01aaf5a2e2d6ecc376fe983e23fcb53e00f89f28cd6f14bb6bdbf02df6",
         "type": "PF",
         "name": "RENAN FAVARO ROCHA",
         "amountBrl": 100.0,
         "date": "03/06/2026"
       },
       {
-        "donorId": "fb5ee2bd7a4e47337448fbe927e3464538de8c38c371061680ce866c6efcc846",
+        "donorId": "39880c549541282a0d1183034f693c3a2c39608fdf6cedf86d848167d6c3d173",
         "type": "PF",
         "name": "JOSE LUIZ DE AVILA SILVA",
         "amountBrl": 1064.0,
         "date": "07/06/2026"
       },
       {
-        "donorId": "23db8b6e57171d189a765606c58432e0f04efe676875d200ff57d8fc9b42ab00",
+        "donorId": "2509dfeba98c8779227fab5af2ae89ea488a8e5eea0d6ea57d88726168a571f0",
         "type": "PF",
         "name": "MARCUS WERNER SALVALAGGIO",
         "amountBrl": 150.0,
@@ -207,7 +207,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

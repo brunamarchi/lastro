@@ -63,7 +63,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "c3c60da095219ee469dc6f71cb4c2612d76bdc46b273eb0f7e97c78d0c9ef666",
+        "donorId": "b99995d7704f75004ea7cb2bf404685c06c1a762bf5ae40f5b4a8fd7afe5fcd3",
         "type": "PJ",
         "name": "PARTIDO  COMUNISTA DO BRASIL - BRASIL - BR - NACIONAL",
         "isCandidateOrParty": true,
@@ -71,7 +71,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "12f2abab1a2279609138c32cf6cfd9209ed8cb7fd3a12fe3d48a52822b9b7d63",
+        "donorId": "aaef638291ed26db5c73702be1fab620562429e9c871951262088b532595c197",
         "type": "PF",
         "name": "EDNA BENEDET DA SILVA",
         "isCandidateOrParty": true,
@@ -79,7 +79,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "3969327780c41bcbc22927eedc885de9ccf1f05b34f75dad248e729b0b8c5ef0",
+        "donorId": "8895b524460eefb4c186c7d8f4447d813c91f74deea76bb4f08c5dec78463f52",
         "type": "PF",
         "name": "JUCELIO PALADINI",
         "isCandidateOrParty": true,
@@ -87,7 +87,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "4cf27f5f4c1d0dd5a85020aeeb0270c80f03e91835c22b5ba22143582495a3ff",
+        "donorId": "ea49504c0cdf7d4dbdd568b6ff084263ff04b0fa47fac1e34da7d54053dabe57",
         "type": "PF",
         "name": "DOUGLAS SEBASTIAO ESPINDULA MATTOS",
         "isCandidateOrParty": true,
@@ -95,7 +95,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "c073193925cb1da1979a6d216c4abe9a9c3e2e642d33fb4ba024f0e7e25815ae",
+        "donorId": "340d8d519584b4f6bc6b97aec5f7a1acc87f2655dd0fa93e8f54f677ad5ebcbc",
         "type": "PF",
         "name": "JANETE ELY",
         "isCandidateOrParty": true,
@@ -103,7 +103,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "a134d7ecbf9726663b540b505b38638e0c523d5fa9b150c9fa48d697c1e576e4",
+        "donorId": "da1b60776200d0dd3078e2f3e2bbb0c97f111f0fd683b5ac6af97677efc039e6",
         "type": "PF",
         "name": "ODILON DE SOUZA",
         "isCandidateOrParty": true,
@@ -154,7 +154,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

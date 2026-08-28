@@ -114,7 +114,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "4d58318df74bfde8551052c25780285b40ee6cbb8a84a1313b4036668c0f2f46",
+        "donorId": "f9d9edb3536448f3053c0b34806b67eed117ac0d86b7e4b1bb6de262b59d64d6",
         "type": "PF",
         "name": "RODRIGO PREIS",
         "isCandidateOrParty": true,
@@ -165,7 +165,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -90,7 +90,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "donorId": "795d1be92827fcf4ff7e57602dca33d895d1970fc0943abc87600504a6a745e2",
         "type": "PJ",
         "name": "PARTIDO LIBERAL (PL)",
         "isCandidateOrParty": true,
@@ -98,7 +98,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "727c91f87c9fd75cdb1e4dda849fff0b0fff8e92e9a852ae7f131f647436e070",
+        "donorId": "b5dfa72f2d67d26ef7115cec91304ebda40fc864261f1da6deb0cb8ea0c33438",
         "type": "PF",
         "name": "LEONARDO FAUSTO ZIPF",
         "isCandidateOrParty": true,
@@ -106,7 +106,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "b5bbb6b4fb5cda89f7b142d5d630a1627975af495905efc3cf1c1088c7b12cbb",
+        "donorId": "ea020af060dd462e5c106ddc7111978d847637f36fd1005bbe7fe7900b57a300",
         "type": "PF",
         "name": "JOAO PAULO KARAM KLEINUBING",
         "isCandidateOrParty": true,
@@ -233,7 +233,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

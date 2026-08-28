@@ -121,7 +121,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "8357973be23bf951520c0fb38d9703a1eecd75e6d44ed3c7df27e8617c3543b8",
+        "donorId": "08b4af1c31eccdf0389812dcb59ba223ebe494428f302539d28d2d070a6e62c2",
         "type": "PF",
         "name": "MARCOS RAFAEL PIACENTINI BOTH",
         "isCandidateOrParty": true,
@@ -129,7 +129,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "6fc50bc6e5b6d182b71482a2e21e71bfb8c481c858c9deecb6c7892d755d102d",
+        "donorId": "601557d09ecc08ec59d77bfc5a1278a5a815d500ac20925de54f68360f1b56b2",
         "type": "PF",
         "name": "JOSIANE UGOLINI",
         "isCandidateOrParty": true,
@@ -139,7 +139,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "01ff4564d9169d59463aef3cbc92d54dcc1285eb8e217efb4f25cddfab0198a6",
+        "supplierId": "2d0b898554db11d917999db5114357c33ffa1834f9c74d5ae45cd24ec2fa6b2f",
         "type": "PJ",
         "name": "2BIT SOLUCOES EM TECNOLOGIA LTDA",
         "isCandidateOrParty": true,
@@ -165,7 +165,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

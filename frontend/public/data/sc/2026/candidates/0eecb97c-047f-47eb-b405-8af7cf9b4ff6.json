@@ -37,12 +37,12 @@
     },
     {
       "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
-      "description": "VEÍCULO AUTOMOTOR BYD/DOLPHIN MINI GS5EV, ANO 2026/MODELO 2027, PLACA SXY3F22, COR PRETA (RENAVAM 01476385936)",
+      "description": "VEÍCULO AUTOMOTOR BYD/DOLPHIN MINI GS5EV, ANO 2026/MODELO 2027, PLACA SXY3F22, COR PRETA (RENAVAM [documento removido])",
       "valueBrl": "119000,00"
     },
     {
       "type": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
-      "description": "VEÍCULO AUTOMOTOR TOYOTA/COROLLA CROSS XRX 20, ANO 2025/MODELO 2026, PLACA SXR2I92, COR PRETA (RENAVAM 01428740179)",
+      "description": "VEÍCULO AUTOMOTOR TOYOTA/COROLLA CROSS XRX 20, ANO 2025/MODELO 2026, PLACA SXR2I92, COR PRETA (RENAVAM [documento removido])",
       "valueBrl": "194000,00"
     },
     {
@@ -112,7 +112,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

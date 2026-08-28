@@ -126,7 +126,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d19a37d7afb16c135356a53c1beaf61f2be1cfc792af8a7bf6cc7f286ae0f558",
+        "donorId": "1b5310a5594bf2ea2a271bb12064f01d858b55e46ae7a67ada5d1b1bc7dcfa18",
         "type": "PF",
         "name": "MICHEL DA SILVA SCHLEMPER",
         "isCandidateOrParty": true,
@@ -134,7 +134,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "bfb3b348c995646685da5c8e326925be5688f56180c7cdc8fe337deb31fdf314",
+        "donorId": "f06e269a844085325248294d708ff238d80ccdc914ec2732939f7a0728cf67d2",
         "type": "PF",
         "name": "JOAO JOSE DOS SANTOS",
         "isCandidateOrParty": true,
@@ -170,7 +170,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

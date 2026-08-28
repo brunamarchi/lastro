@@ -86,7 +86,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "68661d6dc29d1f4e8bbb799794d24295c25bcbc6cd77cbd6e75f56b24f5bf9ea",
+        "donorId": "4dfa34d1a307db4c8a9721f3d637e91fc9edeba76df783f0108e0e9c9ae03d50",
         "type": "PF",
         "name": "CLECI APARECIDA VERONEZI",
         "isCandidateOrParty": true,
@@ -96,7 +96,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "supplierId": "dafb585c4da4dd46a428a93876d4a8e7b05b7bbd828d7bc09294ed307704abc9",
         "type": "PJ",
         "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
         "isCandidateOrParty": true,
@@ -122,7 +122,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

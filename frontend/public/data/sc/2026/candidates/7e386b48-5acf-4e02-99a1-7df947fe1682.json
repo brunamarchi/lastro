@@ -207,7 +207,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "0a7ed4d80fcbd8f0a7c1351ed479c8d378b2e2330d1ab2f2feac0663e24042ef",
+        "donorId": "c6933b4bdb09de038e0b874c7124e70c9b37d53bf97181a73915a6fb16c54776",
         "type": "PF",
         "name": "MAURO DE NADAL",
         "isCandidateOrParty": true,
@@ -215,7 +215,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "fa71226850957ad73f222b4f9b285472f3cfbccaacf21d784c2612e3ed609293",
+        "donorId": "19dbf14c705115eb0499cdf89a6f3e298513c10b4639598321bde23b098169a0",
         "type": "PF",
         "name": "LUIS CARLOS SCHWEITZER",
         "isCandidateOrParty": true,
@@ -223,7 +223,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "7a3ba38844dbea4028ad977de1b47ac18c52691d91ce17b918d954604e8829e9",
+        "donorId": "8d86abc108e2a19a889c94c3b5d605b99ece920fc71e78a5636acea5ef109d2b",
         "type": "PF",
         "name": "FABIANO HENRIQUE DA SILVA SOUZA",
         "isCandidateOrParty": true,
@@ -231,7 +231,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "9527aeb5f99d07ff0faafc9dc9183db98797132e8aadd278f3aeae304d9fd229",
+        "donorId": "07f1bf6a4d5e884def5b93f0916cc697034c39a2932718b3061b5701408d43db",
         "type": "PF",
         "name": "MARIA LEONOR ARRUDA OLIVEIRA",
         "isCandidateOrParty": true,
@@ -239,7 +239,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "c2ec753b12fc0db99fbb8a595164bfa68c43feb7b7ef7a225c11c82375a0f13f",
+        "donorId": "befcd3b06fcb8b23d40f3b238165f8ad5701bd9479b8c4b8bfb43d8010ac0ce1",
         "type": "PF",
         "name": "CLAUDIA REGINA BERNARDI DA SILVA",
         "isCandidateOrParty": true,
@@ -249,7 +249,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "f23c6a9935b2ad668a083492ca269fa27fe213c6abbbc958b086c5c982721b1a",
+        "supplierId": "3ad327d448ec8e971e6ae314bb5a3da1635a293fc1277e609b2714d80934c014",
         "type": "PJ",
         "name": "GRAFICOLOR INDUSTRIA E COMERCIO DE WIND BANNERS LTDA",
         "isCandidateOrParty": true,
@@ -257,7 +257,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -265,7 +265,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "b7db976b08c00419618d5835d47de1fa213cfa676d3dcb5b94996e81adf70b9b",
+        "supplierId": "105d37d5117fce6660779759efebad227c9d25158a38af87a49540bb5af5137e",
         "type": "PJ",
         "name": "BERNARDI SOCIEDADE INDIVIDUAL DE ADVOCACIA",
         "isCandidateOrParty": true,
@@ -273,7 +273,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "2a685226c0f182ddc1bb121ca8933499d5b06f633e7bb10da423aa9e508543a1",
+        "supplierId": "8fbe5f4337b5e3598cae4756ae0db889fa8b204c171fdc6eb96bd77df07d566d",
         "type": "PF",
         "name": "ANDRE LUIZ BERNARDI",
         "isCandidateOrParty": true,
@@ -322,7 +322,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

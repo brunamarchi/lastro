@@ -102,7 +102,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d3981b77a8257c4101f5188264971e206a9b25b97ef986e542ba3057bc080776",
+        "donorId": "d35088e220f2f147a8c5e572e9aece5e52b8948ac2eeb33e87b62cc6f04a872d",
         "type": "PF",
         "name": "CARLOS HENRIQUE DE LIMA",
         "isCandidateOrParty": true,
@@ -110,7 +110,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "70c70723e3d8dde4e94e493dd69a513bf82fa94ce3c1f17162192db2463809de",
+        "donorId": "ecccd3672abfef24f1e504c3ec623844226567c53f4555cd2a2e608c720b2f0e",
         "type": "PF",
         "name": "JULIA KAROLINE MATIAS NOVARA",
         "isCandidateOrParty": true,
@@ -118,7 +118,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "483248a8cf66a2c719f32b6312487a7863a462d887fab034b1e2c1689b3e8914",
+        "donorId": "22462bf21103772beb8b7f46e7cf6a291bd6a3bc3e448dfcc75f1b04dde2c35f",
         "type": "PF",
         "name": "LUCINEI DA ROCHA",
         "isCandidateOrParty": true,
@@ -126,7 +126,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "9aeb403d575a06c8e66ead32f75a12e308cfc7611dccd5de7ec284c1b631f1a4",
+        "donorId": "d0b374557eee752a4819d82e005dcb1479c93bbc458b711b58863079d2edeabe",
         "type": "PF",
         "name": "SIPIONI PEDRO BISOLO ALLIEVI",
         "isCandidateOrParty": true,
@@ -134,7 +134,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "c58d08ee65574e21f410e8d0084a14c8a89d08b39a5b9098d28382e4710bb4bc",
+        "donorId": "07e8f04206e10a552d843c77dc94b2b1813410a322dadddb9b2b4521cdd19c81",
         "type": "PF",
         "name": "VLADEMIR ALUISIO COSTA",
         "isCandidateOrParty": true,
@@ -144,7 +144,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "64b51a0aa3b37ddb21a62fa77df01deac0d4d1df5d9bd02c8c384a3a0c00d1bc",
+        "supplierId": "edd8a23dcea3cd89f4203b384628f7e819243a2ecff1426ea92f03bbbe281172",
         "type": "PF",
         "name": "ANSELMO LUIZ DE MIRA",
         "isCandidateOrParty": true,
@@ -152,7 +152,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -160,7 +160,7 @@
         "transactionCount": 4
       },
       {
-        "supplierId": "2a7c22a20af695fa9271d34cad0aec8e3ef9bb305189ff8e282acfc497865c65",
+        "supplierId": "124709c3a90a1ee16932b42ca48f9c41d4982f7d3d478cfe4e78a8c6514cf715",
         "type": "PF",
         "name": "DIVA FRANZ",
         "isCandidateOrParty": true,
@@ -168,7 +168,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "672588986f3099dcbef87d368791b8b2393b8aef0480e1ef59e900dffda6365e",
+        "supplierId": "23278082d4380b598a0a1ae658580edd7cc3829406ea8b82951a7bd28f38cda3",
         "type": "PF",
         "name": "SIDNEI DE PAULA",
         "isCandidateOrParty": true,
@@ -176,7 +176,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "fb7b9681b612d565ab11227cb46b73fa68ceea3a5e543b4329d96c0d154fd7a5",
+        "supplierId": "67c1917b947b53a45ae54b69b19e2c294d0effb81cad2380696d8f6606931ba9",
         "type": "PF",
         "name": "OLEGARIO GENGNAGEL",
         "isCandidateOrParty": true,
@@ -184,7 +184,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "3fbb495e445f77a5d519db27acf9e715904bebe23257e48723771d0615b689c9",
+        "supplierId": "e22575592f4403c325a67e432481637b510835d1c7b58c49ee848bea475166af",
         "type": "PF",
         "name": "VANESSA ADRIANA ALBANO",
         "isCandidateOrParty": true,
@@ -192,7 +192,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "37b6217cb9a2bc30935f0c9df926021afc0ad755e65ac0f73416a823192cbd19",
+        "supplierId": "19e276a583543eb5e37c774302fb96f255afa382609236ef13421a1fd391eb88",
         "type": "PF",
         "name": "CLAUDETE DE PAULA",
         "isCandidateOrParty": true,
@@ -200,7 +200,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "2faf9de9e50b3d6ceba24ac9aea7f925864389e776d958461575bd532629f07d",
+        "supplierId": "49d36fb5ea8209f76345a0d5f6fbbb5122eb471d151d2fa1a0b7771ef757842d",
         "type": "PF",
         "name": "DEJAMIR ANTONIO FARIAS BORDIN",
         "isCandidateOrParty": true,
@@ -208,7 +208,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "088aecc095d97bc090caa7e89abf09976a49d2e0b0a9bdea623551d2af0a86ef",
+        "supplierId": "4f19085b7dd7add463d9f1c94ed40773c21dfea9dc39a9ce6e63bb7c18f843b3",
         "type": "PF",
         "name": "FLAVIA DOMENES MARTINS SCHAPPO",
         "isCandidateOrParty": true,
@@ -216,7 +216,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "8a160cc1e5bdba5f1a5d1ebc45584bfd2a2f3c0fa4ec40ccb68873dba61b80ea",
+        "supplierId": "d182c7cb4ebd529f6e83f43ce0aa9a6209738919ae1035c5ffc20a0d8d134119",
         "type": "PF",
         "name": "MURILLO MEURER DE SOUZA",
         "isCandidateOrParty": true,
@@ -257,7 +257,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

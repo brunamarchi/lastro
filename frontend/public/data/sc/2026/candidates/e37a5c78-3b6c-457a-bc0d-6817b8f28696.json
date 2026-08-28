@@ -66,7 +66,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "e329a19fd7d7d8b9c9d5def179278aaf5a3ff9e3bbd6028c4f995c2096fe2086",
+        "donorId": "b17dd301d9939c112860222cba8761769107611ade99c0d9f63b61f8e9723317",
         "type": "PF",
         "name": "RUBENS STUDNICHA",
         "isCandidateOrParty": true,
@@ -74,7 +74,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "722e04d1535e556907feaae3aeb83bed14d38e4434ea2e52a105bdd002119a60",
+        "donorId": "f9cc4a70e1a8dc9c0747b0fb6d093d42b2334ba9ba92fa78e140712820c4f6d9",
         "type": "PF",
         "name": "PAULO ROBERTO LEDRA",
         "isCandidateOrParty": true,
@@ -82,7 +82,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "97a90c045a1cb762d25dd0794c195161f2267e5073108262607be25b5a59379b",
+        "donorId": "8a3d3a62cc09b46aed5b3fefa06fdbbbb460e99f196c4c503c3e46440142b945",
         "type": "PF",
         "name": "DANIEL RODRIGUES",
         "isCandidateOrParty": true,
@@ -90,7 +90,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "5b65b01bec10a4d555cc7d741e3f8d19da2ce651bd18befaec89ceccc13b83fe",
+        "donorId": "10552b9c6910d01acb5d14824834972e8837f7e1f2904089d01976b9fcd0ecb4",
         "type": "PF",
         "name": "ANDERSON TOMIO",
         "isCandidateOrParty": true,
@@ -98,7 +98,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "8a6ddcc0c7f7c9638af59e2d13e9ccb61ec351435643aa5a92c30f8d39ed1998",
+        "donorId": "049438bd31e71d135d7db9150f65e22af5b6312d35b59e711c97bf4a7af0dafa",
         "type": "PF",
         "name": "MATUSALEM BARCELOS MACHADO",
         "isCandidateOrParty": true,
@@ -108,7 +108,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "supplierId": "dafb585c4da4dd46a428a93876d4a8e7b05b7bbd828d7bc09294ed307704abc9",
         "type": "PJ",
         "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
         "isCandidateOrParty": true,
@@ -134,7 +134,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

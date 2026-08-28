@@ -146,7 +146,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "01e116d634386154fe28d7b5410e1f5000dfafd4a018018defdc4ef8ef82c9df",
+        "donorId": "1ce34199957afb814a4422a7a29e9042da7d777a1bcf0e81fc85ce9a89f95802",
         "type": "PF",
         "name": "CLESIO SALVARO",
         "isCandidateOrParty": true,
@@ -156,7 +156,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "supplierId": "dafb585c4da4dd46a428a93876d4a8e7b05b7bbd828d7bc09294ed307704abc9",
         "type": "PJ",
         "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
         "isCandidateOrParty": true,
@@ -182,7 +182,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

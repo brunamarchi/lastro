@@ -114,7 +114,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "donorId": "795d1be92827fcf4ff7e57602dca33d895d1970fc0943abc87600504a6a745e2",
         "type": "PJ",
         "name": "PARTIDO LIBERAL (PL)",
         "isCandidateOrParty": true,
@@ -122,7 +122,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "57a7c35ac446fc2e81a188c4408a711b22eece633a0a16af0f11022748a24807",
+        "donorId": "474bc64f8bd794f529f52faa2cd79f6c42f0640cb3f5a37a4a5babd310bf8b6a",
         "type": "PF",
         "name": "JULIANO AVILA CUSTODIO",
         "isCandidateOrParty": true,
@@ -132,7 +132,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "517523a47b71e6bed4e8ccefb3b8c6b394d0bf63628b68a528ace9b5aada66f9",
+        "supplierId": "5276e7e373ea63fd8c8894fc5bdfd553faa1ebb54f9f2cb91c50567abb54bb66",
         "type": "PJ",
         "name": "BERNARDI   WANDERLINDE ADVOGADOS ASSOCIADOS",
         "isCandidateOrParty": true,
@@ -140,7 +140,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -272,7 +272,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

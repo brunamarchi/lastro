@@ -59,7 +59,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d5165b47e91be379b6a8914d15c945f3e1c538f353ed9f1e8bc2b699ac3257c6",
+        "donorId": "a8ec0596f5011a09364420366bbae4e2bbc980ba65033555184280d1b585fbdf",
         "type": "PJ",
         "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA - SANTA CATARINA - SC - ESTADUAL",
         "isCandidateOrParty": true,
@@ -79,35 +79,35 @@
     ],
     "originalDonors": [
       {
-        "donorId": "72ab7f9c50895bb17b5c55c37f12f5f5cee3fd00c2118c337235d428acd017ce",
+        "donorId": "e47f9f2485b1214385217a9a3cb9a3a433e493d1338a4b404d60408ae2d13030",
         "type": "PF",
         "name": "THIAGO BURLANI NEVES",
         "amountBrl": 3000.0,
         "date": "24/08/2026"
       },
       {
-        "donorId": "55c31e1148cee089fd38def5de130ead2ba7fc1c3fd2cbdd589db8f487426861",
+        "donorId": "95a067ea4169b6632183ca6ab8b0f30fd5c331bd7e20751d9eb53d9ce45214c0",
         "type": "PF",
         "name": "LUCIMAIA CIOATTO DIAS VIEIRA",
         "amountBrl": 4000.0,
         "date": "24/08/2026"
       },
       {
-        "donorId": "af95ad2d2ce237ee4f9dc1505deb65a0dc9a4f611f7faadd31f98a33451da8bb",
+        "donorId": "578b72cac4d37c8ad8294f9062d55e8abb16e36102d67e6f560346b3b88dd560",
         "type": "PF",
         "name": "SALETE BERNARDA REDEL MALTAURO",
         "amountBrl": 1000.0,
         "date": "24/08/2026"
       },
       {
-        "donorId": "59722eb4ff2d8341bf7fd6dfd4fff664f0ffd892b62ee65b322869d2bd88030f",
+        "donorId": "a29a6d1928cb4d2b92023d710f5561c94fc5c49ba3307eac945637ac9794ea08",
         "type": "PF",
         "name": "JOSE ANTONIO BREZOLLA",
         "amountBrl": 1000.0,
         "date": "24/08/2026"
       },
       {
-        "donorId": "0928d8cc71861529249e503e221e72d779a6b7ae0a9d14819288efc060eb4e29",
+        "donorId": "04c89921a270c1239e43fb9eff518bcc4d9bb541d425f4aef28f56a7c4fe3dd1",
         "type": "PF",
         "name": "MARIO LUIZ PEREIRA",
         "amountBrl": 1000.0,
@@ -131,7 +131,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

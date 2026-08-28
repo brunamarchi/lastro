@@ -61,7 +61,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "21af8eab0224b7b1e034356dc165e263e5d8ca0c3c3bd7e488633ffaa9fa3f1e",
+        "donorId": "a06345ab1c527d1be400e9af413999813c5d42f57710f768e58cadf321bbb8a0",
         "type": "PF",
         "name": "JOSE ALBERTO OLMI",
         "isCandidateOrParty": true,
@@ -69,7 +69,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "7102fc5be5a80e4a7df7c2a5a2525f0b1129dda88bf7e509c941e2bffade8247",
+        "donorId": "f9ab03fb81d8d3621ec38c29c1b2a70a1767833b4d579fee1c42bfaeb3e1f156",
         "type": "PF",
         "name": "FRANCIELE CRISTINA DA SILVA",
         "isCandidateOrParty": true,
@@ -77,7 +77,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "b2bff32e94d7d67823f5cd22f614fbd9779c8efee7f265635ee22e8ae82ffdb2",
+        "donorId": "1786296cbccdf92d9e03f06a4fd82e2fb95f44747b2cad4e229ff5dde6d7bb44",
         "type": "PF",
         "name": "VALCIR BONATTO",
         "isCandidateOrParty": true,
@@ -85,7 +85,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "5f84d4aeec33ebac58719332f6a66caeca53acfe707c7d02c12f07f80f0a596d",
+        "donorId": "e3c88b9e5944446065777e91d8445a9da4459adb097aaa1ba37b83b02a7350c3",
         "type": "PF",
         "name": "ELISANDRA ZAGONEL MACHADO",
         "isCandidateOrParty": true,
@@ -93,7 +93,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "4df1cd357e8eed4b3d08ea8b590f77eb8a0f4eeb5130802a9966742a557b6768",
+        "donorId": "c62d5b2f28ce31929ef3fe85cd7fb9294da58253770502f821e00e2ca8281fb7",
         "type": "PF",
         "name": "NILSE DE LOURDES ZAGONEL RUBINI",
         "isCandidateOrParty": true,
@@ -101,7 +101,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "0e8e653b5ea964e1c11ba2f01899eb35ea4b2f05fab94221193eef4484949d1f",
+        "donorId": "cd1cc2bd7d1092db320259d794a0fcec0a81ff9e710c39064d3faf91604a79ff",
         "type": "PF",
         "name": "ANDRE PESSINI KRUTZMANN",
         "isCandidateOrParty": true,
@@ -109,7 +109,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "1d87fbbf5aec909de94ace33c2e646060b69b576cbe647f632e7943a23c1a191",
+        "donorId": "669dd929b1bb3039cf217ac26f10208f7ad24425ad0523d2c1cadb0ea4ead6e2",
         "type": "PF",
         "name": "DELIRES ZAGONEL DA SILVA",
         "isCandidateOrParty": true,
@@ -119,7 +119,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -145,7 +145,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -71,7 +71,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "1147f5b09a9aabb0c4e124976995b4b1d8930158625671ca13f2c521116275d2",
+        "donorId": "0a3e704733bbbb200048e4b088443fdfbb119ebf67d0a0cc3448d7f6a310f344",
         "type": "PF",
         "name": "LUCIANO DALLO",
         "isCandidateOrParty": true,
@@ -79,7 +79,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "dc7d9cea659c4a0a839ab441225d520abc864cf028dcec406d5664d77eb2f362",
+        "donorId": "e79120652b43853771a98138389bb5d95b11f66f791f7dc919b3a99b5d178e68",
         "type": "PF",
         "name": "ANTONIO SERGIO STEIN",
         "isCandidateOrParty": true,
@@ -87,7 +87,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "0e53aec2e085a4fbe645d1bd15adcd0101c87f9bb54a157bffb11ae574f0f47e",
+        "donorId": "d4ec4cf29a7569ba153a527a40a2282ccd3c22e319d0624eb8d5ed654c32e488",
         "type": "PF",
         "name": "ALEXANDRE LEAL MORAES",
         "isCandidateOrParty": true,
@@ -97,7 +97,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -138,7 +138,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

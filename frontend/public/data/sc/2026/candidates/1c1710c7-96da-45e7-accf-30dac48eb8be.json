@@ -94,7 +94,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "27fc0cedd2bacc4367e39abf20a235356655c29f93ae7179d8a3b111f15a75f5",
+        "donorId": "8babee2e44d5b13c00a719d50bcfb01710d4171114c59c4f55341786cc249d5b",
         "type": "PF",
         "name": "GIANCARLO BRISTOT BARAUNA",
         "isCandidateOrParty": true,
@@ -102,7 +102,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "f98f66b9710b2cf2757d4a561b9e367b4363e9dbcc5e0b33c3841b79f55a7002",
+        "donorId": "5fb468599fb9c541bf7b0698471ccbe0af80dbcbcd02c3e3705aa579661d921b",
         "type": "PF",
         "name": "GUILHERME ARNIZAUT",
         "isCandidateOrParty": true,
@@ -110,7 +110,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "fb4827d80d42614e7807e5604d04cbd8a74c4ce3454aca1b341e9199a1234dd8",
+        "donorId": "a5cf56c2ea16d82f07dd23ff3df148f49ef1cfdd885c0de87a4e216ce69e9d77",
         "type": "PF",
         "name": "DIEGO MACHADO VIEIRA",
         "isCandidateOrParty": true,
@@ -118,7 +118,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "912b3a452fc879176cddc0d602b6952ef8f38931ca117f32e57b265a65423ab4",
+        "donorId": "068f58006e4935b9f6efe8845d307a448e7f692918fab7e603d0743dc10ef53c",
         "type": "PF",
         "name": "PAULO SOTO DE MIRANDA",
         "isCandidateOrParty": true,
@@ -126,7 +126,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "7d0627bb28aaf1b6c0ec3a2f0a9b6a321985b43f88735a1d2482e700101b26e9",
+        "donorId": "2c861547b12890de0c9b99e4bd36dbcfc1b3e29d9e665b5ecfccb053b43c05c7",
         "type": "PF",
         "name": "DANIEL SOUZA COTRIM",
         "isCandidateOrParty": true,
@@ -134,7 +134,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "46104999274f8d0d3830ba0c976eec9d3d16aab00ac8e1c358cb1c166d76e654",
+        "donorId": "ca05231e07f327ed29c925b94b29c6db0e8827435d7779f6c9af78c508b081ec",
         "type": "PF",
         "name": "TIAGO LUIS BONACINA",
         "isCandidateOrParty": true,
@@ -142,7 +142,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "05bc45676353cff6def75ce259e1578a56a14fc2899d36e3440f537332e3c128",
+        "donorId": "c06a7418007bd583eb7e5f70b9011e58a34029712ef014fe2a1fa4424817ce4f",
         "type": "PF",
         "name": "JULIO PAVEI FURLANETTO",
         "isCandidateOrParty": true,
@@ -150,7 +150,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "52527728254f989c31b509ab60fd9e5f2b4995b408b68f6bba19b6dbd6134a50",
+        "donorId": "1b093639ca8a67b41604f7f9dd741993589fc5b55fa4a5344015d05635aca6da",
         "type": "PF",
         "name": "FELIPE DOS PASSOS",
         "isCandidateOrParty": true,
@@ -158,7 +158,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "6f13109d6bb97a6b70b6dfe4a478242a951cc1d3e4a20c93e29dce3ed66468cd",
+        "donorId": "e9d9e4822927b56f9623bcd34f984d62cc178a297fa92e101899b0ebe29319e4",
         "type": "PF",
         "name": "MARCOS GESSER",
         "isCandidateOrParty": true,
@@ -166,7 +166,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "208452992bc139eff1fc7ad94d80c6a78b061d7a7131dad46486b534b440be23",
+        "donorId": "15ab6121a2be000535a00fac62269c6740f787a1365fd6415e5023fe05362919",
         "type": "PF",
         "name": "VINICIUS FALSARELLA",
         "isCandidateOrParty": true,
@@ -217,7 +217,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

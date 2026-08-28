@@ -100,7 +100,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "1d6644930337207fc41c28a63012e0485510fc86af9b1628e932bd415bc4f5d4",
+        "donorId": "aa11162f6f1870c80e2c2b8e4feb2ae03ea72b1e5dc6c2c6e109f72e281a7954",
         "type": "PF",
         "name": "JONIANDERSON MENEZES",
         "isCandidateOrParty": true,
@@ -108,7 +108,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "ae4907cfe1c81d132e87afaf2b69835772f9701efacb8f9936233db20ca5f31f",
+        "donorId": "9a550679999248037b637cd7e3c398d198190bbf160e603dc2d55d7aa9a27fbc",
         "type": "PF",
         "name": "ANTHONY AMAYA",
         "isCandidateOrParty": true,
@@ -116,7 +116,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "10c811b42c4def28a099007efa6442e9025e1b2d3524ea68d0e6f7eb7589146c",
+        "donorId": "1bfba8c0b1c7484b6349ddc244f247a7352738e2b034a5eb7a0c2314a60ee407",
         "type": "PF",
         "name": "LEODORA FERNANDA BLEICHVEL",
         "isCandidateOrParty": true,
@@ -126,7 +126,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "02084efa1a58ca8e5e0817083ef2cffb9bd8d8dec1a5b2be127415f0e16716b6",
+        "supplierId": "998addb3c27b1eebbc251fb8393886a1e2cfb23328e411f922c9dfef2717746c",
         "type": "PJ",
         "name": "MENEZES NIEBUHR SOCIEDADE DE ADVOGADOS",
         "isCandidateOrParty": true,
@@ -134,7 +134,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -160,7 +160,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

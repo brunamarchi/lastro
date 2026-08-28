@@ -83,7 +83,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "11c88b0f0de12366078e3cb4d6a7586c082e541dc386e57ba1e896c55c9ca4bf",
+        "donorId": "22a50562b322f0543cee7bec4460ef1c923afbf2478aa683f175d41dfd6434e0",
         "type": "PF",
         "name": "SERGIO DA ROSA GUIMARAES",
         "isCandidateOrParty": true,
@@ -91,7 +91,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "e9778ae568696c69d08ccdc2ba484ceae6a1b1b58a7fa1cb058e84c7e363239e",
+        "donorId": "b4151c4fa2b1745a78bc453cd2efc02f6fd376324bdd28c414cacce8d77db268",
         "type": "PF",
         "name": "JULIO CESAR MARTINS",
         "isCandidateOrParty": true,
@@ -99,7 +99,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "fa9491f7a76e7d8439393d5acaf1b12034b292bdedb80166a8698b5b0c66e553",
+        "donorId": "aeb30a45233561a23e869015bde0f8f30ef3354bc4818b635e278bff8cdffc92",
         "type": "PF",
         "name": "MATHEUS LUIS NIEHUES",
         "isCandidateOrParty": true,
@@ -107,7 +107,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "89b702098447074d893ba369a638aff9f14032bdc786cc27216ba5663a2aac02",
+        "donorId": "6c15d3f3276703d90daaccfecefdf127a3f818b17310e47338af260500bcd8e7",
         "type": "PF",
         "name": "MARCIO LUCIO DOS SANTOS",
         "isCandidateOrParty": true,
@@ -115,7 +115,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "ff57475ec3c5cd0a5eec74031d2881373c054f5cbdad450b0b53799738a77714",
+        "donorId": "6252bf63df4cbe3f284b2f51abc9b32e80754540ec493e6acd12dc12acdab585",
         "type": "PF",
         "name": "ALEXANDRE JOAO DE SOUZA",
         "isCandidateOrParty": true,
@@ -123,7 +123,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "c55ad9e147a96a87983e70caaf4eff815da5bd9cd14f7a4303ff1fa0a3ef0034",
+        "donorId": "55b9b85f395edc3bdf29ce892e51eb19a26d168aefabea08f88fc86aa6af99ba",
         "type": "PF",
         "name": "WAGNER PEREIRA RAMOS",
         "isCandidateOrParty": true,
@@ -131,7 +131,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "4517362e9be4c2a2761a07f359ac68a95082f53ab2fedf29765779bf491970c9",
+        "donorId": "85711a22cc418a9d1eb979ffa914140a0bbc309381ae633f6953481fad1c00ee",
         "type": "PF",
         "name": "NELSON GODOFREDO MORAES NETO",
         "isCandidateOrParty": true,
@@ -139,7 +139,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "7b629abe8f43df72c9767a0056ab5ec3e3eaa57dfe822a1ceb106366bba6a139",
+        "donorId": "0a65e35408cf1594499385f4c9eec05d0624c872539a72a18db8466449410450",
         "type": "PF",
         "name": "JOSE JOAO DE AMORIM",
         "isCandidateOrParty": true,
@@ -147,7 +147,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "66e5fdb155aa89fb8d34f5f88252afc8b22ebb9e8e80bcb12e01d33c2d44fbe5",
+        "donorId": "9bf53da877f8a7f9be50b8d5ffa6b623d4410a303737d0d824c045611811554f",
         "type": "PF",
         "name": "VOLMAR GANDOLFI",
         "isCandidateOrParty": true,
@@ -155,7 +155,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "aae4dcb2f0c40c668d5373f59628160ad5c7a92177737c2ccac7439c3833341b",
+        "donorId": "04c11db31da41e5c9c5650081ad0276d0661b2f1876f41de7039c3746258cc25",
         "type": "PF",
         "name": "FABIANO MIGUEL APELIAO",
         "isCandidateOrParty": true,
@@ -165,7 +165,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "43cb749e362adaa58fc970b26e721518c0e06facc539f71cb528d5d44d369c4a",
+        "supplierId": "1a3965ed61249f4e30d29951947028e9f8a7214652a0d377fa92481b751f6064",
         "type": "PJ",
         "name": "TECHGRAFF GRAFICA E DESIGNER LTDA",
         "isCandidateOrParty": true,
@@ -173,7 +173,7 @@
         "transactionCount": 2
       },
       {
-        "supplierId": "e0f0ca5be4d9eb911bdf9f55ed4f71fa30251943a535fe11d024aa5210190bd4",
+        "supplierId": "c45dfbf0a1441ddca45286111f9b24ab67a62a9de3ab66e380a15b8576e7bf34",
         "type": "PJ",
         "name": "AR UNIFORMES LTDA",
         "isCandidateOrParty": true,
@@ -181,7 +181,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "132a2f4e0dba627ac2b87ef3eba7593025bee2a40f1b20f0c43580b61ccb0ee0",
+        "supplierId": "7d96f8ba166065fa7ad642b55a7ec5042108982b438567d6b5ab19226a5f8770",
         "type": "PJ",
         "name": "IMPRIME ONLINE LTDA",
         "isCandidateOrParty": true,
@@ -189,7 +189,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "3d746642cdd500b8e04abaf5ca4f03c5cade8d280bcff0ec57e50dd4ee27659c",
+        "supplierId": "f44b6c3b764805af7aafb8781ea047fe1bd521ec7a76275192d466213bf76d82",
         "type": "PJ",
         "name": "A A MAINARDES LTDA",
         "isCandidateOrParty": true,
@@ -197,7 +197,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "8804a3041b99959497c736a6bf98eeb28f488cfc200b3cc4a1a661338df299e1",
+        "supplierId": "c64b4567a440848f6d9d01e6d745821f74ff12de098590127b58773e313a6b0f",
         "type": "PJ",
         "name": "SYGA PLANEJAMENTO E MONTAGEM LTDA",
         "isCandidateOrParty": true,
@@ -238,7 +238,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

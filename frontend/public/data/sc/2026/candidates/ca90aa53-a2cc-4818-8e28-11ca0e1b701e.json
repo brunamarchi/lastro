@@ -91,7 +91,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "f7608a6de8fecf6d609447dd42e79b3882db9d1e276e95f5304641fa821bb1d1",
+        "donorId": "c41c1d1ad35d76eaa662711e01755e8e6bcf45df344f7dff81ee0ac906928fa5",
         "type": "PF",
         "name": "DOUGLAS DE LIMA",
         "isCandidateOrParty": true,
@@ -99,7 +99,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "1a1567ef046ca1fa9d20d3636c21754e9e6eb7b363c65b81eb673e93b4913cde",
+        "donorId": "af8bd91b0156245f3ea5e26250316fe065385293feec51d6cf3f1fb49a560a66",
         "type": "PF",
         "name": "LEONARDO CANELLO BRANDT",
         "isCandidateOrParty": true,
@@ -135,7 +135,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

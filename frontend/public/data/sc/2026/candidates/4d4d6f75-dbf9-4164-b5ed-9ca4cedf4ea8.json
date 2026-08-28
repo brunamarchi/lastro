@@ -53,7 +53,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d5165b47e91be379b6a8914d15c945f3e1c538f353ed9f1e8bc2b699ac3257c6",
+        "donorId": "a8ec0596f5011a09364420366bbae4e2bbc980ba65033555184280d1b585fbdf",
         "type": "PJ",
         "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA - SANTA CATARINA - SC - ESTADUAL",
         "isCandidateOrParty": true,
@@ -73,42 +73,42 @@
     ],
     "originalDonors": [
       {
-        "donorId": "8d8cb156cf048ea096f654efded2fb41a503b5c041b97ca80771c2bb1f94696f",
+        "donorId": "c07abc6163c60874126f8cd26cd0ecc82ece929b5ff1e6f1324a15d3c9074ce5",
         "type": "PF",
         "name": "ENIO GENTIL VIEIRA JUNIOR",
         "amountBrl": 1000.0,
         "date": "25/08/2026"
       },
       {
-        "donorId": "4cd03558fb02bf6a5bfd3e69b859b8baa6416a7a620af1a7b9d22553980941ac",
+        "donorId": "83532a25510be000f592c37dcd511961c9f32cdc215a2378c2c4151fc2ff50ba",
         "type": "PF",
         "name": "CAROLINA JORDAO ZILLI DE SOUZA",
         "amountBrl": 2000.0,
         "date": "25/08/2026"
       },
       {
-        "donorId": "ee1f0e16a01029fce71cfc57472641999f6a91c89790535b109aa81bc0fbed0f",
+        "donorId": "95e6e7bf5237b884dd3d3efc8c59361cffa44fe184239e03609b2db98363be6a",
         "type": "PF",
         "name": "ANA PAULA PRADO GERENT",
         "amountBrl": 2000.0,
         "date": "25/08/2026"
       },
       {
-        "donorId": "dec1f6759bf95703c14809dcb922d0be3abc59845df8fd5ce82108342481bd61",
+        "donorId": "28189ea5075d82dc1016b2c5456dfd525ccba9c2de8eb157ee22329566b6882f",
         "type": "PF",
         "name": "KETLIN PRISCILA VENZON PAIVA",
         "amountBrl": 2000.0,
         "date": "25/08/2026"
       },
       {
-        "donorId": "4549476e03022e5a300c594148a4e4cd28112ef9f7445c1b4315c38e6b97007f",
+        "donorId": "3961178f7e221b2b1c1fd44a0a25dede672a10681a9aead0bd7b48fca6b9ea40",
         "type": "PF",
         "name": "PATRICIA DE AGUIAR",
         "amountBrl": 2000.0,
         "date": "25/08/2026"
       },
       {
-        "donorId": "7321d98c71b5e7145d259398070344725294166cbf299dc73dfa6a793531b1e3",
+        "donorId": "fc9f3a3f164199bf759d9f111c484fdf0c84e6e706839024274dd9d26691a225",
         "type": "PF",
         "name": "JUSSARA VIEIRA DA COSTA",
         "amountBrl": 1000.0,
@@ -132,7 +132,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

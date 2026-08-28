@@ -164,7 +164,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "c7d2289e7a7ab6d8e565cba48a18f1d9979ceeb2a0466489dac5e2b615df77e5",
+        "donorId": "90d87e5c22f4650711d05ad3a3f9b91380d55c6c06e5c246b6be46a19faa6ff1",
         "type": "PF",
         "name": "CELSO MATTIOLO",
         "isCandidateOrParty": true,
@@ -200,7 +200,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

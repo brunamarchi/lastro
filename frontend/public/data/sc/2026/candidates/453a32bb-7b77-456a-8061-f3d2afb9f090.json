@@ -64,7 +64,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "c3c60da095219ee469dc6f71cb4c2612d76bdc46b273eb0f7e97c78d0c9ef666",
+        "donorId": "b99995d7704f75004ea7cb2bf404685c06c1a762bf5ae40f5b4a8fd7afe5fcd3",
         "type": "PJ",
         "name": "PARTIDO  COMUNISTA DO BRASIL - BRASIL - BR - NACIONAL",
         "isCandidateOrParty": true,
@@ -100,7 +100,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -81,7 +81,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "aa5feb8db4272cbecfe26323503fd02ae45d15d8b054b338abbb95a3cae1d97e",
+        "donorId": "a825c90df6aa4d592d250bc6ec97e6f3dc8d5a90bb07f2585b9d1b37c9ef3943",
         "type": "PF",
         "name": "TIAGO ZILLI",
         "isCandidateOrParty": true,
@@ -132,7 +132,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -57,7 +57,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "68cd1a536890dbda4d08d4ab73b35792118bf54ac67e750be1e588c17dedb4c8",
+        "donorId": "69aea60fe404072cd503653bd84eca7116b3a649d15b2c2444f903e745e30bde",
         "type": "PJ",
         "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
         "isCandidateOrParty": true,
@@ -65,7 +65,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "donorId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -75,7 +75,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "supplierId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -85,28 +85,28 @@
     ],
     "originalDonors": [
       {
-        "donorId": "356fafb3ef9b490283c02783fd0f4d38cdf0b0e43a13f499a0e35c7424dcee8f",
+        "donorId": "3c01aa15c9fa245a29e7d55c1ad19651d4abb25e00dc106f3ff93a985cdd8959",
         "type": "PF",
         "name": "ANTONIO FIX ARANTES",
         "amountBrl": 20.0,
         "date": "01/08/2026"
       },
       {
-        "donorId": "11df487e3c927e6a5149a12ef975b71c76ac4e44b6171807942959ddd72dedc7",
+        "donorId": "ec969519d566b7d0db6c7d7c57e0a5007e1e0e80998652321fcb25e5559f6874",
         "type": "PF",
         "name": "MARISTELA GIASSI",
         "amountBrl": 100.0,
         "date": "31/07/2026"
       },
       {
-        "donorId": "836616ad171fa0f76fdb1d22801c950ddb9e8fba4a4ec43efe3c00eac6f72494",
+        "donorId": "bd08258acefc8460d9d83e0aa299ec676709e483469ab78ae181f60a5afa9a86",
         "type": "PF",
         "name": "MANOEL SANTOS",
         "amountBrl": 50.0,
         "date": "03/07/2026"
       },
       {
-        "donorId": "1c4d4334996d398f495956fa7c40bf18168a3e9d83911bd896e6be34f90f4239",
+        "donorId": "b7b66f34fb20fc32806bc97a1ac4362cce6d60c574178b17dec6fb12a8649be4",
         "type": "PF",
         "name": "MARTA RAMOS COLLARES",
         "amountBrl": 50.0,
@@ -130,7 +130,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

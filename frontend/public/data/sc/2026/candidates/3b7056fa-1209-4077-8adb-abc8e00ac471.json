@@ -109,7 +109,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "bf825965bf948964f32e7084b65eed1f4cc8985be38dfbd2fe78245376f9f544",
+        "donorId": "7b15ecde6d6a5c1244805bfddab4c68b507b006948e774e76246696daa21506a",
         "type": "PF",
         "name": "ANDRE LUIS PEREIRA RAMOS",
         "isCandidateOrParty": true,
@@ -117,7 +117,7 @@
         "transactionCount": 3
       },
       {
-        "donorId": "59be5c438e9925bb48a855e2d53b704542f6a841c005b4dbb4f156d7d812cc6b",
+        "donorId": "4b26b276b00bc11d97b321d40b8a9abc68de0319326caf5b9fb844099174db7d",
         "type": "PF",
         "name": "RENATO TRALDI NETO",
         "isCandidateOrParty": true,
@@ -125,7 +125,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "a5f09bba1074fa18b9e3278a312c13ed53d392b062e57ac100ed09a890e0be1d",
+        "donorId": "321857dc6d69645651f5669c9b4f5d788c190ebad471f8c98feb3656d32c1693",
         "type": "PF",
         "name": "JOSIAS BRANDEL JUNIOR",
         "isCandidateOrParty": true,
@@ -135,7 +135,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "d77ccc7750a432871a8f98389c87ef0a6aa14a4c475a7b68ffa5faa44009d7d9",
+        "supplierId": "d98134cc822f22bce4c3d6494dba36275423e446b8b31adafaea8c53262adce8",
         "type": "PF",
         "name": "JULIANO WILL",
         "isCandidateOrParty": true,
@@ -143,7 +143,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -151,9 +151,9 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "8834ef9e03d98afca473bfc1e4e5314ce3647a47f060eff4449eca152fd6dded",
+        "supplierId": "8fd8f9b44dc1645ea0f2e02b52317059a00e7a1250c480d0a3d6816d71b1bd0e",
         "type": "PJ",
-        "name": "ITAMAR BORGES 63115255934",
+        "name": "ITAMAR BORGES [documento removido]",
         "isCandidateOrParty": true,
         "totalBrl": 530.0,
         "transactionCount": 1
@@ -177,7 +177,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

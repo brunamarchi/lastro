@@ -149,7 +149,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "abacafd8e1392aac513246b4b620eb44f363a6a1f93fc2db34952b737053ddf1",
+        "donorId": "c2a7be4ce1f4584c81e2aa889565757bfb30517efb3f74c36d6861a34d395fa2",
         "type": "PF",
         "name": "SAMUEL TEIXEIRA MENDES",
         "isCandidateOrParty": true,
@@ -157,7 +157,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "42853647404cc6b13a6b6eafb3b452c652e131464dbea0d815d9ea4ff4cd5515",
+        "donorId": "808421ab8334b293d8529b343562735b2453e4b694ab56403f7a4909d3361d94",
         "type": "PF",
         "name": "SILVIO DREVECK",
         "isCandidateOrParty": true,
@@ -208,7 +208,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

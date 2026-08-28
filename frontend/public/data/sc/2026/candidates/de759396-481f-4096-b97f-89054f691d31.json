@@ -53,7 +53,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d5165b47e91be379b6a8914d15c945f3e1c538f353ed9f1e8bc2b699ac3257c6",
+        "donorId": "a8ec0596f5011a09364420366bbae4e2bbc980ba65033555184280d1b585fbdf",
         "type": "PJ",
         "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA - SANTA CATARINA - SC - ESTADUAL",
         "isCandidateOrParty": true,
@@ -61,7 +61,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "7c292d13902e085a86ff7dc665757578781b8f31446d9b941f600c1044dd7487",
+        "donorId": "37b2e16af337aa054b322d7f569d69d6441a61f3f40add427873d4720a7b6534",
         "type": "PF",
         "name": "CRISLANE EVARISTO FERNANDES",
         "isCandidateOrParty": true,
@@ -81,14 +81,14 @@
     ],
     "originalDonors": [
       {
-        "donorId": "f7ff760dbc3ed7232be2b7f7fcdaf7403cb7856ce2a45db6fea56be0361126d5",
+        "donorId": "e0f3d8eecd141a4c2c339880ac5f07e3e3cb1fc1225114048fde39fdc116f06e",
         "type": "PF",
         "name": "MARCOS LUIZ VIEIRA",
         "amountBrl": 5000.0,
         "date": "21/08/2026"
       },
       {
-        "donorId": "45a048cc69ca6cd66ebb2645940da5473c5bf5a2ee97d917b4aac04c05d99d85",
+        "donorId": "1f0cd5c3b729fecc74be8511bedb3d48022e17e74d8798dffe567c4cdaf7193f",
         "type": "PF",
         "name": "BRUNO LORENZ",
         "amountBrl": 5000.0,
@@ -112,7 +112,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -119,7 +119,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "874f95e9f27c2245512b68a9f9f602e359b0ec2d53cd141c5245ee437594299f",
+        "donorId": "2251cb1ea9564a7e9b5a1bfb7496c935690cc2b071f9ff4a83448cdcf3156da5",
         "type": "PF",
         "name": "CAMILA MARTELO GIOVANELLI GASPAR",
         "isCandidateOrParty": true,
@@ -127,7 +127,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "84c2298d15fa7ad7a3c43b08d1f5ece6382fed7de064bca49cbb5b46be38a9a6",
+        "donorId": "f0ed8daafb88d8f11adde254084806d5446144ec6e71624ab2ccf6d5d345b393",
         "type": "PF",
         "name": "LUIZ ALBERTO BARBOSA LEAL",
         "isCandidateOrParty": true,
@@ -135,7 +135,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "63a3df839919e218dd6ce2392dd23eeb598aa97cfc12480b20fab77282673f4e",
+        "donorId": "b9762e9e60b21cc28924841597cee6a583a443bd34554e997425d3f5bdc382bb",
         "type": "PF",
         "name": "ALEXANDRE PEIXOTO LANDIM",
         "isCandidateOrParty": true,
@@ -143,7 +143,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "8883d3e52710ad12b90ce4b3f1c253873479462f970ec0e642ec4073fe5c685b",
+        "donorId": "0f01c3b9dda3b0618332e9a1db4413475db99c213264ffa00747603a682f98df",
         "type": "PF",
         "name": "PEDRO ALVES IZE",
         "isCandidateOrParty": true,
@@ -151,7 +151,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "f662599b2f05ed30ecb8dd8203bb9158e331b10ce6d4b75cc84e8fdeb5f694a1",
+        "donorId": "4bc6f4a8d198350eaab5f6b97b71bd414f0da67fcae5059fc926e4d1867b1c7a",
         "type": "PF",
         "name": "FERNANDO CABERLON GEISSLER",
         "isCandidateOrParty": true,
@@ -159,7 +159,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "7c673f3bcb3595bcacb164cf0015e8412018e0ac50e175b1daec57c40e5900af",
+        "donorId": "692bc95e93d6ab0013e6c16480d00b37d591fd3c12ae3f62629ff8d1ceac45ad",
         "type": "PF",
         "name": "CLAUDIO WILIAM AMOEDO GUIMARAES",
         "isCandidateOrParty": true,
@@ -167,7 +167,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "d32cea78ae69060dced07f73b15aee77b9fb3e61ae8d9b4adc00e60a5194b2ab",
+        "donorId": "5cf6f31e68a0fc6d375596d6afb2f68ed4f4db782df04580ffbfbff5b51274c7",
         "type": "PF",
         "name": "GABRIELA DIAS KOLLER",
         "isCandidateOrParty": true,
@@ -175,7 +175,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "53646bbc3c6c8f9896d7d88a73cf136012e2ac21d32afece8779593bfe7240d0",
+        "donorId": "e9e6f8d8186bb28c5bbd14380f095e74194221815474d49046480b9768f4e4ec",
         "type": "PF",
         "name": "GUILHERME GIOVANELLI GASPAR",
         "isCandidateOrParty": true,
@@ -183,7 +183,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "e6647f0fe38ee402dda700ca16653038a6ef67d9cb3e86f369a4396a21f81e93",
+        "donorId": "634626794e0a9a9f4b86043866d960ef9d2c82ae7c08fad7de94368df7bb171a",
         "type": "PF",
         "name": "FELIPPE LUIZ COLLACO",
         "isCandidateOrParty": true,
@@ -193,7 +193,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -234,7 +234,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

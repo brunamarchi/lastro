@@ -114,7 +114,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "donorId": "795d1be92827fcf4ff7e57602dca33d895d1970fc0943abc87600504a6a745e2",
         "type": "PJ",
         "name": "PARTIDO LIBERAL (PL)",
         "isCandidateOrParty": true,
@@ -122,7 +122,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "3076f60744181f5906e7f314a2bdf450b6e07044f840be1ba5a661337b1bd676",
+        "donorId": "832d23ead08a6db9dc3a7d5402f1545e422bc5cb0daac0b3716371b88e180807",
         "type": "PF",
         "name": "LEANDRO SORGATO",
         "isCandidateOrParty": true,
@@ -130,7 +130,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "eabc19efea295a88e57267e2dc29b17ba0715435d1536c40d7d9290d5da3786f",
+        "donorId": "2af16fea75b5f0167cc0846c2c45eeeaf647639660eb018b568548c4bbf4487f",
         "type": "PF",
         "name": "SANDRO ALBINO ALBANO",
         "isCandidateOrParty": true,
@@ -140,7 +140,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "78aca85feb879d9f41c419939509c23b47c26b5e43324363474caa3d94519d21",
+        "supplierId": "6b447ca77c097400aff62a340708c5648c0da82f9bafc4871fe3fb60d590ece3",
         "type": "PJ",
         "name": "GL EDITORA GRAFICA LTDA",
         "isCandidateOrParty": true,
@@ -181,7 +181,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

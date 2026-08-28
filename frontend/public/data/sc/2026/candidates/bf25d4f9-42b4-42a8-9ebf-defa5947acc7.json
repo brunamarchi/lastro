@@ -56,7 +56,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "e4a22553b90e1fe2075bd3c3c71b747ba585e50a87ddfaa02c8a8478ce5cf135",
+        "donorId": "9def61b2c0e14400e2420a8daa43633bc2a15010e210305eece93de6b3eac72b",
         "type": "PJ",
         "name": "PARTIDO NOVO",
         "isCandidateOrParty": true,
@@ -92,7 +92,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -66,7 +66,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "fd68dfaa35ec8597f3a5fae3b8e877943f1aaf9b1a0da549b17f737c9f7a9d99",
+        "donorId": "f3de6345725632b6f4731264bfb1c3aeb2741eaec6dc21accf138cb09819565f",
         "type": "PF",
         "name": "RAY ARECIO REIS",
         "isCandidateOrParty": true,
@@ -74,7 +74,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "af928b21fa720d59d78b13a501de4dad3f1e777faddac8c485957f944bc4d95e",
+        "donorId": "484cff23c0fd7ee3128ea9d791d856cb73a567b5931f94a6d593279471769a34",
         "type": "PF",
         "name": "PAULO AUGUSTO MACHADO",
         "isCandidateOrParty": true,
@@ -110,7 +110,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

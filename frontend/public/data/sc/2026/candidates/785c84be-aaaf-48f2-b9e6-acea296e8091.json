@@ -99,7 +99,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "4b040e7258f8711f2c629a84fb5fcac2631d958ae65435fae26ff9d0678bdf2f",
+        "donorId": "c1eaae0ed7dff730daec2afda03a414803a0b6434dc88c8dd33888af99464d4b",
         "type": "PF",
         "name": "DIONISIO LUIS BERTOLDI",
         "isCandidateOrParty": true,
@@ -135,7 +135,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

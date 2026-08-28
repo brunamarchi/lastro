@@ -234,7 +234,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "c7c54b358cdc9bfc2381114ccb6d78fbb9db9daa0c66feafd95129cee6a034b5",
+        "donorId": "33a34f6ce53c50f28d781d57be2f0b54dfeb92de7b3af64b6b3a43fc1e67349e",
         "type": "PF",
         "name": "ALTAIR DA SILVA",
         "isCandidateOrParty": true,
@@ -285,7 +285,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

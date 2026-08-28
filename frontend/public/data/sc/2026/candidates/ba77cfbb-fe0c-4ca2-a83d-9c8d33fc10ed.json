@@ -91,7 +91,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "ae5b9c18dfa8b2c92d7a5145d99ebd4db753086e81e783839ecd1688e3865375",
+        "donorId": "969b4668030a7646c9bb93b66b3789bc522721bccf7c987a3b9f52049445a68b",
         "type": "PF",
         "name": "MIGUEL ANGELO SCARTAZZINI BOCALON",
         "isCandidateOrParty": true,
@@ -99,7 +99,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "eba3e8a27f3a34caf49c84479dd9a1b147cca4a180911b4b7a2e8c8e1b2d0fa5",
+        "donorId": "ee1144e39a07f6fe63e2ca153ca52b9c8f8cdc1d04237d3ae97c1d18d8d7eac0",
         "type": "PF",
         "name": "WILSON TREVISAN",
         "isCandidateOrParty": true,
@@ -109,7 +109,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "638b342d2caf1e8f3a3724dbfc900f37a8d9f06e52725ad6cd74cc21ebabb83d",
+        "supplierId": "31c9a2ee6ae5e0a9187e4e8f30818a2054e73ddb898c083e8bc0210fa91f41c5",
         "type": "PJ",
         "name": "CAMARA DE DIRIGENTES LOJISTAS DE SAO MIGUEL DO OESTE/SC",
         "isCandidateOrParty": true,
@@ -135,7 +135,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

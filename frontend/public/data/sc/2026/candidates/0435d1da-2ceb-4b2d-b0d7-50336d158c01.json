@@ -53,7 +53,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d5165b47e91be379b6a8914d15c945f3e1c538f353ed9f1e8bc2b699ac3257c6",
+        "donorId": "a8ec0596f5011a09364420366bbae4e2bbc980ba65033555184280d1b585fbdf",
         "type": "PJ",
         "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA - SANTA CATARINA - SC - ESTADUAL",
         "isCandidateOrParty": true,
@@ -61,7 +61,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "e517a96985c9e81a8d402f447afa3b6c66982e34c3fd8c2d054875fdef2eb616",
+        "donorId": "5c0fff32d2e3ee6af330b6a6417605f4ffdbb3dc48b3520879572e8e2184f700",
         "type": "PF",
         "name": "FABIO TORRES ARAUJO",
         "isCandidateOrParty": true,
@@ -81,14 +81,14 @@
     ],
     "originalDonors": [
       {
-        "donorId": "380906ed99ff4ce0a2d25af6acf90752508c530b31c8a15812452759ba552093",
+        "donorId": "7fca50a8d5d3951e596e05bd57613d2a4192fe78bf8d62cf7bebb4628811e3df",
         "type": "PF",
         "name": "KAREN SIMOES FERREIRA STUCHI",
         "amountBrl": 5000.0,
         "date": "21/08/2026"
       },
       {
-        "donorId": "e864c47a4541d447a85f71ebdb1c57095ff5fd8f8907afd7c219bdd63b0993a2",
+        "donorId": "cccc111934452caa0bf3d128261e84494741c431f000bc9487320c0a34c51f2e",
         "type": "PF",
         "name": "JULIANA CARARA SOARES RAMOS",
         "amountBrl": 5000.0,
@@ -112,7 +112,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

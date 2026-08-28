@@ -112,7 +112,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "donorId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -122,7 +122,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "771dcffd6ed352ccc2db3e615c8add9a54266ad7d4cc92a428fdad1f41f68178",
+        "supplierId": "0ddbefe390409160959c68e1ac109dc69fe8ef5bda86a1068cc50cfcd7d952a1",
         "type": "PJ",
         "name": "GRAF SUL EDITORA GRAFICA LTDA",
         "isCandidateOrParty": true,
@@ -130,7 +130,7 @@
         "transactionCount": 6
       },
       {
-        "supplierId": "cdaa9a814a3a3554f71f780f101b61524d20eb8a2af843a43268d29b5cc05b17",
+        "supplierId": "4a06147cf4df6a06a1331f3db8f3b363bc3127a79df890033ff5967ecf5fdda8",
         "type": "PJ",
         "name": "ARTEKAP CHAPECO LTDA",
         "isCandidateOrParty": true,
@@ -138,7 +138,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -146,7 +146,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "supplierId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -164,84 +164,84 @@
     ],
     "originalDonors": [
       {
-        "donorId": "a9f018f27823cdc997cd53ac57cf73c867a8afb9fc897e1559b8a4aaec73ce81",
+        "donorId": "7754bd7fea45a9f978af57b839dac76736dae27b1bbbb9951917ff26f99f233a",
         "type": "PF",
         "name": "MATHEUS LUIZ CERIOLI TESTA",
         "amountBrl": 100.0,
         "date": "12/08/2026"
       },
       {
-        "donorId": "345217e9fcdf14641f014b00511142c332812de8e2e25d40ca4df5a971d98892",
+        "donorId": "ea5687d8a61a6dac1975da527dc9028d6e58dd558435ebfdfcf11571d81992bb",
         "type": "PF",
         "name": "MARIANA PICCININ DACOL",
         "amountBrl": 50.0,
         "date": "11/08/2026"
       },
       {
-        "donorId": "5ea4431bab8bdcd13077fa3d5d2800c336154f84e928cf55ebf71182f17d60e0",
+        "donorId": "de24385d7fc3923a1663e6de7adda2da2a7fcb29d0cbbb63f069074b0ba1ee33",
         "type": "PF",
         "name": "GABRIEL ZILIO",
         "amountBrl": 1000.0,
         "date": "14/08/2026"
       },
       {
-        "donorId": "6856248fc339ebd357fda1f22aa29ecb0f8a52dcc8e42ff1ce6eaf3458bb5fd1",
+        "donorId": "6879f8fe2b2a860502817d437fe52c56f934e87465d862f5e88c6f5de3d9a688",
         "type": "PF",
         "name": "WAGNER FERNANDO NEULS",
         "amountBrl": 1000.0,
         "date": "21/08/2026"
       },
       {
-        "donorId": "470c674418d86d4d0fd45740875b566f60e57250aff7cf7659150f941d519392",
+        "donorId": "73a88d47adba3157507efc8ad846207a1db14a2d634f38b95827a8413a9d3e6f",
         "type": "PF",
         "name": "JANAINE DE OLIVEIRA",
         "amountBrl": 100.0,
         "date": "18/08/2026"
       },
       {
-        "donorId": "a9f018f27823cdc997cd53ac57cf73c867a8afb9fc897e1559b8a4aaec73ce81",
+        "donorId": "7754bd7fea45a9f978af57b839dac76736dae27b1bbbb9951917ff26f99f233a",
         "type": "PF",
         "name": "MATHEUS LUIZ CERIOLI TESTA",
         "amountBrl": 740.0,
         "date": "21/08/2026"
       },
       {
-        "donorId": "dfa94472c8bf39b7176a0fabab801451b45d7510a639175dcd67a056d0da38dd",
+        "donorId": "b50f1236e122d42db1ff4d76fa858916f60f92906c5a226705bf61566ddccc6d",
         "type": "PF",
         "name": "CEZAR AUGUSTO NEULS",
         "amountBrl": 1064.0,
         "date": "26/08/2026"
       },
       {
-        "donorId": "a9f018f27823cdc997cd53ac57cf73c867a8afb9fc897e1559b8a4aaec73ce81",
+        "donorId": "7754bd7fea45a9f978af57b839dac76736dae27b1bbbb9951917ff26f99f233a",
         "type": "PF",
         "name": "MATHEUS LUIZ CERIOLI TESTA",
         "amountBrl": 1000.0,
         "date": "26/08/2026"
       },
       {
-        "donorId": "c6a27fbbc916a3230ca2d7bea9fc5890a9e10b02c4bf77cc679ed7a786ba10c3",
+        "donorId": "c3d38ecd137272d10348e08aa44ae3b8772ff5196b023b11f9c039dee4048d1d",
         "type": "PF",
         "name": "ANDRE MEZZALIRA",
         "amountBrl": 100.0,
         "date": "22/08/2026"
       },
       {
-        "donorId": "4b7d26c67233a81e12325d1f947d89bdb305ac42f2ba58e95a07f723cd5a84d9",
+        "donorId": "bedcfecb6d948f0c0d10ccf2e920d8493ee937b2a5d71053df0fe725309cba3d",
         "type": "PF",
         "name": "MARIA MARGARETE DUTRA EWALD",
         "amountBrl": 30.0,
         "date": "14/08/2026"
       },
       {
-        "donorId": "2bae71a6c3a407dd364a1905159ec4cd2d01f3d51c34ff285ce878933d5b70f3",
+        "donorId": "bd68cb1cae7f02f4d2b9fbe5b533c96e4a0914d02f34b6da42ac0c3d7e1e3524",
         "type": "PF",
         "name": "ADEMAR CARLOS PANASSOLO JUNIOR",
         "amountBrl": 100.0,
         "date": "14/08/2026"
       },
       {
-        "donorId": "a9f018f27823cdc997cd53ac57cf73c867a8afb9fc897e1559b8a4aaec73ce81",
+        "donorId": "7754bd7fea45a9f978af57b839dac76736dae27b1bbbb9951917ff26f99f233a",
         "type": "PF",
         "name": "MATHEUS LUIZ CERIOLI TESTA",
         "amountBrl": 900.0,
@@ -265,7 +265,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

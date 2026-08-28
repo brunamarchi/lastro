@@ -61,7 +61,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "donorId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -69,7 +69,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "dd65cfafc3493d87e6b468cbf56d92713d6a95f9ba47d04af8d8d73fb2f9246e",
+        "donorId": "2886d26d4d4e36f1cdf2ececc94dc857da2378fcbd5d06a9f5011ff9266916c9",
         "type": "PF",
         "name": "GILBERTO MOREIRA NETO",
         "isCandidateOrParty": true,
@@ -77,7 +77,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "052a579cc9a776e9a7b13d10777a6f2afdd4c703623e58d4ce7526a7ff5e566b",
+        "donorId": "3cd1c6d0efbccc41d09d07af40d85cc593211d1bac9b875c64bbe0b795c483a6",
         "type": "PF",
         "name": "JAIRO FORTUNATO",
         "isCandidateOrParty": true,
@@ -87,7 +87,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "supplierId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -97,21 +97,21 @@
     ],
     "originalDonors": [
       {
-        "donorId": "aa99d91dd3ffa95ca5449a575f53f35725daeb8b3badc7fea699e2a64b54ec36",
+        "donorId": "31b87aeab64e2839dfaf8699e007b8ea449f5956e6387031e2bf663765bcbe47",
         "type": "PF",
         "name": "ISRAEL VIEIRA VITORINO",
         "amountBrl": 40.0,
         "date": "10/06/2026"
       },
       {
-        "donorId": "5ee55ff14e8a723bb65a040c168ac1c33a7e9d61b5241cdba3aa9fa1e9597680",
+        "donorId": "931b1ba7493fb0c41fc4e16dbee65cff1cad4f4f1e4cc3b2508ecfd72a34ee9c",
         "type": "PF",
         "name": "NELSON LUIZ JOPPI FILHO",
         "amountBrl": 100.0,
         "date": "18/05/2026"
       },
       {
-        "donorId": "7740fc3bba4d8a6e1ed56b8a9987d18588764f55a0e07110b9aabe1ba3670a73",
+        "donorId": "9c7143b0068e4ab1ed1be434070750bc19b93626d972cca2b59ebed812022b7b",
         "type": "PF",
         "name": "JOAO PEDRO COLLE CECHINEL",
         "amountBrl": 1400.0,
@@ -135,7 +135,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

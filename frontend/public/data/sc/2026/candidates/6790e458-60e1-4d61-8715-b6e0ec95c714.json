@@ -101,7 +101,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "b65a48bb16d07ebedfb2ae9322f5ce899d972a337134812f9bf3528876e7aa0f",
+        "donorId": "f437aaac892555ad508f5ebfa9844671bb41b3c9a09d768ebda19c47ee533e9e",
         "type": "PF",
         "name": "ALFREDO CESAR CORREA RODRIGUEZ",
         "isCandidateOrParty": true,
@@ -137,7 +137,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

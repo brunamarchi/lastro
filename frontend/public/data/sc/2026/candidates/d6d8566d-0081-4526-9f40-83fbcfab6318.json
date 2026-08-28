@@ -56,7 +56,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "31dc1990975599e4a50db62ba3f5ed461a35877a15d13610733553f22903f830",
+        "donorId": "18ff2315a161b66a83275ffefcc47d187aab444eea836714d6ce95e962888c49",
         "type": "PF",
         "name": "NILZA NILDA SIMAS",
         "isCandidateOrParty": true,
@@ -66,7 +66,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "ee110649056ef8367d82877f21f3146940dbfc37e8252d2a4c2059b9e9cbf7a9",
+        "supplierId": "eee941c642ec1a776c88d1fe9cd27843d88c33026ecf509ff19293b8fb9d8e22",
         "type": "PJ",
         "name": "GRAFICA WILLEJACK LTDA",
         "isCandidateOrParty": true,
@@ -74,7 +74,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "9a773cc3bb7269de94bd896e02eded774a8d67e7977e7a4c1357d669555d66c1",
+        "supplierId": "5e16a25c75ec417ab32bb721d15d80bd6116519cc6bc7567677060aeb0a81302",
         "type": "PJ",
         "name": "POP PRINT LTDA",
         "isCandidateOrParty": true,
@@ -100,7 +100,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

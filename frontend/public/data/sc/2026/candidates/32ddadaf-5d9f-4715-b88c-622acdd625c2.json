@@ -88,7 +88,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "640e43167f1cbe7173962e4317bc3313cb61900829a3a7112e8ff04f355b6729",
+        "donorId": "3493618655d0b2c7d956a453bd315f8e2d2171b63d71806f674e77df3b36a100",
         "type": "PJ",
         "name": "PARTIDO SOCIAL DEMOCRATICO - SANTA CATARINA - SC - ESTADUAL",
         "isCandidateOrParty": true,
@@ -96,7 +96,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "0ff761be36a3a2ee67290680f8c79ecc138a7d4b2a6f19775a2f673693f45c97",
+        "donorId": "4546a010dbfb226d2f467a74bd43b2de2127c74aebc55a1614132ce6c8f79078",
         "type": "PF",
         "name": "PRISCILA FERNANDES FARIAS",
         "isCandidateOrParty": true,
@@ -106,7 +106,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -114,7 +114,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "fce00f2855ef0038b05a5ab595996559a4604ba78f35d36e73d394573b2ab143",
+        "supplierId": "a852eb253cab08799f1e27a6568e5d278848e5d32d8acef88d55c154454501db",
         "type": "PJ",
         "name": "LUTHI PRODUCOES LTDA",
         "isCandidateOrParty": true,
@@ -122,7 +122,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "51f1ecf897ae3fbc7e8877d59b792accd3d182839372b923df53fedd764707e9",
+        "supplierId": "89d6cf24290abfb3d42c0ac49b634ad581ae0c5c0737885c2aac30f3d334722b",
         "type": "PJ",
         "name": "SERIAL IMPRESSOES E INFORMATICA LTDA",
         "isCandidateOrParty": true,
@@ -148,7 +148,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

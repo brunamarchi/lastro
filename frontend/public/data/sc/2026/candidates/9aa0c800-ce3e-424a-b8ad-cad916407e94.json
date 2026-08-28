@@ -53,7 +53,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "0a807b64f37dbee2b7ce621a000e152f8c3fc4dc67bb80593409e1b4adb9183d",
+        "donorId": "d66b58c24b1cc0a1849af513198f4655311e6215170e76d6be2c9efbb9033b65",
         "type": "PF",
         "name": "CARLOS LEANDRO FERES CONCETTE",
         "isCandidateOrParty": true,
@@ -61,7 +61,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "783a47dc409f309d51c0fdb660242fbffe5afb248cf5322e0be6082425cd6cc7",
+        "donorId": "ce5e85166bc91dc2af4d749ab5ab2387bba7ba66986a7c145169dc414f7289f6",
         "type": "PF",
         "name": "RAFAEL DE LIMA OECHSLER",
         "isCandidateOrParty": true,
@@ -69,7 +69,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "d5d103a3ddb05e4031c5d914e494805b3b49d507ab3e9d4e6c0a8cfa957c5681",
+        "donorId": "136adce8bc83f584ef0d66fe2f612d0f36c5a794759b934c82624cc811a9073b",
         "type": "PF",
         "name": "LEO BITTENCOURT",
         "isCandidateOrParty": true,
@@ -105,7 +105,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

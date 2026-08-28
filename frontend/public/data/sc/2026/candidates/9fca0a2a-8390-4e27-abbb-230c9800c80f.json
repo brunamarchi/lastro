@@ -84,7 +84,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "80265ff635f8bf627f687426086e22da05180019dd4a2b8596218c085f7f8f44",
+        "donorId": "b08988c6e880b7bee69f306994516c6e673196579e5ba3de2af47e602fa3a46a",
         "type": "PJ",
         "name": "PODEMOS",
         "isCandidateOrParty": true,
@@ -92,7 +92,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "63bfe3504f2db1bcaa420faab29d09465194dbf91c58fdc5e5b439fca0b7cbef",
+        "donorId": "655223732a2e59c953e0c7443df82f489fc85dd1934638165b553f5d43c03d68",
         "type": "PF",
         "name": "ANDERSON ADILSON DE SOUZA",
         "isCandidateOrParty": true,
@@ -100,7 +100,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "1169a9062574e3d9589ba1119ac3de2e8d21b1a77525e0b63e08e859e4bed92c",
+        "donorId": "f19d40ed4870150682e21d0d09f1509fe917fba9f27abd03c0f9cbff798eeb27",
         "type": "PF",
         "name": "DOUGLAS FRUIATE MERCES",
         "isCandidateOrParty": true,
@@ -108,7 +108,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "e2fb5b47463eced69fb91d5a41f3e5503e8c81e198d759bfb2750e58320592cc",
+        "donorId": "136f2e882b1ae094eb86465e06fe9ec94927ba6383468b8b866318c4b3be31bf",
         "type": "PF",
         "name": "JULIA SOUZA FERNANDES",
         "isCandidateOrParty": true,
@@ -118,7 +118,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "97023d893ea8c3a13dfa8348a0e114c08029a0687761ab3239cdf9a0463cb62b",
+        "supplierId": "ebaa4a7db2398de66cdbe5fc0b6fdc2999f7e8b602d6d0b40fd1e4e3b12ecf54",
         "type": "PJ",
         "name": "AJR AGENCIA DE VIAGENS E SERVICOS LTDA",
         "isCandidateOrParty": true,
@@ -126,7 +126,7 @@
         "transactionCount": 2
       },
       {
-        "supplierId": "63bfe3504f2db1bcaa420faab29d09465194dbf91c58fdc5e5b439fca0b7cbef",
+        "supplierId": "655223732a2e59c953e0c7443df82f489fc85dd1934638165b553f5d43c03d68",
         "type": "PF",
         "name": "ANDERSON ADILSON DE SOUZA",
         "isCandidateOrParty": true,
@@ -134,7 +134,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "1169a9062574e3d9589ba1119ac3de2e8d21b1a77525e0b63e08e859e4bed92c",
+        "supplierId": "f19d40ed4870150682e21d0d09f1509fe917fba9f27abd03c0f9cbff798eeb27",
         "type": "PF",
         "name": "DOUGLAS FRUIATE MERCES",
         "isCandidateOrParty": true,
@@ -142,7 +142,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -168,7 +168,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

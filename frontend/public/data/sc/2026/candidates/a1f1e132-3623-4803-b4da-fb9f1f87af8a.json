@@ -71,7 +71,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "c5611e8629a8c20ea3bfc09c4603c293ca5a70b770274f7df733d99184673f0d",
+        "donorId": "3ffc842590e71361fc1bece7b732bdb95f3549e8f43b05934260985959f700d8",
         "type": "PF",
         "name": "LUCAS LUCINDO VIEIRA",
         "isCandidateOrParty": true,
@@ -107,7 +107,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

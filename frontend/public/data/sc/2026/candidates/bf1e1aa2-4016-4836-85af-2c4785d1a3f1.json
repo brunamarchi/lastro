@@ -50,7 +50,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "donorId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -60,7 +60,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "supplierId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -70,14 +70,14 @@
     ],
     "originalDonors": [
       {
-        "donorId": "5b2c66d63a38d14ebcd8cca535626dd873479f276aae732c0670b0c023d000f1",
+        "donorId": "0ac9d7b56da745e91290a9985cf6801c87163bfadb453bac1d5243573e1f4b2a",
         "type": "PF",
         "name": "CLEDERSON TEODORO PINTO",
         "amountBrl": 14.0,
         "date": "05/08/2026"
       },
       {
-        "donorId": "74906d4da7bd07a5921b731b9499b882fd0495f7c72778e0de455e71264c5215",
+        "donorId": "552159f54dc3360f6011eed3f28daf697e9a3a385c369a9dc7cb8dcd5d0f3165",
         "type": "PF",
         "name": "CLAUDECIR CORREIA DOS SANTOS",
         "amountBrl": 100.0,
@@ -101,7 +101,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

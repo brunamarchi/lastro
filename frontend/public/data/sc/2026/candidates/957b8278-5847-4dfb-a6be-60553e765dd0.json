@@ -56,7 +56,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "00703e6188d79ffc5c4575ec71ecd0fb34a768675e6093f439fa1b57780b5cb3",
+        "donorId": "962fcadaeebf8be9631d80106e004cdd4d6087fb23a759ed8786361da81b84fc",
         "type": "PF",
         "name": "FERNANDO TORQUATO SILVEIRA",
         "isCandidateOrParty": true,
@@ -92,7 +92,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

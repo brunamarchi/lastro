@@ -122,7 +122,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "68cd1a536890dbda4d08d4ab73b35792118bf54ac67e750be1e588c17dedb4c8",
+        "donorId": "69aea60fe404072cd503653bd84eca7116b3a649d15b2c2444f903e745e30bde",
         "type": "PJ",
         "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
         "isCandidateOrParty": true,
@@ -130,7 +130,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "8eec70ee287aca172afd3b36a99195e3e1b90d02400d626a76857c3acce0a626",
+        "donorId": "d174b2685753fe878950a1abf5a1229c1cb96ba5e2b54f638ad3acbc1fc36e08",
         "type": "PF",
         "name": "LUCIANE MARIA CARMINATTI",
         "isCandidateOrParty": true,
@@ -138,7 +138,7 @@
         "transactionCount": 3
       },
       {
-        "donorId": "4a6cc0cf242db6741c94ff615d5a69657fe6f538d3b229cc0de118fb1fee0972",
+        "donorId": "e2fed470920a1aa8c3d426e3f72c0f0f5a29e25c952c14b3a771420087f93457",
         "type": "PF",
         "name": "CHRISTIAN DOS REIS",
         "isCandidateOrParty": true,
@@ -148,7 +148,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -156,7 +156,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "a128a524c97921eef1e3102e987f0125c63adb9e962a05beb343042fb9e00507",
+        "supplierId": "bbbb58c314ccef224ee7d12a4a840cc85757d826c94b96249a5bf63277d65e59",
         "type": "PJ",
         "name": "MESTRES DA SUBLIMACAO ESTAMPARIA E CONFECCAO LTDA",
         "isCandidateOrParty": true,
@@ -164,7 +164,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "31a575fee8a364e1f29cefc6f8dcff8d6345631c9a83c5dddb87c64c29fed5e9",
+        "supplierId": "87a53318a4ab378add714a949d99d4cf44550af0f5647dbbc61d43c411d58b47",
         "type": "PJ",
         "name": "INDUSTRIA GRAFICA ESCALA LTDA",
         "isCandidateOrParty": true,
@@ -172,7 +172,7 @@
         "transactionCount": 2
       },
       {
-        "supplierId": "78aca85feb879d9f41c419939509c23b47c26b5e43324363474caa3d94519d21",
+        "supplierId": "6b447ca77c097400aff62a340708c5648c0da82f9bafc4871fe3fb60d590ece3",
         "type": "PJ",
         "name": "GL EDITORA GRAFICA LTDA",
         "isCandidateOrParty": true,
@@ -180,7 +180,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "92e405c839c6a06aa25438d66e69a8f05c97d369c1777f750e0fe9db47c90a59",
+        "supplierId": "0d338fde3817ab7ba4b9bf79896527557296d24d38f2c8c6966bc196286fda8c",
         "type": "PJ",
         "name": "DESTAQUE ADESIVOS COMERCIO E SERVICOS LTDA",
         "isCandidateOrParty": true,
@@ -188,7 +188,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "48b7fe943a84749e5bfa492e7465239b066422bd58b2116e70285500a458fd4a",
+        "supplierId": "474ae636494d452ca9e0eeb1b8565edb769527dcdab1b1c1ef88e93f2325229c",
         "type": "PJ",
         "name": "ROTA IMPRESSOS GRAFICOS LTDA",
         "isCandidateOrParty": true,
@@ -229,7 +229,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

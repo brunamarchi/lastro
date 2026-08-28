@@ -211,7 +211,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "df857c24dac1c6b0aaacd90185e9ce3e0f3f992a59e0cfa31c64f844a8212fdf",
+        "donorId": "614b6b6a35a7b67ae5d4ae41cb07e5697feafdb5a1f8b0f02fb051b60220e03e",
         "type": "PF",
         "name": "IVAN NAATZ",
         "isCandidateOrParty": true,
@@ -262,7 +262,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

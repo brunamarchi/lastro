@@ -63,7 +63,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "c358abce50f3b25b07659bf1c229b55f1a1e970d55ec466b0c102fadefd013f2",
+        "donorId": "51eda9c0b11a0470167bc89f5aacc7295afe6a8ce344fe58aca71ccf35337ee2",
         "type": "PJ",
         "name": "PARTIDO SOCIALISMO E LIBERDADE (P-SOL)",
         "isCandidateOrParty": true,
@@ -71,7 +71,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "836ace8eec418ac8830f9b66d3fb3d5e63db8b112b402679289baf7564644ae8",
+        "donorId": "79115bdb184655999a7d3faa1ccb8f8794263f59d72123e2a69c5898ecaae8ac",
         "type": "PF",
         "name": "THIAGO DE CASTRO MORETI",
         "isCandidateOrParty": true,
@@ -79,7 +79,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "donorId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -89,7 +89,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "supplierId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -99,63 +99,63 @@
     ],
     "originalDonors": [
       {
-        "donorId": "836ace8eec418ac8830f9b66d3fb3d5e63db8b112b402679289baf7564644ae8",
+        "donorId": "79115bdb184655999a7d3faa1ccb8f8794263f59d72123e2a69c5898ecaae8ac",
         "type": "PF",
         "name": "THIAGO DE CASTRO MORETI",
         "amountBrl": 50.0,
         "date": "20/07/2026"
       },
       {
-        "donorId": "4be070a99a4c59c9e1a2750b896b614760f31352de9bf898702860f4f1ea701f",
+        "donorId": "489ad30a7c13a988f7cdbbfa083db40c467f969755bd2fc5d75540dad2fc8ed8",
         "type": "PF",
         "name": "LUCIANA WILLRICH COLZANI",
         "amountBrl": 100.0,
         "date": "21/07/2026"
       },
       {
-        "donorId": "ad32d8c8a7712fa729135d4ae7d00aaffb5bbd57b103097ee1675de741c6222a",
+        "donorId": "3a0a9e1998d6683c5907f560083c86ee10e9e7d1ff35cd895d842b38b745f959",
         "type": "PF",
         "name": "ALESSANDRA FELINI",
         "amountBrl": 100.0,
         "date": "21/07/2026"
       },
       {
-        "donorId": "3970e13980c7bb05bb85a5415bcb1d2e92f6cc1fa027deb246668f26dd5911ec",
+        "donorId": "53547f83fac3c4450e576e5e7d18fe9a05714a508166cc582dd2addf9502244d",
         "type": "PF",
         "name": "GISSELE HELLMANN",
         "amountBrl": 5.0,
         "date": "21/07/2026"
       },
       {
-        "donorId": "401106412ae7c6a45312e617203538805dfa5d4ee96087026466cc7f7f7ddae5",
+        "donorId": "df059ab173cbb31a81f2539d6a83a376340d79e466a12abc2dbba893283b07d4",
         "type": "PF",
         "name": "SIBELI MASCARENHAS GONCALVES",
         "amountBrl": 20.0,
         "date": "22/07/2026"
       },
       {
-        "donorId": "77a77fae4bf3db3e13d8c2ae62e51829600c28ae40a71d65bf31cb95fa3697a3",
+        "donorId": "a3ab121f5678ac86c8690fed5b4654993cc1aa48a3559080a570dc2967d5e8e0",
         "type": "PF",
         "name": "LUCIANA CAMPOS RAUPP",
         "amountBrl": 10.0,
         "date": "29/07/2026"
       },
       {
-        "donorId": "24bfc7e35bea6465f394a605ec6edb048b77318a45c2d0431aa1d7fce3b3ffbb",
+        "donorId": "9f0f681ba53c449c9df93c289af719a1b40c12ab9a79932fdd812af400b70233",
         "type": "PF",
         "name": "JOSUEL DO ESPIRITO SANTO BACHMANN",
         "amountBrl": 5.0,
         "date": "05/08/2026"
       },
       {
-        "donorId": "30c2d6e9b54fcf966ebbcf35e1a192f9970fe70e579f195b5119ca74bce72c8c",
+        "donorId": "08be81b9bfc85f2206f11af6e3954c54c356d22df481c4516ee8c5f256f30e00",
         "type": "PF",
         "name": "KALYNKA NIGG",
         "amountBrl": 5.0,
         "date": "06/08/2026"
       },
       {
-        "donorId": "135300d2b903babe66a78dc1dc6bb1b119b7a64a04b07bd1e1cd65609abf4ed9",
+        "donorId": "20a46890032c0cdfc8338ef9a8bfd627d8789fe2ce41aa943ebc2438740afe84",
         "type": "PF",
         "name": "FRANCISCO ALEXANDRE HAAS",
         "amountBrl": 100.0,
@@ -179,7 +179,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

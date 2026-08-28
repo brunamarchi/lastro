@@ -61,7 +61,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "f518017b162171623d40210d5f9198971c494aa904c11dca1941d2b4bdc511fe",
+        "donorId": "05c08bfbafcfe6e8695b57c892ca6c20d6f6c5cb040043ac3c9dc332b561b5cd",
         "type": "PF",
         "name": "GEORGIA ANDREA DOS SANTOS CARVALHO",
         "isCandidateOrParty": true,
@@ -69,7 +69,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "5299fae6a481b778e511ce5d4e282449b8460850e7856e7a1a03dbda4c511e61",
+        "donorId": "4bc5420c16f205d48f4bb77ce24e35d1be61560f59861883ea20dee261758f62",
         "type": "PF",
         "name": "RAQUEL TERESINHA KRAWULSKI",
         "isCandidateOrParty": true,
@@ -77,7 +77,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "e9db5d1b3d0d2e85311894f86e6a37fafe55f86ed0e91c736fc1e9c371bfad08",
+        "donorId": "5bc948ce9b38b9f17bb30cb18204b2b57f20a823aaf1990a936b8d6be91d982f",
         "type": "PF",
         "name": "CESAR AUGUSTO CORREA",
         "isCandidateOrParty": true,
@@ -87,7 +87,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -113,7 +113,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

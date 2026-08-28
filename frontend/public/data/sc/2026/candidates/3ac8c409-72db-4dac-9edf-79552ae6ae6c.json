@@ -64,7 +64,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "41d87061315f197625fe4e2ef0d36d4703c06cc7ed8e8e48b0c82346680b9b4c",
+        "donorId": "510161897f796b4bf428b7e97e67564348ac9e13e344dd52997ad6ef37ded418",
         "type": "PF",
         "name": "THIAGO AUGUSTO VIEIRA",
         "isCandidateOrParty": true,
@@ -72,7 +72,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "donorId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -82,7 +82,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "d0249559eee643b7420dff4b485b17cfb8050cdbe9e8052bf04c25f4d0dc2b5a",
+        "supplierId": "f6a9ca8ca4e953d899fbcb9ea3fef19fb6be500ec0e092b2e1dc3663b84d0596",
         "type": "PJ",
         "name": "JEAN RODRIGUES ESTAMPARIA",
         "isCandidateOrParty": true,
@@ -90,7 +90,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "supplierId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -108,35 +108,35 @@
     ],
     "originalDonors": [
       {
-        "donorId": "79f9176303bc0b13eb23fa14063267d5b3d80e1ccffc3f40a8756ae8776b68bf",
+        "donorId": "f729034e0ab0dea72cb047ec7ec86dcac69a2c8dad3fc60bc16e40c3efeec0a0",
         "type": "PF",
         "name": "GEDIAN MORAES CAFARO DA SILVA",
         "amountBrl": 10.0,
         "date": "20/08/2026"
       },
       {
-        "donorId": "deb4839fb2f0344a93f574ec121fe61c69f87725a048d31d069eae94cd26d09e",
+        "donorId": "0dfc96c7d219c1a0f8d6d507f96d4af1d031c49affe7ad41db259fae267f1331",
         "type": "PF",
         "name": "CHARLES AUGUSTO DE LIMA",
         "amountBrl": 50.0,
         "date": "20/08/2026"
       },
       {
-        "donorId": "6e8a3ee3923446db97e4032386ee0489ef86d520cd9a93cc0c83992451d13ab8",
+        "donorId": "21e632d596021845389631fd3b8d67408f2006b6b5b5d92481bdb3238563287a",
         "type": "PF",
         "name": "RODRIGO ZOTTI",
         "amountBrl": 50.0,
         "date": "20/08/2026"
       },
       {
-        "donorId": "69d26ae7d5a98b094d4f97a75ed0c683cb8990ac870ed99e6d4369cc5222ae17",
+        "donorId": "4a456ad1335e7250dc8de649cd0272cee6c4006a3197d2ff76e84a5d0a80c3f1",
         "type": "PF",
         "name": "MARCELO DE WALLAU DA SILVA",
         "amountBrl": 50.0,
         "date": "21/08/2026"
       },
       {
-        "donorId": "4ec9b46ed6d22ef1ceb85848e3d0c1cf7828e2ddb5d3fa86365b9f47700adbc3",
+        "donorId": "3e6e2cf417a9a00f644bbeb832977901c486a00ae8dbb36b6ef0dbd610a25c3c",
         "type": "PF",
         "name": "CLAUDEMIR ADELINO RONNING",
         "amountBrl": 50.0,
@@ -160,7 +160,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

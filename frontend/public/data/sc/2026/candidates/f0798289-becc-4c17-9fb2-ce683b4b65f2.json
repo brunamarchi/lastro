@@ -74,7 +74,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "donorId": "795d1be92827fcf4ff7e57602dca33d895d1970fc0943abc87600504a6a745e2",
         "type": "PJ",
         "name": "PARTIDO LIBERAL (PL)",
         "isCandidateOrParty": true,
@@ -82,7 +82,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "e351bf51e42e5b63aa85f75796b1879634e0a40c09416413fa8a38e8feecfb72",
+        "donorId": "25374bcd44029faa61f73fe66746101e4a3fe661d0dbb3438e13b4979a008a23",
         "type": "PF",
         "name": "CAMILO NAZARENO PAGANI MARTINS",
         "isCandidateOrParty": true,
@@ -92,7 +92,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "supplierId": "dafb585c4da4dd46a428a93876d4a8e7b05b7bbd828d7bc09294ed307704abc9",
         "type": "PJ",
         "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
         "isCandidateOrParty": true,
@@ -100,7 +100,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "ad3f3b6ff61c63893282f3944336759fa4e15238aad4bdb73e7686b46f046efc",
+        "supplierId": "6048d5ec45bfb7a6f000bad9625a0bdcd43dfba7fcd6b77effd3bc860aaf7f56",
         "type": "PJ",
         "name": "ZOOME PRODUCOES LTDA",
         "isCandidateOrParty": true,
@@ -141,7 +141,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

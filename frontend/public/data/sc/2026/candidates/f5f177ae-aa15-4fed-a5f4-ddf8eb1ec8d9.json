@@ -149,7 +149,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "68cd1a536890dbda4d08d4ab73b35792118bf54ac67e750be1e588c17dedb4c8",
+        "donorId": "69aea60fe404072cd503653bd84eca7116b3a649d15b2c2444f903e745e30bde",
         "type": "PJ",
         "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
         "isCandidateOrParty": true,
@@ -157,7 +157,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "462feb297c89a05900c6f1bffba0df96635e8b46c555995e1d363d1fd1f5579c",
+        "donorId": "0f572437c711b6db455bd32e0a512694f270334f7e31a97ce241b5ef387743ca",
         "type": "PF",
         "name": "PEDRO FRANCISCO UCZAI",
         "isCandidateOrParty": true,
@@ -167,7 +167,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "78aca85feb879d9f41c419939509c23b47c26b5e43324363474caa3d94519d21",
+        "supplierId": "6b447ca77c097400aff62a340708c5648c0da82f9bafc4871fe3fb60d590ece3",
         "type": "PJ",
         "name": "GL EDITORA GRAFICA LTDA",
         "isCandidateOrParty": true,
@@ -175,7 +175,7 @@
         "transactionCount": 46
       },
       {
-        "supplierId": "dcc578ff432bbccb2dd90527f0f6544bae46fea6024f0349f8990c18bc25b3c6",
+        "supplierId": "e946d27b5deeb1e3ed35a7098e357af950d38532f24c069d80055fb7e5e1e5a2",
         "type": "PJ",
         "name": "EF SOLUCOES SONORAS LTDA",
         "isCandidateOrParty": true,
@@ -183,7 +183,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "22d7dc14dbcd75a09c0b06e817c434b80cc2dabdf259ed83c1ab72bb5248f676",
+        "supplierId": "0fcb2f1c4787f47483762e65d0d7660de986c518b24f7e1b8b359866f1c78842",
         "type": "PF",
         "name": "JACIR CARLOS AVER",
         "isCandidateOrParty": true,
@@ -191,7 +191,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "81a3c2a2ff09c08386a154f7e7707c68b73c50b00301bd372b4869e54ef56d04",
+        "supplierId": "5ce7e206c71582419a9b092cb1108b4fdacf88f2182024b35caa948b37706dd7",
         "type": "PJ",
         "name": "REUNIDAS TRANSPORTES S.A",
         "isCandidateOrParty": true,
@@ -199,7 +199,7 @@
         "transactionCount": 6
       },
       {
-        "supplierId": "d93759ddf9016d13537624e843ca301c8bc72e6d99133bd5903efdde5facdea3",
+        "supplierId": "487bba5aa8e0378d04d81931fd39e179264d64f6b27f896370d48095fc200af5",
         "type": "PJ",
         "name": "POSTO MILAO LTDA",
         "isCandidateOrParty": true,
@@ -331,7 +331,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

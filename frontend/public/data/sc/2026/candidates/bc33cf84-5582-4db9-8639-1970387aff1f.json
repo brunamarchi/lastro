@@ -74,7 +74,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "bb1151595587d287160a7a71cbcccc5d0d8a7563f4fc799c1cee2545356dd058",
+        "donorId": "2222d69273a43730c1daf007b5750216a069f847b1d0a419ffc318e19c681b7d",
         "type": "PF",
         "name": "RICARDO RODE",
         "isCandidateOrParty": true,
@@ -82,7 +82,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "4bf6a913ceae0e9f217fc06c4059ccbfcecf43cc94cd0d53157870b72b22e4fe",
+        "donorId": "2fe1bd0cc0d6bf5f05a0134a8cc33faf843bab018bd0eea29a14bcf3124a886d",
         "type": "PF",
         "name": "RODOLFO DE RAMOS",
         "isCandidateOrParty": true,
@@ -133,7 +133,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

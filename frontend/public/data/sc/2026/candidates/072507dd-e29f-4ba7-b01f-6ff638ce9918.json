@@ -61,7 +61,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "374eeb8705cb78c72e8e8031b74923671d2d5ca4f37579ac101ec2c42e9b5e28",
+        "donorId": "ee2fb703f0121f7598144432fea572db4c5fcfbae038c4dc926c081dea09cb4a",
         "type": "PF",
         "name": "EVANDRO ACCADROLLI",
         "isCandidateOrParty": true,
@@ -97,7 +97,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

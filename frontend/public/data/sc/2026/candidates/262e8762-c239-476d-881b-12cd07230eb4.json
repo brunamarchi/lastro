@@ -89,7 +89,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "donorId": "795d1be92827fcf4ff7e57602dca33d895d1970fc0943abc87600504a6a745e2",
         "type": "PJ",
         "name": "PARTIDO LIBERAL (PL)",
         "isCandidateOrParty": true,
@@ -97,7 +97,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "97fb903f31f7bf320f556548629e15a0865679770dea86f20ed46101fd089e98",
+        "donorId": "52d06f296a5e1a79bbd78d720e51302bfcdceba1c11d658e1c1e57ecdf5594c4",
         "type": "PF",
         "name": "ROBERTO SCHLICHTING NETO",
         "isCandidateOrParty": true,
@@ -107,7 +107,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "ca62f09aafc2c41c50d0ba307c8ca6ddd7202f12ecf55c4ea2739b4926dd71c5",
+        "supplierId": "ff1721e0300f76f49840e6c2bd196ca14b0cc126b82f8ebfc27272a0992d0f7f",
         "type": "PJ",
         "name": "JAWI INDUSTRIA GRAFICA LTDA",
         "isCandidateOrParty": true,
@@ -115,7 +115,7 @@
         "transactionCount": 2
       },
       {
-        "supplierId": "31a575fee8a364e1f29cefc6f8dcff8d6345631c9a83c5dddb87c64c29fed5e9",
+        "supplierId": "87a53318a4ab378add714a949d99d4cf44550af0f5647dbbc61d43c411d58b47",
         "type": "PJ",
         "name": "INDUSTRIA GRAFICA ESCALA LTDA",
         "isCandidateOrParty": true,
@@ -123,7 +123,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "e1ca6856cacbe5418aafc756fe9a99264d202b9b6f4cc4e56bd7eaad8f2b8184",
+        "supplierId": "db103ea52d0ae41b18309e7ac78813f4fd81d77fe50a60bd458b912fa13f86d2",
         "type": "PJ",
         "name": "GRAFICA TAIOENSE LTDA",
         "isCandidateOrParty": true,
@@ -131,7 +131,7 @@
         "transactionCount": 3
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -157,7 +157,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

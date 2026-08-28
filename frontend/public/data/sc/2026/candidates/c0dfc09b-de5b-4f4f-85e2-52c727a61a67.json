@@ -81,7 +81,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "b4ad3d9cc5c9aa0e6311297f9759c6946460957513fe5a892d173a768e0f7e3f",
+        "donorId": "3f7fa5d5a6d23b52e099dc78baa5fe8fd6a14202bd27818d38838731546508e1",
         "type": "PF",
         "name": "ADALBERTO ROEDER",
         "isCandidateOrParty": true,
@@ -117,7 +117,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

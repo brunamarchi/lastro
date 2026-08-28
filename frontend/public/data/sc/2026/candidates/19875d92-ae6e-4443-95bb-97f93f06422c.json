@@ -71,7 +71,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "80265ff635f8bf627f687426086e22da05180019dd4a2b8596218c085f7f8f44",
+        "donorId": "b08988c6e880b7bee69f306994516c6e673196579e5ba3de2af47e602fa3a46a",
         "type": "PJ",
         "name": "PODEMOS",
         "isCandidateOrParty": true,
@@ -107,7 +107,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

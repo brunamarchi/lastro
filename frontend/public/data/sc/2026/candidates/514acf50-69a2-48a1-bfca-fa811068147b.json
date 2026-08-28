@@ -86,7 +86,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "ed3e953d40a5b12bc072f8aa8511ee65140c5d382509bfe34c0a9764fb917bcf",
+        "donorId": "77d117301b1f2539c96145114ba0a0805e0a1d75335b4c9abfa1aead3c5e7493",
         "type": "PF",
         "name": "VINICIUS RODRIGUES RAMOS",
         "isCandidateOrParty": true,
@@ -94,7 +94,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "e2ea6be6da0efb0326ecb7acd210da301aa656b1c672e0fce636d57b219b189f",
+        "donorId": "acf60b3e0d307f062a9d32741aa097aae80a0569531255a939af5fcd2f2a5d58",
         "type": "PF",
         "name": "GUSTAVO SOSSAI",
         "isCandidateOrParty": true,
@@ -104,7 +104,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -130,7 +130,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

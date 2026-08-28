@@ -54,7 +54,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "fa6fd846c5deb4e8a724ec87d8241dd6f7f2e275903ba74219c1e26d95b4c2fa",
+        "donorId": "90ed671ce205cd9916b54eb794b67a7ae35dbd059df9a3f73c80a54498bad267",
         "type": "PF",
         "name": "JOSE EDVAN AMORIM PINTO",
         "isCandidateOrParty": true,
@@ -62,7 +62,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "359828d5bc34a60f15d0a0f3ed370eed2977d4ad22efaf4c3a6bb2fc64da2c1f",
+        "donorId": "7bc674336dde053acc4f8d47a49dd9e0558cc864bda7bfcde166373d6c44e8cc",
         "type": "PF",
         "name": "JOAO VITOR KUNZ DOS SANTOS HILLESHEIM",
         "isCandidateOrParty": true,
@@ -70,7 +70,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "2e3d8cedfd6d7df17f5d1fc01c60381f88e0a0712f95ca7ee6d62c6f50af1e30",
+        "donorId": "5a5ed06958ca1736dcaa37550f4046008f6022a9a087d0d00fc8b03558c8eed9",
         "type": "PF",
         "name": "JOAO CARLOS CASTRO CARVALHO",
         "isCandidateOrParty": true,
@@ -80,7 +80,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -88,7 +88,7 @@
         "transactionCount": 2
       },
       {
-        "supplierId": "da8826fd0e2c577ea75777f8ac4f140b8fb5792bb8531bf582228eabc144e30d",
+        "supplierId": "5807c604294ec8a5a2a569c0bfad31849247b1b52314a43321a342d7224f8b4a",
         "type": "PJ",
         "name": "35.374.318 SIMONE CORREA OBELAR",
         "isCandidateOrParty": true,
@@ -114,7 +114,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -58,7 +58,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "687525ba61f86e4d0dcd782393e0c3e20d26f98644ec74252b92e9e16b670fbb",
+        "donorId": "19bb66f113260146ad9708447033e410f09655bff8cb659b4ea264882b942bbe",
         "type": "PJ",
         "name": "ELEICAO 2026 ANDRE DE OLIVEIRA DEPUTADO FEDERAL",
         "isCandidateOrParty": true,
@@ -66,7 +66,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "e4a22553b90e1fe2075bd3c3c71b747ba585e50a87ddfaa02c8a8478ce5cf135",
+        "donorId": "9def61b2c0e14400e2420a8daa43633bc2a15010e210305eece93de6b3eac72b",
         "type": "PJ",
         "name": "PARTIDO NOVO",
         "isCandidateOrParty": true,
@@ -74,7 +74,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "fbea9e74985b560f2969de843a26ba06c995d420e8c19f21db310796ea36607f",
+        "donorId": "7fc94854366c2cfa970b8611ef20280a9f4d67be08faa17165879f8dd0603aed",
         "type": "PF",
         "name": "MARCELLO DE FREITAS CORTEZ",
         "isCandidateOrParty": true,
@@ -110,7 +110,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

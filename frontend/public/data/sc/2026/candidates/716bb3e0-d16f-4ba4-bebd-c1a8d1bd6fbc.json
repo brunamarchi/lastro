@@ -83,7 +83,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "68cd1a536890dbda4d08d4ab73b35792118bf54ac67e750be1e588c17dedb4c8",
+        "donorId": "69aea60fe404072cd503653bd84eca7116b3a649d15b2c2444f903e745e30bde",
         "type": "PJ",
         "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
         "isCandidateOrParty": true,
@@ -91,7 +91,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "1e7fc3264af5a7dbec0a5f70371f5aa3cbe1d9f835155a54fdb7b1e0e2821617",
+        "donorId": "d2ebd6fca1fdf9815fe201cc5c897c3d11d4350ac4fab16c7ca7fc77694eef73",
         "type": "PF",
         "name": "PATRICIA PYKOCZ FREITAS",
         "isCandidateOrParty": true,
@@ -99,7 +99,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "82af9716f0433dc2dce41abc96836f2b37af0c133e271caca064af50940ac3e6",
+        "donorId": "c1d912421fbcefb95a667e07ded6cf9e2711c2a679f1170ef2607d4c1e40c317",
         "type": "PF",
         "name": "EUDEZ PAVESI",
         "isCandidateOrParty": true,
@@ -107,7 +107,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "15dc41e14059ea2954a992c502b51886da73bcecd20858d72b91490e61ce2228",
+        "donorId": "a812b5a6956a7f96c17541868fd5ea5088d2f5619a083a505c34d30dfb66ef5c",
         "type": "PF",
         "name": "PEDRO HENRIQUE ECCEL",
         "isCandidateOrParty": true,
@@ -115,7 +115,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "4b649c264c4692ea2bfb27a4a3e0b371acccf9f29d5cf502eb4310b25275e058",
+        "donorId": "08630e8eceb9d79085ef23e35df1e67a06c96587ccaf8678745002cfdb9cd83f",
         "type": "PF",
         "name": "MARIA LUIZA BARON",
         "isCandidateOrParty": true,
@@ -125,7 +125,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -166,7 +166,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

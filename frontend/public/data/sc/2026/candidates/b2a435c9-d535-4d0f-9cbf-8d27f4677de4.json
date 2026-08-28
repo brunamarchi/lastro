@@ -56,7 +56,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "353bc824b9aeed1805c6c7a6d6e63cead95a3495cac063e3c8420698e9ff616a",
+        "donorId": "c12c68471896fbda42c841a18999199a6f2f4878abe546b7e87b5394460c1fca",
         "type": "PF",
         "name": "ABELARDO CERQUEIRA NETO",
         "isCandidateOrParty": true,
@@ -66,7 +66,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "34e532d3a001dc597ef2278b3a0881688c059a8354b349233968776225234d6f",
+        "supplierId": "3636b8fb225d1c4c2b83f746e08336b14960dfd122a5ba5f7b1dce6d61f01457",
         "type": "PJ",
         "name": "CLUBE RECREATIVO 7 DE SETEMBRO",
         "isCandidateOrParty": true,
@@ -107,7 +107,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

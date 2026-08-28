@@ -56,7 +56,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "1b813eb3a8d7504ea35e6e8469562143d653ba431c0167ad7b2655a51423c021",
+        "donorId": "f5dfcce09e2e65bbbcf63a8f15f88f49c6c02afdc917341284a23fc9a7e344ee",
         "type": "PF",
         "name": "ROBERTO LUIZ SALUM",
         "isCandidateOrParty": true,
@@ -107,7 +107,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

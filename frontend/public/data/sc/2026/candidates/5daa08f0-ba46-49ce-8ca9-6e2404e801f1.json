@@ -91,7 +91,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "c1d17c47cac8224301db059af0836b53327b4b0f244c97dcd076e571b889fa44",
+        "donorId": "bfcf8ea4ae75118c387e439b623e798b993b1e86dfe4fe1098c5bf41e6b58b41",
         "type": "PF",
         "name": "LUIZ FERNANDO DE SOUZA CAMILO",
         "isCandidateOrParty": true,
@@ -99,7 +99,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "0cb3715f68724e6946780b13e46f763b337334bb8429d60dcaa77b0a33043e61",
+        "donorId": "aba58ae682eed1a8346be8308dcacd26f0c1c170b76dc38cd6dd47c3cad1e55f",
         "type": "PF",
         "name": "LUCIANO DUARTE ANDRADE",
         "isCandidateOrParty": true,
@@ -107,7 +107,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "7ca53856183e75d3e2c3008f3eb32895dd1dc12b71677de8d0ea49845218a37d",
+        "donorId": "fa8b3253bec3bfd34b274238d128c7be31336387dbda6f4bcd2f095b3d55ab49",
         "type": "PF",
         "name": "CASSIO VOGEL DORNELES",
         "isCandidateOrParty": true,
@@ -115,7 +115,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "eda387a64986247c83b0d260962ec5677d70946a0bc07e9ac2b52e6694e31f6b",
+        "donorId": "baba5c28a8662cf3c1ef7d67d1f9443991748cf8444a74b4955fd0e0745c08bc",
         "type": "PF",
         "name": "ALESSANDRE DE MOURA CAVALCANTE",
         "isCandidateOrParty": true,
@@ -123,7 +123,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "4afc8b0a761cb220a492814fe1151e11d92ab13ce066b8e5a7f85074e2df271e",
+        "donorId": "73a01957cd9e434b4c43aa116327aa36d21b970df5e6970bd1055869cf152a9a",
         "type": "PF",
         "name": "LUIS AUGUSTO SPILERE FURLAN",
         "isCandidateOrParty": true,
@@ -174,7 +174,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -32,7 +32,7 @@
   "declaredAssets": [
     {
       "type": "Loja",
-      "description": "COTAS DE CAPITAL DA EMPRESA MAEDI COMERCIO DEARTIGOS DE EMBELEZAMENTO LTDAR CNN PJ 18015091000102R$3.000,00",
+      "description": "COTAS DE CAPITAL DA EMPRESA MAEDI COMERCIO DEARTIGOS DE EMBELEZAMENTO LTDAR CNN PJ [documento removido]R$3.000,00",
       "valueBrl": "3000,00"
     },
     {
@@ -112,7 +112,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

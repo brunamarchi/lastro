@@ -50,7 +50,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "donorId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -60,7 +60,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "supplierId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -70,21 +70,21 @@
     ],
     "originalDonors": [
       {
-        "donorId": "75a91663d56a5ed52fba6b4e77f2c55e80ecf9656749e7febc51ba8981f8882f",
+        "donorId": "81a63cf076e329feb63b7fc52fa3d8dd905c3eed4731ffe018e75d1030919683",
         "type": "PF",
         "name": "FERNANDA ROSENO DA SILVA",
         "amountBrl": 50.0,
         "date": "11/07/2026"
       },
       {
-        "donorId": "6602a43a9688cb3a862d94b1488e4d9fbd9534c533600e5dbfeb4c5485e82d80",
+        "donorId": "60d4fce5e61695334674b8647c1dfd7a11170096c5a75a0c79839d31df13903a",
         "type": "PF",
         "name": "ROZILENE DOS SANTOS DE OLIVEIRA",
         "amountBrl": 50.0,
         "date": "11/07/2026"
       },
       {
-        "donorId": "a9c8b032b8a05f9cc9b6d778edc5c8a40123234abe1838a2830dc966a905c4f7",
+        "donorId": "b49f6f34ef4ac451339580b886896957c9cf215593da7e477b3b4f63481162f7",
         "type": "PF",
         "name": "CARINE APARECIDA DO PRADO ALVES DOS SANTOS",
         "amountBrl": 10.0,
@@ -108,7 +108,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -86,7 +86,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "23dfce1b8a2804cbe70a090ec85be877c4b635bd05d7a9bdd837b07c759e145f",
+        "donorId": "591a66e70e16d5ef5cfc76aba9ac09dd75c2b375b9bae0ec87c6b6e1d8eff9e0",
         "type": "PF",
         "name": "JOAO JOSE MARTINS",
         "isCandidateOrParty": true,
@@ -96,7 +96,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "4809b74cdd3f610464f5939ff66a242d065d8c1605776e7645309ee9926e3077",
+        "supplierId": "98bf438634d2c616debec15f7e566804b580d6cf2b7568b91ddb7293051891b2",
         "type": "PJ",
         "name": "FLEX MALHAS E BANDEIRAS LTDA",
         "isCandidateOrParty": true,
@@ -137,7 +137,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -110,7 +110,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "0f1b3eafc6b715a4d28e4b21d4fb5d7fedddc63a1ffb85f7959ef71121e19659",
+        "donorId": "7c665dea133e1998fa9353b33d923a18f5b5f298641f3e4d11eaf71646eb9a20",
         "type": "PF",
         "name": "JOAO MARCOS MATOS",
         "isCandidateOrParty": true,
@@ -120,7 +120,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "e472975ce9d7b2ab1bac4023fd03590b3c977ab224565a9b1bbcd4bdfdca6c83",
+        "supplierId": "d6e6f2c07f1e346b9b3d5b1dd56f6dd632e2fe2e87a12b4759349eeb86cf1f69",
         "type": "PJ",
         "name": "ARTES GRAFICAS LTDA",
         "isCandidateOrParty": true,
@@ -128,7 +128,7 @@
         "transactionCount": 3
       },
       {
-        "supplierId": "9d67c51c3a0c739bc4048ce348e77b74b8a06bb05b8f644580f4aefe4bc3dd1e",
+        "supplierId": "eaf17608c75ba1a9d6a0db2ab7b418fbec27b3db314d6d7d362e351c42895d62",
         "type": "PJ",
         "name": "IMPREGRAF INDUSTRIA E COMERCIO DE MATERIAL GRAFICO LTDA",
         "isCandidateOrParty": true,
@@ -136,7 +136,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "a387e671cdbb88087d35d0efa1f991df9fdfcccdd974c59e5dad54a56c1fbd35",
+        "supplierId": "b0dfeadce1bb4064f5bc8067b45d301b2b7de74577b6b3887ac4267366ee3db9",
         "type": "PJ",
         "name": "GRAFICA E EDITORA GANDREI LTDA",
         "isCandidateOrParty": true,
@@ -144,7 +144,7 @@
         "transactionCount": 3
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -170,7 +170,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

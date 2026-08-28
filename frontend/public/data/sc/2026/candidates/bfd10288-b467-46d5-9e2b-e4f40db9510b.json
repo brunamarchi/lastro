@@ -141,7 +141,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "0731a026bf3cf729c4bcdf03cc1f6ca3ba8dce5742d6fccec426b88e65121be5",
+        "donorId": "8715af6400e47f9586d7392f09d9c69a05feb340cc41e17c7dd90fc0a08310e6",
         "type": "PF",
         "name": "NILSO JOSE BERLANDA",
         "isCandidateOrParty": true,
@@ -151,7 +151,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "55ee4a91bba8f0918d605c9957c5dbd99c360f2a363a5271c0180241994d91e5",
+        "supplierId": "51345a450760bee5a99044233a4c0f0b719e7abdbce8c07b04290e14f6417db2",
         "type": "PJ",
         "name": "COAN INDUSTRIA GRAFICA LTDA",
         "isCandidateOrParty": true,
@@ -192,7 +192,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

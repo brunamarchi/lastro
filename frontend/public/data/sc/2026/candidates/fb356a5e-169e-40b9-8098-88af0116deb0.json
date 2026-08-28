@@ -120,7 +120,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "donorId": "795d1be92827fcf4ff7e57602dca33d895d1970fc0943abc87600504a6a745e2",
         "type": "PJ",
         "name": "PARTIDO LIBERAL (PL)",
         "isCandidateOrParty": true,
@@ -128,7 +128,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "fe489bb46ce21195e9cb7c4a7b3d4c2764599cb5ee302afd7b7d007ba54c7b55",
+        "donorId": "507ab5dce4ad29e6a38b828735165bf2b5eca057def1ea43c24543be1d93ad43",
         "type": "PF",
         "name": "MAGDA MARTINS VIEIRA",
         "isCandidateOrParty": true,
@@ -136,7 +136,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "e70c798734a89b17ad0ba020e32f9ec8af0e971a211e62c062c06913963ad072",
+        "donorId": "da5b53bfe857d9b08cf9388b6d41e00579fd6fa8543284ee1a6a3d40b07d7550",
         "type": "PF",
         "name": "CARLOS EDUARDO EYNG",
         "isCandidateOrParty": true,
@@ -144,7 +144,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "eba0bfd4049ba487b87d178cd6fac361ea743656982eaa11a53d59d99b300c15",
+        "donorId": "ef4a7bd09e161b88d8821ed1df8ecdb6cbeecc29d9d117bdbb8466426c934d29",
         "type": "PF",
         "name": "SILVIO CARDOSO JUNIOR",
         "isCandidateOrParty": true,
@@ -152,7 +152,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "99e64c5d623ca63092eb74183ceefaa93c452e437eaea626c0ebd3a009d53457",
+        "donorId": "6bea3ddfa84fe0ff2b0debc79881606f1ab5292268a351f4dc1f3af9a2fb799e",
         "type": "PF",
         "name": "LUIZ FILIPE DUARTE",
         "isCandidateOrParty": true,
@@ -162,7 +162,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "eb7e439cda37e20033f6df49b55c1e4afe0fbdd890b9f337736ddd7b2063b70a",
+        "supplierId": "e8e694ec57ffcdff6939fcb6d5dde7a55c3d8b11fc2b44b08c1cf42208765f6e",
         "type": "PJ",
         "name": "IGC - INDUSTRIA GRAFICA CATARINENSE LTDA",
         "isCandidateOrParty": true,
@@ -170,7 +170,7 @@
         "transactionCount": 18
       },
       {
-        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "supplierId": "dafb585c4da4dd46a428a93876d4a8e7b05b7bbd828d7bc09294ed307704abc9",
         "type": "PJ",
         "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
         "isCandidateOrParty": true,
@@ -178,7 +178,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "32108056a6626ade78cad575efba63267d2b8bff04c2e4b45652ee0480c61381",
+        "supplierId": "1c1be1b57caf688cf33a371329a3f725a831405637f0a87b135ee894c392947f",
         "type": "PF",
         "name": "MATEUS DA COSTA",
         "isCandidateOrParty": true,
@@ -186,7 +186,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "a7df21fc8fbc5dcb552e882d2aec9ee6c69b7f72b14ba1e93025e62683fdf8f4",
+        "supplierId": "f9f56c696c12c9c0f0b05f4fa331c97d6320e6a5a100b5e2c8ffb77f85160c61",
         "type": "PJ",
         "name": "ABREU PUBLICIDADE LIMITADA",
         "isCandidateOrParty": true,
@@ -194,7 +194,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "7a7366f5b99095dc5ce592a07a5099ed13c10cda96c8d874d6e3cc9cf9f4eb5c",
+        "supplierId": "73e390018f652a90364645c2b161c8c34f60a31a26d3700d19c9e841e57f8a42",
         "type": "PF",
         "name": "EMANOEL SANTOS DA SILVA",
         "isCandidateOrParty": true,
@@ -202,7 +202,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "82b0e1e24515ec8b45d51b5938ec1b9ade9cbbc67e1f155659e4c8ddc94817fc",
+        "supplierId": "f79f53fe5bfb8be89a8e4d71d8f5aaa412439c111c1f0d6c9b0650647f91a6ae",
         "type": "PF",
         "name": "MARIA DAS DORES SILVA",
         "isCandidateOrParty": true,
@@ -210,7 +210,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "974fb932182c9f8dccce6036894d4f8299e2a540c99fb36c8eba459cf0fb78c1",
+        "supplierId": "cde276fa657fa92417aed5f3487e361b15d51f3c61c653e158b426ecbde4470a",
         "type": "PF",
         "name": "LUIZ PAULO DE OLIVEIRA DA SILVA",
         "isCandidateOrParty": true,
@@ -218,7 +218,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "8a62dd76a1d5a7c680e3465e1ffb74cd1f00666a5518639727c9b86337dd0769",
+        "supplierId": "5e963b78a956991fc5931209e35c4ea6828f37abc69750b70dcc4f32551efe74",
         "type": "PF",
         "name": "WILSON CAPPELLESSO",
         "isCandidateOrParty": true,
@@ -226,7 +226,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "c21cc955e84e218b5e56ab977ed49db34dea5b4432b340fed9022e150f35819b",
+        "supplierId": "69da7406990c55d732c5931b4828c08d58fa73df2074e0cdd2d3711d3ef14d34",
         "type": "PF",
         "name": "TAIS CARVALHO",
         "isCandidateOrParty": true,
@@ -234,7 +234,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "23ccc696e7d950d082164f1fbbb117ba4147cda9623748fc28cb9049dedc99e5",
+        "supplierId": "51ec79a127450e2972188c6f5119352adc19a9f7a2ebd999956fb9a92fad07d5",
         "type": "PF",
         "name": "VANESSA DE MELLO CORDOVA",
         "isCandidateOrParty": true,
@@ -275,7 +275,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

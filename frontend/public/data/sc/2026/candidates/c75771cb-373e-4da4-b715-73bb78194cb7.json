@@ -63,7 +63,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "68cd1a536890dbda4d08d4ab73b35792118bf54ac67e750be1e588c17dedb4c8",
+        "donorId": "69aea60fe404072cd503653bd84eca7116b3a649d15b2c2444f903e745e30bde",
         "type": "PJ",
         "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
         "isCandidateOrParty": true,
@@ -71,7 +71,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "2d6f8614fc0c866067e38760855f497d4103ff23323305024df482f5625d5621",
+        "donorId": "0cc33ac35121693489aec8b1fa71fd789359967a5e04c5464ddc7c99f0a98e36",
         "type": "PF",
         "name": "ANTÔNIO WALDIR VITTORI",
         "isCandidateOrParty": true,
@@ -79,7 +79,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "b7f9e4415c9ebac402dd9f03baa6cb92f8e1a5f496bdb4e2f514f5f0005c91bf",
+        "donorId": "5b5e1a7babf7c8089e4c62b7523f01f4a8d2b4c2e22e282085d4504c951ae5f9",
         "type": "PF",
         "name": "FRANCISCO TEIXEIRA NOBRE",
         "isCandidateOrParty": true,
@@ -115,7 +115,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

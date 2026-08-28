@@ -125,7 +125,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "178db2613e826e2e494c49c2e52ca69ab00e96289d7e9477cc3284a8af0c767d",
+        "donorId": "b7011be0fffb4e2028d6cf49e0c4178e09f1fc24c86c6d7d8a005933521b3be2",
         "type": "PF",
         "name": "ROSINA DUARTE MENDONCA DEEKE",
         "isCandidateOrParty": true,
@@ -133,7 +133,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "fb77deece6d4586a455001c4bf30361a0b649390c06e6a6f55e245f74b03df30",
+        "donorId": "d2f4d6a8731f7cadbff75670d7f40650e094a60b2eabc9925590df9f9e0c86e9",
         "type": "PF",
         "name": "RHUANA MARIAH MATTOS ROPELATTO",
         "isCandidateOrParty": true,
@@ -141,7 +141,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "153c8c65964ad34f4e3f01de5c32bbb951a8b2b952d084569a1ec6087b9e7d5f",
+        "donorId": "7d2a473701556ba82ac13ebde564ca1d0a375f1433bdeacee6d85f240b2eb9e5",
         "type": "PF",
         "name": "RAFAELA DUARTE MENDONCA CHEDE",
         "isCandidateOrParty": true,
@@ -151,7 +151,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "supplierId": "dafb585c4da4dd46a428a93876d4a8e7b05b7bbd828d7bc09294ed307704abc9",
         "type": "PJ",
         "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
         "isCandidateOrParty": true,
@@ -159,7 +159,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "96a9f538ee44344a82dd8b50f2350ab62fe4c5c64a65c4527ad9a9b49ac28946",
+        "supplierId": "2651dc18dfe04bdbdf3408b5bcec82edb013339db0ea2a166bf699220e7095ec",
         "type": "PJ",
         "name": "A. ANGELONI   CIA. LTDA",
         "isCandidateOrParty": true,
@@ -167,7 +167,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "230956699f6f316416bcf19c6494d8d9794c565d086b6c9e4bccd0db8c8bf700",
+        "supplierId": "ace2ae1b41120a00ea2ad94ebbc1ab3dfa262b3066910caea38ff82fea3d06ab",
         "type": "PJ",
         "name": "COOPERATIVA REGIONAL ITAIPU",
         "isCandidateOrParty": true,
@@ -175,7 +175,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "e8d3835d658293af52e0ec314480bc56bb0b1f8ea4534ea25f899744269ef144",
+        "supplierId": "4e7ff3b935d0db308da09645e176fe183b1f0d33c2f6774014f5243363e9a73e",
         "type": "PJ",
         "name": "CENTRO AUTOMOTIVO ABELARDO LUZ LTDA",
         "isCandidateOrParty": true,
@@ -183,7 +183,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "ed4475b90ae916c80e9154be7ecb718aaaf882beae5d5fe4e3fcb4fc8bc602d1",
+        "supplierId": "9e22718f1d32bd89a4e4c6d30459c3a46859503718f47524f3bf42d8b9b4dafd",
         "type": "PJ",
         "name": "AUTO POSTO CAPINZAL LTDA",
         "isCandidateOrParty": true,
@@ -191,7 +191,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "49d47b294f6d95798ef4bad9b8f536a53c5ae1c5d027d374b25b6c2a7295ab13",
+        "supplierId": "faf9de8da9034b30e7ac6953a147cb178b513a4bbb7628cce58b5ea9813df781",
         "type": "PJ",
         "name": "POSTO FIREBALL LTDA",
         "isCandidateOrParty": true,
@@ -199,7 +199,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "77133235060bb3ca9bfcff563be32821f2b5e9c14bb36ae3c656175cc071805f",
+        "supplierId": "d4e98e5398e7d59c66375d567ff07043979640df987467ccb64684afb6aad058",
         "type": "PJ",
         "name": "MENEGATTI SAO BENTO DO SUL COMERCIO DE COMBUSTIVEIS LTDA",
         "isCandidateOrParty": true,
@@ -331,7 +331,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

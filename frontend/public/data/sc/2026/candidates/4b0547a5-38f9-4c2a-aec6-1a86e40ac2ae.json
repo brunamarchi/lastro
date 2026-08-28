@@ -114,7 +114,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "donorId": "795d1be92827fcf4ff7e57602dca33d895d1970fc0943abc87600504a6a745e2",
         "type": "PJ",
         "name": "PARTIDO LIBERAL (PL)",
         "isCandidateOrParty": true,
@@ -122,7 +122,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "5583174f981668120a6b631bc5524e3b3d418b64c8e2641c5a738d45de0fd81d",
+        "donorId": "b41389a350d67b846d3dba91eb1cc0533b3ef292b1485c5f72e559ebf0ba09c5",
         "type": "PF",
         "name": "JORGINHO DOS SANTOS MELLO",
         "isCandidateOrParty": true,
@@ -130,7 +130,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "1632eb942e489c9465bc1d9242eb589c07ec07e8f5b2a7d970b363b861f079cf",
+        "donorId": "2513ecf09c1f30a1205651f1c9f866a1292db6deb6edf5d89b738a8df0aec471",
         "type": "PF",
         "name": "CRISTIANO PASSIG",
         "isCandidateOrParty": true,
@@ -138,7 +138,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "72c8dbdbfc918c450e0abdef56ab42cbcd690706cdd59271a739e2263aa48b59",
+        "donorId": "303931d192d0458491da621bcaa0275e228e5a383df7cbcae7bca9dc5ef807a7",
         "type": "PJ",
         "name": "PARTIDO LIBERAL - SANTA CATARINA - SC - ESTADUAL",
         "isCandidateOrParty": true,
@@ -146,7 +146,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "5e30e667bf518037316dcaee0d944fe3642b307f97a531ad2e38857f4e08ae1b",
+        "donorId": "c42022a619ea5ee43c62801683ad065e90b32adccfe056935f0a1b63d6dc99bf",
         "type": "PF",
         "name": "RICARDO MAFRA",
         "isCandidateOrParty": true,
@@ -154,7 +154,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "324a172deefb69d1f10897915eb6dd6f72030c8f3e15f16d4e39afccd49ff5d9",
+        "donorId": "1974aedda7fb93de2b0f9e6d2b63267c081f66072e2432dc40bb9515e6ca5676",
         "type": "PF",
         "name": "EDUARDO GILBERTO JANKE",
         "isCandidateOrParty": true,
@@ -162,7 +162,7 @@
         "transactionCount": 4
       },
       {
-        "donorId": "ecb6e01f8ea77a8cf7fa8ff86c173b09f8765308e8e9f72a23e0d2dc06af74a7",
+        "donorId": "218bef4897f99aef98fcd33f5061cd6cecdd0c0e490ece5bfebb2070d90dc6e3",
         "type": "PF",
         "name": "MARCELO MAFRA",
         "isCandidateOrParty": true,
@@ -170,7 +170,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "351788c38d82ce10b86803ff5e0f8444e0c0cc0621b6fb7acaba06549a1a9829",
+        "donorId": "a806428d3fd02378c66ffa42a1841085441e36c8fa671d87050ff0a23ded3572",
         "type": "PF",
         "name": "JORGE MAFRA",
         "isCandidateOrParty": true,
@@ -180,7 +180,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -326,7 +326,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

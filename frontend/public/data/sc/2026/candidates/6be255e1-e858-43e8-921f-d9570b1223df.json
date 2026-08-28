@@ -204,7 +204,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "bed04de1d9ed85a3aef56ed9f3ac2205029a434af573f26940e38aac457ac3b7",
+        "donorId": "f3aad9165379297128c0323ca663593dda283d78261700ed2a16572bd869de49",
         "type": "PF",
         "name": "PRISCILA FRANCISCO FREITAS",
         "isCandidateOrParty": true,
@@ -212,7 +212,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "eb898ccc50b55de75f0d16e22db5061f87e0d7f716eb490367ee98867504c881",
+        "donorId": "b073c4043551c1c75df73c9e086afddc66309f3563764914623aac230070bf9c",
         "type": "PF",
         "name": "GUSTAVO DE MEDEIROS COELHO",
         "isCandidateOrParty": true,
@@ -248,7 +248,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

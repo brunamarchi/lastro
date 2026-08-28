@@ -114,7 +114,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d5165b47e91be379b6a8914d15c945f3e1c538f353ed9f1e8bc2b699ac3257c6",
+        "donorId": "a8ec0596f5011a09364420366bbae4e2bbc980ba65033555184280d1b585fbdf",
         "type": "PJ",
         "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA - SANTA CATARINA - SC - ESTADUAL",
         "isCandidateOrParty": true,
@@ -122,7 +122,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "c9ba2b5e9306b5f4c8bc65aedf4d70b22859f22c1af9a2303c7804ca53d0da57",
+        "donorId": "43c91bc1745495dd34ebf35b42298b64390b55e4eb6e036b602f1506aab0874e",
         "type": "PF",
         "name": "JEFFERSON SCHMIDT",
         "isCandidateOrParty": true,
@@ -142,14 +142,14 @@
     ],
     "originalDonors": [
       {
-        "donorId": "37c73ed07190f64b64310b3d5ce7899e76c057d8a9bf6ff696b4671b4d218a6c",
+        "donorId": "e0d59f19af5c0382386657c255ffea7e0d16cadc3a2f79f7e92463cef92015c3",
         "type": "PF",
         "name": "ANA PAULA SCOZ SILVESTRE AGUIAR",
         "amountBrl": 5000.0,
         "date": "21/08/2026"
       },
       {
-        "donorId": "936795ad909c8c5d341b0dc9442e7c8c13bc3d31ca8f6ce88df1d6951df1fe3a",
+        "donorId": "791eaeee250135c9f2697867c9e196fe50d6b85a43e708f257898b3c4a7c06be",
         "type": "PF",
         "name": "MARCELO DE OLIVEIRA GANZO",
         "amountBrl": 5000.0,
@@ -188,7 +188,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

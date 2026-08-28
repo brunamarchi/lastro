@@ -56,7 +56,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "ecc12e4e6efb7c8f39d0e738f4c3f111d9a609b118fd861c6e3bcb056f0d2cb4",
+        "donorId": "a1d244d55a08a15195112a199556117cd9a1ceff23cf59623e01ff07f6b4cace",
         "type": "PF",
         "name": "DAYANE SANTOS DA CRUZ",
         "isCandidateOrParty": true,
@@ -64,7 +64,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "3a58c6a13d9a8563971f2fd9eb2b0b4142f153f584ec6f73dd1d63061ee0d96a",
+        "donorId": "793059b7d40260c981ed136330ff0331ca09a92f943a313b293a2481cd18cb17",
         "type": "PF",
         "name": "GILBERTO JOSE PEREIRA",
         "isCandidateOrParty": true,
@@ -72,7 +72,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "703e24a058e3e36f7d99e354fd2cbbbcdc39a1ca82d2634cdc13f43d53569cf2",
+        "donorId": "2e30e8e7b8f6a6f59d235822d28824a606a938010136003265fb794aa86a1326",
         "type": "PF",
         "name": "AIDA MARIA DA COSTA",
         "isCandidateOrParty": true,
@@ -80,7 +80,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "ba2e7d56b4b58d15f6498898764d34fc5c3667f1f2278daa1c5c894275775521",
+        "donorId": "3db2a255f32731a625681c570ded27428f228984f18b9ec0031efc03c09aa4a3",
         "type": "PF",
         "name": "MARCIO ALBERTO RONZONI PEREIRA",
         "isCandidateOrParty": true,
@@ -88,7 +88,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "5006923a7e5db1dc09a040216a86b79143d644f928521789f0abd931f19bf84d",
+        "donorId": "250521350bb5d35099be6b7aa644628dd775866496ba3e075aa82481f63c63c3",
         "type": "PF",
         "name": "RITIELY MACHADO DE SOUZA",
         "isCandidateOrParty": true,
@@ -96,7 +96,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "c5c3890e6dd059d6396317ceb2dbb35cf87ef5a10d8857d856f977d2846a5599",
+        "donorId": "55576ad90b047064b8c4a01eabdfc3ac1caeaa7dc05e5b0aa25bdd14cd8d9f02",
         "type": "PF",
         "name": "GLENIO ROBERTO ALVAREZ SIMAO",
         "isCandidateOrParty": true,
@@ -104,7 +104,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "95c827a6ea49577c9dfc7c5851a6b26cc329bb691fe7e22b28648dd28e33a625",
+        "donorId": "b8bcce47528d9081761797a054ea369c4f3af8451602552eb4957182edef0e41",
         "type": "PF",
         "name": "RODRIGO MICHALSKI SIMAO",
         "isCandidateOrParty": true,
@@ -140,7 +140,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

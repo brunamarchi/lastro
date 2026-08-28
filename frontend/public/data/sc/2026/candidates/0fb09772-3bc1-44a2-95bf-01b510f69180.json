@@ -108,7 +108,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "9582510400167871458093f26773812f4105cffe90c3f1cf21b7479054a8d771",
+        "donorId": "4255eae433af2434734f41cf92db43bb0a64b915064eebb5f3cb8c01db6ecae5",
         "type": "PF",
         "name": "GABRIEL VITOR KULEVICZ",
         "isCandidateOrParty": true,
@@ -118,7 +118,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "bd68eb3739fdb15a3dc9632323b256c0ce09e0abe31d373694660095ffcc6938",
+        "supplierId": "a5df7af461ccf79f2033633be13af540835e0779553686fee84ebf59aba53fba",
         "type": "PJ",
         "name": "LETSROCKET COMUNICACAO DIGITAL LTDA",
         "isCandidateOrParty": true,
@@ -126,7 +126,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "7fea60c84c770efb13c0c77cc669ee35cc26b87cc006051ad283b5400c5e4d23",
+        "supplierId": "db1ea95b286d0354e1c2ea59e9ed286eff31eb0037c5858d16f98240667e9f1d",
         "type": "PF",
         "name": "EDERSON GIOVANI GAVA",
         "isCandidateOrParty": true,
@@ -134,7 +134,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "1ea85882e55ec029fd4e1760ce16b6a9c2cd968a7e9cda51ee802a738d93c733",
+        "supplierId": "af23aa5ac43a66dbedbdb0750e67aa6e2c715aa477664a78839179d34e641e33",
         "type": "PF",
         "name": "GREISON PIANESSER",
         "isCandidateOrParty": true,
@@ -142,7 +142,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "120255cfacd539146423eda5994a6b5f7ad9e233d8ef9488478bbb5891af1d79",
+        "supplierId": "4f0dfd8e86f7ad1c7b127505dc3c789f876c2c04729b3f77f2c5ecbdf33e6bc6",
         "type": "PF",
         "name": "VANESSA VANDERLINDE",
         "isCandidateOrParty": true,
@@ -150,7 +150,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "9c16135f72a0eec1c4264520e6b27536e91a0d13437489b3561cd8bdbd9f596d",
+        "supplierId": "1276b5db2d22acc131771aff264a4b34f2939e6acca55978fa75c97488cf1cdd",
         "type": "PF",
         "name": "ANTONIO CARLOS SCHIAVO",
         "isCandidateOrParty": true,
@@ -158,7 +158,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "b451a979d9325abcc88db340f23689647a7dd268eebf8dc5638698942620d676",
+        "supplierId": "ed08e883029867e2b5954601d3695dd92d3c3286c11ee3c5a622309ee008dd9a",
         "type": "PJ",
         "name": "LEVEL INCORPORADORA E LOTEADORA LTDA",
         "isCandidateOrParty": true,
@@ -166,7 +166,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -298,7 +298,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

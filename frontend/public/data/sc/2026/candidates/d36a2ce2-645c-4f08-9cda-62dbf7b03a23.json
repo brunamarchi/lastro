@@ -101,7 +101,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "donorId": "795d1be92827fcf4ff7e57602dca33d895d1970fc0943abc87600504a6a745e2",
         "type": "PJ",
         "name": "PARTIDO LIBERAL (PL)",
         "isCandidateOrParty": true,
@@ -109,7 +109,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "5ad090049f80944803ee003ed6894e3f43d0cb4a430594709a18c1bfbd1272b2",
+        "donorId": "58af0c3a188820891c1467e3e4f8830472c23c4acd3b955846719ead70b925f7",
         "type": "PF",
         "name": "GILMAR LIBRELATO",
         "isCandidateOrParty": true,
@@ -117,7 +117,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "06a37b76e63ab9317d896a668b81fae41f39f373b575c29afe5b2faa4e295689",
+        "donorId": "4f40c2d48b5f4b51b8ac985120c2435b7d02bc12faa66309fab912e0023a756d",
         "type": "PF",
         "name": "FERNANDO CALLFASS",
         "isCandidateOrParty": true,
@@ -125,7 +125,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "1746375f3763bba0b7328c12ba6786804b6a6b51ad8f03f3891d149208daa7d8",
+        "donorId": "0f90e18172df4289bb37823fce46f756f071a2949db783b503d72567d730c5c1",
         "type": "PF",
         "name": "FABIO MOREIRA OSORIO",
         "isCandidateOrParty": true,
@@ -133,7 +133,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "d800e6386d26144ec588b53d43b3a5c236ebe05ef4ba9f3d8c6d6e0bfeb913d7",
+        "donorId": "de810525e3b4985aae263402fae7e9c970ef408a7ae9f49cf2132cf5ecf92150",
         "type": "PF",
         "name": "ISMAEL GUSTAVO JACOBUS MARMITT",
         "isCandidateOrParty": true,
@@ -141,7 +141,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "626f05c7d5ea23d15155e0a8fd5da9de6d303fc0664841924c155da8e4c26fb3",
+        "donorId": "2b4205fd1d34282365978c07fa3366565168aa583392a0f0a1117a44a717801b",
         "type": "PF",
         "name": "DAVYD DE OLIVEIRA GIRARDI",
         "isCandidateOrParty": true,
@@ -149,7 +149,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "7b6e9ba3287860de31b49a1c8b69d6a0bceafd856cadbc9c6334c3901775b4b6",
+        "donorId": "d37fdb331ad211833d2426d91338f1a220d8efba70a23f0961982acc833026f1",
         "type": "PF",
         "name": "MAURICIO PRETTO",
         "isCandidateOrParty": true,
@@ -157,7 +157,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "7c43df8f93f230f853dd74cc3c02cceae0f322c2caeab2acb5c89d6f45964c6c",
+        "donorId": "19f3df51d6e24fbad5e7050b31191240dd256eae271bfabe123d9a642c934103",
         "type": "PF",
         "name": "DANIEL SA FORTES REGIS",
         "isCandidateOrParty": true,
@@ -165,7 +165,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "9e6e40bbddb973ec775a4c4d83f2949aca2887b198bfe48204d277c7b2bdde8b",
+        "donorId": "a975efc1c2281f845d5f797f57a54b597f33b3c0758b3a91a146d3e054ee6c94",
         "type": "PF",
         "name": "ANTONIO LUCAS FERREIRA PINTO",
         "isCandidateOrParty": true,
@@ -173,7 +173,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "34a5b0b6782af507e6e74f674a350dcb837c54798e50506629983f17aa6a95e9",
+        "donorId": "b628872ba041d9a87c0cda9503a7eb463a1259d3e4abe45fbdb56b8749f7652e",
         "type": "PF",
         "name": "GUSTAVO MADEIRA DA SILVEIRA",
         "isCandidateOrParty": true,
@@ -183,7 +183,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "f217f98581a2bae65ef7e3acbd2319cf5a9fd549a13d8c032f56aa475af23233",
+        "supplierId": "500927b111d3e9283bc3ea530ac916d651d11b0e55eb31f2034643213dea6369",
         "type": "PJ",
         "name": "PIERRE VANDERLINDE SOCIEDADE INDIVIDUAL DE ADVOCACIA",
         "isCandidateOrParty": true,
@@ -191,7 +191,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -199,7 +199,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "f57b6205a60bca60fa33e132bd86367c58a2648f29c94587d723c37e978f8a62",
+        "supplierId": "7efd99a2795306d642b8649898ba644bfca82874f3df1e596b24d8d4ef4f8de8",
         "type": "PJ",
         "name": "VCB CONTABILIDADE E GESTAO EMPRESARIAL LTDA",
         "isCandidateOrParty": true,
@@ -207,7 +207,7 @@
         "transactionCount": 2
       },
       {
-        "supplierId": "752680ce54fad13da15ceeab8e28dc07b53a8abb9e2990ba67b5a9524ffdd585",
+        "supplierId": "ea60c1d45658c9c980ffbb75096ff6964219a85500c1f46be3f064fc4a58b468",
         "type": "PJ",
         "name": "65.529.561 ANDRE LUIS GONCALVES",
         "isCandidateOrParty": true,
@@ -241,7 +241,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

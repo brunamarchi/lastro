@@ -199,7 +199,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "efa865b5022ddc12983c27bfce2db0a14ba043951a67803a0de1372a997ad933",
+        "donorId": "7c9f009f7d21da8b7eb8bb1fade5135d50db12b4e60a439bde152d44899949ef",
         "type": "PJ",
         "name": "PROGRESSISTAS - SANTA CATARINA - SC - ESTADUAL",
         "isCandidateOrParty": true,
@@ -219,7 +219,7 @@
     ],
     "originalDonors": [
       {
-        "donorId": "1a74cf3fec5593c45a57b02b38066ef63edf635911ba6c6b8537eda053642a05",
+        "donorId": "b925f1b89a7e037dd394be16337c22eff8b43131d2360d4f79ab58883bcd7b0e",
         "type": "PF",
         "name": "JORGE NEMR",
         "amountBrl": 100000.0,
@@ -349,7 +349,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -155,7 +155,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d9a6c6ff4dfb94ec10706b05023aa8aa203ae2de34d15c9a4d7f0f3781ce7bf4",
+        "donorId": "05205dd844efcb2a3adadaa02fc1fd8e0990d6735d7190b2fcfc727d4f9f447b",
         "type": "PF",
         "name": "MAURICIO FERNANDO PEIXER",
         "isCandidateOrParty": true,
@@ -165,7 +165,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "91f0e894a4440fc7ea910a4f4b38b964d0401ae9d7b1c03bd76544a24e88f5a8",
+        "supplierId": "d353992d848141afc1901c355a541bba61440863ebd379aae31741a654235dc4",
         "type": "PJ",
         "name": "CAMPEA COMERCIO E REPRESENTACOES LTDA",
         "isCandidateOrParty": true,
@@ -173,7 +173,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "supplierId": "dafb585c4da4dd46a428a93876d4a8e7b05b7bbd828d7bc09294ed307704abc9",
         "type": "PJ",
         "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
         "isCandidateOrParty": true,
@@ -214,7 +214,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

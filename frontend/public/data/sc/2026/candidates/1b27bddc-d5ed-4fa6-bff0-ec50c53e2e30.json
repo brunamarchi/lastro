@@ -131,7 +131,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "1160be3a865550c173c921e7cb262449f1ff754ccb4a481148885e7d9c4d1324",
+        "donorId": "3ea755b4b9790d90a475594e18595943cbf2efeeaf2ecc953e41c67f27a19c12",
         "type": "PF",
         "name": "TACIANO RENATO CLAUDINO FRONZA",
         "isCandidateOrParty": true,
@@ -139,7 +139,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "f4bd155ac5d64888b76cc8d92de1d85caefb8a7bde45ba3cc82933e62898ddeb",
+        "donorId": "1deb78247724e67f0ba394b86f47770310e061ade30674e735617b9974977226",
         "type": "PF",
         "name": "ROVIER RAULINO CLAUDINO FRONZA",
         "isCandidateOrParty": true,
@@ -147,7 +147,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "44d7621bc339806ab6fc46dc67df425f51216b2ab0563a675d4cc81d10170b1e",
+        "donorId": "0e90d3b17bacbd5edf6c0fa6c9b262721aa7373d1e070fb89349ac3de112a6d7",
         "type": "PF",
         "name": "HUMBERTO DALPASQUALE",
         "isCandidateOrParty": true,
@@ -183,7 +183,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

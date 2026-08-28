@@ -109,7 +109,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "1097924e9eba5beb0a5529c0559b49fdd7691699466a3f20c4ae0e681f43c503",
+        "donorId": "cddac0ef4d7673e213884f6b6b37020dae628854d7374dc23ec65739f99744c4",
         "type": "PF",
         "name": "BARBARA KAWALL CONNOLLY BARREIROS",
         "isCandidateOrParty": true,
@@ -145,7 +145,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

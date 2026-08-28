@@ -118,7 +118,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "68cd1a536890dbda4d08d4ab73b35792118bf54ac67e750be1e588c17dedb4c8",
+        "donorId": "69aea60fe404072cd503653bd84eca7116b3a649d15b2c2444f903e745e30bde",
         "type": "PJ",
         "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
         "isCandidateOrParty": true,
@@ -126,7 +126,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "b5d27c9b5107f280b46f974f7cb8cae5300c3ecc5bba371a78485cab98ec6ec8",
+        "donorId": "49fa267b76d52c87c7fcea3f697899e3e5150fc5423c25d225b4c90cd0da50a7",
         "type": "PF",
         "name": "DARIO ELIAS BERGER",
         "isCandidateOrParty": true,
@@ -282,7 +282,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

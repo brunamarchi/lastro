@@ -209,7 +209,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "450a3265c926a832da549998f80a6f34dcd64d86d94c890b384f5836ec93fcc5",
+        "donorId": "1518791b842851eca724e13ba0cf6363bd93c511ce5b2efbb76f0c77cbe2b470",
         "type": "PF",
         "name": "DECIO DA SILVA",
         "isCandidateOrParty": true,
@@ -217,7 +217,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "cb9f2a63ed32d52060b2f6a4841bbc6649c7468db8d46ef2037158815ec9e165",
+        "donorId": "84f2954d644d60f0ce5b085ae70013c132f1f7bd7a4c1f70a1b54f80a299e62a",
         "type": "PF",
         "name": "MARTIN WERNINGHAUS",
         "isCandidateOrParty": true,
@@ -225,7 +225,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "5ae7f9049a9b78b8b6d77b667619310bd3db87b0cef9561b37a42cc14b3348f5",
+        "donorId": "00e76b54c67484e9ebcca81d95b287a3cc4135b450ce404e10c3a9e1e1494610",
         "type": "PF",
         "name": "SERGIO LUIZ SILVA SCHWARTZ",
         "isCandidateOrParty": true,
@@ -233,7 +233,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "6354a3eb7f2cac8c707658761703148e4eb09084fdaab9237c7638e3ff5fc9f7",
+        "donorId": "e3474ce95ef3eb4b059aec9d0c9dbb51f0f09cdb4487925c6aa402c38690c49c",
         "type": "PF",
         "name": "VICENTE AUGUSTO CAROPRESO",
         "isCandidateOrParty": true,
@@ -243,7 +243,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "603a3bbbd09bf5f2a45e5bc834996b68c4b12980d386e13f3e58427e8b85ce35",
+        "supplierId": "89c506d5daebfaaaa85b3f37e3cc88af1a3e50234c737d3de55a560c83becab4",
         "type": "PJ",
         "name": "IMPRESSORA IPIRANGA LTDA",
         "isCandidateOrParty": true,
@@ -284,7 +284,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

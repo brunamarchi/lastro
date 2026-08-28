@@ -171,7 +171,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "e8ab0258982b3a9283dbfcf536e5f70da2346050f2b1d2fd1c1475bdc462c040",
+        "donorId": "ad57f78b4688ac9736d97bcf488901c1b93e7445f05a1f34a708e9c10f0d7418",
         "type": "PF",
         "name": "EXPEDITO MICHELS",
         "isCandidateOrParty": true,
@@ -207,7 +207,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

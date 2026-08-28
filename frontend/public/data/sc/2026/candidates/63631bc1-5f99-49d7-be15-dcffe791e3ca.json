@@ -90,7 +90,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "donorId": "795d1be92827fcf4ff7e57602dca33d895d1970fc0943abc87600504a6a745e2",
         "type": "PJ",
         "name": "PARTIDO LIBERAL (PL)",
         "isCandidateOrParty": true,
@@ -100,7 +100,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "68052b1b0b6fa7876800cb86d9f253802931407d5349630e4da8454b40bb82f9",
+        "supplierId": "96defb5279d5496f277761f50c1f233d3a9c8dd7d7f718492955d2f0b1374125",
         "type": "PJ",
         "name": "DREAM MAKERS EMPREENDIMENTOS ME LTDA",
         "isCandidateOrParty": true,
@@ -108,7 +108,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "950399c2071ce7a7b48ea0e847db0ac98b2c0abd36062993be0582e4a4a1ea08",
+        "supplierId": "0fe0e2b9a6f2d94529a147fe0847159fb1af4b6cb105a61475fa85b232bc11af",
         "type": "PJ",
         "name": "GRAN NOBILE ESPACO EVENTOS LTDA",
         "isCandidateOrParty": true,
@@ -116,7 +116,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "a2736a1f670915b0753de473a2870210554d0339ad4ee08842049db9305d6a83",
+        "supplierId": "113f0888de782e51a0d1419c9fc25e4cd159305384a09123dfbc63a5b4f9dd38",
         "type": "PJ",
         "name": "COMPANY EVENTOS LTDA",
         "isCandidateOrParty": true,
@@ -124,7 +124,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "47ebbe9a0ae2ba7f08d6b8cfa22251f0c2591681ee24ed6751035992ef4b28a1",
+        "supplierId": "8edd420013b397c639c7d0aeb5d3d5d694b5896e35cbe97b4e9da75a4f95afbb",
         "type": "PJ",
         "name": "CLUBE NAUTICO ALMIRANTE BARROSO",
         "isCandidateOrParty": true,
@@ -132,7 +132,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "22abfc4d2f936c899233340407b1abc55249ae80d2e0edba72cb0f5d87117e87",
+        "supplierId": "49cfe507a6e8be9174ffa64a80f2db6f3bcbb49ec0bdd28025707ead18de26ca",
         "type": "PJ",
         "name": "TRUKAM IMPLEMENTOS E VEICULOS RODOVIARIOS LTDA",
         "isCandidateOrParty": true,
@@ -173,7 +173,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

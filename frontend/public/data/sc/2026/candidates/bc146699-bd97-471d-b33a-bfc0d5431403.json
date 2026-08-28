@@ -79,7 +79,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "3f73586a068be8bbacf17c9c3cd85ead2f44efbd941f059e94594d065de3f789",
+        "donorId": "1362a2ebb875665b067c5a10b4ae2feee3a1eb19229bfb3cf61a4c383df87733",
         "type": "PF",
         "name": "FABIO LUIZ SCHIOCHET FILHO",
         "isCandidateOrParty": true,
@@ -221,7 +221,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -114,7 +114,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "1dacbf3123ac4f9050d22c731b3ee0cedd1c96b124b58748874a2f9527683ae2",
+        "donorId": "6640c62574a4c939f3c0276e9319a24cf44607c150623e580a24a2f9d1599f2b",
         "type": "PJ",
         "name": "PARTIDO NOVO - JARAGUA DO SUL - SC - MUNICIPAL",
         "isCandidateOrParty": true,
@@ -122,7 +122,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "e4a22553b90e1fe2075bd3c3c71b747ba585e50a87ddfaa02c8a8478ce5cf135",
+        "donorId": "9def61b2c0e14400e2420a8daa43633bc2a15010e210305eece93de6b3eac72b",
         "type": "PJ",
         "name": "PARTIDO NOVO",
         "isCandidateOrParty": true,
@@ -130,7 +130,7 @@
         "transactionCount": 3
       },
       {
-        "donorId": "2b66158544ce517c9b50700bb3f8e26af2a2bcc033178a1cb13a3156e556cbd5",
+        "donorId": "f3103a605f06950b1f04c52ef3de5e5f699e251fd4a0a3c98d2fb4fbd5a2bc41",
         "type": "PF",
         "name": "WALTER JANSSEN NETO",
         "isCandidateOrParty": true,
@@ -138,7 +138,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "66c67c28cfd93a9c7c447eaf9246bca3a9c8585a6d344a68c69ad8369ddae5ae",
+        "donorId": "74773f7a37389f2f2ab1ecbb99fc69002f85643030ff4881ce547dcf11027a69",
         "type": "PF",
         "name": "MARCOS ADRIANO DA SILVA",
         "isCandidateOrParty": true,
@@ -146,7 +146,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "donorId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -154,7 +154,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "cb9f2a63ed32d52060b2f6a4841bbc6649c7468db8d46ef2037158815ec9e165",
+        "donorId": "84f2954d644d60f0ce5b085ae70013c132f1f7bd7a4c1f70a1b54f80a299e62a",
         "type": "PF",
         "name": "MARTIN WERNINGHAUS",
         "isCandidateOrParty": true,
@@ -162,7 +162,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "4d127853933547247ee5d3edacfe21f39e11e2993c98a794ec779cf39fa2cbc8",
+        "donorId": "965f740e36e0b2fdf480cca8638794e590a01be97db65c12a84a3c24dc34ac94",
         "type": "PF",
         "name": "JULIO CESAR RAMIRES",
         "isCandidateOrParty": true,
@@ -170,7 +170,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "e74a91501cc919bd1dd8239e41264d49f41787ee18aca3d8ccb572af774e51dc",
+        "donorId": "a9c31446f92c534e75ac8afca80f539a008558407eaae177c9792da06da8477a",
         "type": "PF",
         "name": "PEDRO HENRIQUE BOGO",
         "isCandidateOrParty": true,
@@ -178,7 +178,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "c2801ece4bb5c2d6423fbe5e78d0229b58311437305f7c4b3fa48244e4a63b7b",
+        "donorId": "2c3c1d74d4555a122622e78f2d1fb0bc8df2655dd222580a6b0be4f736873b53",
         "type": "PF",
         "name": "FILIPE AUGUSTO ZANICHELLI DE OLIVEIRA",
         "isCandidateOrParty": true,
@@ -186,7 +186,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "b91e855ce4b01efde7bc9804f2b1e372c372f8afe002366c84270f411b31a724",
+        "donorId": "1276113b8c6d7f8b4debf0e083a12990f271516c4b9235b24a228407d5961e98",
         "type": "PF",
         "name": "JULIO CEZAR CECHINEL",
         "isCandidateOrParty": true,
@@ -196,7 +196,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "d7ee2ed06ef9763aeef4aa213def5a4190e882f552ac0ed8d1857b3d5d53cad2",
+        "supplierId": "aeef03a05e4651a1e79019463f67822844ef97175622e5928854c615371596ef",
         "type": "PJ",
         "name": "QUEROAPOIAR.COM.BR LTDA",
         "isCandidateOrParty": true,
@@ -206,1225 +206,1225 @@
     ],
     "originalDonors": [
       {
-        "donorId": "63318e9f5d6fd714c4e4e47fabc65d990f1a33de94fa5918a169681c6e5695d5",
+        "donorId": "35af407a3cd45afb7f959357b332081e7df4ff32084eaf7037f6ebea497b4fc9",
         "type": "PF",
         "name": "RAFAEL GABRIEL",
         "amountBrl": 5.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "57f5fb14463584dc96888e78d8f8eacedf042e11c7dec7f7a33fae22c1f913e3",
+        "donorId": "7ffa41685361f6d56773416a50d23eff2eaf6951f8afe9923cfb19c5e58097d4",
         "type": "PF",
         "name": "LUCAS HAETINGER",
         "amountBrl": 3000.0,
         "date": "11/08/2026"
       },
       {
-        "donorId": "f9b5263a9c9738b02f0c9046fcf4d8dc290e4dfc5815f9fddb3207ad15474333",
+        "donorId": "58033ae96c8ae6d71b2e7e102ea6f1f938400e494eb17cf8c067d09b784a91d3",
         "type": "PF",
         "name": "LUIS HUFENUSSLER LEIGUE",
         "amountBrl": 100000.0,
         "date": "11/08/2026"
       },
       {
-        "donorId": "f7c487da059507d2aed57c9b726b4db8f5feb6e8917138d8929c2fcbb2759c29",
+        "donorId": "cf96d97dbd069837279bf7d761335dced63efd8a3b4f1adaf7b0ac58150472de",
         "type": "PF",
         "name": "MONIKA HUFENUSSLER CONRADS",
         "amountBrl": 100000.0,
         "date": "11/08/2026"
       },
       {
-        "donorId": "b5b01b3844209e17cf1824a12fbda533364cfe0091cf2cc9e2bec301f3d0bd20",
+        "donorId": "3ef04d7d1d0a99f52c3437bcf7f9127adb6f87f063e82a98bb9a95fb6df97d3c",
         "type": "PF",
         "name": "PAULO LUIZ DA SILVA MATTOS",
         "amountBrl": 50000.0,
         "date": "11/08/2026"
       },
       {
-        "donorId": "2b66158544ce517c9b50700bb3f8e26af2a2bcc033178a1cb13a3156e556cbd5",
+        "donorId": "f3103a605f06950b1f04c52ef3de5e5f699e251fd4a0a3c98d2fb4fbd5a2bc41",
         "type": "PF",
         "name": "WALTER JANSSEN NETO",
         "amountBrl": 10000.0,
         "date": "11/08/2026"
       },
       {
-        "donorId": "809c38b2e589721be3abeef0290cbdff0f0e32f7c9dba9c11ea836d3a8d924e2",
+        "donorId": "9bdb84ea2535e21fce765cfeac0f4e67b8577b0b8422db34846a61ff2c7e11b0",
         "type": "PF",
         "name": "MARIO CESAR FELIPPI FILHO",
         "amountBrl": 4900.0,
         "date": "11/08/2026"
       },
       {
-        "donorId": "581572f2090f439e5a0f840ba98be925c23057e58a3e16e82e53a239804607af",
+        "donorId": "bca07a0edc414dd37411943365dcf3c83b81cf1a64fa8d1c28e480af49cc2751",
         "type": "PF",
         "name": "GABRIEL SOCREPPA WILL",
         "amountBrl": 2200.0,
         "date": "11/08/2026"
       },
       {
-        "donorId": "727c91f87c9fd75cdb1e4dda849fff0b0fff8e92e9a852ae7f131f647436e070",
+        "donorId": "b5dfa72f2d67d26ef7115cec91304ebda40fc864261f1da6deb0cb8ea0c33438",
         "type": "PF",
         "name": "LEONARDO FAUSTO ZIPF",
         "amountBrl": 100000.0,
         "date": "11/08/2026"
       },
       {
-        "donorId": "450984a40cfdfb3323bd71d3f6937f6ef9082e0e479ab50538635bb215f7fca4",
+        "donorId": "44c338cd0915b3cb98a76e20968e6d9f728adfc0f2ef9d868036ae190c6773e0",
         "type": "PF",
         "name": "EDNILSON DOS PASSOS",
         "amountBrl": 2000.0,
         "date": "11/08/2026"
       },
       {
-        "donorId": "019004f27505377cfaa62ad7f109199bd6c4cac70cb7af13aa2a00adc3a13a24",
+        "donorId": "bf4d8b130537df2dc3f9dff232e9589504a355d2c0e3c02ed69d7bbd47ab5a3e",
         "type": "PF",
         "name": "JOAO PEREIRA",
         "amountBrl": 900.0,
         "date": "11/08/2026"
       },
       {
-        "donorId": "a3a8c88aae90b25a7186f81e2850a0ea2c330bfb7e0bb643ba21e946ff6414f5",
+        "donorId": "0b483bb3a4d191a33529e5217571ca9fd3bcd85c7cea3c40800a014bcf9393cb",
         "type": "PF",
         "name": "CEZARIO SEVEGNANI",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "a04e1099dd97d6378f147ee695520b21e8bcaee74bc66241f00d49064b42ef5d",
+        "donorId": "0e184cfc3d38927f475c07ddb330bb0c5fa2fd571893bea7848a6c091b4d8830",
         "type": "PF",
         "name": "FABIO LUIS BRUCK",
         "amountBrl": 50.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "12df45060b0f188d71c1eb216e713f9b5cfaf50fcc62b8634225338cf112f71c",
+        "donorId": "3a9e0b54259a6ecd702a4f341b3ae594f1f47dd1d01c23e62664a6c14a121dc5",
         "type": "PF",
         "name": "MATHEUS GOMES ANDRZEJEWSKI",
         "amountBrl": 30.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "49a64e4d9de1e8fb2f07e2154641121e9100b450bab75cee96ab5af53cbd392e",
+        "donorId": "3101087eb94246ba22053515ed94c1005a4a6b39efcb00133e923ae20fd825fd",
         "type": "PF",
         "name": "MARCOS ELISIARIO HILLESHEIM",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "0873b76e0ea92ab7435d36d65be3bd3e32081c7850e5e9fcb13644f025dd8304",
+        "donorId": "444afd33b7d53232df551704d5e52a06a53fa5b9fb21f60c9aa5e1b0757db44d",
         "type": "PF",
         "name": "JEFERSON JOSE DE FARIAS",
         "amountBrl": 50.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "491ba61265c1505490400ae39e6fde064c3d4d68dec6315542c8a527791e7325",
+        "donorId": "3d27444245796fa8be5838dd8ea181b34980b9630e8b56e69eefab9550a69b0f",
         "type": "PF",
         "name": "KARIN SEVEGNANI",
         "amountBrl": 75.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "c2801ece4bb5c2d6423fbe5e78d0229b58311437305f7c4b3fa48244e4a63b7b",
+        "donorId": "2c3c1d74d4555a122622e78f2d1fb0bc8df2655dd222580a6b0be4f736873b53",
         "type": "PF",
         "name": "FILIPE AUGUSTO ZANICHELLI DE OLIVEIRA",
         "amountBrl": 500.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "61d32eff6e6fb9ef2b39fbaea7116ca8bc1499ee7e817bbfb0233588875eb4f5",
+        "donorId": "d685a675121f2c44c551fdbec3f5921df2ca605567dcc746f7602ecf21f5379a",
         "type": "PF",
         "name": "FABRICIO TARCISIO AMORIM",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "f400a79080e4e22a68ddc98d29dbe72ac88ecad244b77bda13963224f1159531",
+        "donorId": "5f353366d69fc3c5f9fd9ba238c2aff4cced5b0e69e58106ea83f06e301ef99d",
         "type": "PF",
         "name": "MATHEUS RHYAN NUNES DE LIMA",
         "amountBrl": 5.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "19404a575a75392c6272b0e1f7867b1ef1d46f8038d5019e9e559f5c9bb39f0c",
+        "donorId": "57e442f9a7d61275af5ac0d6021c1bdca1b80af052fd780f8964e208a2af5e9d",
         "type": "PF",
         "name": "BARBARA MAURER DE MORAES",
         "amountBrl": 20.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "2563665df6bd0284ea9e7c800afacfb303982907f934bd325cdfbdfb241fac2d",
+        "donorId": "83ad1f1dc4af7b14fa6043322d82ed9ea7e98e429f8eaf6cca86ace7b0923f15",
         "type": "PF",
         "name": "VINICIUS XAVIER DE LIMA",
         "amountBrl": 5.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "843edcd2047ac0394df213157c61b73a2a0fc6f9730d0e550e7cc6704d9840b9",
+        "donorId": "8806562d236f794048878d748c12bd3592ca29c8f448741859d09abd98fd71c9",
         "type": "PF",
         "name": "ORESTES MICHEL DE ANDRADE NETO",
         "amountBrl": 50.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "d4564882f192b52b0eb48993c5f38cdd73c13b1c505528e72d35db86debd678b",
+        "donorId": "ace15d87d9562d72e8acf941a286bbff938b85d8433c09bb7533d807ad8a5ab1",
         "type": "PF",
         "name": "RICARDO CANTO",
         "amountBrl": 50.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "2368be87bf242e14314d01b429bbdba266df3cd466fca4ec65690607b90cc4c5",
+        "donorId": "4ff2cd8299f5d5796a39ae09b8a567bc359c617037e670ce381d2a7810f5c594",
         "type": "PF",
         "name": "EDSON LUIS KUCHNIR",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "d7ae3b385f4bc9aed971f17119d92a81b2f650be268ba42863df8a338520bd96",
+        "donorId": "bd37ffcd1e0d847d652a5fb151ac0d349dedd279dd47f1cb3da34cfc44dc41cf",
         "type": "PF",
         "name": "ELAINE CRISTINA CECHELERO BARROS",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "87af6879a1765c2071f41c923c5ed218392e004865836f3d1b1256cc83f730b4",
+        "donorId": "a8a7eb3ba84890f949c63f9e8195f6dd757dd79d64c388317a257719967a32c5",
         "type": "PF",
         "name": "JEFFERSON ROBERTO PONTICELLI",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "1d9012e5c1c0e49c6faa2552a4503935f59a1a9c5287abafcfd434cb467ab994",
+        "donorId": "9ded064e8d1a7cecb6cc2d73b3db986c40a8e7ce07adeb276994e2f4e3d4bc05",
         "type": "PF",
         "name": "ANDERSON RAUBER DA SILVA",
         "amountBrl": 150.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "16f9a1b995aad18648fa59dfe245fe08a4d45f9a8359a27ce94f898fba3eceae",
+        "donorId": "a6a76dbcfb481376018724a2dd981e004f1c5f94e17fb624c9683c56c413973a",
         "type": "PF",
         "name": "FABIO RAFAEL HILLESHEIM",
         "amountBrl": 100.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "9fa42a690a0443d8878c34ae5d6553c868203710cb331f014c8cd305eada6272",
+        "donorId": "18dd342fbbb48b797a21e585b69a353dfc14f8b41b36cdee3b0762c8e7f985a6",
         "type": "PF",
         "name": "LUCAS HENRIQUE MENGARDA",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "22a3dd6d2b04c4eb43f4a26aff3334a9a07707df47ff0a02eb0e2d8e377ea2a6",
+        "donorId": "1350844b6289f23426130e52c27f6dcf765c8cb528b826c92f6f34cd810fef8e",
         "type": "PF",
         "name": "GUILHERME SILVEIRA KUNTZE",
         "amountBrl": 150.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "5d50809c82e0149a21d89d1ea486553437420d60c40b5c090f4c2cbafa3cc284",
+        "donorId": "8298d77a7f504fc05c63be786797aeec4af64ae0993ccf72d549368b8076a7bb",
         "type": "PF",
         "name": "LARA CAROLINA DE MATTOS",
         "amountBrl": 10.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "13ad885bfad8c2b1308a88d9c41d0506537568bcce6b0942fa8ef2886807e534",
+        "donorId": "0e909432864ba3eda62178b0a379e5ee091647b247e356130fb7f55765a4297d",
         "type": "PF",
         "name": "RAFAEL MORFIM SILVY",
         "amountBrl": 50.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "91ea499bffc322ae8bf323daa7ae83c65f8d41b63e6552140ae785f281653cda",
+        "donorId": "4536427097b486327a8317784d655d1cea2b1b6ff799bd7fde936dd57cc903a1",
         "type": "PF",
         "name": "FABRIZIO WAGNER",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "5f2e7e914a43d2a2937c6e7117355116f93d34fb5967fad6ba918e2a8799a06d",
+        "donorId": "f3bcbafa86a0efe22b2f4811c1be51f90948ae5f0886a3a3f2a7bf06a9ac8839",
         "type": "PF",
         "name": "SIRLEY MARIA SCHAPPO",
         "amountBrl": 1000.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "cf3d9db754a3bde9304383c4f1e7c47840230b7b19a065582e20a5b1595be539",
+        "donorId": "a53e1feee544a013082bcf185949041479c1ef0ac8aeb68aae27dcf9c8d9944f",
         "type": "PF",
         "name": "ODAIR SCHWIRCOSKI",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "ae456472424fcb09db88e28a3202da8d39da317c4c171fa3a7624bc873f66a38",
+        "donorId": "227f6c154e79e639d35751843aa3cd0601ddadbabd8eb708e7d20524208cb002",
         "type": "PF",
         "name": "JOAO MOREIRA DE ANDRADE FILHO",
         "amountBrl": 50.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "9377ca68508be02bac9655e623bc1011fbfdfeac058130449e811dd52ff505de",
+        "donorId": "0b056b22e8adf981aa8cc6eb80e84ab2794cdae7ad1862943080357e0d47179a",
         "type": "PF",
         "name": "JACKSON ANTONIO JAHN",
         "amountBrl": 500.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "5e00d420e38796c08046de586e520e4b6160dfbe4c85329cbec55078ab62c636",
+        "donorId": "f903b73d3976923024364c5374dba7d23db45eceb4c4b20dc37aca8a98c0648a",
         "type": "PF",
         "name": "SABRINA GIACOMOZZI DA SILVA",
         "amountBrl": 10.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "8edfbf26ceffdb32f91ebb2a176a173ae0157be5e56f170a09cd88836f9ebad0",
+        "donorId": "3f51c291e2fc1585d3163f6b48cd2e2eb0e2807a05c6d4c0a6ee306a00aa1acd",
         "type": "PF",
         "name": "VITOR LUIS BABIRESKI FURIO",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "24e1b8836efe8cd84cf992df8f1c4f71f6240831d78b777b5d647ef9dd02d86d",
+        "donorId": "7bbd5ac7dee8ad2ff3d84984d9b384e0b74db1fb18e15480619ac2504916b6d2",
         "type": "PF",
         "name": "CRYSLAN JORJAN DE MORAES",
         "amountBrl": 300.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "5e26fc284d1586c0d6412c185e48194a256bf0001221c06eff0d9f52f4a51c29",
+        "donorId": "db5f25a713625bf178b9212acde04a9c36e00fee55e0415ed31edd56d2cfcd35",
         "type": "PF",
         "name": "LEONARDO KNEIPP",
         "amountBrl": 300.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "c38de0f9e5756072fc1630a8fb3bf56bd4d73c2a9603d6bcb779e28845c31be2",
+        "donorId": "daaa3c7a6e4f8d057351d013794352cb5b108afa762d289a36335ce782a3584c",
         "type": "PF",
         "name": "DIETER JANSSEN",
         "amountBrl": 1000.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "27340e32816529b3b2d75b7cd97fc9e2d802833e187c7a87ca570249381eb4f9",
+        "donorId": "b6ccfc46c9848abcdeb7799ffc1cff23ae7c07a0be182e8f6e35da3bbc9fcec7",
         "type": "PF",
         "name": "CLEBER PLANINCHECK",
         "amountBrl": 150.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "f9129488302f7fb33c223269c5cb7f5c7386e299265d1b21bfdabacb313d313b",
+        "donorId": "fcd7de459f1cdf10d7cc5309a525479387392d0605ae5ad245b79ba40cf35075",
         "type": "PF",
         "name": "VANESSA MILIS VIEIRA",
         "amountBrl": 50.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "1566d1bdebc1c6a796da664189979d046027c1680193722a62acf0533362403c",
+        "donorId": "37162153ebbd94e975c407c2cdf20f907e0bf885d08da80307168578f082737d",
         "type": "PF",
         "name": "ELISABETH HITOMI OKADA",
         "amountBrl": 150.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "687e1c1bb4a245441d36cabf33b7ccda276eda1fa206f0c8f1ad538d46f8fed6",
+        "donorId": "99e69e4e6e4ad2ff360b402876b61a141ca62b2657121c2dc839be07ede21c70",
         "type": "PF",
         "name": "GABRIEL FERNANDO FAGUNDES",
         "amountBrl": 100.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "34c730943bca433bbc689417906f254e8881c8e08d3ed4eab5fd1cf78dedba9d",
+        "donorId": "206671e27663ff572ea1cb1b0ecad8088198cf624720d011c024497f5de31f45",
         "type": "PF",
         "name": "INGRID SOPHIA MARTINS MACHADO",
         "amountBrl": 10.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "30cbc852b0926aa3d854a3211bf1253ae89938e273d766b7bd871d5e18def721",
+        "donorId": "8b59dd47a75628c69e2027d381c95021f45fc58ff6e72b3966aa71cc664a5748",
         "type": "PF",
         "name": "BIANCA FERREIRA BORGES",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "c9b77df2e9bf2ade177366d8009341b526f9f71fa4076e40149647d29c06ebe1",
+        "donorId": "5d2ff38fdff29bd0465288c9f15bd92221942cf686ed2d4f14f762624895e0ce",
         "type": "PF",
         "name": "LUCAS PASQUALI PEIXOTO",
         "amountBrl": 500.0,
         "date": "06/07/2026"
       },
       {
-        "donorId": "698ee1c48c7e66b1e74cd98560dcb7499d03952ef4649ef76a08d4ea9c7ddb6e",
+        "donorId": "61d1ea413baaeeb853849eb4d0c9c01370d817140679cd000c042866cdb0f852",
         "type": "PF",
         "name": "WILLIAN HENRIQUE PEREIRA MATIAS",
         "amountBrl": 10.0,
         "date": "06/07/2026"
       },
       {
-        "donorId": "c6fc07237078b20de649d585ff59f5e92515c27df165a7ae0d20547070b95226",
+        "donorId": "2970b6517befb71e9bb144246a08920e54b9a092a0b808783c61fd95ee57e1e9",
         "type": "PF",
         "name": "THAYSSA SANT ANA GONCALVES",
         "amountBrl": 25.0,
         "date": "06/07/2026"
       },
       {
-        "donorId": "fe25ded3b6b8718b0da9e98de9131a4576cb540572e5e51946836172bdb23c37",
+        "donorId": "586731d3829e610141ffdc32861adab7e9599854289d9200072849ce867296d9",
         "type": "PF",
         "name": "LEONARDO FELIPE WEHMUTH",
         "amountBrl": 25.0,
         "date": "06/07/2026"
       },
       {
-        "donorId": "0cfe41e3a5fb406a4759c9101d1a71755fad3e6cee70db17e4ae3b18a4e317af",
+        "donorId": "88960f83dafc4909bf509a55a7164f471624b5c213c184a53f5e5b8c6b1d3c0a",
         "type": "PF",
         "name": "ELTON DEMETRIO ANGELO",
         "amountBrl": 150.0,
         "date": "06/07/2026"
       },
       {
-        "donorId": "bc84e04f1f73a26f4e72848ea7c0cce72d11659864ecc85cab7775965dae96a1",
+        "donorId": "f2cb2694c29488f1071b99b4782d72481d939117f11ddbf14b3cebb9cae068d4",
         "type": "PF",
         "name": "ALAN JAIR ROSENSCHEG",
         "amountBrl": 10.0,
         "date": "06/07/2026"
       },
       {
-        "donorId": "d6b2db9d966a7d7d465870815093cacf20f0f2e6eb2062ce1eecdb10c9395a0a",
+        "donorId": "125a45e6af37cd47426e370f1cddf87c481e31fa7734783c76b7f32eec518947",
         "type": "PF",
         "name": "WILLIAM DAVID COUTINHO GRUTZMACHER",
         "amountBrl": 50.0,
         "date": "06/07/2026"
       },
       {
-        "donorId": "33bd7a05adf996d00ad716eb5a5402eb7c05b8b4e63c0522e6a911d8a102ad4c",
+        "donorId": "07fe442087802801805c3d87485d8ef693f4b36ce2dc700e185bb3db35b3af3b",
         "type": "PF",
         "name": "FRANCISCO GUSTAVO SOUTO SANTOS",
         "amountBrl": 10.0,
         "date": "06/07/2026"
       },
       {
-        "donorId": "36a7f323073bc2339cb09b1b1afd57547214dbb07654b584254ec2f3d2f0ed06",
+        "donorId": "4bc6495875899e940ae5973702acbbd2acccabf9be65d302f6e412e6f7cc2760",
         "type": "PF",
         "name": "EDUARDO DELLAGIUSTINA MIRANDA",
         "amountBrl": 25.0,
         "date": "16/07/2026"
       },
       {
-        "donorId": "5dce32a4dc2c283064f833eed7fbe2a0674709d715a32bc48dfe778e8c9eda3a",
+        "donorId": "525dacd92b1a667a67531e96618f946a52ee3050d150ba5e7e9c11771f969739",
         "type": "PF",
         "name": "KARIN HANSEN VOIGT",
         "amountBrl": 100.0,
         "date": "18/07/2026"
       },
       {
-        "donorId": "c3d453aa647e792c749ad39fefedd75f559f548c18d4004638f07d663fb2340b",
+        "donorId": "332f3c5cf5239b57ccddb5554312ee1c229a5a2607c2e4df1dab7fec12aed8cc",
         "type": "PF",
         "name": "ELISNEIDE RACHEL BIANCHINI SCHALINSKI",
         "amountBrl": 500.0,
         "date": "19/07/2026"
       },
       {
-        "donorId": "e2cbcbdc4d3e1195d83f793c1a20a6b404b7ea8a0f549a3c1eee1f9e687a632e",
+        "donorId": "01caa1c8c58abe261a50a913c11aa63e37d5392c44ac3499dd8ac0f042c98603",
         "type": "PF",
         "name": "SIDNEI OTAIR SCHALINSKI",
         "amountBrl": 500.0,
         "date": "19/07/2026"
       },
       {
-        "donorId": "58497b58d62bf0528aea0ec974bb61bb54b469e4aa2ea5473ad076b1e44a08b4",
+        "donorId": "0ce121851ccb3cf5794b4d5c578ee91cc94dc6f5436d72e1b629d4e8cb64d5cd",
         "type": "PF",
         "name": "MARIO CESAR LIVRAMENTO",
         "amountBrl": 1000.0,
         "date": "20/07/2026"
       },
       {
-        "donorId": "659fccef89eebb4e579fc143c960681da320236126ffad27c743a24cf1f41822",
+        "donorId": "9c60350feef75ce3950f0abf9e0d2693181701175a686394fabb239a4e35d64d",
         "type": "PF",
         "name": "POLIANA SACHA FERNANDES NEPPL",
         "amountBrl": 1000.0,
         "date": "20/07/2026"
       },
       {
-        "donorId": "9e306929d17ca9c11911a64bc3c7a5d6448a179dd0a8e4872e0fd40890caab6e",
+        "donorId": "125b61bcd6adb7e91b7d8ce17fd364be07715d841f01ab1413aad7009dbc81a8",
         "type": "PF",
         "name": "GUILHERME ULBER",
         "amountBrl": 100.0,
         "date": "20/07/2026"
       },
       {
-        "donorId": "084f536bae6041bcd0fd77f3492214a5d21b70cd90474bf6aa1c79f927310663",
+        "donorId": "3c2d5a6efee9c662d3f4f54bb7289378657bc854fd4996fa5b9adb886ea3046f",
         "type": "PF",
         "name": "DIEGO HENRIQUE PRAUCHNER RAMOS",
         "amountBrl": 25.0,
         "date": "20/07/2026"
       },
       {
-        "donorId": "ac740d2e70d13fc4f9627c218ae00cce59b1c6b34264aa02026caa19c192faf0",
+        "donorId": "fbfc7df67116d7fd7b82c69aa30c8f8c588a066bf2f6257800ce51306d33e924",
         "type": "PF",
         "name": "FABIANO MENDES RIBEIRO",
         "amountBrl": 150.0,
         "date": "23/07/2026"
       },
       {
-        "donorId": "9fc894c7660622bbf94ccf8cfab0b4a810bad5378ba060276e70c39637cc870d",
+        "donorId": "d3df9d116e94bf0cbff9c32d1c8f387cc34c0449afb9fa635607899c30983a1c",
         "type": "PF",
         "name": "GIOVANNI BRIGHENTE SILVEIRA",
         "amountBrl": 30.0,
         "date": "26/07/2026"
       },
       {
-        "donorId": "bf130a20251230fb07fd5d86ca451cc00601072d390cf9209bb0581806ccb1f0",
+        "donorId": "39fdd32cacbaf75c39503cc47aee73c15d3a43548c9a5ca76d9ddc10ed0088f5",
         "type": "PF",
         "name": "ALAERCIO DUTRA",
         "amountBrl": 25.0,
         "date": "28/07/2026"
       },
       {
-        "donorId": "d454da95c2fe95c6ed620615d9415e260e0288b183b299926d610ec7ed0bda7a",
+        "donorId": "64f2421b0c37403083b3d632880344ba6264504db70c9d4c88f1007ab9f55c97",
         "type": "PF",
         "name": "ROMULLO ANDRE NASATTO",
         "amountBrl": 500.0,
         "date": "29/07/2026"
       },
       {
-        "donorId": "86782fd7365d20c45ecceccf45446c8fc085afba4a81b244689f48aef3e9d46e",
+        "donorId": "db39f803fa77121afd68ac5a1e07eec5a0621776adba5957e5b3f95730538aac",
         "type": "PF",
         "name": "WAGNER MILBRATZ",
         "amountBrl": 50.0,
         "date": "03/08/2026"
       },
       {
-        "donorId": "072ef5a64d339cd8d7f0772e7273a358c3a4ed1e243100f3a341923492da927e",
+        "donorId": "4cfc2abc35f40c688d9672b222536cc0073b739f069d4b0cc3cd143ef460aa84",
         "type": "PF",
         "name": "VALCIR ANTONINHO SCHMITT",
         "amountBrl": 150.0,
         "date": "06/08/2026"
       },
       {
-        "donorId": "b69845609397c0d30804ed519a0805e2c4d0bad6a53b7025b0193cd7737c0c79",
+        "donorId": "4446a854b0b7bfe3a59f4aa026fb76527d3b86682c131869498e938607669bf3",
         "type": "PF",
         "name": "VERA LUCIA DAGNONI NOTARI",
         "amountBrl": 150.0,
         "date": "07/08/2026"
       },
       {
-        "donorId": "232bfb0a33f89c8dd16283303d0184258bb52d0e2274cc3058602bf640b2e2c4",
+        "donorId": "097f0983b3f1101d7a24e63f15bd0b86789648679e81b770ebf9e323e58d688f",
         "type": "PF",
         "name": "HERBERTO HENRIQUE MAYER ROSTEY",
         "amountBrl": 50.0,
         "date": "27/06/2026"
       },
       {
-        "donorId": "5dc8a0872acac80b0f69364164e839744b5537ea4d9a5e3c508d0a049cd5bab1",
+        "donorId": "ad7cc00aa414c733c7e85e0d722a20d98e5b18c9183077ab7cb9427b4b4e544c",
         "type": "PF",
         "name": "CHRISTIAN DOS SANTOS JANUARIO",
         "amountBrl": 30.0,
         "date": "01/06/2026"
       },
       {
-        "donorId": "05064dda7a021be29852a1da2c5215369202e973ee2f287483b0ef24a71c3292",
+        "donorId": "837156b90db888f2d4d6bd472aa8a7e3d87e99ee79ddfef2ee314a683b593fdc",
         "type": "PF",
         "name": "FELIPE EMILIO BELING",
         "amountBrl": 20.0,
         "date": "27/06/2026"
       },
       {
-        "donorId": "441cf7165a7915b9705b570ce48323e0942128cb26f601d26a6eb61a1ce7d6c3",
+        "donorId": "feda20a815a8de94da96e9328efcca0496670bf269765d743e434d8528737158",
         "type": "PF",
         "name": "WESLEY GONCALVES DE ANDRADE",
         "amountBrl": 50.0,
         "date": "27/06/2026"
       },
       {
-        "donorId": "1cc0e415c3213dbf3a2de074b61fa432fc757df7cdd940a434dd49ad65aafc45",
+        "donorId": "d83e0285d7798966c632af7c2d5626702b81729965f5f60d0cb2a74b50abde56",
         "type": "PF",
         "name": "EDSON EWALD",
         "amountBrl": 300.0,
         "date": "28/06/2026"
       },
       {
-        "donorId": "4b7d26c67233a81e12325d1f947d89bdb305ac42f2ba58e95a07f723cd5a84d9",
+        "donorId": "bedcfecb6d948f0c0d10ccf2e920d8493ee937b2a5d71053df0fe725309cba3d",
         "type": "PF",
         "name": "MARIA MARGARETE DUTRA EWALD",
         "amountBrl": 50.0,
         "date": "28/06/2026"
       },
       {
-        "donorId": "c401d3f87e64161a6a7d62927a6271dbc27278468a611a9f297c3e8da2e0815a",
+        "donorId": "8b16a60cae576ce3463209a22a98c9f8a990c1b826b84987541608c4ee097f6e",
         "type": "PF",
         "name": "RENAN CESAR RIBAS",
         "amountBrl": 50.0,
         "date": "28/06/2026"
       },
       {
-        "donorId": "052d5653a0d1265d1253f6dc4154be2b3e5e3d8aae8fde48cb4c6dca370a9fae",
+        "donorId": "f1f16e723278f30abfd8f83222685427d06c6e2c906f6b6091511da7807e4426",
         "type": "PF",
         "name": "BELITON CARLOS DE ARAUJO FILHO",
         "amountBrl": 1000.0,
         "date": "28/06/2026"
       },
       {
-        "donorId": "7964acc0645d895ec679e075d05d0ba07e8786bdaecb4524f2c9d965356631af",
+        "donorId": "c49b368e913a4d4444796fb8b1293d8b9b2ecaa13cad9a3ae7ff15a5e6281577",
         "type": "PF",
         "name": "ALINE SOUSA XAVIER DE LIMA",
         "amountBrl": 5.0,
         "date": "29/06/2026"
       },
       {
-        "donorId": "8814075dc6f36f5df01c64c0d46774e3d4a81be77a632b7ef52eb03eae558787",
+        "donorId": "f12f6f1141838066826e0a533ccef2a046124e9d09bb7395707d30fdf319767b",
         "type": "PF",
         "name": "JEAN RUDOLF",
         "amountBrl": 50.0,
         "date": "03/07/2026"
       },
       {
-        "donorId": "aefe64d07a2eb6cb9ed835485b62b5d3ae9195c2ccbbd3b2193738de60635afc",
+        "donorId": "3247ce4913b1918a33a6c6c35faa0d24bf48b98e80e364ce57127e8fdd3e9b40",
         "type": "PF",
         "name": "ROBERTO KLOSOWSKI MACHADO",
         "amountBrl": 150.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "7e188d38eb4d49814b33da1964fdcdc7c7efcc8e87109bacae30b3203affc13b",
+        "donorId": "1812f7f294abcd451335bdfcf3b2e37a64be91449d53f6cb12a627208783fa58",
         "type": "PF",
         "name": "EDUARDO SAVIO DA SILVA",
         "amountBrl": 10.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "58a4dd01b5491cf9401385b11fb06df3f77fef5ad761efa2b0f332b57488e15c",
+        "donorId": "d61762c7b9ac2cc7eb3de748a36e4d944d58607150416e8183eaf06505d22191",
         "type": "PF",
         "name": "GUSTAVO LUIS PASQUALOTTO",
         "amountBrl": 150.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "c6834bd4fcfbf9d872564c88520ca14881787fe0b96b94a5df64db5b68727497",
+        "donorId": "12d30ce90abbc7bdc488fab854aefc78889ba1e4e2e7aa0fdb451070228483cb",
         "type": "PF",
         "name": "ROBSON CALIXTO DOS REIS",
         "amountBrl": 100.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "70c0ff9d24c72c1d0a9896a2127c08e66173a843e6dd6e1077e204880b5cf3bc",
+        "donorId": "70f2e734ea55bb1d692cf859749b2b24bb9c128ddc11b164556906a6b9a26064",
         "type": "PF",
         "name": "MARCOS DANILO DA SILVA",
         "amountBrl": 10.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "c1448de736c31b370292e80c11a74fd0e3f35f8a1810d94c9f9cbe6bba2b769c",
+        "donorId": "2cf18f7704bf80cfd95c238c469028d04568fab5f019dbe1cac169d73980a066",
         "type": "PF",
         "name": "VICTOR ALEXANDRE DE SOUZA",
         "amountBrl": 100.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "d00dca3589e7e9ee7217005b9782e4b86909c955f38de35c4a4834d6f12894a1",
+        "donorId": "578ceeb17bf22a9c96b926045443c3282c4985605b227b87139b1c14579be0ae",
         "type": "PF",
         "name": "ISABELA CRISTINA MENDES",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "4763337da8716edeaa15ba14376fb3b4d199d4ae7d40c5fe529af60353dbc192",
+        "donorId": "4ca221ed9f18bd1c84c227771c043456b0f2cce5aff2d874113790c8b7e89604",
         "type": "PF",
         "name": "DOUGLAS MIGUEL VONK",
         "amountBrl": 100.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "addb9489b31b117c3176d846bbea11eb421f99c6c42e6aad23955faceca17b83",
+        "donorId": "7a00631be8aa81f234470fcf334136cc9fab1b999d0a7c8053ce4f748f8e0cfe",
         "type": "PF",
         "name": "NAGER HAIDAR BARBOSA",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "79c41354a6b609550045ceab1f78d3ce4c204aa5767eef4c097dc65c9379a49a",
+        "donorId": "cbf1ba694064824b83a899621e935394a30e5343a2f3f8a9be7cb7855307e4cd",
         "type": "PF",
         "name": "RODRIGO LUIS GASTALDI",
         "amountBrl": 50.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "8262c04bc8bcd48f488d2a8dc0c0066f58592a1a868280ded1bade0d72279ca9",
+        "donorId": "a5f958a8a9260301b1bad4621c199f515fde2ad02dc352f659b2953ecde67df0",
         "type": "PF",
         "name": "FILIPE HENRIQUE CASCAES",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "777690572fe9c93673e761bf884c602c0fdd92399e7bd7b5c7842bd474cd1bca",
+        "donorId": "3f6c524918a1798e1db6770c077a65b56dc9ede9330cfe2624f9c2b55ebbac51",
         "type": "PF",
         "name": "ANGELITA GONCALVES DE ANDRADE",
         "amountBrl": 50.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "347f51a52cd89d3f423fe23b69541c346009b91629d51939a9cf35ea73847e56",
+        "donorId": "a9a4600f8b12b1487f0705ccfdd1868d57107f65521244e7bc1eb5e320d7e84f",
         "type": "PF",
         "name": "LUCAS MIGUEL CASCAES",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "d42535ca3c5ec816c6494769a3ce71cd28e323f32aa3d770147475062d46be79",
+        "donorId": "7537031d8e1b632c323081ae49b704d348a8d9411353544960f569830a037069",
         "type": "PF",
         "name": "TAIS ROSELENE BENTO",
         "amountBrl": 10.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "1dfbe09cd394db82a9ad3e5383f5954205ded16d2ec0e62ac34c5809ccd33a1c",
+        "donorId": "2105ee2b710bd82bf9b995044b0eaa0dd5a8bccfe956218ee615afdabba9e03d",
         "type": "PF",
         "name": "ROGERIO VONK",
         "amountBrl": 500.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "57b9ca487a537ede27c8dd1000a3e9ef861148a82382d0984d09b62220351bb3",
+        "donorId": "300dbdb2d03dfbd95262a446de0ca2c4bd6ee54de466bf39249541501226ef9b",
         "type": "PF",
         "name": "ELIANE JANDIRA NAU",
         "amountBrl": 10.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "7ea54be63f89978fa45100029ddc2dd74feca1100608a9c4cf997b3036edcdb8",
+        "donorId": "a8fa0ddfe1c3aba444aa519c044c59a01c1d4fbc87638d0cd2a08dc7ead3d2e2",
         "type": "PF",
         "name": "ANA CAROLINA PAUPITZ GLATZ",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "14a8e1233e3a3a7d33314c9c657a8e23a21ecc270aa1ccc999605cb6690509d9",
+        "donorId": "0b55e018a8bb4d1485f9a35dde9673e02e262cd4f62b6a1e75707dfd25461343",
         "type": "PF",
         "name": "RENALDO JOSE VIOLA JUNIOR",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "318e2a1932076195cce8e63b0a6100271c5d495576500cbaff6f474044a3f23a",
+        "donorId": "8406494d00dc4804e22c8f18c6766a4fe77d18f503e92eb63e165734452e7cdf",
         "type": "PF",
         "name": "EMANUEL FURTADO DA ROSA",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "1e754fa2a3bfafcb24d4cb07cbd3afce89fec9e17b73663f3b4b9e186630934b",
+        "donorId": "69c0aae0591923e4df5a82ca4af708ec0c1633a2c9e1d8d7246250131be98bcb",
         "type": "PF",
         "name": "MICHAEL NEVES JUNIOR",
         "amountBrl": 500.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "ce436bf6aea7e973352c7d63f97e0a3c724af46702ad88a9f2cadcdb0a142c9c",
+        "donorId": "4b663c102b6c27a29a75b058b238309be712b4b15cf4c40fc1969d4f97f05c0b",
         "type": "PF",
         "name": "GABRIELA APARECIDA MAIER BATISTI",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "d5dafbbdadeb5c505d2390734ec0e366777d5d730a0979bdf9f232d6a2fe8afa",
+        "donorId": "721c17217456e20ae89e351ef81dbab9e66f2d12322e71ee659dbcedca1262a7",
         "type": "PF",
         "name": "MICHAEL JACSON NIEMANN",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "9de32d93c3ff8bebe87ce00b7492b8dbaffb254edd59f85df8951e74ab1f1250",
+        "donorId": "d103a80fbf5235f4dfc5eeacf66fcbe6945d0c5129bfbfd88c6a7b7ac27cceb2",
         "type": "PF",
         "name": "RENATO ALVES MORALES",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "b7bbfa921d877080455ff407d14b4bf39a57e545089bd4bf02c2190ed8393d60",
+        "donorId": "d1c0812939cb76a574e72358daca0955b844dd633005c566f034a93614bebdb3",
         "type": "PF",
         "name": "RICARDO GABRIEL",
         "amountBrl": 5.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "f688be4c864ea22ddb3656c7ee709eb72875c95b4f7111e70434d33612767c07",
+        "donorId": "2fa81e2c64da100b09c1d14deab5eeaa6866ea0589f96923a9ca25bbeb6b0591",
         "type": "PF",
         "name": "HENRIQUE DE ARAUJO BUGARIO",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "8692c38c0293428278409a5d3c8144799121f776f19889f00dfd170eca0178e0",
+        "donorId": "cee672b829f94de87ea31651ac0b6cd569624d271d2bb7aef8e89fe06fda23f3",
         "type": "PF",
         "name": "CLAITON TROMBETTA ANDOGNINI",
         "amountBrl": 50.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "36fff0c3fb4024e19bfe7ee3070bbb570ad31510198c69be067cdba20a3e12ef",
+        "donorId": "16572bb70ce61da0ecb2d921beb444218329e2b445ad7bcae047e164ad920260",
         "type": "PF",
         "name": "ELY EDSON SILVEIRA MELO FILHO",
         "amountBrl": 30.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "5cce48dce519bb0021a2708c2c4ba448b7c5b3e1d91217959e2062e37ce8dbce",
+        "donorId": "ca7d2be6115852e2b325fc86036ff2809a17548e5250d21094b1dee908486b80",
         "type": "PF",
         "name": "LUCIR PEDRO GABRIEL",
         "amountBrl": 5.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "8cd1cbc83d5a5848345fd0ab6f1417641a4e252495b8c535d1fdadeaf939c676",
+        "donorId": "8b12e91f57d18b413f3b5ca8370d6b0069bbc75dc2007993701c178b7bfaaaa2",
         "type": "PF",
         "name": "THEO FRANCISCO VON ATZINGEN SASSE",
         "amountBrl": 500.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "1a30429ac4610a545a9f8ba8249729f62db72c884dc2731265bc9632a3ba95c4",
+        "donorId": "e942f7e7457f9c047c3443447498c1976dc727dc037705aa77706cb8a9ebe1f6",
         "type": "PF",
         "name": "GABRIEL SCHMITT MACHADO PACHECO",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "76ccc7ab2fe2e3221f65936f41357294101e76bb2713c3ead9f69f913c350c3c",
+        "donorId": "ec212f13046809e8c53dcaecf12b2e7fd1c067fe6bd235d52cc65d4db16ce251",
         "type": "PF",
         "name": "CHARLES DE OLIVEIRA PINTO",
         "amountBrl": 5.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "b818fe777556fb458a2bcbc89ee8e1912f185c2a40584c76bdefa34bbbb3f5d1",
+        "donorId": "287a4991b903fe59a0d548d93c5b1b6003fd1c0288b6fcde02389dcad916aeb9",
         "type": "PF",
         "name": "VALDINEI DIAS",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "ac69ac7a2353eeb6b30e56b99a46fa6031d1a25a7715a0605b88c7795e3f9ab4",
+        "donorId": "5e43cdf09c45e0810ab6da0030d37f9c517ac295e3087f1f5ffb00e299d45308",
         "type": "PF",
         "name": "SAMUEL MESQUITA",
         "amountBrl": 5.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "9212c615af8ab7bd496e67276122f37edc9f74580cd19fa65c4c73e491897fe4",
+        "donorId": "e51aa4cf3dad65a19f967791745028ca707f1fb90da2957287dfc5c856e75286",
         "type": "PF",
         "name": "KAHLIL ELIAS ASSIB ZATTAR",
         "amountBrl": 150.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "f6fe9b277022880f1ca76320db586f988be3befa74416232b7b100bccfff905e",
+        "donorId": "cd7932cb9dbc5ecfb1a4d60ca2e45fce3841d1baf4a4ef8232e7279c63068284",
         "type": "PF",
         "name": "ARACELLI DE BONA",
         "amountBrl": 5.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "304440d943b06a4ec2fab4b6955ac0b35b3a519c67efcde4d6372d1d41ac89c4",
+        "donorId": "9baa40cd37f93405fbdc75b99bf5a08b2dde66589cf13dccf0622d508f88a6a2",
         "type": "PF",
         "name": "GELSON CARLOS DE LIMA DA SILVA",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "3424ffc63a692a27fbb20fb5d5cf484db02c1043cf70e76c5f1816c2e623c327",
+        "donorId": "8ee5dfd350b544dc637cea6edaeba9a67bc8bd3baa3bb3b54fa759fa310a6be6",
         "type": "PF",
         "name": "PEDRO HENRIQUE HORST",
         "amountBrl": 50.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "33648032928883756abf8ed8ffbbe62900fd2aece58739a5a110ca5a83352fa3",
+        "donorId": "23d241e2e8a2b722115370f54b6aa71658d9eec8251794a7ecdec895cf0f4a78",
         "type": "PF",
         "name": "LUIZ PAULO DE CASTRO",
         "amountBrl": 150.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "c1e3d9b93c5b090b252561a53dd83ddd2f63e54b6f9f0f8228e99156aa06187c",
+        "donorId": "7ab3966d5d5a69091fa0eb0ad3faa3daa200558baa80268b64ae3391d80abbd6",
         "type": "PF",
         "name": "NEDLIN SACHT PADILHA",
         "amountBrl": 100.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "00bea82e5be5566fb0b9b447ce5755afa55b52d9ccdaa95f160a830553a20291",
+        "donorId": "7e821f2d753e1b5ba358a7cc730ae5da26278e1ea67e339418ea7ec13d9066a5",
         "type": "PF",
         "name": "ADILSON JOAO DE SOUSA",
         "amountBrl": 500.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "01f840ad46d01ea3222952cececa3d4d05f88db70e94be71bfaa409c0d48a196",
+        "donorId": "52e7ff7283269076976887cc5186eb74f0c8d3421878c82933d1950b290347c7",
         "type": "PF",
         "name": "VITOR KLITZKE",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "0129db986919a58a6bcdd87698693ee940995b7cd10b585ba8e7826541f13779",
+        "donorId": "9bddc1bceb7fd957ab128597ea3a42afb148046fba1812036d594a0955bc01d1",
         "type": "PF",
         "name": "MATHEUS DAVILA PIMENTEL",
         "amountBrl": 30.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "6a419c0cadd1a9cd65327442752a04f9fbcdbdadadac8bd2249036603da6dba0",
+        "donorId": "7c5077ca167b452c5cee895c1a978f70297e21998035672c9b109cdd2d05ca22",
         "type": "PF",
         "name": "BRUNO PEREIRA DA SILVA",
         "amountBrl": 30.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "f94c2a45eccd4bfa69b4b937259f400d59db03c86f37424649624515d430f498",
+        "donorId": "caf3e58f42eb92e07c397e67a2645583e26c937ed290b346a9cc53204db73aa5",
         "type": "PF",
         "name": "GUILHERME BUGMANN CAMARGO DE LIMA",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "b59e33751d19485dbe91d4ac1d91a5f152f58e9f3cef7903e22c5eef57d7aff5",
+        "donorId": "e03b16c94971319f591ed4de03a87b0d457e98554846547b547cc530e2f11879",
         "type": "PF",
         "name": "ROBERTO COSWIG FISS",
         "amountBrl": 300.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "4a3acd7e8bf378e426c9d52194a61437b9029ca08ecb356440fbe252c3adf720",
+        "donorId": "41b639e06879d45eaa85aad0d1d6e31be0fd138b4192abfcc582f176af41d768",
         "type": "PF",
         "name": "HEBER GOUVEIA DE LIMA",
         "amountBrl": 30.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "9886187f4e2c4eb86a4237b298b4c261edc2083445270e2802a5eb113ed25998",
+        "donorId": "a6248963009925e5437d3ce03d389abbdffb0adacf3dd7e0cd8ba667f2bb053e",
         "type": "PF",
         "name": "ANTONIO ALVES ALEIXANDRE FILHO",
         "amountBrl": 50.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "8a38c374565277776d0a664b6a7a1079049bb0f52b78ec2f652cbfd1cf422673",
+        "donorId": "1de560539dbc19f8310bc76eebf3da8d43e7d231149fbf0fa2c7e86b656241ed",
         "type": "PF",
         "name": "JANAINA FRANCISCO SILVEIRA DE SOUZA",
         "amountBrl": 150.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "2b1a0a28f9ef2acc051279e043b677c2869eabe812b120f740d5560019b3e43c",
+        "donorId": "0af2763da968bf47837091e06b788bb2c4f7d1fd877da2b3c1f3610fa42920f0",
         "type": "PF",
         "name": "VITORIA DE FREYN PRZYBYSZ",
         "amountBrl": 10.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "358dd75a8619270cda601f5598a73b77410c30ea8b662672cc4642f7895d92d3",
+        "donorId": "28b1fdef194c7e8cac338b38ddae5b0263b5f1de338b8f39a6e840a04449e91a",
         "type": "PF",
         "name": "CLEBERSON TUCHLINOVITCH",
         "amountBrl": 60.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "05648ddd4f643c800e811d565498f975a0e2c893b282e86e460b298d87c054cc",
+        "donorId": "d7939a74230f1b48a8c5f0c41253b15ea609a4b87fea5884002c7c79d7e8e50c",
         "type": "PF",
         "name": "LINDOMAR PINTO",
         "amountBrl": 100.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "6e035337fbd6e5a741bab935b2d50a4f0cc506505a6dd531526652d966705c81",
+        "donorId": "eb4d955ab98b382a40cfadd1b74f857613c3307826506dfe55df46f9955c4290",
         "type": "PF",
         "name": "VITORIO ABIDO NETO",
         "amountBrl": 15.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "88105f75af018780baff6f689ddd08e27acd5d050f2d61eb99458ae96e703519",
+        "donorId": "9e5bec71415b9d5bd7fc7422f48b5d2edb2c2970ea05754ac35c9ec7f294df14",
         "type": "PF",
         "name": "EMILY VITORIA GASPERI",
         "amountBrl": 25.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "51d7264cf030210bcf4e46fdee84d32c8126e7fe279ccb684f48a0eb7d8c8575",
+        "donorId": "ae85af1aab995c1b537f7a71c77f2a73a38d0a308e28b6ad77970bb24765d0b7",
         "type": "PF",
         "name": "MARISTELA MARIA CARDOZO",
         "amountBrl": 10.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "d954e86be93cff0f470e0595ecfdf989b2db8e5158936b96173da70e152d878e",
+        "donorId": "7fe4c8303e1f8c6bfb8d42e7fc0eb2d55126e2985891c4936df22c5810dadddb",
         "type": "PF",
         "name": "REBECA HELENA TSCHA",
         "amountBrl": 50.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "c7ae48c1e1e9cecd0010214b613e6b134b6643282161a46d6b154f6706931397",
+        "donorId": "6e0d8f438161016ec46f922f81e5a2c828e1bf026a0cc088b5e60cf6859bac60",
         "type": "PF",
         "name": "SANDRO MARCOS CASTRO DE ARAUJO",
         "amountBrl": 1000.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "cfa4814dee0373cf1002e64b491a56318bceb3e4a899a1e1b1f8804ad7524571",
+        "donorId": "85fb695b3df0b1c1622a7bab1933ae1186caeaf90b2b1d0f0114929cdbcd03d5",
         "type": "PF",
         "name": "VANDERSON SAPELLI",
         "amountBrl": 50.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "36828b6587439091c4d0d7a8f03bf569f01fb43506b49c8813cc990cea748605",
+        "donorId": "32ed83d26d7be43751c2faacf094e412355cb1b9be688e0877d7c636d7759feb",
         "type": "PF",
         "name": "BERNARDO ANDRE HILLESHEIM",
         "amountBrl": 50.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "20e8b34a259d5bb4d8c4d0b905c05238c4548b8f905749ff97ab7cf7654ef40b",
+        "donorId": "bc9f92ef079dcfe087bb8c5e0dd08c938a9748d96b581d65d2a3480b0d64ef81",
         "type": "PF",
         "name": "EDICLEIA FERREIRA BUENO",
         "amountBrl": 15.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "1d95fd5ba040f69c940fbd676b880ab3ef08f72cc9e1dca3c41fc06cc9665445",
+        "donorId": "92a4925310c344e4f1a2ff0a46da9b8cc21d93da8e33734572404d42c9732553",
         "type": "PF",
         "name": "ADILSON CORDEIRO",
         "amountBrl": 500.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "a3174851e963bb110e23548d716a223dbb59552082d058bb065e9a1e57f1e5a0",
+        "donorId": "c8297e161fbb63aa241deff817a45138f0dd507ee0e4c85b24d1f4c705699cc4",
         "type": "PF",
         "name": "LUIS MARIO DRANKA",
         "amountBrl": 50.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "58e3a3d5d88a8eff00ea4fde00cede075bbdb44e0673627d44124d29c336083b",
+        "donorId": "a152e46446cda4e6861fd324af028fb68cb61226a9c98880b2e7496e6f7bfe05",
         "type": "PF",
         "name": "JUSSARA ISABEL TUMELERO",
         "amountBrl": 150.0,
         "date": "05/07/2026"
       },
       {
-        "donorId": "36bb5c51613f51880f4f630afe45e98ccb0cbbd417fb94fb7396a0cd25beb920",
+        "donorId": "7e21dda159ed82f23652567a1794a865f0969e292291cc7551afd57f9903309e",
         "type": "PF",
         "name": "GISELE VICENTE",
         "amountBrl": 1000.0,
         "date": "06/07/2026"
       },
       {
-        "donorId": "c48378c7b1cc377d6d8931051ef082d775a1e3c1f27731dd7b707b2cfeb4204f",
+        "donorId": "8dd32f04000c4614d71ad545f4040e8c9bc673b13cd97024790702173a9499e8",
         "type": "PF",
         "name": "LEDIANE SULCZINSKI ZARDO",
         "amountBrl": 50.0,
         "date": "06/07/2026"
       },
       {
-        "donorId": "0fb7be6f48c9ba52ce5f07ddc064ac3b444b4008b7ebf78d7915806631b13ae8",
+        "donorId": "75c7b81ab24bcc86c87cdd79c65de0834ef4b36e6f03ad90e7c1e3b683c0eed4",
         "type": "PF",
         "name": "CAROLINA LIVRAMENTO ARAUJO",
         "amountBrl": 25.0,
         "date": "06/07/2026"
       },
       {
-        "donorId": "3b235d760fccc8bb1cb78b9a734df15a5f0cd098d4db844e18c011f348388044",
+        "donorId": "4534b15c681a925852cbdbb1df23b79f07d849964680fce1ffc0ab60d859eba2",
         "type": "PF",
         "name": "JULIANE LINZMEYER",
         "amountBrl": 25.0,
         "date": "06/07/2026"
       },
       {
-        "donorId": "06764ab6e7f2ffaf2301d161cfbb7b8b51e4ec26dee20d359dddc83d01dcd092",
+        "donorId": "8e1ae8eb993bc25015e1eb7c44d6a904cdd2aa93f4711ff87da0c5470589a9f8",
         "type": "PF",
         "name": "ANGELO DA SILVA",
         "amountBrl": 25.0,
         "date": "07/07/2026"
       },
       {
-        "donorId": "0080e60e5f61fa44ce821c2d55e87e51087da085afe994e3305f4f90ed31ccda",
+        "donorId": "af84227391303872c2f4e572aa347ca8d60866cb979611de1c5f558331412261",
         "type": "PF",
         "name": "JOANIR JOSE LEWANDOWSKI",
         "amountBrl": 150.0,
         "date": "07/07/2026"
       },
       {
-        "donorId": "381ec6d3a21a60abe55bce8a98d77fb136db5bb82f20b244c5373f30d93cfc26",
+        "donorId": "964b2c8cbf081f3b63246dd6235fd60844d47a5821a77935d33a18ea28df923b",
         "type": "PF",
         "name": "MATHEUS FAGUNDES SIQUEIRA",
         "amountBrl": 25.0,
         "date": "07/07/2026"
       },
       {
-        "donorId": "3859778411d138ff92c29035b635e25a87431735a44a9c730d97d5676fad5774",
+        "donorId": "3f688e4b1bb601135a8b66719ec68a09bbd77ef84564d74243b932f2ce658ab2",
         "type": "PF",
         "name": "WENDER KELLVE LOPES MENDES",
         "amountBrl": 25.0,
         "date": "07/07/2026"
       },
       {
-        "donorId": "0f30ac86cbdbea78bd029baff1a569cfe61524f4bdb95a72f83993e1b0539cfa",
+        "donorId": "6a7599b0159e46d7d7b1e7dd35cd3dbcdfd0835171961c3a016a70770450b021",
         "type": "PF",
         "name": "POLIANA NATACHA KOCK HACK",
         "amountBrl": 25.0,
         "date": "07/07/2026"
       },
       {
-        "donorId": "6253e81032873754c0c97f3d941b1ef13e4b49ab96bf9c250073c80c98adc467",
+        "donorId": "0eb56d91ac3c1aed1cd61d66b204a5e971c8ae7577301ae5172b732f8a648a9d",
         "type": "PF",
         "name": "ANA PAULA MENDES",
         "amountBrl": 25.0,
         "date": "07/07/2026"
       },
       {
-        "donorId": "9283e0f1238b75846dc91aa9b7edf1c179129ffa59c4c7d9354ddc5582d9fbaf",
+        "donorId": "2242ac4947271d4c600800cecc2fe12617a34638f8f12ac9282b1f641d7694bf",
         "type": "PF",
         "name": "RAIANE DE PIERI DE NEZ",
         "amountBrl": 30.0,
         "date": "08/07/2026"
       },
       {
-        "donorId": "d60bb266a42feac400dc45c83063c4e1dcaf5263df84e09c0aef0cc024c15cbe",
+        "donorId": "8acdea99e902fd518db09e3ef45dcc68edd42f0e52a106ddfad9abc28363ad57",
         "type": "PF",
         "name": "ANESIO MEES",
         "amountBrl": 500.0,
         "date": "08/07/2026"
       },
       {
-        "donorId": "22db98e6a515a1d70b91e2cb7c7b6363ac9d4ebd7613bf2693594e2772ce9afa",
+        "donorId": "9e3fb75b3b7a40de0d515b35aed46653105b3272dbe187002ffa10a38fd6ec6b",
         "type": "PF",
         "name": "RAFAEL DA SILVEIRA",
         "amountBrl": 30.0,
         "date": "09/07/2026"
       },
       {
-        "donorId": "3dea74b8d147eec0baf34d6f53f623b89f7d74716fb7ff86cf27fde480f477de",
+        "donorId": "d8efdb494da25164da5e8a62151d03d4a9f098e6115d5972e4058f76de317f31",
         "type": "PF",
         "name": "NAYARA GRINGS FICAGNA",
         "amountBrl": 25.0,
         "date": "09/07/2026"
       },
       {
-        "donorId": "ce5181b2e8e1ea5c1307e5a2fbdf5dc8ccab0fbdae87114c6edcf385e1c91c31",
+        "donorId": "d3b105ee7386f277a0a6c645d968ab9bbe28d7655ef7f4179617b25204d11ef0",
         "type": "PF",
         "name": "THIAGO MICIELI",
         "amountBrl": 25.0,
         "date": "10/07/2026"
       },
       {
-        "donorId": "4f88a23837f8f0de499f3a7a743c2389e64a5a39d8afb1a23ef41a56f735ca83",
+        "donorId": "46d3e384e9938e95a7c27595b8ab3fbe4eacbfd1b46fe1f745ebd8d24eaaab2a",
         "type": "PF",
         "name": "ANDREZ KROB PEREIRA",
         "amountBrl": 150.0,
         "date": "10/07/2026"
       },
       {
-        "donorId": "58b85c402a88dfbcafda1caba54690fe7c63f4d2fc465011838cb1084bb7fa77",
+        "donorId": "a5d21a26a1dc3c77aa7d3ea3ee053f83be04b1ec86f8837028917a11215b8ffd",
         "type": "PF",
         "name": "GLADIS SELOIR RATZALAFF GRINGS",
         "amountBrl": 25.0,
         "date": "10/07/2026"
       },
       {
-        "donorId": "17bc3ed4303ea3df508f5e02c888bfc0a69c3b583c5f8c7ce096b9522b4dd93f",
+        "donorId": "f075f1c3635db737524d226737ff413f9e6853aed74a750146b63f17707f2385",
         "type": "PF",
         "name": "MATIAS FREDERICO DIETERICH",
         "amountBrl": 30.0,
         "date": "10/07/2026"
       },
       {
-        "donorId": "f43f1c8e4019c926b15f4ed08390f5f3661c5d51763e398ef2be323c0ca41186",
+        "donorId": "2e356153df5d5571aab81113eb0a542a3852ce06ed15b40304b5ebf2afc73ce2",
         "type": "PF",
         "name": "DANIEL GUILHERME DREWS",
         "amountBrl": 500.0,
         "date": "10/07/2026"
       },
       {
-        "donorId": "9f0e45a24f8df6b40d7987ec9e18f260b3e0b3cce530605309a5ce4907154f40",
+        "donorId": "27ba62afd3b9a25ca09257282ad68873db35261b96d6d94aa7b10c71806a642c",
         "type": "PF",
         "name": "EVANDRO SPEZIA",
         "amountBrl": 500.0,
         "date": "11/07/2026"
       },
       {
-        "donorId": "f7cc2c99e713eddf70e0e51f5513123f847a0c5514fa65a6699a83280b4b3c1b",
+        "donorId": "1529ccfcaba93848ef4902dd9d6798e561ad92a570a680a3b850109d8b6027ce",
         "type": "PF",
         "name": "ANA CLARA DE ASSIS",
         "amountBrl": 10.0,
         "date": "11/07/2026"
       },
       {
-        "donorId": "8b072c694e1c079f3193608d307cacda80a30889b5c53755dd94c50fe24dc2d8",
+        "donorId": "e8ce499178656371f2c6794377a0ada08a1694ccbf6e8c3c7237d4d7f2941c67",
         "type": "PF",
         "name": "SHEILA CRISTINA DE ASSIS",
         "amountBrl": 25.0,
         "date": "11/07/2026"
       },
       {
-        "donorId": "e61760167ad50a9708f1f2059b1872e477e9cd7f8910448e9092908b9f7d3633",
+        "donorId": "0ff8d4249731fcdcb4b1923de00a8d51fab259051cd6ac52eadbd3cab2e38677",
         "type": "PF",
         "name": "EMANNUELY DE ASSIS RUON",
         "amountBrl": 10.0,
         "date": "11/07/2026"
       },
       {
-        "donorId": "3767a52c9f09bf765354dd1eaf5d419c1a50bc95a9cdaf4d29620d5ad7d766ce",
+        "donorId": "508cd6d438d8ee633b76272422e684b7725a396159e39fb2eb715358d082791c",
         "type": "PF",
         "name": "NATILA REZENDE DE SOUZA",
         "amountBrl": 25.0,
         "date": "11/07/2026"
       },
       {
-        "donorId": "1d271c002a091d4ce96bb7ae98c80122aa4d38fc35f192cef8e63513423d033a",
+        "donorId": "b93e07b1f30527f05d8ef455408fe3525aacd490b6a12384d2af06d0b5b0747b",
         "type": "PF",
         "name": "LETICIA CHRISTINE WEISS",
         "amountBrl": 15.0,
         "date": "11/07/2026"
       },
       {
-        "donorId": "c73febf7e7e6a86d8273b640368f80b2dc218b7ed7a73de7036aa77a566bfec6",
+        "donorId": "ac1f933800f743a66e7d4e727ee701155d967e76728c716a20e2bd57d8042072",
         "type": "PF",
         "name": "FABIANO KEMPSKI",
         "amountBrl": 150.0,
         "date": "13/07/2026"
       },
       {
-        "donorId": "0a6f1922b82603b258e4c80f4589b8526e45fc0676ee3bd8fd3151fa98145af1",
+        "donorId": "58e07ebc0db6838841a4743efe7d7383be428bef102948d05d8001d859304b47",
         "type": "PF",
         "name": "ABRAAO RIBEIRO DE SOUZA",
         "amountBrl": 25.0,
         "date": "13/07/2026"
       },
       {
-        "donorId": "023f9754c528aad74479971d0a2e378ad0ef373ce2f249f24721841b1f009905",
+        "donorId": "c03b821b364f6a111f9ae8ef71c3c10124b083dd60a69ee0c17ba0101ae265de",
         "type": "PF",
         "name": "CRISTIANO FELIPE HACK",
         "amountBrl": 1000.0,
         "date": "16/07/2026"
       },
       {
-        "donorId": "c3b36971a889c3af3a19156e6aa33979795e02c6a09d231266df9eab794d0c4e",
+        "donorId": "c6c0e87135795aba409d134a79a0880cf68d057fcd12add81636a0c86288f073",
         "type": "PF",
         "name": "EVANDRO VEIGA NEGRAO DE LIMA",
         "amountBrl": 25000.0,
         "date": "25/08/2026"
       },
       {
-        "donorId": "5ae7f9049a9b78b8b6d77b667619310bd3db87b0cef9561b37a42cc14b3348f5",
+        "donorId": "00e76b54c67484e9ebcca81d95b287a3cc4135b450ce404e10c3a9e1e1494610",
         "type": "PF",
         "name": "SERGIO LUIZ SILVA SCHWARTZ",
         "amountBrl": 20000.0,
         "date": "24/08/2026"
       },
       {
-        "donorId": "450a3265c926a832da549998f80a6f34dcd64d86d94c890b384f5836ec93fcc5",
+        "donorId": "1518791b842851eca724e13ba0cf6363bd93c511ce5b2efbb76f0c77cbe2b470",
         "type": "PF",
         "name": "DECIO DA SILVA",
         "amountBrl": 20000.0,
@@ -1448,7 +1448,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

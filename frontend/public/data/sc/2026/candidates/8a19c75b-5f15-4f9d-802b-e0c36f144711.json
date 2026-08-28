@@ -175,7 +175,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "48944e14529d8ed80963e802b0797cd182620934e29a6757d8984718c84ea3e7",
+        "donorId": "668bfa501ead53d7b1db490f3bf1e9f61afe226e73e5eb60281bb98cfe8298a3",
         "type": "PF",
         "name": "SANDRA ZANATTA GUIDI",
         "isCandidateOrParty": true,
@@ -185,7 +185,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "d062b6b6d56a13747c4fa86959dbda3023caa7f4f2b4772da84ab7bf90f6b053",
+        "supplierId": "4d18ba9e8783a8e2fc3cdb651235fd0b7e06a03826d8dae93af49cffac74155c",
         "type": "PJ",
         "name": "MACHADO INDUSTRIA GRAFICA LTDA",
         "isCandidateOrParty": true,
@@ -193,7 +193,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -325,7 +325,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

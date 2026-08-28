@@ -138,7 +138,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "ee6845b651a521259d2567e6ff1538e6a816ad260b9f739c238c5ba6d75bb143",
+        "donorId": "33c42a948b97211fa33b434dc141d15416eee42ea031321246a4da4b58047f1f",
         "type": "PF",
         "name": "EMILIO GAZANIGA NETO",
         "isCandidateOrParty": true,
@@ -146,7 +146,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "5b763f28e51897c32c8d6f39ea9d063b08a3360be3e30d95deb6c69c858dc865",
+        "donorId": "87e2abd2032574091c35a357ff442366955a622d938f516d3561a5562c5b69ef",
         "type": "PF",
         "name": "ELOI JOSE QUEGE",
         "isCandidateOrParty": true,
@@ -154,7 +154,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "f3eca4a4c3fd57a805f1f2b83f7df3277d6ce44d69d5d4501cdee45bbe87d0e5",
+        "donorId": "90c9a44be1e0eba740c990b0a9e0bdbec82fb40803b4461a57881701dfeb44db",
         "type": "PF",
         "name": "ANGELO SOARES JUNIOR",
         "isCandidateOrParty": true,
@@ -164,7 +164,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "f39e9abf46a465fb008ff8c9003b20fee497b20e2f81d8112f5402e8112a72d1",
+        "supplierId": "e2272535fb6d88ac04f019a70233ff1f4f0a140e17ccf92bb25a28c5c652f71b",
         "type": "PF",
         "name": "AECIO RODRIGO BUDANT",
         "isCandidateOrParty": true,
@@ -172,7 +172,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "f3eca4a4c3fd57a805f1f2b83f7df3277d6ce44d69d5d4501cdee45bbe87d0e5",
+        "supplierId": "90c9a44be1e0eba740c990b0a9e0bdbec82fb40803b4461a57881701dfeb44db",
         "type": "PF",
         "name": "ANGELO SOARES JUNIOR",
         "isCandidateOrParty": true,
@@ -180,7 +180,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "94b50b690cff2b3fc5fefe928af03a4aeb0b242b7d375faed458a2e8772fa952",
+        "supplierId": "67809e1fd226df838e93f181ddcbbc32ef127f7dfa33056d432e0067bb86cb9f",
         "type": "PF",
         "name": "PAULO EDUARDO ROCHA FARIA JUNIOR",
         "isCandidateOrParty": true,
@@ -188,7 +188,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "201f2ddca0701876c53461e98c214508a360efd03a5126c4b55f0fed316ce77a",
+        "supplierId": "279e5a09b835e3329412d2bcbb197be0a939192a96d9de391d974c7062500a75",
         "type": "PF",
         "name": "MAICON JOSE SIMOES MENDES",
         "isCandidateOrParty": true,
@@ -196,7 +196,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "4562b1641a64532c5835ef0d0b717929b25cb8677a9e26e8e5cf1b653f292630",
+        "supplierId": "6d63c0197afa6d5d0fb9d2f3f93b8eda1fbf12d394e50649c94abfa67c59a950",
         "type": "PF",
         "name": "JULIANA HAUFFE RODRIGUES",
         "isCandidateOrParty": true,
@@ -204,7 +204,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "dcdf46e765a22fc385e46e6d979f57915f18582ed7aea55d01de6d35462feedb",
+        "supplierId": "a4a75e4d5f97c32b449e63aac56a138f82903b025e9ceb41f879c37c542746a8",
         "type": "PF",
         "name": "MARCO ANTONIO DE SOUZA",
         "isCandidateOrParty": true,
@@ -212,7 +212,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -220,7 +220,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "6500af21703e1ed58b7901d0d6e03d9583c34934d4224892fa911f6d2c2cda8d",
+        "supplierId": "8fa75759df942df1d8b59db67b05c1a93e32b5615b7ff47b899def652eb6e53f",
         "type": "PJ",
         "name": "EMPRESA REGIONAL DE NEGOCIOS LTDA",
         "isCandidateOrParty": true,
@@ -228,7 +228,7 @@
         "transactionCount": 2
       },
       {
-        "supplierId": "a2df9260900aa0a0535f15109e8680e81a171c378f1951d73dc85b8e964b35c8",
+        "supplierId": "86fcb24f421004b4d864a2c076d3f2d80fc2011ca668628fbfaeef0e01588290",
         "type": "PJ",
         "name": "ZAKAZ COMERCIO E REPRESENTACOES LTDA",
         "isCandidateOrParty": true,
@@ -254,7 +254,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

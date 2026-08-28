@@ -81,7 +81,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "95eb9e89befe5aa69d9e9e68d5fd049fbf082617c6fc214b0c55398318f08aa4",
+        "donorId": "1dea8d556fda7186667da5fd3dc263b523711f52bed0b0691dee09f17aad311a",
         "type": "PF",
         "name": "MATHEUS HOFFMANN MACHADO",
         "isCandidateOrParty": true,
@@ -132,7 +132,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

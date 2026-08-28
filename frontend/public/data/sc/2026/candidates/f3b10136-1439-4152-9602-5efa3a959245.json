@@ -237,7 +237,7 @@
     },
     {
       "type": "Terreno",
-      "description": "LOTE 52, QUADRA 16 ALAMEDA FORMOSA, NA PRAIA DE ILHOTA EM LAGUNA- SC IPTU 01080160573000",
+      "description": "LOTE 52, QUADRA 16 ALAMEDA FORMOSA, NA PRAIA DE ILHOTA EM LAGUNA- SC IPTU [documento removido]",
       "valueBrl": "50000,00"
     },
     {
@@ -356,7 +356,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "36f5e6f923cdddbf1c7edc856ccaac6666f42d5c2f49aed357079e2624cd6d10",
+        "donorId": "e83d36c233742ca7cd1c588965f58c92e614581c7c243975f4c1ef3e87d77db7",
         "type": "PF",
         "name": "KAROLINE SOYAN MENDES DOLZAN",
         "isCandidateOrParty": true,
@@ -364,7 +364,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "17a348aa6f0eda7058d9cc66a45be5ef000152f33e1ed1543636f4ae7060618b",
+        "donorId": "43ee00fc3cd4b54737c00d4e8298da41913f070928680c622412b8df2f66fe10",
         "type": "PF",
         "name": "RAFAEL LUIZ MORITZ",
         "isCandidateOrParty": true,
@@ -372,7 +372,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "b668fab959e1f1afe95442e12d67122d919fed76d49c7fe77b2d1429c8ce2713",
+        "donorId": "32620270399f1473ab62be0289c95b2c2b23214b448f22b4501e9fe4c71ec84a",
         "type": "PF",
         "name": "AMELIO DOLZAN",
         "isCandidateOrParty": true,
@@ -380,7 +380,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "c4402e446efb615fed80f8ffa29fe979f1198e9eb3468096a03dc6c49ae3cd0e",
+        "donorId": "9831ce1d3970f81c53a8d815c514deb3a38a495179d1e79bb8acde2b1337d0de",
         "type": "PF",
         "name": "ADRIANA BEATRIZ DA FONSECA BECKER",
         "isCandidateOrParty": true,
@@ -388,7 +388,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "708ff06a743619049b9a8d104b465f851bef7f562ae99ce988d2d935ef06fe6d",
+        "donorId": "79771aaecf313731c85d9046881311fe5b372df618dcb4fe5b6e39da32f810c6",
         "type": "PF",
         "name": "MELISSA GOULART DARIO",
         "isCandidateOrParty": true,
@@ -396,7 +396,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "ea3c9885a4b3ee4605f8996b7ec9164326e8557ae3ef90b7084ff44a4e4eb957",
+        "donorId": "d11df9149c631dca1c046dbfc2647bb55ef9843dc16b4c788714fc020b28a98f",
         "type": "PF",
         "name": "TATIANA VICELLI JACOB",
         "isCandidateOrParty": true,
@@ -404,7 +404,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "016afc5b0260e862f0d2a2c705547c3761c1b129d6095cee0c28847503d43347",
+        "donorId": "4c7c3ba40ad51eb0d38011ac530285c76d587c5e5b8b9e28d2b6abba2bb1a375",
         "type": "PF",
         "name": "PATRICIA BELTRAME",
         "isCandidateOrParty": true,
@@ -412,7 +412,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "c73e6c120455aea9c0ed0fdc079777fa68714b0b465b47b5efece2669dd22969",
+        "donorId": "4972ada31b58d96f77b5fa65943c4326a51a536292c221840622bb7ded0520b0",
         "type": "PF",
         "name": "CAROLINE SCHUHMACHER AMORIM",
         "isCandidateOrParty": true,
@@ -420,7 +420,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "33cf8ef048464c7833f892ed63b7baceed506f54c3614df84903da44c0e49142",
+        "donorId": "a5e0e771e12a5ad18d2c53a0ce6fd83363f7b6e129af309328a4b3bf9c690e80",
         "type": "PF",
         "name": "FABIANA CARLA THEILACKER",
         "isCandidateOrParty": true,
@@ -428,7 +428,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "e8f8c403a558cb39386ca7dadd63c12233819d004f23fa0c409b917424228e64",
+        "donorId": "b1e4889b620e9af10b34a7f5b5cf4974309adaafa011d6f9c505a539fde746e4",
         "type": "PF",
         "name": "BRUNO GIURIOLO VARELA",
         "isCandidateOrParty": true,
@@ -464,7 +464,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

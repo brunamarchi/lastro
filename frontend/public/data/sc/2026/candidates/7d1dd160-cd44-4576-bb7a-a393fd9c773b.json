@@ -108,7 +108,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "68cd1a536890dbda4d08d4ab73b35792118bf54ac67e750be1e588c17dedb4c8",
+        "donorId": "69aea60fe404072cd503653bd84eca7116b3a649d15b2c2444f903e745e30bde",
         "type": "PJ",
         "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
         "isCandidateOrParty": true,
@@ -116,7 +116,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "9ea2fdd4f4c9ccaa9edb8259d4dfbb11ca56e6b7e5df466868ab25aa7098905c",
+        "donorId": "f92b13374765fcee845422ed9b0b010531a4a7acc7f684d5a8081ce21eecbc78",
         "type": "PF",
         "name": "SEBASTIAO NUNES AMARAL NETO",
         "isCandidateOrParty": true,
@@ -152,7 +152,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

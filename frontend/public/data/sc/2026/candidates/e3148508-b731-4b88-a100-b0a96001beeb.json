@@ -73,7 +73,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "2567d3247b48aafa30e90dda2b3e07dd4d615f84dd146f6e745aae8844c3d212",
+        "donorId": "0bb9482717ee286d510f3386e5df1a1dd39a45e27a6c2aec7514c0983412c267",
         "type": "PF",
         "name": "LUIZ CARLOS PEDROZO",
         "isCandidateOrParty": true,
@@ -81,7 +81,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "c600fe119d9efca406344a994be62bebee66ad60d29ac2c3a486efa70c83c5de",
+        "donorId": "fb0ca049f7d269bcdd8ca183abe22125d6ce2ef9d1eb842a2a0deba94b8a0375",
         "type": "PF",
         "name": "MAGDA ELIZABETH NUNES RODRIGUES",
         "isCandidateOrParty": true,
@@ -89,7 +89,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "99dfa6e82c195a4eb1aab53cc46ee935bf3c1d7f554b1abea99dfe93438fefaa",
+        "donorId": "9a121803238377b070a42edc5bfd8ced18c5172eab82cdfca2f703db1452a48a",
         "type": "PF",
         "name": "SERGIO LUIZ HOMRICH DOS SANTOS",
         "isCandidateOrParty": true,
@@ -97,7 +97,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "3e563ad1102f88aafc0a13bad55c79bc0776dd34d9fd0bbca3dcb5d991b7e273",
+        "donorId": "8f7c711d7ab56456ff48a33d879496e50bb53f1d159c8406402e64493f984430",
         "type": "PF",
         "name": "ELCIO OSIRIS NARLOCH",
         "isCandidateOrParty": true,
@@ -105,7 +105,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "640c5eb3b123ab4a148ef536468b8b5a6417d9ee5ea0b396b7589c0034c936f6",
+        "donorId": "f7ece3a28e45a1313efcf7c2e19e401e91dc975e2123dca8aa5f6606c87142a6",
         "type": "PF",
         "name": "ANDRE BAMPI",
         "isCandidateOrParty": true,
@@ -113,7 +113,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "26bb15da2a5d34245ae55e4fb9852ae85a0ca99095fc902ccd90985b33453523",
+        "donorId": "df8307f60fcabf9695c4cc2797a4a92fa202f43b9f4dd25b3fcf4c99e8b79cc8",
         "type": "PF",
         "name": "GRACIANO JANKOVSKI",
         "isCandidateOrParty": true,
@@ -121,7 +121,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "df37aa00e27863e62546bb018d11e1df39c59d478e669c5d9cb4cdd80ac22687",
+        "donorId": "898c9e1265c23174c5abb9ca3599f398de1fda14718f63e0dfb80ffc1b44a228",
         "type": "PF",
         "name": "ROSANGELA CORDEIRO",
         "isCandidateOrParty": true,
@@ -129,7 +129,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "7e5c88469435dcbc0f893d130f870b8f8bd3254543c9f264267d3bca02101bc5",
+        "donorId": "66ecab4bce13a8f6b9825669a0df08f612cd58f793a56fa2e45787ef11f39d3b",
         "type": "PF",
         "name": "BENEDITO CELESTINO DOS SANTOS",
         "isCandidateOrParty": true,
@@ -137,7 +137,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "3081ca5c4ae90177dddf292f2fe7eeac732e2d8afb0e1afb20513ebb6dd3bed1",
+        "donorId": "9de18fcd0064909153d323079e54d2f9556a6f10dd4ab3e0f18306fab6648f28",
         "type": "PF",
         "name": "CRISTIANO RUCHINSKI",
         "isCandidateOrParty": true,
@@ -147,7 +147,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "502ca0f726f9707ce0f8b086d1870ac0d7b1e51d84ca9f42297ae85e7bdb13c2",
+        "supplierId": "4506484f00799fc61ad299036d88979b05137a0c4955138f3baac1a0e1a3da66",
         "type": "PJ",
         "name": "SILKOLLOR COMUNICACAO VISUAL LTDA",
         "isCandidateOrParty": true,
@@ -181,7 +181,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

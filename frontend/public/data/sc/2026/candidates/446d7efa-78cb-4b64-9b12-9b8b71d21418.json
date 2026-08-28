@@ -162,7 +162,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "donorId": "795d1be92827fcf4ff7e57602dca33d895d1970fc0943abc87600504a6a745e2",
         "type": "PJ",
         "name": "PARTIDO LIBERAL (PL)",
         "isCandidateOrParty": true,
@@ -170,7 +170,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "ce32263818abd994af5abd2807527878a2ff527a1225c0131539e0a978ceac0b",
+        "donorId": "8b9134b0b8294729557c3ee49885f7d4fb9e8e6cdf58fab9a71fe923d050ab4f",
         "type": "PF",
         "name": "MICHEL BENEDETTI",
         "isCandidateOrParty": true,
@@ -178,7 +178,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "6bdbd5b22cd32c2cd05bd06c6ae449547c73cfde61179ce7c7a858f2e50f6dde",
+        "donorId": "83a16580a5fd6243a91a44d1d27477ee50250d1caa76614520106dba8d4120af",
         "type": "PF",
         "name": "AUGUSTO JOSE WANDERLINDE",
         "isCandidateOrParty": true,
@@ -188,7 +188,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "2bcaf1a1a73d88fbbf1d3773701d5b761097a33780bda75094de0b1828d27e64",
+        "supplierId": "3a71737b77187c5a4ab51ec47d1734044d95b8ed2136bf5178a414de9828cdfe",
         "type": "PJ",
         "name": "OS MICHELATO S LTDA",
         "isCandidateOrParty": true,
@@ -196,7 +196,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "517523a47b71e6bed4e8ccefb3b8c6b394d0bf63628b68a528ace9b5aada66f9",
+        "supplierId": "5276e7e373ea63fd8c8894fc5bdfd553faa1ebb54f9f2cb91c50567abb54bb66",
         "type": "PJ",
         "name": "BERNARDI   WANDERLINDE ADVOGADOS ASSOCIADOS",
         "isCandidateOrParty": true,
@@ -204,7 +204,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "bd68eb3739fdb15a3dc9632323b256c0ce09e0abe31d373694660095ffcc6938",
+        "supplierId": "a5df7af461ccf79f2033633be13af540835e0779553686fee84ebf59aba53fba",
         "type": "PJ",
         "name": "LETSROCKET COMUNICACAO DIGITAL LTDA",
         "isCandidateOrParty": true,
@@ -212,7 +212,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -220,7 +220,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "3d9a91914b7d045955670b225ca90cd6c44fd3c59fce9e3e390de8ba9f4d0194",
+        "supplierId": "756ff8f76f3285e4b4e3e582fd6177d2f18e9fcbdfa2ae9a08eb3f11228e442b",
         "type": "PJ",
         "name": "TARGET GESTAO ESTRATEGICA E EVENTOS LTDA",
         "isCandidateOrParty": true,
@@ -228,7 +228,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "supplierId": "dafb585c4da4dd46a428a93876d4a8e7b05b7bbd828d7bc09294ed307704abc9",
         "type": "PJ",
         "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
         "isCandidateOrParty": true,
@@ -236,7 +236,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "1d56d1d6b1124f703344cab9d520d33c482971fc0493064cd35ce3ddfef8b413",
+        "supplierId": "6a373c7e48439e3161260bfa2430c714d5299535e2f96ad82ff32a9f94385c9c",
         "type": "PJ",
         "name": "FLEX IMPRESSOES LTDA",
         "isCandidateOrParty": true,
@@ -277,7 +277,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

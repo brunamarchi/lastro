@@ -64,7 +64,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "175a473935b1e5789be3e2ecadd4c4ac8482ffa2ca4cd28337c62152a02c7544",
+        "donorId": "08cc5d96e36ccf09fe4b5477623505deebafee1fc66e2c7ef9ad407e7479710c",
         "type": "PF",
         "name": "SALEICHA DE SOUZA DESTEFANI",
         "isCandidateOrParty": true,
@@ -72,7 +72,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "f5e98ca33a1056c4b6d8f36ef7b4a5420bf0cd5f9be8ac2e34d93237eaa13ff6",
+        "donorId": "6fe578ff1da967a3655e33119c3cb28664ddcadaeb02b8f7aca58acf4a96e8cc",
         "type": "PF",
         "name": "SAULO SALUSTIANO RAMOS NETO",
         "isCandidateOrParty": true,
@@ -108,7 +108,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -127,7 +127,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "9cbda7ee43bd6e41ffdbe297a1ee6f4546179b0451b4c687979e59e5ebf09290",
+        "donorId": "b3f1c4a041396f5dc2dc6aa63950b72d69b4fa0ae313427c75b6e4e9b2cd21ce",
         "type": "PF",
         "name": "WILLIAM POSSAMAI POFFO",
         "isCandidateOrParty": true,
@@ -135,7 +135,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "2469a3d4ec2b630708898970659c64fd1719a5b8f896922f8dfa8921d5caf1d2",
+        "donorId": "71e88562be0a80ae6fcd2b366baaa493e567f75d47ecc2d7bc0aa1d6449ff13e",
         "type": "PF",
         "name": "ADRIENY TALINY COMPER FRAGA",
         "isCandidateOrParty": true,
@@ -145,7 +145,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "ce05a342cef0573af0636a109dd2cfcb9136807560346caf5203744ad5b1a990",
+        "supplierId": "2aca49201ff3ac0bc4087699f7b402ac5e06e3d52863fe0eb3fd6b8fc6886b31",
         "type": "PJ",
         "name": "DISK CAR LOCACAO DE VEICULOS SA",
         "isCandidateOrParty": true,
@@ -153,7 +153,7 @@
         "transactionCount": 7
       },
       {
-        "supplierId": "9ba406b191da3de752655d63bec45007ae87bc668521df0b39cb586a8668b873",
+        "supplierId": "159bdc38578050cbe93a49a1b603c602875c549ea0e7a577d0f56dd233af34de",
         "type": "PJ",
         "name": "VCR COMUNICACAO VISUAL LTDA",
         "isCandidateOrParty": true,
@@ -161,7 +161,7 @@
         "transactionCount": 3
       },
       {
-        "supplierId": "e1da803103192af9cef2a63cb8d2d7501891580e5b6211268fde2a6150a43de5",
+        "supplierId": "f922dc29ee1ceab4c782202fcbf530f46e42ce7b1f1fd4e7dac59a010953e06e",
         "type": "PJ",
         "name": "PHOENIX SUBLIMASTER LTDA",
         "isCandidateOrParty": true,
@@ -169,7 +169,7 @@
         "transactionCount": 2
       },
       {
-        "supplierId": "0c5b824dd235d56d59e5e197dd08c9d064b80bbba26719efc55bbdeee6414163",
+        "supplierId": "f3fbf98d5cff157cfd735b9216c59f80b7ee0faeb8d0577be7d73c675501a9a8",
         "type": "PJ",
         "name": "ALEXANDRO JOSE BATISTA",
         "isCandidateOrParty": true,
@@ -177,7 +177,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "ca62f09aafc2c41c50d0ba307c8ca6ddd7202f12ecf55c4ea2739b4926dd71c5",
+        "supplierId": "ff1721e0300f76f49840e6c2bd196ca14b0cc126b82f8ebfc27272a0992d0f7f",
         "type": "PJ",
         "name": "JAWI INDUSTRIA GRAFICA LTDA",
         "isCandidateOrParty": true,
@@ -185,7 +185,7 @@
         "transactionCount": 4
       },
       {
-        "supplierId": "12c4de71298089cc786d0201868126d78cb4f7544d0eeb996adb446407e892e4",
+        "supplierId": "f7450f3caae08bca1c032088dbf267298f383bab24d6c4860b80345e5b1c6b8c",
         "type": "PJ",
         "name": "LOCA AUTO LOCADORA DE VEICULOS LTDA",
         "isCandidateOrParty": true,
@@ -193,7 +193,7 @@
         "transactionCount": 3
       },
       {
-        "supplierId": "2c0b6c01c804d31bc06292377ab52059d85f9e7ddc87c0055844f95b060b67be",
+        "supplierId": "b883a428d5e6e034074be45710da6e74e80e21f67fc4d4537a8a47269edd9cee",
         "type": "PJ",
         "name": "TEIXEIRA S ADMINISTRADORA DE BENS LTDA",
         "isCandidateOrParty": true,
@@ -201,7 +201,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "2c29d59a029c3730d524f751aa3ee2bbe474910d05dd462d4c7d15d33f874a20",
+        "supplierId": "cefaa8ff3b3a03494e339831d3a33be84f35828ddc6399002dd108fcb91275ee",
         "type": "PF",
         "name": "LUCIANO OSMAR DA SILVA",
         "isCandidateOrParty": true,
@@ -209,7 +209,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "19057148cfa6475fae6a479bf7fcbe1cd28cf1ce55e4ddecc89f88907f73fdb4",
+        "supplierId": "43488de844228fa0d6350188d27ca68c3a98503820200613330280a7dd1ae71d",
         "type": "PF",
         "name": "ERALDO NEVES",
         "isCandidateOrParty": true,
@@ -217,7 +217,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "00844847bac53c6a48925c27f89c6e3ff03f0a33057716050f6e2c2e122e5ada",
+        "supplierId": "e43341457edf9d0ab1e79295386e66cdd3fa77acad5d0b2c75a3d13e42c5d93a",
         "type": "PF",
         "name": "HAROLD VOIGT",
         "isCandidateOrParty": true,
@@ -258,7 +258,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -101,7 +101,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "0eb1a9e80ce92dd6e4e4db8dfb13d4b89c0cf79ef7c974fdff8edf2445dd782e",
+        "donorId": "80786a9726ce31fc10aace5f7b2bec3101f711f0884b64f73ff2344ce6273b09",
         "type": "PJ",
         "name": "ELEICAO 2026 CLAUDIO ALCIDES JACOSKI DEPUTADO FEDERAL",
         "isCandidateOrParty": true,
@@ -152,7 +152,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

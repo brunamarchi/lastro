@@ -95,7 +95,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "66a37b91e397e910123398a77bde083f6f5bbec1aa709223d59359c6f4181ce1",
+        "donorId": "4ae699e0f4fcb4707940622ead231706ec5c32cfe1e5517150053ac67fb4eb96",
         "type": "PJ",
         "name": "PARTIDO SOCIALISTA DOS TRABALHADORES UNIFICADO PSTU",
         "isCandidateOrParty": true,
@@ -103,7 +103,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "60ea1e4713e539509edd03c8e1d34d4a51740e9780f45c13df54437216c7f77a",
+        "donorId": "9f8641160b6dc5446b2a38af29419f5d3df36e975e6271e9236f4b41933c378c",
         "type": "PF",
         "name": "MARCOS DORVAL SCHMITZ",
         "isCandidateOrParty": true,
@@ -139,7 +139,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

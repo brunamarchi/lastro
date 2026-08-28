@@ -148,7 +148,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "c3c60da095219ee469dc6f71cb4c2612d76bdc46b273eb0f7e97c78d0c9ef666",
+        "donorId": "b99995d7704f75004ea7cb2bf404685c06c1a762bf5ae40f5b4a8fd7afe5fcd3",
         "type": "PJ",
         "name": "PARTIDO  COMUNISTA DO BRASIL - BRASIL - BR - NACIONAL",
         "isCandidateOrParty": true,
@@ -156,7 +156,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "8d23d45e822323cda125623162b795e3d95f75b6686734d7744b7710fbb19c42",
+        "donorId": "8aa4e84a2b9474780c7fdda614c5a938b5d8f320d984b068ca166871f5a1f888",
         "type": "PF",
         "name": "PAULINHO DA SILVA",
         "isCandidateOrParty": true,
@@ -164,7 +164,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "aa905a898725304e264812a2cd059aa97444b77c5f6d554f40b859c417e6fafc",
+        "donorId": "aab985af62d80af6cdd9443d0f12d0074115e9e427f0bb6752fcc7c470ccd0a4",
         "type": "PF",
         "name": "JOAO GHIZONI",
         "isCandidateOrParty": true,
@@ -172,7 +172,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "c073193925cb1da1979a6d216c4abe9a9c3e2e642d33fb4ba024f0e7e25815ae",
+        "donorId": "340d8d519584b4f6bc6b97aec5f7a1acc87f2655dd0fa93e8f54f677ad5ebcbc",
         "type": "PF",
         "name": "JANETE ELY",
         "isCandidateOrParty": true,
@@ -208,7 +208,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

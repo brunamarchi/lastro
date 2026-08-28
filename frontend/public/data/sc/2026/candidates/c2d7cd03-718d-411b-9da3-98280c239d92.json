@@ -68,7 +68,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "57bbfc572157f7b15c765079bad8a21ba62e8f1607b194e180469a11ac98e7ab",
+        "donorId": "d39083d4766095d45557c05d646495c9056ad476186f383b89614d743b69a0d2",
         "type": "PF",
         "name": "SERGI FREDERICO MENGARDA",
         "isCandidateOrParty": true,
@@ -76,7 +76,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "45e1bab78bcace4ad235caaffd6fcddb4c590826db42398ee78981c996895659",
+        "donorId": "2094059ea746007f71df33b4942a0187f756836fe4f301c49787f97fa71d475a",
         "type": "PF",
         "name": "ERICK CALEB MAGALHAES CLARINDO",
         "isCandidateOrParty": true,
@@ -84,7 +84,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "8ca7e3d5caeaf4ac89b720f312f820c00904a8b89673ae0b2658a10b0074a955",
+        "donorId": "12f0c139ddeec06dda9b9ad8cb14a6079e57d96f45cc6f1186cf26b9269bc1f7",
         "type": "PF",
         "name": "DIANA POLETTI",
         "isCandidateOrParty": true,
@@ -94,7 +94,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "e83d8b2d10c18427847cb280d3ac7a3dd6c01aefe4e10d0938f638ab4aee3c57",
+        "supplierId": "21b2dd1eecfc0f22313b984e528ddbeb87253a94611fbc2c6735e7dd4d70d7d8",
         "type": "PJ",
         "name": "GTWEB GRAFICA LTDA",
         "isCandidateOrParty": true,
@@ -102,7 +102,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -128,7 +128,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

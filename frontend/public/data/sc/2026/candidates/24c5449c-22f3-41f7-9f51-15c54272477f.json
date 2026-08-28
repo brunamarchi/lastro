@@ -86,7 +86,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "e4a22553b90e1fe2075bd3c3c71b747ba585e50a87ddfaa02c8a8478ce5cf135",
+        "donorId": "9def61b2c0e14400e2420a8daa43633bc2a15010e210305eece93de6b3eac72b",
         "type": "PJ",
         "name": "PARTIDO NOVO",
         "isCandidateOrParty": true,
@@ -94,7 +94,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "1d070ae544e49d8311fa73366c8d9deab3f90b6fffa3f01e5b2a694796df188c",
+        "donorId": "fb9467cfd24bbe9e3e6766eef28cbe76775be43ea44331f0e00c7297dc626b3c",
         "type": "PF",
         "name": "RENATO CURCIO MOURA",
         "isCandidateOrParty": true,
@@ -102,7 +102,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "b2eed58e3d1fa6a6c968e1676a19c360270bbc9adda3d1a02291f722116f15f3",
+        "donorId": "be26e79512af270fa2e276f38a6f293bc586471d3fc0d39659aba86b18c2d936",
         "type": "PJ",
         "name": "PARTIDO NOVO - SANTA CATARINA - SC - ESTADUAL",
         "isCandidateOrParty": true,
@@ -110,7 +110,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "e01b9683dc5b5d5563d110100f1462d27ad57ad7b41fbf62a04899064cc6881d",
+        "donorId": "ec5039ce9db4a48088cee8df0d57f9a1dac12338c9719222023ec33f8b5c1b97",
         "type": "PF",
         "name": "FABIO ALEXANDRE LENZI",
         "isCandidateOrParty": true,
@@ -120,7 +120,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "d88ab88542444b11d5c0bad8a9a072ba94e366b0cf3509142b2bed1690cb6ad8",
+        "supplierId": "b3cff7e80057b575b9c352b71102dd2e0d6910c35dbfcda673518e5639999204",
         "type": "PJ",
         "name": "MR7 COMPANY LTDA",
         "isCandidateOrParty": true,
@@ -128,7 +128,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "18b171b6b02e20c2f592d4571bd41585c60199334f7c5e4412d87e181be80e6b",
+        "supplierId": "ab96da0c4bcef0a6c1f4ae6d7a4f82ba403ec9c9a42f773f56678b03ff470cd4",
         "type": "PJ",
         "name": "58.495.844 MICHAEL RENAN DALLPOSSO DA SILVA",
         "isCandidateOrParty": true,
@@ -136,7 +136,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -144,7 +144,7 @@
         "transactionCount": 2
       },
       {
-        "supplierId": "c89608a8ea245b850a7bfbf2cdc4a17a3a5bea3fa3f10a6c893700129890e2ce",
+        "supplierId": "c206501422399252639c499f85f2438e77cf81c5acbcb82f6e926a05018f165e",
         "type": "PJ",
         "name": "63.011.954 LUANA RAMOS DA SILVA MARTINS",
         "isCandidateOrParty": true,
@@ -162,7 +162,7 @@
     ],
     "originalDonors": [
       {
-        "donorId": "57f5fb14463584dc96888e78d8f8eacedf042e11c7dec7f7a33fae22c1f913e3",
+        "donorId": "7ffa41685361f6d56773416a50d23eff2eaf6951f8afe9923cfb19c5e58097d4",
         "type": "PF",
         "name": "LUCAS HAETINGER",
         "amountBrl": 4250.0,
@@ -201,7 +201,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

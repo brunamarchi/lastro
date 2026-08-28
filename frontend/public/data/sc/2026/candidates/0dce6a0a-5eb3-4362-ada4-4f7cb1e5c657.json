@@ -64,7 +64,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "29ee446371e17481bcb131286f00ace81df14b75299da0a6196f45dc09279582",
+        "donorId": "b5f20d3b3a0ef02956628e9e34df55d52d97aa74867abc73415c62ad6e1b6223",
         "type": "PF",
         "name": "MARCOS SAVIO ZANELLA",
         "isCandidateOrParty": true,
@@ -72,7 +72,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "1cf4350d25926e213f765de28b7e30514c2bd435c773d76d3c1c782c913a0569",
+        "donorId": "56ae6668869b8229b73d51c8a7aa6ac072a73f149ca439187e267753db2051a3",
         "type": "PF",
         "name": "MARCO AURELIO KUHNEN SCHULLE",
         "isCandidateOrParty": true,
@@ -80,7 +80,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "635f26c29336b18dd1b53fd48e5030afbe203cdb7e371cce7f0545bb59cd8a81",
+        "donorId": "e01aba3ce8e9a82fb3dd2cc539c7e7476f54a8b2698d0c8e35e38acddf01d33e",
         "type": "PF",
         "name": "RAMON NARLOCH CLAUDINO DOS SANTOS",
         "isCandidateOrParty": true,
@@ -90,7 +90,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "supplierId": "dafb585c4da4dd46a428a93876d4a8e7b05b7bbd828d7bc09294ed307704abc9",
         "type": "PJ",
         "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
         "isCandidateOrParty": true,
@@ -98,7 +98,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "fcdab06e52e080ae5df1657980960cde4d045d72875591e52f400a0635f46d9c",
+        "supplierId": "e00afde0ca58061bfc0ead8a0e12cd8e681589ab772f5bd814bf51c4ad92d69c",
         "type": "PJ",
         "name": "45.928.391 LUCAS MATHEUS METZGER",
         "isCandidateOrParty": true,
@@ -132,7 +132,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

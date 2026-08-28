@@ -199,7 +199,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "a50b42017d642aab17edb8b4233f6a977a93dc63027c85125615742068f7a1d7",
+        "donorId": "005f40c7c36c319ed526b9b873153879ffde93a31c32f9f0a8d020569a920488",
         "type": "PJ",
         "name": "PROGRESSISTAS - FLORIANOPOLIS - SC - MUNICIPAL",
         "isCandidateOrParty": true,
@@ -341,7 +341,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

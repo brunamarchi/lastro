@@ -50,7 +50,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "c24187b0450c2c1ceb348e5849ba65727b1a522f8e49a2ec64f65f2e53d0b719",
+        "donorId": "bc11e83910aec719bf58d7ca46f7399b218c7ebaeca81e0352adb8d0bd449f2b",
         "type": "PF",
         "name": "WAGNER MARIANO",
         "isCandidateOrParty": true,
@@ -86,7 +86,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

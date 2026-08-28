@@ -73,7 +73,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "e7f5c14605935d36482d4dcbc4b8b44553efb67431bb2e546d7f986f5da64414",
+        "donorId": "ed1caa5cb40c8c3e6c210cbb26fca605c003fa73a7046db95ca7cb438a71ff05",
         "type": "PF",
         "name": "ROBERTO CARVALHO BRASIL FERNANDES",
         "isCandidateOrParty": true,
@@ -81,7 +81,7 @@
         "transactionCount": 5
       },
       {
-        "donorId": "f0ea5d9963ab2eeeba703eb6ed3db34a826b4991fd95c877b965838da36eb4ac",
+        "donorId": "3326feea1eb30fc481a8aea5a862249139aa9570df4f010eed48187eee59fd6b",
         "type": "PJ",
         "name": "ELEICAO 2026 ANA PAULA DE SOUZA LIMA DEPUTADO FEDERAL",
         "isCandidateOrParty": true,
@@ -91,7 +91,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "dabca62a8655f3f3329e27df72b2b926791b6be8f45827dad275502986e15820",
+        "supplierId": "b24aafa75c7784d079883319e9a269f1575c12ebe89255ecfcb87e976e79b03a",
         "type": "PJ",
         "name": "62.752.783 LAURA DE LOURDES FLORES RODRIGUES",
         "isCandidateOrParty": true,
@@ -99,9 +99,9 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cc4ea124a5d3750d13bbbbe4e446a0fd1c4383f123392d7ef9a3bb698e11994d",
+        "supplierId": "546793f6a284db6f078ce156e1c09b0ca799db58086030f181c8c66e28b5efce",
         "type": "PJ",
-        "name": "BRAYAN CASSIO DE LINHARES 07928260948",
+        "name": "BRAYAN CASSIO DE LINHARES [documento removido]",
         "isCandidateOrParty": true,
         "totalBrl": 800.0,
         "transactionCount": 1
@@ -109,7 +109,7 @@
     ],
     "originalDonors": [
       {
-        "donorId": "745ffe5093466d0aba39bd50709639f6e4b5dc666b67eb499c940148a0584e0c",
+        "donorId": "ec5cab6131f23a1645a798b4027099d3d0edd6fc0f2630c2cf846d8d287d90ca",
         "type": "PF",
         "name": "ANA PAULA DE SOUZA LIMA",
         "amountBrl": 100.0,
@@ -148,7 +148,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

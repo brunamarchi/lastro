@@ -100,7 +100,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "68cd1a536890dbda4d08d4ab73b35792118bf54ac67e750be1e588c17dedb4c8",
+        "donorId": "69aea60fe404072cd503653bd84eca7116b3a649d15b2c2444f903e745e30bde",
         "type": "PJ",
         "name": "PARTIDO DOS TRABALHADORES - BRASIL - BR - NACIONAL",
         "isCandidateOrParty": true,
@@ -108,7 +108,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "7fd0c46d5066d92c69df4d90496d4fa09df9c5ca891712d892eab069c454ca21",
+        "donorId": "9116c612fe20552fa162208398af98f5b2448bf990d604c7a3e715eb04757405",
         "type": "PF",
         "name": "FRANCISCO DE ASSIS NUNES",
         "isCandidateOrParty": true,
@@ -118,7 +118,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "ee110649056ef8367d82877f21f3146940dbfc37e8252d2a4c2059b9e9cbf7a9",
+        "supplierId": "eee941c642ec1a776c88d1fe9cd27843d88c33026ecf509ff19293b8fb9d8e22",
         "type": "PJ",
         "name": "GRAFICA WILLEJACK LTDA",
         "isCandidateOrParty": true,
@@ -126,7 +126,7 @@
         "transactionCount": 4
       },
       {
-        "supplierId": "57ecdee5f8dd7e3f05a0ac9a2d124ec5299ed6467e80ab803d472d25f5b06644",
+        "supplierId": "f6677feb8371a7e789e5b72c57fce5905ffd6bcea5f5a68dc2d8afa61f4c5ea3",
         "type": "PF",
         "name": "ANA CRISTINA RUZA LOHMANN",
         "isCandidateOrParty": true,
@@ -134,7 +134,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "61901419cc103aa70623797422249e816227af8e80858314b9795a08b5cc3471",
+        "supplierId": "63d7191cf5ae398090e8499c0b8eeab7070ae2a5944a5cac8b8cf7b3c1ef2e92",
         "type": "PJ",
         "name": "NEON JOINVILLE LTDA",
         "isCandidateOrParty": true,
@@ -142,7 +142,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -150,7 +150,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "b1a5e70f7b00d18c50bcf857bb5d471335c9d2ea905dee34a748a41788d1352a",
+        "supplierId": "40da0d8b18ab8911ea19c659c1950738343a9c4a164da7d32186b83e6d62ccf9",
         "type": "PJ",
         "name": "JONES TOMAZ DA SILVA",
         "isCandidateOrParty": true,
@@ -254,7 +254,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

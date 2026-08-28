@@ -60,7 +60,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d5fd98fd653bddfebfba5d5b50052e2aeec3b34268e9df67d3cd0232d8e98eb4",
+        "donorId": "7c99ca9b45b1e893493c3f3b9afdd952eafb64d2c6779d30cd4647fd598a1fc5",
         "type": "PF",
         "name": "EDIANE APARECIDA FOLLE",
         "isCandidateOrParty": true,
@@ -68,7 +68,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "640e43167f1cbe7173962e4317bc3313cb61900829a3a7112e8ff04f355b6729",
+        "donorId": "3493618655d0b2c7d956a453bd315f8e2d2171b63d71806f674e77df3b36a100",
         "type": "PJ",
         "name": "PARTIDO SOCIAL DEMOCRATICO - SANTA CATARINA - SC - ESTADUAL",
         "isCandidateOrParty": true,
@@ -104,7 +104,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

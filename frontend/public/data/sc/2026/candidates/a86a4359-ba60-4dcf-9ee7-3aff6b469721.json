@@ -60,7 +60,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "82697e24e900c6af75d108ad5420767a816e4fcc46dd7c123e9565b6dc2cf642",
+        "donorId": "dc879a9f32631ac0d0407cbd9dc4840ad0fa4621a605884bbed877e7cb7a8874",
         "type": "PJ",
         "name": "ELEICAO 2026 VALDIR VITAL COBALCHINI DEPUTADO FEDERAL",
         "isCandidateOrParty": true,
@@ -68,7 +68,7 @@
         "transactionCount": 4
       },
       {
-        "donorId": "6cc1158ddd59e37c76039b3ea0d885eb9f0ad4ef1c3780e0cf8da75dd66de68d",
+        "donorId": "55270018014712fc660764e56207aa9f7e0dbc313c0137b815ee474c64f6e50c",
         "type": "PF",
         "name": "STEPHANIE AUGUSTA COBALCHINI",
         "isCandidateOrParty": true,
@@ -76,7 +76,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "286f612e05597c57cfc3f73fe0b25b85a5fbc6e844751817050fa6d15abbb5ae",
+        "donorId": "ebb553936c7fccfa966858efd697d5a5a2202cbcc0db69dc3474ba8d937b00e1",
         "type": "PF",
         "name": "AMANDA DUARTE VIEIRA",
         "isCandidateOrParty": true,
@@ -112,7 +112,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

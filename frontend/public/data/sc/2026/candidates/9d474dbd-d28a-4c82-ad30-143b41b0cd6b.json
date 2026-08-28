@@ -107,7 +107,7 @@
     },
     {
       "type": "OUTROS BENS E DIREITOS",
-      "description": "CAIXA ECONOMICA FEDERAL - CONTA 0008113779750 - RECUPERADO DA CONTA ANTIGA 01300085580-5",
+      "description": "CAIXA ECONOMICA FEDERAL - CONTA 0008113779750 - RECUPERADO DA CONTA ANTIGA [documento removido]-5",
       "valueBrl": "129,10"
     },
     {
@@ -182,7 +182,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "36b9ee31e2f0a317926f1af3527356be7eaa35205f6e97516e7e5b77a978d11d",
+        "donorId": "1833c85505752dc3ec5b28b6b2eba0b61b7a1b1d4fe95f84b0954cd213989eea",
         "type": "PF",
         "name": "EDILSON MASSOCCO",
         "isCandidateOrParty": true,
@@ -190,7 +190,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "16672029e86ef644fe0d60fe52e81061ad8ab77d6313f4bf35652eaeeafd4fe3",
+        "donorId": "f01a244f330386fbd9fda84b06d34cffaf06227de9df03fd7e3d66e807c80ff5",
         "type": "PF",
         "name": "DIRCEU BIONDO",
         "isCandidateOrParty": true,
@@ -200,7 +200,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "4d394a62a2429020703ea081b678670cf204b694766089a813c4a92599b3928a",
+        "supplierId": "9539b940a23bcb640ef86e11e9e030f338736a251260a449ab002280d0a89d0c",
         "type": "PJ",
         "name": "GRAFICA SUL OESTE LTDA",
         "isCandidateOrParty": true,
@@ -208,7 +208,7 @@
         "transactionCount": 3
       },
       {
-        "supplierId": "eaa9818c37c87450909f8b36b9b440b775ec5acd925ae486cd4ec2738615d00f",
+        "supplierId": "06ea5f3f408b322ee24407cbecaa041422ed0dc0318c3a106084061d91b23708",
         "type": "PJ",
         "name": "VARELA OUTDOOR E COMUNICACAO VISUAL LTDA",
         "isCandidateOrParty": true,
@@ -216,7 +216,7 @@
         "transactionCount": 3
       },
       {
-        "supplierId": "a30468cf54fa9dc14a317488d97bdc21ae68bf58f06f18483e3f0aa969b9bb01",
+        "supplierId": "7d737bae37e43d4f0988f822b59e31ac27fa5033c6de0806ef31cbbae7b22a7e",
         "type": "PJ",
         "name": "KHROMA GRAFICA E EDITORA LTDA",
         "isCandidateOrParty": true,
@@ -224,7 +224,7 @@
         "transactionCount": 4
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -232,7 +232,7 @@
         "transactionCount": 2
       },
       {
-        "supplierId": "41eaebeca1570fda721e80bd8548b7b65d5c17620faefae31bfa49e8a1fb859f",
+        "supplierId": "971d7d70d9957828038c58128fed4f0913e4e5cf28f0b67fa163fca1bdd4588a",
         "type": "PJ",
         "name": "RHENAN ZIMERMANN SOCIEDADE INDIVIDUAL DE ADVOCACIA",
         "isCandidateOrParty": true,
@@ -281,7 +281,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

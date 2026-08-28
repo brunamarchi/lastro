@@ -109,7 +109,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "67caf1f1f90e83df44533666fa2078191c2f069e95d5963ceb51371dcc4cb1a1",
+        "donorId": "dbf8f7e6dff8914574fe9ccc33e5076266b11a11dab4d2a3e29bfc132748aaff",
         "type": "PF",
         "name": "VICTOR HUGO SILVA FORTE",
         "isCandidateOrParty": true,
@@ -117,7 +117,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "998a2922823145d33876941993ebe2be888bfbefa01c7c37921e17d8fe1bb391",
+        "donorId": "f581a1312c55e49c23b101095564992a16063befa1934f5b426e18249b058aca",
         "type": "PF",
         "name": "EUZEBIO PEREIRA NETO",
         "isCandidateOrParty": true,
@@ -125,7 +125,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "39e2ab70c82597c9359af1ae253598f75d1638f4a7c96330d6300d416830ee5e",
+        "donorId": "f88d7958bb4a7e395f198a867998db72698d434546ec618d45b3cec0ede814df",
         "type": "PF",
         "name": "DILENE CORREA DA SILVA",
         "isCandidateOrParty": true,
@@ -133,7 +133,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "f90317e1cb10ec5dc54904764bf4e0e5465cb609061038afc47e81f29b76b10f",
+        "donorId": "a52254c57a7df920bfd3f01e5f7d1947a9c7c706b558e777923d69b60745f839",
         "type": "PF",
         "name": "LURDES CORREA DA SILVA",
         "isCandidateOrParty": true,
@@ -141,7 +141,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "e92aa74dd99198944df6e73cb1b7600ca51fb0e5c37c7210a18cf476231feb02",
+        "donorId": "a26ffc69375a7b25e514b4e3dcd2afbee2721d7f1fa1cbf19c5431e8f80d3e16",
         "type": "PF",
         "name": "ANNA CAROLINA CORREA GAZANIGA",
         "isCandidateOrParty": true,
@@ -149,7 +149,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "5eef123262b2a54019bdf86006e895d8f6a1fb2cc296e64c32c7e0057b9e3830",
+        "donorId": "60543cfd81d7dcdcb653abd7d12e45746e508539e4ceffc631da208346e5e7b0",
         "type": "PF",
         "name": "SUSANA FREITAS MENGARDA",
         "isCandidateOrParty": true,
@@ -159,7 +159,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "99baa4a813069eaf64c0e9ec314bc51874649a9657bd780b0aa8ebc6c809dfd3",
+        "supplierId": "228f981ecc9cf4edd32e8ef60d6466529f0c3de65a48d68e7d32815cb690be9c",
         "type": "PJ",
         "name": "GRAFICA E COMUNICACAO VISUAL EVENTOS NEWS LTDA",
         "isCandidateOrParty": true,
@@ -167,7 +167,7 @@
         "transactionCount": 2
       },
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -175,7 +175,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "f6f190540d6f2a8603fded3d502e1ad401bf5b1a679bf114d7928e583ee77acd",
+        "supplierId": "1b6f59b4808fd9d3258df9b12d8962e47880383cd14236138b9270490ac024ca",
         "type": "PJ",
         "name": "BRENTAN FOTOCOPIAS E PAPELARIA LTDA",
         "isCandidateOrParty": true,
@@ -209,7 +209,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

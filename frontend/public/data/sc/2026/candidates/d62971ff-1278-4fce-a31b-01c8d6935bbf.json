@@ -106,7 +106,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "942295a731807a9aa4ac9b3c1fbb929d77abdd9ceb24f87b095dc69ae6b35381",
+        "donorId": "08cb4811c5ca2f40a0f1960d0e6079b4b2d3a725808bb73e08cc810a3d958f9c",
         "type": "PF",
         "name": "LUCAS FELIPE MELO NEVES",
         "isCandidateOrParty": true,
@@ -114,7 +114,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "0dd7692e6373d8ada19d59ef7846ef9b9938f9d1637fdf9780b2e967771417af",
+        "donorId": "e4141130cb577f9bd6bc627e4eebd092c7188286e63e8eacc75c2e24013d4e04",
         "type": "PF",
         "name": "JORDAO LUIZ MORATELLI",
         "isCandidateOrParty": true,
@@ -122,7 +122,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "8d361eef774ea8945928ad779b48d3bb8e04ebbea43e7a82db0b4e5d48f36e50",
+        "donorId": "9b0e0aea2be243f1ca0645234e81c9e95db43201e2431e0f7ac947f8a111e3e8",
         "type": "PF",
         "name": "AFONSO LUIS SOUZA FARIA",
         "isCandidateOrParty": true,
@@ -130,7 +130,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "dae4b0ee29ae503aca5c5567a02959119ba4aeaff603a55db91f5d9f94ee1ce3",
+        "donorId": "a59e59e94bdcc4a392811d305dc7c35c35e175d9303890853bac3be7f092a72c",
         "type": "PF",
         "name": "ADALBERTO DALL OGLIO",
         "isCandidateOrParty": true,
@@ -138,7 +138,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "8f6b3e10c9c039d2aefd8c7775ff0442e90d2bf9dd0af1350d32793f6afb9526",
+        "donorId": "50d9a9f5bba6f83a310d13a52fb486e0579fdbc4c145191cf43fc7369bf7c019",
         "type": "PF",
         "name": "MARIO CESAR ASSINK",
         "isCandidateOrParty": true,
@@ -146,7 +146,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "46a601dc8d6fe26a8b55f79bc69fbb91a810bcf1222f388b2aca2befc89bc3e3",
+        "donorId": "cd8f047d8fb0bd4ebf6e880ad3f4e09d012f1527310180c1d038d3cc6a0a32c9",
         "type": "PF",
         "name": "MARCO AURELIO JOSE TACK",
         "isCandidateOrParty": true,
@@ -197,7 +197,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

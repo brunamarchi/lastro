@@ -91,7 +91,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "1601c012173da5f65fa2274cfd46fdb0419f1966a0a1d4ff37a678afe22b0b89",
+        "donorId": "8160c50f25583012b2eabf413591938e928b0587221a9e78b2b80238f4c1b5fc",
         "type": "PF",
         "name": "RICARDO LUIZ DE SOUZA",
         "isCandidateOrParty": true,
@@ -99,7 +99,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "1c8ddc41c1aede6728cc679f6a018141ac922e5dac844177b84f3761eefb2c54",
+        "donorId": "c20b9fc64ba474e6808ed2e74c41b181ab29f569255d7de346f16666ad01a380",
         "type": "PF",
         "name": "IVAN DA SILVA COUTO JUNIOR",
         "isCandidateOrParty": true,
@@ -135,7 +135,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

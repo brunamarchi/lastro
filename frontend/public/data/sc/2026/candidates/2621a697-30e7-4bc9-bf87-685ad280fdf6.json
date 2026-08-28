@@ -90,7 +90,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "donorId": "795d1be92827fcf4ff7e57602dca33d895d1970fc0943abc87600504a6a745e2",
         "type": "PJ",
         "name": "PARTIDO LIBERAL (PL)",
         "isCandidateOrParty": true,
@@ -98,7 +98,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "6603571e7945dc8519d877b12a88e2e739307e4f586780c17b83a34328499422",
+        "donorId": "82e32f8d12917e43fa07e21a8d445dfdf5ea013bc65436dbcde3c41d250b71ce",
         "type": "PF",
         "name": "CECILIA BATISTI",
         "isCandidateOrParty": true,
@@ -106,7 +106,7 @@
         "transactionCount": 4
       },
       {
-        "donorId": "885af6c02131c73118182d239de0c61e115927626e79917ef18c9e50d802af44",
+        "donorId": "b4cd9cae1db1e5f92690933a86da21746a1c49c648b15fd56bd05098dd51a5fc",
         "type": "PF",
         "name": "TUANI SAPELI BATISTI",
         "isCandidateOrParty": true,
@@ -114,7 +114,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "f8a0988499069e72b3a8ed345d8f47a12742f7e881e3d4a50231c8e8c1034fa9",
+        "donorId": "bdd74b44fd6187550913c7845ab70c372e7dd620ade9d0398f40258d7a552740",
         "type": "PF",
         "name": "ANDRE BATISTI",
         "isCandidateOrParty": true,
@@ -150,7 +150,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -118,7 +118,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "donorId": "795d1be92827fcf4ff7e57602dca33d895d1970fc0943abc87600504a6a745e2",
         "type": "PJ",
         "name": "PARTIDO LIBERAL (PL)",
         "isCandidateOrParty": true,
@@ -126,7 +126,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "1d4d355595e992dc6fbf687baab3a49b881ef7a21d0a8ce09956be7782aa1557",
+        "donorId": "1b072b7ea0ba88b3a715543245f3ba7380faf85d620b3742737a9ce756572e31",
         "type": "PF",
         "name": "WILIAN MARTINI TONEZI",
         "isCandidateOrParty": true,
@@ -134,7 +134,7 @@
         "transactionCount": 3
       },
       {
-        "donorId": "b467a92f85a239b64e22d7a9f3677b747ab795507da689754c2410340b5f655e",
+        "donorId": "2da35728b088ac2ca3f4d1916c6bfcaf9b1de343fd328540c79d2cf77324b6d2",
         "type": "PF",
         "name": "CASSIANO GONCALVES UCKER",
         "isCandidateOrParty": true,
@@ -142,7 +142,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "70fbb101daf780330da21ae4bb3c9630be3959582f64a5d3bf3f21a2c7202dcc",
+        "donorId": "1a1945bf8450c5c045031393744597b11d058d570cbd83d6e7c82cd18709a9d7",
         "type": "PF",
         "name": "ADILSON MARTINS",
         "isCandidateOrParty": true,
@@ -150,7 +150,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "7062275ac91cba09a5af3d93abac2eba6478441f7aa4ec2b0345e8d947113716",
+        "donorId": "cd3183c90b92047d58425b17cfb1a7416740bc07f8d21b55149e1e302dd0e9ad",
         "type": "PF",
         "name": "FABIO HUDLER",
         "isCandidateOrParty": true,
@@ -160,7 +160,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -168,7 +168,7 @@
         "transactionCount": 4
       },
       {
-        "supplierId": "c5c4693668baaeb08c557a8a296c1dfa8eff7d77127686f2050cc66e66ac03c5",
+        "supplierId": "49aac68078de5490c73b88ef649431d1e01fce0a6aaf50c6566def404674e1b4",
         "type": "PJ",
         "name": "CHARLES ROTHERMEL   CIA LTDA",
         "isCandidateOrParty": true,
@@ -176,7 +176,7 @@
         "transactionCount": 2
       },
       {
-        "supplierId": "d575a1163dd1a13705a84ce7a901c40884b0a50a8e2d5ef14b05d2f7483f3b31",
+        "supplierId": "d4073815971aed043c7857529c92a57ae1b88938fc4fa290a1a317938f76a5b1",
         "type": "PJ",
         "name": "BANDEIRAS E BANNERS LTDA",
         "isCandidateOrParty": true,
@@ -202,7 +202,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -71,7 +71,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "b9a979a24c2a19525133d1644bdbdfffa841c9c5873b74e9b5f3693e052058e9",
+        "donorId": "79da4ee4a0aab1203224474349544b3aee43bb7a71359144731b93ef169b9442",
         "type": "PF",
         "name": "MATHEUS ZEN FANTINI",
         "isCandidateOrParty": true,
@@ -79,7 +79,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "79eae3494d03a8c7881e4815485b380e0d71efd8ce9c5f54bfe651e60eeba022",
+        "donorId": "fea172f9b47bb10049580f3f3de1b7d1fd02160031acc0c35b66536956993b77",
         "type": "PF",
         "name": "JOAO BAPTISTA MARTINS NETO",
         "isCandidateOrParty": true,
@@ -87,7 +87,7 @@
         "transactionCount": 2
       },
       {
-        "donorId": "8d6e762fb291e25dbd14825a653cc357e1b5fc01eabced3358503144c76c271d",
+        "donorId": "9cada4cdfb418b1cde26cdba4ca448b42b51642fe653b0bce0b97899a1b45db6",
         "type": "PF",
         "name": "JESSICA GALLASSINI",
         "isCandidateOrParty": true,
@@ -95,7 +95,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "451e94e7c01d132eed132f8c521e4425afcef900b17643135b27889b279e83b5",
+        "donorId": "46c1e96180bfb1edf16e777493100dcb90ae58e84b05c3122bc520050461525d",
         "type": "PF",
         "name": "SEBASTIAO JOSE HANG",
         "isCandidateOrParty": true,
@@ -103,7 +103,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "3cb24c72cdd367fd23d35be74cdf25e0a239a40fee09f4b1475be0fc180e8ade",
+        "donorId": "4736adb45d9348de72ba6bee8a98fe943bc7ddc03df479443240711fb9e40ed2",
         "type": "PF",
         "name": "LUCIANO RIBEIRO NEVES",
         "isCandidateOrParty": true,
@@ -111,7 +111,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "255898e73cef132955b7c8dc722b5f11cc7fb7b00a473634dd709e06be4111e3",
+        "donorId": "30bec3e1b579fa754e9f49530773e29156a3677729ec3aeeaaf5588519c93d20",
         "type": "PF",
         "name": "KLEBERTON FERREIRA DE JESUS",
         "isCandidateOrParty": true,
@@ -119,7 +119,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "cb276aac31d41d6b545924c021d4da58a75a38c85191cf6f90cce8ca46b5aa50",
+        "donorId": "bc0a477ec58ea1b61f1234b0d28d2da36c8d6bb04cfdccc9a10575716e41b6ae",
         "type": "PF",
         "name": "MONIQUE SILVA NASCIMENTO",
         "isCandidateOrParty": true,
@@ -127,7 +127,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "caa21bf3c0808764332953051ab99232f228bf9f35db0333cd1bcc89b71e8998",
+        "donorId": "0343515ec26a853bc72118a7bd012676bd2dcb87a320309e2dce39a281f4566f",
         "type": "PF",
         "name": "EMANUELE ZAMBONETI DE OLIVEIRA",
         "isCandidateOrParty": true,
@@ -135,7 +135,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "33ed2b21ea851e5c0b44f971c75cd9131db2d8cc14a79a9a85bae9f3d4e6fcad",
+        "donorId": "946b9dfb09cfce78ac83d0ffe219f025b2ea0af78519e8709f7678551ab621bd",
         "type": "PF",
         "name": "CELSO TRINDADE",
         "isCandidateOrParty": true,
@@ -143,7 +143,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "5f0e9b2451d46656cb080a2dec84939a2a335e19fcf952adc6c3b01edec56b0e",
+        "donorId": "c5db47cb6d2d2d5a7fd267b87ef85ea06eee95a42ece7ae93c3cdc2d31698454",
         "type": "PF",
         "name": "JONES ALENCAR CARVALHO SOPRAN",
         "isCandidateOrParty": true,
@@ -179,7 +179,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

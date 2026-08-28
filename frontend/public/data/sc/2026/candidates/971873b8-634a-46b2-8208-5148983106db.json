@@ -156,7 +156,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "8e3556ee052e8d53a66a60f420a4a5d28b170cb2bbbd772887e51b74e3b40764",
+        "donorId": "55267a23c5ccfe8704e8268b18bbfcad492ef6d58d65b166553ba89b08cd4d70",
         "type": "PF",
         "name": "DAGMAR CLARISSA BASSEGGIO MULLER",
         "isCandidateOrParty": true,
@@ -207,7 +207,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

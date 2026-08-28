@@ -74,7 +74,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "e4a22553b90e1fe2075bd3c3c71b747ba585e50a87ddfaa02c8a8478ce5cf135",
+        "donorId": "9def61b2c0e14400e2420a8daa43633bc2a15010e210305eece93de6b3eac72b",
         "type": "PJ",
         "name": "PARTIDO NOVO",
         "isCandidateOrParty": true,
@@ -82,7 +82,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "f351e0181ca235ee8fbb118e5ac88b76f490d7f8d20f938edbb0b2bfd4ad2946",
+        "donorId": "909f61e0173f4cbd1391e76dadf6d38d07d19a7951ae4b8e2aa416f1be7187bd",
         "type": "PF",
         "name": "VANDERLEI PALHANO DA CRUZ",
         "isCandidateOrParty": true,
@@ -90,7 +90,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "89e7468eaa30d5a54518efdd48d392e5389ed460b4c1e3d7da70e46fb0eb8da4",
+        "donorId": "b070842924b0df16ea2318fba6c3bf99f5646412db3f017f02762be42f365dba",
         "type": "PF",
         "name": "VOLNEI EYNG",
         "isCandidateOrParty": true,
@@ -98,7 +98,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "d122bf7b6a05d14fd602d90722924b7a291bad2e7e5e4341c059623e093a4cd9",
+        "donorId": "13213de0a04c002550304d3e971dae50d12ec2a45de2ffd10ede221da85d27e1",
         "type": "PJ",
         "name": "ELEICAO 2026 ERICO VINICIUS PEREIRA DEPUTADO FEDERAL",
         "isCandidateOrParty": true,
@@ -106,7 +106,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "0f1b2269af82f9ade4720b0a7e89781293c46c541be73c30491c2c296355604c",
+        "donorId": "6ead964d792df1051fcd3cf3ec30f1cc17a7778dec989f18f3fc17f81248e20d",
         "type": "PF",
         "name": "MIGUEL ABUHAB",
         "isCandidateOrParty": true,
@@ -114,7 +114,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "c5bfbb59adfa49097f380c3940e67bd6ec2c2e00ad4133b3b01ef35107f3106c",
+        "donorId": "ceb18bbe12dc4e942284a203c47f53251294caf7250eda99d0d9a1c1009457e9",
         "type": "PF",
         "name": "WOLFGANG RUDOLPH",
         "isCandidateOrParty": true,
@@ -122,7 +122,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "1a1f079e4b1b5183c7e6949eff445229b9c262df9c79f8fafa75ac7d682f2a88",
+        "donorId": "d96480abf192a220c8d6c0a6e1bd8ca3c6621b9876bc5e8ba8814ca8aa2d8477",
         "type": "PF",
         "name": "MARIA ANDREIS CADORIN",
         "isCandidateOrParty": true,
@@ -173,7 +173,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

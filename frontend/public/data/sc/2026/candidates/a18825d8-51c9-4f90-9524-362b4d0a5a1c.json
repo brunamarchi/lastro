@@ -94,7 +94,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "058ee1e45c986397fafe0cd4a311d6000a7575b5a6dbc52dcd408da7daa2e182",
+        "donorId": "7eecb9c6d7e0e805a733c4d74ec599c79cc449c32ca4de3029d71f536fbde258",
         "type": "PF",
         "name": "BATISTA DA CUNHA DUARTE",
         "isCandidateOrParty": true,
@@ -102,7 +102,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "4ef30ae2663b1d74b1cb6502f666bf7477d5639590997601813e0f914d510f1b",
+        "donorId": "b7d506adebad144567e88d2ded19cbce5244eb3bf8ce1c0201a510f8ead28ed9",
         "type": "PF",
         "name": "JOAO PAULO TAVARES BASTOS GAMA",
         "isCandidateOrParty": true,
@@ -112,7 +112,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "c71d6d8d07aedad3258dce3872174eb746feb1eab773c974e4ab519e3fcfefa4",
+        "supplierId": "640adad34e88fba82fd5f8a108dd793a05c5b3787fd0510a5beb9e520c8235c7",
         "type": "PJ",
         "name": "LWSA S/A",
         "isCandidateOrParty": true,
@@ -138,7 +138,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

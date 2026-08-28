@@ -66,7 +66,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "04970bde386bb41a97a04ac42d808c308beaa846495faffc2a7f940d4c80a61e",
+        "donorId": "c755ba9f2990180d53829330e30feb24808b147f45e2a97c494b213a410c0bf5",
         "type": "PF",
         "name": "CESAR DAMIANI",
         "isCandidateOrParty": true,
@@ -102,7 +102,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

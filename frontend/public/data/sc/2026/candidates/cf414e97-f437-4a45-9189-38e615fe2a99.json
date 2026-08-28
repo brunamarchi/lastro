@@ -61,7 +61,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "66a37b91e397e910123398a77bde083f6f5bbec1aa709223d59359c6f4181ce1",
+        "donorId": "4ae699e0f4fcb4707940622ead231706ec5c32cfe1e5517150053ac67fb4eb96",
         "type": "PJ",
         "name": "PARTIDO SOCIALISTA DOS TRABALHADORES UNIFICADO PSTU",
         "isCandidateOrParty": true,
@@ -97,7 +97,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

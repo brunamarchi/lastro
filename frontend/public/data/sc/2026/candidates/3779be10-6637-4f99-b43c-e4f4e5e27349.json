@@ -226,7 +226,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "aa300e9793014cdcb074770a5ece1728c17e343de0b98878b188740dc4d1524b",
+        "donorId": "38d794c42a293dfa4a151f0804823285b5241a78cec53f8270560c29267f60eb",
         "type": "PF",
         "name": "EDSON BEZ DE OLIVEIRA",
         "isCandidateOrParty": true,
@@ -234,7 +234,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "16082bd58ffe6d40dfdfe46ec21b9e360ffe2657c74951516f0844d07e0b2dfc",
+        "donorId": "864057608bd78f544d0c3322ce3a6decc8cd5cbcb6f07dddb6fbe1f00127f6db",
         "type": "PF",
         "name": "VERALICE NEVES DE OLIVEIRA",
         "isCandidateOrParty": true,
@@ -242,7 +242,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "927b27170670ed7a783e85856ce084e2cc22f003339bbfe78e6e21ec0b292814",
+        "donorId": "29b071563a4ceba011b26cc8d2a84392561928209a635b3b880de1c37d4918d4",
         "type": "PF",
         "name": "EDVAM BEZ DE OLIVEIRA",
         "isCandidateOrParty": true,
@@ -252,7 +252,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -278,7 +278,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

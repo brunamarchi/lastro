@@ -76,7 +76,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "b76e833c5fb79b5425a0d5b814319fbe2c8d6d8746984f702823050ba175678e",
+        "donorId": "ceb40ae1fcb849afb6a179c6031eb4f1ba11e76f96ff1d5fc1b63a2ee75745dd",
         "type": "PF",
         "name": "JULIANO BATISTA DE LIMA",
         "isCandidateOrParty": true,
@@ -112,7 +112,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -115,7 +115,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "donorId": "795d1be92827fcf4ff7e57602dca33d895d1970fc0943abc87600504a6a745e2",
         "type": "PJ",
         "name": "PARTIDO LIBERAL (PL)",
         "isCandidateOrParty": true,
@@ -123,7 +123,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "c7710d6f2518b08241923b10ca7cf8d568abf330fb9560b7f67dbb5e2c796d8d",
+        "donorId": "748a97688c49a00711f9a651f9440feda2d7fa5f1858a64c4406bca15123a520",
         "type": "PF",
         "name": "VALDECIR MENGARDA",
         "isCandidateOrParty": true,
@@ -131,7 +131,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "d097e4f5def24a336c357acd2f90150ef8c1b234d52b1ea751f8fd0c0bb8de1d",
+        "donorId": "ca75c33a11b4c0f9152469f8a951303e0d21561924f98a59745e88dc193e3c13",
         "type": "PF",
         "name": "ROLF HARTMANN",
         "isCandidateOrParty": true,
@@ -167,7 +167,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

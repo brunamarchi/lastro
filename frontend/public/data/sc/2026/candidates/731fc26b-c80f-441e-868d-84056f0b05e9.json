@@ -69,7 +69,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "d5165b47e91be379b6a8914d15c945f3e1c538f353ed9f1e8bc2b699ac3257c6",
+        "donorId": "a8ec0596f5011a09364420366bbae4e2bbc980ba65033555184280d1b585fbdf",
         "type": "PJ",
         "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA - SANTA CATARINA - SC - ESTADUAL",
         "isCandidateOrParty": true,
@@ -77,7 +77,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "fcd85be2741f9276e9f03761524c734f651ce71e4ac8ce7bef9838a316aff6f6",
+        "donorId": "bcbbedeeb6aea450736ddd37302c4e8271a3ca048659a25270a94f4ba1ef1d61",
         "type": "PF",
         "name": "ANA PAULA SANTOS SCHMITZ",
         "isCandidateOrParty": true,
@@ -85,7 +85,7 @@
         "transactionCount": 3
       },
       {
-        "donorId": "2d4351ab6c778af69cb113124f178565e7bab9e6b9d26c0a7a31d6b91ed8b831",
+        "donorId": "639bbe5e41cbc6a8b20aaa06c363242e7facba719c735ab96243bfe532b449ae",
         "type": "PF",
         "name": "CLAUDIA FIALHO DAUX",
         "isCandidateOrParty": true,
@@ -93,7 +93,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "a4320d26c812bc031138670cd823032345e532d6cf4ed8ab6cec56d791f13369",
+        "donorId": "4b9c73a56e01081242181b6b272acc5187f2712d47f6cb4e357c49329fa8dfbf",
         "type": "PF",
         "name": "ALEXANDRA FLORES DAUX",
         "isCandidateOrParty": true,
@@ -101,7 +101,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "6023deadf41d93b47a95621b5ab846a8f47ae37939117a5d7dad67dfea0c2cd1",
+        "donorId": "1acd453ea1fc32eede6e3ec504e25d8b7df043f9bdc74e69ad8995cf7bdb5d56",
         "type": "PF",
         "name": "CAROLINA FERREIRA DAUX",
         "isCandidateOrParty": true,
@@ -109,7 +109,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "a425c2385822df87a2e44f15cd339106d49d9c9d28460fd453757a37b09a3df5",
+        "donorId": "8953d5d951fd75acfcc5cc2ab0bd8fe9d05d4a58b465a51baf5d79db5bd860ea",
         "type": "PF",
         "name": "ELEDINALVA GUIMARAES FERREIRA",
         "isCandidateOrParty": true,
@@ -117,7 +117,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "33ce72fee964e21b757a2aad297add0ef255d061351d04159f10a8da6b23e25f",
+        "donorId": "b0d1a0510cff2351cfb0891d021d54f4620ef0a2f952cc2ba69568a173c16794",
         "type": "PF",
         "name": "FERNANDA FIALHO DAUX",
         "isCandidateOrParty": true,
@@ -125,7 +125,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "9dbfdfd6038f384889908bd5cb98c77d38d704e7f5eb0a225c8ccf0bd0de5e02",
+        "donorId": "55340eb45266fa594f29c9c199e6fb4f99f95d713f6a5fed40b495303f9ec29e",
         "type": "PF",
         "name": "ROBERTA FLORES DAUX",
         "isCandidateOrParty": true,
@@ -133,7 +133,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "eb1bcf0d0114d0e0945e8f8c1b2749c458ce3e11d6db58f633a04b2450787ff2",
+        "donorId": "67457988c0662425796818ca71bcac99df39d20021556079ffda24455ca81786",
         "type": "PF",
         "name": "LUCIANE FIALHO DAUX",
         "isCandidateOrParty": true,
@@ -153,42 +153,42 @@
     ],
     "originalDonors": [
       {
-        "donorId": "ab701f422ef4e4218e5636c9398cbe3d32b7ac9d7e38c058cd4314be8a2b67c0",
+        "donorId": "111353bcec24a84a9dcaf2e9e28a8ad2b8d7a683204bba10510e2f1ff23507a8",
         "type": "PF",
         "name": "MARCIO ROBERTO VIEIRA",
         "amountBrl": 1000.0,
         "date": "24/08/2026"
       },
       {
-        "donorId": "6bd0f43186110dbbcf14a63ad99d0e7922ea1e591db004713399ed0113eb3223",
+        "donorId": "6052481d4f7243dd2448eeef3567d5365ad65b0c03c93c929fbfbc595dbc8b38",
         "type": "PF",
         "name": "LENIR BALDO MATTANA",
         "amountBrl": 1000.0,
         "date": "24/08/2026"
       },
       {
-        "donorId": "7e1625623d806b33d1c7897a58dd7f8801558f9d8e315e194db3a120cb5a89a5",
+        "donorId": "65b75cd09ac3b447fef0a54ebc9e1a42ecb38d3da80766e9219528c7bb375313",
         "type": "PF",
         "name": "ANA LUCIA GRISNER",
         "amountBrl": 1000.0,
         "date": "24/08/2026"
       },
       {
-        "donorId": "72ab7f9c50895bb17b5c55c37f12f5f5cee3fd00c2118c337235d428acd017ce",
+        "donorId": "e47f9f2485b1214385217a9a3cb9a3a433e493d1338a4b404d60408ae2d13030",
         "type": "PF",
         "name": "THIAGO BURLANI NEVES",
         "amountBrl": 1000.0,
         "date": "24/08/2026"
       },
       {
-        "donorId": "6a58e3656353c2f83e3bd2ea1004880e926928c483b3de6d1985192b50ec3a63",
+        "donorId": "b60d19abf80036c6485f316dac52709de19784dee57483cd64e1ab9da8168d58",
         "type": "PF",
         "name": "MARISTELA APARECIDA SILVA",
         "amountBrl": 5000.0,
         "date": "24/08/2026"
       },
       {
-        "donorId": "9ee5d41d1c8df36fe38e7d58beece7f67660b5302e7e905cca94d1f467e85e10",
+        "donorId": "ce4c7700fbc9b2ca8740e0aedef070e4caf2287be16dd878ca3abf71aaf249f5",
         "type": "PF",
         "name": "JAIME BROCARDO",
         "amountBrl": 1000.0,
@@ -212,7 +212,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -89,7 +89,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "7b2f7f3674f0ee7dda524718eee7e97aa9c92c1b13f89a5ac44d70ea32ac3430",
+        "donorId": "795d1be92827fcf4ff7e57602dca33d895d1970fc0943abc87600504a6a745e2",
         "type": "PJ",
         "name": "PARTIDO LIBERAL (PL)",
         "isCandidateOrParty": true,
@@ -97,7 +97,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "e3674f21a810d09181d3c992295ab571f540a2689e4350fa4e8b6252a591e262",
+        "donorId": "520000881bca55b523a131b48cd4f9c79f967cea81cdf95f0cef8c85e0e89b15",
         "type": "PF",
         "name": "PEDRO PAULO MOLLERI",
         "isCandidateOrParty": true,
@@ -105,7 +105,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "35b84e64da4700d7eda5966288660483a54445428445cf85fa2fbed3945d02eb",
+        "donorId": "a8ea15774fdcb0d807778acdfb098666e152bf6150088abed9d7993f98aa4092",
         "type": "PF",
         "name": "RAFAEL RAMOS ALBANEZ",
         "isCandidateOrParty": true,
@@ -115,7 +115,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "517523a47b71e6bed4e8ccefb3b8c6b394d0bf63628b68a528ace9b5aada66f9",
+        "supplierId": "5276e7e373ea63fd8c8894fc5bdfd553faa1ebb54f9f2cb91c50567abb54bb66",
         "type": "PJ",
         "name": "BERNARDI   WANDERLINDE ADVOGADOS ASSOCIADOS",
         "isCandidateOrParty": true,
@@ -123,7 +123,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "3d9a91914b7d045955670b225ca90cd6c44fd3c59fce9e3e390de8ba9f4d0194",
+        "supplierId": "756ff8f76f3285e4b4e3e582fd6177d2f18e9fcbdfa2ae9a08eb3f11228e442b",
         "type": "PJ",
         "name": "TARGET GESTAO ESTRATEGICA E EVENTOS LTDA",
         "isCandidateOrParty": true,
@@ -149,7 +149,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

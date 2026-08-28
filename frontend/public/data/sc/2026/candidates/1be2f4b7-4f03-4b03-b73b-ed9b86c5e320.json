@@ -76,7 +76,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "4d08e2954cd006d36d395acfcb678ef1d0b9426cb364a454db7e09bb35c795ef",
+        "donorId": "436da3b7bb84dd68c69bda2da7b02ee03767bfecc96ba55f6ac671ab5c5f5689",
         "type": "PF",
         "name": "ATANIR ANTUNES",
         "isCandidateOrParty": true,
@@ -112,7 +112,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

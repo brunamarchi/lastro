@@ -208,7 +208,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "36e66815d2a1ab567c0cbe3f1797349165dad4b5de2977c60658d6461f9d2dfe",
+        "donorId": "1c676dd2432166b9a155f3754d51f4a6e7cbbc32db6b7b1aab15aa27c20f2747",
         "type": "PF",
         "name": "FABIANO DA LUZ",
         "isCandidateOrParty": true,
@@ -216,7 +216,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "539b5360c430095634566a53e8c3858ce97b6ffd01217954fabd305b0eb08090",
+        "donorId": "07889cb2c175351da040438ff06132bb2a102bde225f879390298cb59a061d60",
         "type": "PF",
         "name": "RICARDO HERRERA MAIOLINI",
         "isCandidateOrParty": true,
@@ -226,7 +226,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "cb95c40770e1bef34f5bfb56b6d26bcbaff4f4f1659d7e65dd241bb0c9a29a9e",
+        "supplierId": "f070555a39516e0f7987d240f64c5bf60932b761848f3203ca3153b6328f1e4d",
         "type": "PJ",
         "name": "FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.",
         "isCandidateOrParty": true,
@@ -234,7 +234,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "a9d39addefcfb00f33bca43806c79364e1c04e2fc8e916195e152826f38b54aa",
+        "supplierId": "7c01e784a5788c0161200eaca0fff0b21840733803d9900bcb207a59b1d891dd",
         "type": "PJ",
         "name": "PONTTUS INDUSTRIA E COMERCIO LTDA",
         "isCandidateOrParty": true,
@@ -242,7 +242,7 @@
         "transactionCount": 1
       },
       {
-        "supplierId": "ae3c1fd1d01462ce5add1272c8e8af098a7225b1efc7855eab761bf255c38fda",
+        "supplierId": "07288afaded6bace5943d982a88afcc95e9e1cf08b4104bb4f2750d4538251de",
         "type": "PJ",
         "name": "GRAFICA SAUDADES LTDA",
         "isCandidateOrParty": true,
@@ -283,7 +283,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

@@ -81,7 +81,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "1207aa02c9aa0605d9c76476ed2a660cc44b86887896d05fc766b96e96f8ab09",
+        "donorId": "22180e865d00cade3c23cb5ae141fe81ca5a426c75f9ce83bf106b612151cf7c",
         "type": "PF",
         "name": "GUILHERME BOROVSKY",
         "isCandidateOrParty": true,
@@ -117,7 +117,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

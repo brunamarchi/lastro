@@ -91,7 +91,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "431c884808ee31619ad6f368e5d5ef80b79de9e308c82308e0d46ed0ca0cf3d3",
+        "donorId": "f9522a08745c3dca4c5bc505fdd43e92968d49af21557039f4de10ac6aa245a7",
         "type": "PF",
         "name": "JEAN HENRIQUE DIAS CARNEIRO",
         "isCandidateOrParty": true,
@@ -99,7 +99,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "e7ba4b4c44b3adb1729eb533c012766f1f9ebae8a6ab3177764ed64855e1da29",
+        "donorId": "0cc57f7df544ac18e4c8783ad6f4a1cdf55a400e96cda214cff35e5d36e24df3",
         "type": "PF",
         "name": "VANDILSON IVO JUNQUEIRA FILHO",
         "isCandidateOrParty": true,
@@ -107,7 +107,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "2cf35e16c86bdd6994ca1b7446be6d4121fbd4ecdc315c3d429e8f0c68fc04ba",
+        "donorId": "68bac3b083d09b6f3d02a758b3dc6af94f57da9f615c7aef2932078adb5ea83c",
         "type": "PF",
         "name": "ROBERTO JOSE GOBBI",
         "isCandidateOrParty": true,
@@ -115,7 +115,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "687a284a003bef25df0b3aa9901e7ebc489f282e1083eb219db196a880dce10a",
+        "donorId": "d16b04bb43bcc99a46ac7e4ebcdd9c2ac745765ecdb9515f7285a1c8a94fcda6",
         "type": "PF",
         "name": "ALINOR GREIN BUENO",
         "isCandidateOrParty": true,
@@ -123,7 +123,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "4e2fd2d72e9c440ce9dc5abb7cd737354c630d81d2dfb402771254301f2c270a",
+        "donorId": "477622bd3ada1e1fd5840439ee58aaccb19e9bfe2ee82c2743e011a7027aa1e1",
         "type": "PF",
         "name": "FABIO RAFAEL BOCK",
         "isCandidateOrParty": true,
@@ -131,7 +131,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "3e2ed2399056df134d26b2977d3787fee87a75f7ca9bd23ecba38d3fb58ec397",
+        "donorId": "b485b1874eeee493f23dfad314f177899ee4db820b6faf98dc32780e34122459",
         "type": "PF",
         "name": "RODRIGO ALBERTO DE OLIVEIRA",
         "isCandidateOrParty": true,
@@ -139,7 +139,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "d2bbde9cecb2696935e504405e09c64616128858e0cdace6721f61b6741d6178",
+        "donorId": "88586a437640da03194d2329af8e1deaffe34dfa83a05c86616f65b91c0653f9",
         "type": "PF",
         "name": "TIAGO MARTINS",
         "isCandidateOrParty": true,
@@ -149,7 +149,7 @@
     ],
     "topSuppliers": [
       {
-        "supplierId": "0a30dd601bc4a6ea01c523841e57226fc263e17a40096a2fd342c65a7e434d87",
+        "supplierId": "dafb585c4da4dd46a428a93876d4a8e7b05b7bbd828d7bc09294ed307704abc9",
         "type": "PJ",
         "name": "DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.",
         "isCandidateOrParty": true,
@@ -190,7 +190,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },

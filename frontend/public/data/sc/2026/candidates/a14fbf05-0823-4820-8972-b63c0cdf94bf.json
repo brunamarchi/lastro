@@ -61,7 +61,7 @@
     ],
     "topDonors": [
       {
-        "donorId": "b2eed58e3d1fa6a6c968e1676a19c360270bbc9adda3d1a02291f722116f15f3",
+        "donorId": "be26e79512af270fa2e276f38a6f293bc586471d3fc0d39659aba86b18c2d936",
         "type": "PJ",
         "name": "PARTIDO NOVO - SANTA CATARINA - SC - ESTADUAL",
         "isCandidateOrParty": true,
@@ -69,7 +69,7 @@
         "transactionCount": 1
       },
       {
-        "donorId": "a5c87cf606e587262c1dccb9f9c4d01da8fa1c3cf75e8fd8573d79dc598b733b",
+        "donorId": "ca65198678a680b074104e6760d2121ac5e7f2d66d25143f95b99be42c39843c",
         "type": "PF",
         "name": "PEDRO TELLECHEA CHAVES BARCELLOS",
         "isCandidateOrParty": true,
@@ -89,7 +89,7 @@
     ],
     "originalDonors": [
       {
-        "donorId": "57f5fb14463584dc96888e78d8f8eacedf042e11c7dec7f7a33fae22c1f913e3",
+        "donorId": "7ffa41685361f6d56773416a50d23eff2eaf6951f8afe9923cfb19c5e58097d4",
         "type": "PF",
         "name": "LUCAS HAETINGER",
         "amountBrl": 4250.0,
@@ -113,7 +113,7 @@
   "meta": {
     "source": "Tribunal Superior Eleitoral",
     "sourceGeneratedAt": "27/08/2026",
-    "lastroProcessedAt": "2026-08-28T07:58:40-03:00",
+    "lastroProcessedAt": "2026-08-28T08:41:51-03:00",
     "datasetHash": {
       "consultaCand": "h"
     },
